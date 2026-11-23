@@ -1,6 +1,6 @@
 ---
 id: urban-003
-title: "Visuelle Verschmutzung verursacht Stress, Angst und verminderte psychische Gesundheit"
+title: "Visuelle Verschmutzung ist mit Stress, Angst und vermindertem psychischen Wohlbefinden assoziiert"
 category: urban
 subcategory: mental-health
 impact_score: 8

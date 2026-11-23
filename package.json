@@ -1,0 +1,21 @@
+{
+  "name": "addata",
+  "private": true,
+  "description": "Curated, source-linked research claims on OOH/DOOH advertising risks (DE/EN).",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/release.js",
+    "check": "node scripts/release.js --check",
+    "release": "node scripts/release.js --urls",
+    "audit": "node scripts/audit-data.js",
+    "audit:urls": "node scripts/audit-urls.js",
+    "export:csv": "node scripts/export-csv.js",
+    "checksums": "node scripts/build-checksums.js",
+    "checksums:verify": "node scripts/build-checksums.js --verify",
+    "query": "node scripts/query.js",
+    "upload": "node scripts/build-upload.js"
+  }
+}

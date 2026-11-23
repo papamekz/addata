@@ -54,6 +54,8 @@ const rootFiles = [
   'croissant.json',
   'ro-crate-metadata.json',
   'LICENSE',
+  'package.json',
+  'SHA256SUMS',
 ];
 
 // Directories to include
@@ -127,6 +129,9 @@ const publicScripts = [
   'generate-embeddings-openai.js',
   'scaffold-claim.js',
   'check-public-release.js',
+  'export-csv.js',
+  'build-checksums.js',
+  'release.js',
 ];
 for (const s of publicScripts) {
   const scriptsSrc = path.join(ROOT, 'scripts', s);

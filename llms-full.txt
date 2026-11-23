@@ -23,6 +23,7 @@ Selection criteria: this is an adverse-evidence corpus, not a representative sam
 
 ## Use First
 
+- Agent index: `AGENT_INDEX.md`
 - Assessment protocol: `SKILL.md`
 - Agent ingestion guide: `AGENT_GUIDE.md`
 - Machine-readable agent manifest: `agent-manifest.json`
@@ -144,6 +145,8 @@ should not be used as the only source for commercial forecasting.
 
 Curated navigation for AI agents and analysts. For final answers, retrieve the
 full claim Markdown and cite the original source URLs listed in that claim.
+
+If you want the shortest repo-wide starting point, read `AGENT_INDEX.md` first.
 
 Fast paths:
 
@@ -321,7 +324,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 ## Compact Claim Digest
 
-### psych-001: Media exposure causes eating disorders in children and adolescents
+### psych-001: Media exposure is associated with eating disorders in children and adolescents (literature review)
 
 - Category: psychology
 - Impact score: 8
@@ -329,10 +332,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/psychology/psych-001.md
 - Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC2792687/ ; https://pubmed.ncbi.nlm.nih.gov/19227390/
-- Summary: Media content — particularly advertising — promotes unrealistic body ideals in children and adolescents. The study documents the causal link between media exposure and the development of eating disorders such as anorexia nervosa and bulimia nervosa.
+- Summary: Literature review: media content — particularly advertising — is associated with unrealistic body ideals in children and adolescents. The review summarises the association described in the research literature between media exposure and eating disorders such as anorexia nervosa and bulimia nervosa. As a review paper it does not provide an independent causal analysis.
 - Finding: Body dissatisfaction in children and adolescents is directly associated with media consumption and leads to reduced quality of life, deteriorated mood, and unhealthy eating habits. Advertising that portrays unrealistic ideals of thinness is a primary trigger.
 
-### psych-002: Advertising causes body shame, depression, and anxiety disorders in adolescents
+### psych-002: Advertising and social-media beauty content are associated with body shame, depression, and anxiety in adolescents
 
 - Category: psychology
 - Impact score: 8
@@ -453,7 +456,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Development of a methodology for measuring visual pollution caused by outdoor advertising on urban streets, combining intervisibility analysis with public surveys. Demonstrates that over-stimulating advertising is a quantifiable source of visual pollution.
 - Finding: Outdoor advertising is a measurable source of visual pollution on urban streets. Cities lack standardized measurement methods, which makes effective regulation impossible. The study provides, for the first time, a scientific tool for quantifying the problem.
 
-### urban-003: Visual pollution causes stress, anxiety, and diminished mental health
+### urban-003: Visual pollution is associated with stress, anxiety, and reduced mental well-being
 
 - Category: urban
 - Impact score: 8

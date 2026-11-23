@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generated": "2026-07-26",
+  "generated": "2026-11-23",
   "total": 189,
   "note": "Compact EN index for AI agent ingestion. Full claim text: read data/{file}. Search: node scripts/query.js --help",
   "categories": {
@@ -86,7 +86,7 @@
   "claims": [
     {
       "id": "psych-001",
-      "title": "Media exposure causes eating disorders in children and adolescents",
+      "title": "Media exposure is associated with eating disorders in children and adolescents (literature review)",
       "category": "psychology",
       "impact_score": 8,
       "year": 2006,
@@ -100,21 +100,14 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "children",
-        "adolescents",
-        "body-image",
-        "eating-disorders",
-        "mental-health",
-        "media-exposure"
-      ],
-      "summary": "Media content — particularly advertising — promotes unrealistic body ideals in children and adolescents. The study documents the causal link between media exposure and the development of eating disorders such as anorexia nervosa and bulimia nervosa.",
+      "tags": [],
+      "summary": "Literature review: media content — particularly advertising — is associated with unrealistic body ideals in children and adolescents. The review summarises the association described in the research literature between media exposure and eating disorders such as anorexia nervosa and bulimia nervosa. As a review paper it does not provide an independent causal analysis.",
       "finding": "Body dissatisfaction in children and adolescents is directly associated with media consumption and leads to reduced quality of life, deteriorated mood, and unhealthy eating habits. Advertising that portrays unrealistic ideals of thinness is a primary trigger.",
       "file": "data/psychology/psych-001.md"
     },
     {
       "id": "psych-002",
-      "title": "Advertising causes body shame, depression, and anxiety disorders in adolescents",
+      "title": "Advertising and social-media beauty content are associated with body shame, depression, and anxiety in adolescents",
       "category": "psychology",
       "impact_score": 8,
       "year": 2024,
@@ -128,14 +121,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "adolescents",
-        "body-shame",
-        "depression",
-        "anxiety",
-        "body-image",
-        "self-objectification"
-      ],
+      "tags": [],
       "summary": "Self-objectification through advertising exposure is linked to body shame, depression, anxiety, and eating disorders. The study analyzes the psychological mechanisms through which advertising content damages the self-image of young people.",
       "finding": "Exposure to beauty and diet content from advertising accelerates the development of eating disorders. A report by the Center for Countering Digital Hate (2023) found that algorithmically delivered content worsened body image anxiety in 70% of adolescents. Outdoor advertising permanently transports the same images into public space.",
       "file": "data/psychology/psych-002.md"
@@ -156,13 +142,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "manipulation",
-        "attention",
-        "persuasion",
-        "consumer-psychology",
-        "unconscious-influence"
-      ],
+      "tags": [],
       "summary": "Advertising tactics designed to attract attention can lead consumers to infer manipulative intent. This perceived manipulative intent reduces attitudes toward the ad, brand attitudes, and purchase intentions.",
       "finding": "The study examines two attention-getting TV advertising tactics and shows that perceived manipulative intent is mediated by perceived imbalances in personal and advertiser costs and benefits. It does not directly measure OOH effects, but provides a relevant psychological model for intrusive advertising formats.",
       "file": "data/psychology/psych-003.md"
@@ -184,13 +164,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "subliminal",
-        "unconscious-influence",
-        "decision-making",
-        "cognitive-manipulation",
-        "neuroscience"
-      ],
+      "tags": [],
       "summary": "Neuroscientific research confirms that subliminal messages can influence decisions under certain conditions — particularly when they align with existing needs or desires. These effects are demonstrable over the long term.",
       "finding": "Subliminal messages can steer decisions in a particular direction without the affected person noticing. Advertising deliberately exploits these mechanisms: brief image sequences, subliminal messages, and emotional conditioning in outdoor advertising influence behavior below the threshold of conscious perception.",
       "file": "data/psychology/psych-004.md"
@@ -212,12 +186,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "subliminal",
-        "consumer-behavior",
-        "unconscious-influence",
-        "purchasing"
-      ],
+      "tags": [],
       "summary": "Empirical study examining the influence of subliminal advertising on purchasing behavior. Non-marketing experts and young consumers are particularly susceptible to unconscious influence through advertising messages.",
       "finding": "Subliminal advertising measurably influences purchasing behavior, especially among groups without media literacy training. Children and adolescents, as well as individuals without marketing knowledge, are most severely affected.",
       "file": "data/psychology/psych-005.md"
@@ -239,12 +208,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "attention",
-        "memory",
-        "outdoor-advertising",
-        "visual-saliency"
-      ],
+      "tags": [],
       "summary": "A field study of billboards along an urban expressway finds that creativity alone does not reliably increase brand memory. Only when an ad crosses an attention threshold through size, visual salience, or brand familiarity can creativity improve recognition.",
       "finding": "The study finds evidence for an \"attention capture threshold\": creative design improves brand memory in this field context only when the billboard is already sufficiently conspicuous in the visual field. Billboard size, visual salience, and brand familiarity increase recognition rates.",
       "file": "data/psychology/psych-006.md"
@@ -266,13 +230,7 @@
       "source_count": 3,
       "verification_status": "corrected",
       "verification_note": "DarkSky supports high luminance, glare, lack of shielding, curfews, and ecological/light-pollution risk. The previous 30x household-energy headline was not supported by the cited DarkSky source and was replaced.",
-      "tags": [
-        "energy-consumption",
-        "digital-billboards",
-        "light-pollution",
-        "carbon-footprint",
-        "environment"
-      ],
+      "tags": [],
       "summary": "DarkSky International documents that electronic message centers and digital billboards can intensify glare, skyglow, and ecological light pollution when brightness, curfews, and shielding are not tightly regulated.",
       "finding": "DarkSky states that electronic message centers can be up to ten times brighter at night than traditional billboards. Their changing, high-luminance displays can emit light beyond the intended viewing area and increase nuisance glare and skyglow unless constrained by strict brightness limits, shielding, and night-time shutoff rules.",
       "file": "data/environment/env-001.md"
@@ -350,15 +308,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "light-pollution",
-        "wildlife",
-        "nocturnal-animals",
-        "sleep-disorders",
-        "birds",
-        "insects",
-        "ecosystem"
-      ],
+      "tags": [],
       "summary": "Light from digital billboards and illuminated outdoor advertising affects the behavior of nocturnal animals and disrupts biological rhythms in both humans and animals. Global light pollution is increasing by 6% annually.",
       "finding": "Artificial light from billboards disrupts the reproduction, foraging, and orientation of nocturnal animals: birds, bats, frogs, and insects become disoriented or are directly harmed. For humans: excessive artificial light at night leads to sleep disorders, endocrine disruptions, and increased cancer risk (melatonin suppression).",
       "file": "data/environment/env-004.md"
@@ -380,14 +330,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "visual-pollution",
-        "urban-quality",
-        "quality-of-life",
-        "signage",
-        "planning",
-        "architecture"
-      ],
+      "tags": [],
       "summary": "An empirical comparative study (UK and Brazil) on the negative effects of commercial signage and advertising on the visual quality of urban spaces and the quality of life of residents. Examined from architectural, planning, and psychological perspectives.",
       "finding": "Commercial signage and outdoor advertising have demonstrably negative consequences for the visual quality of urban spaces and the well-being of residents. The study establishes that visual overload from advertising acts as an environmental stressor.",
       "file": "data/urban/urban-001.md"
@@ -421,7 +364,7 @@
     },
     {
       "id": "urban-003",
-      "title": "Visual pollution causes stress, anxiety, and diminished mental health",
+      "title": "Visual pollution is associated with stress, anxiety, and reduced mental well-being",
       "category": "urban",
       "impact_score": 8,
       "year": 2024,
@@ -436,14 +379,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "visual-pollution",
-        "stress",
-        "anxiety",
-        "mental-health",
-        "urban-environment",
-        "quality-of-life"
-      ],
+      "tags": [],
       "summary": "A European comparative study on urban visual pollution, published in Nature Scientific Reports. Shows that visual pollution is far more than an aesthetic problem — it acts as an environmental stressor with direct health consequences.",
       "finding": "Visual pollution is a significant environmental problem driven by rapid urbanization. It is not merely an aesthetic nuisance, but acts directly on mental health: it contributes to anxiety, stress, and reduced quality of life. Advertising is one of the primary drivers of visual pollution in urban spaces.",
       "file": "data/urban/urban-003.md"
@@ -493,13 +429,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "visual-pollution",
-        "systematic-review",
-        "urban",
-        "regulation",
-        "environment"
-      ],
+      "tags": [],
       "summary": "A systematic literature review on visual pollution as an environmental problem. Identifies research gaps and methodological approaches to measurement and regulation. Published in 2024 in MDPI Land.",
       "finding": "Visual pollution is a recognized and growing environmental problem. Research shows consistent negative impacts on well-being and urban quality. Outdoor advertising is one of the primary drivers, yet it is barely captured by urban environmental regulations.",
       "file": "data/urban/urban-005.md"
@@ -521,14 +451,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "status-anxiety",
-        "debt",
-        "inequality",
-        "consumption",
-        "sustainability",
-        "overconsumption"
-      ],
+      "tags": [],
       "summary": "Exploratory review on the relationship between income inequality, status consumption, and status anxiety. The source supports associations with household debt, spatial inequalities, unsustainable consumption, and higher CO₂ emissions, but not a direct causal effect of individual advertising campaigns.",
       "finding": "Income inequality is linked in the literature to higher status consumption and status anxiety. The review identifies status anxiety as a plausible mechanism through which unequal contexts can contribute to status-driven consumption, household debt, longer commutes, and higher CO₂ emissions.",
       "file": "data/economy/econ-001.md"
@@ -550,13 +473,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "consumer-debt",
-        "inequality",
-        "keeping-up",
-        "borrowing",
-        "consumption"
-      ],
+      "tags": [],
       "summary": "Econometric study on the relationship between rising income inequality and growing consumer debt. Shows that households with smaller income gains take on debt to maintain their consumption relative to wealthier households.",
       "finding": "Rising income inequality substantially increases consumer debt. Households with smaller income gains take on debt to emulate the consumption of wealthier groups — a mechanism that advertising deliberately exploits (\"Keeping up with the Joneses\").",
       "file": "data/economy/econ-002.md"
@@ -578,13 +495,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "inequality",
-        "consumption",
-        "long-term",
-        "economic-history",
-        "advertising-effects"
-      ],
+      "tags": [],
       "summary": "NBER (National Bureau of Economic Research) working paper documenting the long-term correlation between growing income inequality and consumption patterns in the USA since the 1960s. Analyses how marketing and advertising accelerate status-driven consumption.",
       "finding": "Decades of data confirm the relationship between rising inequality and non-sustainable consumption patterns. Advertising and marketing play a central role in accelerating status-driven consumption that perpetuates inequalities.",
       "file": "data/economy/econ-003.md"
@@ -606,13 +517,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "conspicuous-consumption",
-        "inequality",
-        "status-signaling",
-        "luxury-advertising",
-        "social-comparison"
-      ],
+      "tags": [],
       "summary": "Wharton School of Business research study on the effect of income inequality on conspicuous and inconspicuous consumption. Shows that higher inequality leads to more ostentatious (visible) status consumption — precisely what outdoor advertising for high-priced goods incentivises.",
       "finding": "Higher inequality increases status-signalling consumption (conspicuous consumption). Advertising for luxury goods and status products in public space deliberately exploits and amplifies this mechanism — it targets all income groups and generates social comparison processes that lead to irrational purchasing decisions.",
       "file": "data/economy/econ-004.md"
@@ -715,14 +620,7 @@
       "source_count": 4,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "children",
-        "food-marketing",
-        "who",
-        "regulation",
-        "voluntary-bans",
-        "mandatory-policy"
-      ],
+      "tags": [],
       "summary": "WHO guideline and ELENA (e-Library of Evidence for Nutrition Actions) intervention on food marketing to children. The WHO recommends binding legislative measures to protect children from marketing for foods high in saturated fats, trans fats, free sugars, and salt.",
       "finding": "Voluntary self-regulatory commitments by the advertising industry are demonstrably ineffective. The WHO calls for binding, state-enforced restrictions — including for outdoor advertising — because otherwise children are left defenseless against aggressive marketing.",
       "file": "data/health/health-004.md"
@@ -744,16 +642,7 @@
       "source_count": 3,
       "verification_status": "verified",
       "verification_note": "Prevention Science article is open access and supports the 'well over one million' annual US deaths framing for harmful marketing across reviewed industries. Source year corrected to 2025 publication.",
-      "tags": [
-        "harmful-marketing",
-        "public-health",
-        "tobacco",
-        "alcohol",
-        "food",
-        "firearms",
-        "mortality",
-        "social-determinants"
-      ],
+      "tags": [],
       "summary": "Peer-reviewed study in Prevention Science (Springer) analyzing harmful marketing as an overlooked social determinant of health. Examines 6 industries: tobacco, alcohol, pharmaceuticals, processed foods, firearms, and fossil fuels.",
       "finding": "Marketing across 6 industries is causally responsible for disease and death. More than 1 million Americans die annually from the consequences of products promoted through marketing. The study frames harmful marketing as a structural public health determinant — comparable to poverty or lack of education.",
       "file": "data/health/health-005.md"
@@ -945,15 +834,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "youth",
-        "influencer-marketing",
-        "germany",
-        "consumption",
-        "fraunhofer",
-        "adolescents",
-        "deutsch"
-      ],
+      "tags": [],
       "summary": "DFG (Deutsche Forschungsgemeinschaft — German Research Foundation)-funded FAIR project (Fraunhofer ISI, Darmstadt University of Applied Sciences, University of Mannheim) examining the impact of influencer marketing on adolescents in Germany. Survey of more than 1,000 adolescents.",
       "finding": "Approximately 50% of surveyed adolescents had purchased products advertised by influencers. More than half had spent over 50 euros on influencer-promoted products within 6 months. Adolescents are particularly vulnerable due to intensive social media use and less developed advertising literacy.",
       "file": "data/health/health-007.md"
@@ -1037,15 +918,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "light-pollution",
-        "insects",
-        "bavaria",
-        "germany",
-        "government-report",
-        "biodiversity",
-        "deutsch"
-      ],
+      "tags": [],
       "summary": "A comprehensive analysis by the Bayerische Akademie für Naturschutz und Landschaftspflege (ANL Bayern) (Bavarian Academy for Nature Conservation and Landscape Management) on light pollution as a factor in insect decline. This state Bavarian authority officially documents the connection.",
       "finding": "Light pollution is a significant factor in insect decline. The study analyzes all relevant types of lighting in urban and rural spaces. Billboards are explicitly identified as a relevant light source.",
       "file": "data/environment/env-007.md"
@@ -1066,16 +939,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "hamburg",
-        "germany",
-        "referendum",
-        "ban",
-        "outdoor-advertising",
-        "digital-screens",
-        "initiative",
-        "deutsch"
-      ],
+      "tags": [],
       "summary": "Since 2024, a popular initiative (Hamburg Werbefrei — Hamburg Ad-Free) has been underway in Hamburg to restrict outdoor advertising, in particular digital advertising screens. The Hamburg Constitutional Court (Hamburgisches Verfassungsgericht) declared the initiative legally admissible in September 2024.",
       "finding": "The Hamburg Constitutional Court ruled that the initiative \"Hamburg Werbefrei\" (Hamburg Ad-Free) is constitutionally permissible. Around 400 activists collected over 50,000 signatures in 3 weeks (target: 80,000 = 5% of eligible voters, required for a binding referendum — Volksentscheid). The initiative calls for a ban on digital advertising screens and a reduction in poster advertising on grounds of environmental, public health, and urban landscape protection.",
       "file": "data/regulation/reg-001.md"
@@ -1096,15 +960,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "tobacco",
-        "germany",
-        "ban",
-        "last-eu-country",
-        "outdoor-advertising",
-        "regulation",
-        "deutsch"
-      ],
+      "tags": [],
       "summary": "Germany was the last EU member state to ban outdoor tobacco advertising. The ban was introduced in stages: tobacco products from January 2022, heated tobacco products from January 2023, and e-cigarettes from January 2024.",
       "finding": "The tobacco industry spent approximately 100 million euros per year on street and cinema advertising in Germany. For decades Germany was a special case within the EU: while other member states had long since banned outdoor tobacco advertising, Germany's politically influential tobacco industry blocked the prohibition. The ban only came following significant public and EU pressure.",
       "file": "data/regulation/reg-002.md"
@@ -1127,15 +983,7 @@
       "source_count": 4,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "sao-paulo",
-        "brazil",
-        "ban",
-        "lei-cidade-limpa",
-        "billboards",
-        "public-support",
-        "urban"
-      ],
+      "tags": [],
       "summary": "São Paulo introduced the \"Lei Cidade Limpa\" (Clean City Law) in 2007 — the most comprehensive outdoor advertising ban in the world. 15,000 billboards were removed, digital screens banned, advertising on buses prohibited, and 300,000 non-compliant business signs taken down.",
       "finding": "A survey in 2011 (4 years after the ban) showed that 70% of São Paulo's 11 million residents regarded the ban positively. Unexpected consequences: the ban revealed historic architecture that had previously been obscured by advertising, and it stimulated street art. Clear Channel challenged the law in court — and lost.",
       "file": "data/regulation/reg-003.md"
@@ -1157,15 +1005,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "grenoble",
-        "france",
-        "ban",
-        "europe",
-        "billboards",
-        "urban-commons",
-        "trees"
-      ],
+      "tags": [],
       "summary": "Grenoble (France) became the first European city to introduce a comprehensive outdoor advertising ban in its urban area in 2015. Mayor Éric Piolle (Greens) terminated the city's billboard contract and had 326 advertising panels (including 64 large billboards) removed.",
       "finding": "2,051 square metres of advertising space were eliminated. As a replacement: 300+ new community notice boards (Bürgertafeln) for non-profit announcements, trees, and open spaces for local cultural groups. Financial loss: 600,000 euros per year in advertising revenue. The model demonstrates that cities can forgo advertising revenue and reclaim public space.",
       "file": "data/regulation/reg-004.md"
@@ -1189,15 +1029,7 @@
       "source_count": 5,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "eu-pledge",
-        "self-regulation",
-        "children",
-        "food-marketing",
-        "who-criteria",
-        "failure",
-        "europe"
-      ],
+      "tags": [],
       "summary": "Analysis by the European consumer organisation BEUC (Bureau Européen des Unions de Consommateurs) of the EU Pledge — the food industry's voluntary commitment not to advertise unhealthy products to children. Conclusion: total failure of self-regulation.",
       "finding": "21 companies responsible for over 80% of European food advertising expenditure have signed up to the EU Pledge. Nevertheless, 85% of the products these companies market to children would be prohibited from advertising under WHO nutritional criteria. Voluntary self-regulatory commitments are ineffective.",
       "file": "data/regulation/reg-005.md"
@@ -1218,14 +1050,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "deutscher-werberat",
-        "self-regulation",
-        "germany",
-        "consumer-protection",
-        "enforcement",
-        "deutsch"
-      ],
+      "tags": [],
       "summary": "Academic analysis of the structural weaknesses of German advertising self-regulation (Deutscher Werberat — German Advertising Standards Council). Documents structural deficiencies that prevent effective consumer protection.",
       "finding": "The Deutscher Werberat (German Advertising Standards Council) has no consumer representation on its board — only a liaison committee. It can demand voluntary compliance but has no binding enforcement powers. Advertising practices can continue unimpeded while proceedings are in progress. In 2023 the Council issued only 8 formal reprimands (Rügen) despite thousands of advertisements in circulation.",
       "file": "data/regulation/reg-006.md"
@@ -1299,14 +1124,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "energy",
-        "electricity",
-        "city-scale",
-        "dooh",
-        "leeds",
-        "uk"
-      ],
+      "tags": [],
       "summary": "A city-wide measurement of the electricity consumption of digital advertising screens in Leeds (UK) by Adfree Cities. Compared with the electricity consumption of the city's population.",
       "finding": "The digital advertising screens in Leeds consume a total of **4.1 GWh per year** — enough to power 3,300 residents. This is the measured electricity consumption solely for commercial out-of-home advertising in a medium-sized British city.",
       "file": "data/resources/res-002.md"
@@ -1327,15 +1145,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "energy",
-        "germany",
-        "night-shutdown",
-        "energy-crisis",
-        "digital-billboard",
-        "kurfuerstendamm",
-        "deutsch"
-      ],
+      "tags": [],
       "summary": "During the energy crisis of 2022 (triggered by Russia's halt of gas supplies), Germany, together with Austria, Spain and France, mandated that digital advertising screens be switched off between 10 pm and 6 am. Berlin's Kurfürstendamm (a major commercial boulevard) and other high-visibility advertising sites went dark at night.",
       "finding": "During the 2022 energy crisis, digital advertising displays in several EU countries were classified as non-essential energy consumers and shut down at night. This constitutes an explicit government acknowledgement that outdoor advertising ranks below essential energy consumers.",
       "file": "data/resources/res-003.md"
@@ -1356,15 +1166,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "pvc",
-        "vinyl",
-        "waste",
-        "billboard",
-        "plastic",
-        "landfill",
-        "usa"
-      ],
+      "tags": [],
       "summary": "Secondary reporting describes the material problem of paper-based billboard advertising while citing European Commission/ECOBOARD figures. The previously used hard US PVC-waste figure is not supported by this source and is therefore no longer used as the core finding.",
       "finding": "The ECOBOARD project describes paper-based billboards as a waste problem because poster paper, inks, and adhesives are combined and therefore hard to separate or recycle. The source supports the narrower claim: conventional poster advertising creates recurring material and composite waste that must be included in OOH environmental assessments.",
       "file": "data/resources/res-004.md"
@@ -1388,15 +1190,7 @@
       "source_count": 5,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "pvc",
-        "toxic",
-        "dioxin",
-        "phthalates",
-        "plastic",
-        "health",
-        "lifecycle"
-      ],
+      "tags": [],
       "summary": "Greenpeace analysis of the toxicity of PVC (polyvinyl chloride) across its entire lifecycle. PVC is the material used in the vast majority of all outdoor advertising banners and poster backings.",
       "finding": "PVC causes environmental and health damage at every stage: **Production** (PVC consumes 30–40% of all industrially produced chlorine; generates dioxins), **Use** (plasticizers/phthalates leach out and damage the hormonal system, reproduction, and respiratory tract), and **Disposal** (release of dioxins during incineration; 1,000+ years decomposition time in landfills). Phthalates from PVC are detected in waterways, air, and human tissue.",
       "file": "data/resources/res-005.md"
@@ -1417,15 +1211,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "printing-inks",
-        "toluene",
-        "voc",
-        "heavy-metals",
-        "bpa",
-        "air-pollution",
-        "health"
-      ],
+      "tags": [],
       "summary": "Scientific analysis of the chemical ingredients in printing inks used for large-format printing (as used for outdoor advertising and billboards). Printing inks are an often-overlooked component of the environmental costs of outdoor advertising.",
       "finding": "Printing inks used for advertising contain as their primary solvents **toluene (approx. 70% of all emitted chemicals)**, as well as methyl ethyl ketone, xylene, and 1,1,1-trichloroethane — all volatile organic compounds (VOCs) and hazardous air pollutants (HAPs). Additionally: **cadmium, lead** (heavy metals), **bisphenol A (BPA)** (an endocrine disruptor), and synthetic antioxidants.",
       "file": "data/resources/res-006.md"
@@ -2613,14 +2399,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "alcohol",
-        "outdoor-advertising",
-        "adolescents",
-        "youth",
-        "public-health",
-        "schools"
-      ],
+      "tags": [],
       "summary": "Peer-reviewed longitudinal study examining the relationship between outdoor alcohol advertising near schools and later alcohol-use intentions, norms, attitudes and use indicators among adolescents.",
       "finding": "The study documented 931 alcohol advertisements within 1,500 feet of 63 Chicago school sites. Exposure to alcohol outdoor advertising in sixth grade predicted alcohol-use intentions at the end of eighth grade, including among adolescents who had not used alcohol in sixth grade. The robust finding is a longitudinal association with intentions, not standalone proof that OOH causally increases actual consumption.",
       "file": "data/health/health-012.md"
@@ -2642,15 +2421,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "microplastics",
-        "pvc",
-        "environment",
-        "urban",
-        "pollution",
-        "stormwater",
-        "billboard"
-      ],
+      "tags": [],
       "summary": "PVC advertising banner materials — the standard material for large-format advertising — weather under UV radiation and mechanical abrasion into microplastic particles that enter soils, drainage systems, and waterways. In urban areas with a high density of OOH (out-of-home) advertising, this input pathway is significant.",
       "finding": "PVC advertising banners (standard advertising material) contain plasticizers such as DEHP (endocrine-disrupting) and stabilizers such as lead and cadmium. UV weathering produces microplastic particles < 5mm that enter urban stormwater runoff. Urban stormwater runoff transports microplastics directly into waterways — wastewater treatment filters out less than 60%.",
       "file": "data/environment/env-014.md"
@@ -2672,16 +2443,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "gdpr",
-        "dsgvo",
-        "privacy",
-        "dooh",
-        "programmatic",
-        "facial-recognition",
-        "eu-law",
-        "edpb"
-      ],
+      "tags": [],
       "summary": "The European Data Protection Board (EDPB) has clarified that capturing personal characteristics (age, gender, emotions) through camera systems in public advertising installations without valid consent is unlawful. The programmatic DOOH business model, which is based on audience measurement, is therefore structurally incompatible with the GDPR (General Data Protection Regulation, known in German as DSGVO — Datenschutz-Grundverordnung).",
       "finding": "DOOH screens use camera systems for the anonymized counting and classification of passers-by (Anonymized Video Analytics / AVA). The EDPB establishes: even when no biometric templates are stored, the processing of facial and bodily characteristics for audience analysis constitutes processing of personal data pursuant to Art. 4 GDPR. In public space, obtaining valid, informed consent from all those affected is practically impossible.",
       "file": "data/privacy/priv-003.md"
@@ -2702,15 +2464,7 @@
       "source_count": 2,
       "verification_status": "corrected",
       "verification_note": "Previous wording incorrectly described Belgium as having enacted a complete national fossil-fuel advertising ban including OOH/DOOH. Revised to RTBF public-broadcaster contract restriction plus legislative-momentum signal.",
-      "tags": [
-        "belgium",
-        "fossil-fuels",
-        "advertising-ban",
-        "climate",
-        "regulation",
-        "dooh",
-        "ooh"
-      ],
+      "tags": [],
       "summary": "The previous claim was too broad: Belgium did not enact a complete national fossil-fuel advertising ban including OOH/DOOH in 2023. The supported narrower fact is that the 2023-2027 RTBF public-broadcaster agreement bans commercial communications for fossil fuels, while broader Belgian fossil-ad bans were legislative initiatives.",
       "finding": "The RTBF agreement prohibits fossil-fuel commercial communications in the public-broadcasting context. A separate Belgian bill proposed a wider fossil-ad ban, but NGO documentation describes it as an ongoing proposal with scope limitations, not as a fully enacted national OOH ban. This claim must therefore not be used as evidence that all fossil advertising in Belgian public space is already illegal.",
       "file": "data/regulation/reg-019.md"
@@ -2760,15 +2514,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "unesco",
-        "heritage",
-        "culture",
-        "visual-integrity",
-        "outdoor-advertising",
-        "urban",
-        "tourism"
-      ],
+      "tags": [],
       "summary": "UNESCO has explicitly identified commercial outdoor advertising as a threat to the visual integrity of World Heritage Sites in its guidelines for sustainable urban management. Several European cities have been called upon to limit OOH (Out-of-Home) advertising in buffer zones.",
       "finding": "Commercial outdoor advertising in historic city centres and UNESCO buffer zones undermines the authentic visual perception of cultural heritage sites. UNESCO defines \"Visual Integrity\" as a protected asset: the cityscape should reflect the historical significance of a place — large-scale advertising, particularly DOOH with animated content and night-time illumination, directly conflicts with this protection objective.",
       "file": "data/culture/culture-004.md"
@@ -2789,15 +2535,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "e-waste",
-        "hardware",
-        "dooh",
-        "obsolescence",
-        "economy",
-        "municipal-costs",
-        "un"
-      ],
+      "tags": [],
       "summary": "DOOH (Digital Out-of-Home) hardware (LED screens, control units, power supply) has a real service life of 5–7 years, after which the hardware must be replaced. The disposal costs for electronic waste from commercial signage have so far been largely externalised — onto municipalities, taxpayers, and developing countries.",
       "finding": "The UN E-Waste Monitor 2020 documents that commercial electronic signage waste is one of the fastest-growing e-waste streams. DOOH hardware contains hazardous substances (lead, mercury in older LEDs, indium) for whose proper disposal no adequate take-back systems exist. Cities and municipalities bear the follow-on costs of advertising installations that are disposed of or illegally abandoned in public space.",
       "file": "data/economy/econ-008.md"
@@ -2819,18 +2557,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "berlin",
-        "stadtvertrag",
-        "wall",
-        "jcdecaux",
-        "ströer",
-        "öffentlicher-raum",
-        "privatisierung",
-        "350-millionen",
-        "werberechte",
-        "exklusiv"
-      ],
+      "tags": [],
       "summary": "Berlin sold its advertising rights in public street space in 2018: for the next 15 years (from 2019), the state collects 350 million euros from advertising corporations. Berlin is the most heavily commercialized outdoor advertising city in Germany — 18.5% of total German OOH advertising revenues flow through a single city.",
       "finding": "Berlin has **20,643 advertising surfaces** that generate annual poster revenues of **272 million euros**. This represents 18.5% of all German outdoor advertising revenues. The rights were awarded in lots to Wall/JCDecaux (169 large-format illuminated panels + 883 display cases), ILG-Außenwerbung (2,500 Litfaßsäulen (round advertising columns)), Mediateam Stadtservice (4,100 poster sites), and Ströer (430 clock locations). Contract terms: 10–15 years.\n\nThe previous model of \"infrastructure in exchange for advertising rights\" (Wall maintained public toilets and fountains in exchange for advertising space) was replaced by direct payments — with the consequence that the Senate must now fund this infrastructure itself.",
       "file": "data/politics/pol-008.md"
@@ -2851,17 +2578,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "ströer",
-        "afd",
-        "parteispenden",
-        "correctiv",
-        "political-advertising",
-        "anonyme-spenden",
-        "wahlkampf",
-        "deutschland",
-        "lobbyismus"
-      ],
+      "tags": [],
       "summary": "Investigative research by CORRECTIV, ZDF Frontal, and Der Spiegel: Between 2016 and 2018, more than 9,400 large-format posters for the AfD (Alternative für Deutschland, a right-wing political party) were booked in approximately 70 German cities via Ströer's booking system — paid for by anonymous donors for over 3 million euros. The AfD was registered in the booking system as a \"direct customer.\" Ströer left the catalogue of questions unanswered.",
       "finding": "The investigation documents: **over 3 million euros** of anonymous campaign support for the AfD via Ströer surfaces, of which 1.9 million euros were for the 2017 federal election (Bundestagswahl) (approx. 4,900 posters), 521,000 euros for the NRW state election (Landtagswahl), and 221,000 euros for Baden-Württemberg. Party law expert Sophie Schönberger stated: *\"We now have proof that the campaign was coordinated at least at the level of the poster producer\"* — a possible illegal party donation structure. Ströer regarded itself as a \"neutral service provider\" and refused to comment.",
       "file": "data/politics/pol-009.md"
@@ -2912,16 +2629,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "jcdecaux",
-        "lobbying",
-        "entscheidungsträger",
-        "stadtverträge",
-        "exklusiv",
-        "öffentlicher-raum",
-        "demokratie",
-        "tagesspiegel"
-      ],
+      "tags": [],
       "summary": "A Tagesspiegel interview with the JCDecaux CEO: the managing director of the world's largest outdoor advertising company openly admits that the corporation deliberately cultivates networks with political decision-makers in cities in order to secure advertising rights contracts. This is the structural foundation of the \"street furniture\" (Stadtmöbel) business model.",
       "finding": "JCDecaux's business model is explicitly based on building relationships with political decision-makers in municipalities who decide on the allocation of advertising rights. The CEO stated: *\"We know how to deal with decision-makers.\"* JCDecaux holds a 15-year exclusive contract in Cologne (Köln) for 1,550 passenger shelters and 350 city information systems. In Berlin, JCDecaux/Wall held the dominant street furniture contract for decades. Karlsruhe also renewed its advertising rights contracts with Wall/JCDecaux.",
       "file": "data/regulation/reg-020.md"
@@ -2943,17 +2651,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "hamburg",
-        "jcdecaux",
-        "ströer",
-        "stadtvertrag",
-        "508-millionen",
-        "öffentlicher-raum",
-        "transparenz",
-        "exklusiv",
-        "werberechte"
-      ],
+      "tags": [],
       "summary": "Hamburg sold its public space advertising rights for 508 million euros to JCDecaux and Ströer following a Europe-wide tender in 2007/2009. JCDecaux received approximately 2,150 bus shelters (Fahrgastunterstände) and 350 city information systems (Stadtinformationsanlagen) (2009–2024). The contracts are publicly accessible in Hamburg's Transparenzportal (Transparency Portal) — one of the few German cities that publishes contract details.",
       "finding": "Hamburg guaranteed advertising corporations **508 million euros** in advertising revenues over the contract term in exchange for street furniture. Although the contracts stipulated that advertising systems were to be integrated into bus shelters, freestanding advertising systems flooded the cityscape — at nearly every major intersection in prominent locations. The Hamburgisches Transparenzportal (Hamburg Transparency Portal) publishes the contract documents for both lots (JCDecaux Lot 1: city information systems; JCDecaux Lot 2: 18/1 large-format advertising installations).",
       "file": "data/politics/pol-011.md"
@@ -2974,16 +2672,7 @@
       "source_count": 2,
       "verification_status": "source_critique",
       "verification_note": "Commercial short-seller research with independent=false and documented conflict. Retain only as an allegation/market-event claim with careful hedging.",
-      "tags": [
-        "ströer",
-        "muddy-waters",
-        "ifrs",
-        "bilanzierung",
-        "short-attack",
-        "finanzskandal",
-        "mdax",
-        "buchhaltung"
-      ],
+      "tags": [],
       "summary": "In April 2016, the US short-seller Muddy Waters Research (known for uncovering accounting scandals at Chinese companies) published a report accusing Ströer SE & Co. KGaA of serious IFRS violations. The Ströer share price lost over 25% of its value within 45 minutes of publication (falling from €52 to below €35).",
       "finding": "Muddy Waters claimed that Ströer's reported organic growth, EBITDA, operating cash flow, and free cash flow were **substantially lower than reported** and violated IFRS (International Financial Reporting Standards) accounting standards — creating the false impression that the company was financing itself from its own resources. Specifically: digital organic growth rates were allegedly presented in a manipulated manner. Ströer rejected all allegations; the Frankfurt public prosecutor's office subsequently investigated Muddy Waters for possible market manipulation. WirtschaftsWoche (a German business weekly) reported again in 2021 on \"suspicious financial conduct\" by the corporation.",
       "file": "data/politics/pol-012.md"
@@ -3004,17 +2693,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "klimakiller",
-        "werbung",
-        "medienstaatsvertrag",
-        "tv",
-        "otto-brenner-stiftung",
-        "fossile-produkte",
-        "autos",
-        "greenwashing",
-        "deutschland"
-      ],
+      "tags": [],
       "summary": "The Otto Brenner Stiftung (Otto Brenner Foundation) and the University of Leipzig analyzed 9,779 advertising spots from German TV channels and YouTube. Result: **30.3% of all advertising spots** promote climate-damaging products and services — and in the assessment of the researchers, thereby violate the Medienstaatsvertrag (Interstate Media Treaty), which prohibits advertising for highly environmentally harmful behavior.",
       "finding": "9,779 spots were manually coded (approx. 52 hours of video material). **Every third spot** advertises climate killers — primarily automobiles, aviation, and food. Particularly absurd according to the study: advertising for climate-damaging products frequently conveys the message that one is doing something good for the environment (greenwashing). The study authors call for strict regulation or a complete advertising ban for climate-damaging product categories. Although the study examines TV and YouTube, the product categories (cars, flights, fossil energy) apply equally to OOH/DOOH advertising.",
       "file": "data/environment/env-015.md"
@@ -3035,20 +2714,7 @@
       "source_count": 2,
       "verification_status": "corrected",
       "verification_note": "Source changed from secondary trade press to Rechtspraak summary. Wording tightened to APV-based local outdoor-ad ban effective 1 January 2025 and verified category scope.",
-      "tags": [
-        "den-haag",
-        "niederlande",
-        "fossil-fuel",
-        "werbeverbot",
-        "ooh",
-        "dooh",
-        "autos",
-        "flüge",
-        "kreuzfahrten",
-        "klimaschutz",
-        "2025",
-        "eu"
-      ],
+      "tags": [],
       "summary": "The Hague (Den Haag, Netherlands, population roughly 500,000) has had an APV-based ban on fossil outdoor advertising in public space since 1 January 2025. The ban covers advertising for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines.",
       "finding": "The Den Haag ban is **a direct OOH/DOOH prohibition** for advertising in public space. Rechtbank Den Haag describes the scope as advertising in public space for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines. ANVR, TUI, D-Reizen, and Prijsvrij challenged the ban in interim proceedings; their claims were rejected in April 2025. Further cities discussing or enacting similar bans include Amsterdam, Edinburgh, Sydney, Zwolle, Tilburg, and Graz. Belgium enacted a national fossil-fuel advertising restriction in selected media in 2023.",
       "file": "data/regulation/reg-021.md"
@@ -3070,19 +2736,7 @@
       "source_count": 3,
       "verification_status": "corrected",
       "verification_note": "Claim supported by DUH press release and independent trade coverage, but source is not the court judgment itself. Wording tightened from broad 'OOH greenwashing banned' to fossil-fuel climate-neutrality claims being legally attackable.",
-      "tags": [
-        "shell",
-        "greenwashing",
-        "duh",
-        "landgericht-hamburg",
-        "co2-neutral",
-        "irreführend",
-        "klage",
-        "urteil",
-        "ooh-werbung",
-        "2024",
-        "deutschland"
-      ],
+      "tags": [],
       "summary": "According to Deutsche Umwelthilfe, the Hamburg Regional Court prohibited Shell Deutschland on 9 August 2024 from continuing to advertise allegedly CO2-neutral driving and CO2-neutral motor oil. The concrete claim was that CO2-neutral driving was possible for 1.1 cents per litre. DUH had filed suit in 2022 after Shell refused to submit a cease-and-desist declaration.",
       "finding": "Shell promised CO2 neutrality through offset projects, including forest protection in Peru and Indonesia. DUH argued that the claim was misleading because Shell did not transparently explain how neutrality was achieved and because short- to medium-term forest-protection credits are unsuitable for compensating CO2 that remains in the atmosphere for centuries. The case was heard by the Hamburg Regional Court under file no. 315 O 108/22. Separately, a 2021 Greenpeace/DeSmog analysis found that across six European fossil-fuel companies, an average 63% of analysed online posts qualified as greenwashing; Shell was among the companies with a particularly high share.",
       "file": "data/regulation/reg-022.md"
@@ -3103,18 +2757,7 @@
       "source_count": 2,
       "verification_status": "corrected",
       "verification_note": "Updated from 2015 Commission investigation press release to final CJEU appeal judgment C-710/22 P. Wording tightened to concrete EU state-aid recovery risk, avoiding broad corruption/systematic-use assertions.",
-      "tags": [
-        "jcdecaux",
-        "brüssel",
-        "staatsbeihilfe",
-        "eu-kommission",
-        "phantom-billboards",
-        "korruption",
-        "eu-recht",
-        "wettbewerbsrecht",
-        "2019",
-        "eu"
-      ],
+      "tags": [],
       "summary": "In 2019, the European Commission decided that Belgium/the City of Brussels had granted JCDecaux incompatible state aid by allowing continued use of certain advertising displays without rent or taxes. The EU General Court upheld the decision in 2022; the Court of Justice dismissed JCDecaux's appeal on 26 September 2024.",
       "finding": "JCDecaux continued using certain advertising displays in Brussels beyond the dates provided for in the contract, without the City of Brussels charging rent or taxes. The Commission classified this as an economic advantage and ordered recovery of the aid. The General Court confirmed the Commission decision in T-642/19; the CJEU confirmed it in C-710/22 P. Clear Channel Belgium had lodged the original complaint with the Commission.",
       "file": "data/regulation/reg-023.md"
@@ -3135,16 +2778,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "jcdecaux",
-        "korruption",
-        "strafurteil",
-        "bordeaux",
-        "frankreich",
-        "günstlingswirtschaft",
-        "beschaffung",
-        "öffentliche-aufträge"
-      ],
+      "tags": [],
       "summary": "Jean-Claude Decaux, founder and chairman of JCDecaux, was convicted by the Tribunal de Bordeaux (Bordeaux Criminal Court, France) for \"favoritisme\" (favoritism/cronyism) and corruption in the awarding of public contracts. The trigger: a contract worth 39.8 million francs (approx. 6 million euros) for school clocks in 204 schools of the Aquitaine Regional Council was awarded without competitive tender to a Decaux subsidiary. Senator Jacques Verlade was convicted of bribery. Decaux received a six-month suspended sentence and a fine of 100,000 francs. He lodged an appeal.",
       "finding": "The case documents the direct personal involvement of the JCDecaux group chairman in the manipulation of public procurement procedures. Instead of a competitive tender, a Decaux company obtained the contract through personal relationships with an elected politician. The criminal court found the award to be unlawful and issued convictions.",
       "file": "data/politics/pol-013.md"
@@ -3198,17 +2832,7 @@
       "source_count": 3,
       "verification_status": "corrected",
       "verification_note": "Source changed from secondary NGO/press coverage to Vernier/Federal Supreme Court summary. Removed overbroad claims that the precedent automatically applies to all Swiss municipalities or that Zurich/Bern had already followed.",
-      "tags": [
-        "schweiz",
-        "vernier",
-        "bundesgericht",
-        "werbeverbot",
-        "visual-pollution",
-        "billboard-ban",
-        "ooh",
-        "dooh",
-        "2024"
-      ],
+      "tags": [],
       "summary": "The Swiss Federal Supreme Court confirmed in 2024 that the municipality of Vernier (Canton of Geneva) may ban commercial poster advertising visible from public space, including advertising located on private land. The ban serves landscape quality, living environment, reduction of visual pollution, and protection from unwanted commercial exposure. Of 172 previous advertising locations, the city says almost all were removed; 26 locations remain for cultural and sports notices.",
       "finding": "The Federal Supreme Court did not classify the ban as an impermissible economic-policy measure, but as legitimate municipal regulation with environmental and social goals. Vernier points to visual pollution, overconsumption, over-indebtedness, and freeing public space. The ruling creates a robust Swiss reference case; whether other municipalities can adopt comparable rules depends on their legal basis, political process, and policy design.",
       "file": "data/regulation/reg-024.md"
@@ -3230,19 +2854,7 @@
       "source_count": 3,
       "verification_status": "verified",
       "verification_note": "Strengthened with the official Amsterdam council document plus secondary corroboration; the claim is now phrased conservatively without the unsupported 'first capital city worldwide' superlative.",
-      "tags": [
-        "amsterdam",
-        "niederlande",
-        "fossil-fuel",
-        "werbeverbot",
-        "fleisch",
-        "ooh",
-        "dooh",
-        "hauptstadt",
-        "klimaschutz",
-        "2026",
-        "eu"
-      ],
+      "tags": [],
       "summary": "Amsterdam passed a law in January 2026 (by 27:17 council votes) — the first statutory ban by a capital city on OOH advertising for fossil fuels, meat, flights, petrol/diesel vehicles, and gas heating — covering all public surfaces including trams, trains, buses, and digital screens. In force from 1 May 2026. A second phase bans, from April 2028, corporate image advertising by high-emission companies as well. The city council withstood intensive lobbying pressure from industry and the national government.",
       "finding": "Amsterdam goes beyond The Hague (fossil fuels only) by including meat and flights for the first time. The vote was passed despite a final lobbying offensive. The ban covers all DOOH networks in public space. The 2028 second phase explicitly targets \"Corporate Image Advertising\" by companies with high CO₂ emissions — a precedent for corporate brand communications. The city council described lobbying by industry and government as inappropriate interference in democratic decision-making processes.",
       "file": "data/regulation/reg-025.md"
@@ -3264,16 +2876,7 @@
       "source_count": 3,
       "verification_status": "corrected",
       "verification_note": "Previous wording incorrectly said the German government confirmed 113,000 MWh/year. The shutdown duty is government-backed via EnSikuMaV; the 113,000 MWh figure is an industry self-report and is now labelled accordingly.",
-      "tags": [
-        "energieverbrauch",
-        "dooh",
-        "deutschland",
-        "energiesparverordnung",
-        "nachtabschaltung",
-        "bundesregierung",
-        "klimaschutz",
-        "2022"
-      ],
+      "tags": [],
       "summary": "In September 2022, Germany's Short-Term Energy Supply Security Measures Ordinance (EnSikuMaV) came into force. Section 11 initially prohibited operation of illuminated or light-emitting advertising installations from 22:00 to 16:00; from October 2022 the duty was amended to 22:00 to 6:00. The figure **113,000 MWh/year** is not a government figure, but an industry figure for annual energy consumption by digital outdoor advertising in Germany.",
       "finding": "The EnSikuMaV shows that the German state treated illuminated advertising as switchable consumption during the energy crisis. ADZINE reported the reactions of IDOOH and FAW; the reporting confirms that affected DOOH providers implemented the requirements and that digital screens were explicitly within scope unless exceptions such as traffic or public safety applied. The 113,000 MWh figure should be read as an industry-side magnitude, not an independently verified official measurement.",
       "file": "data/environment/env-016.md"
@@ -3294,16 +2897,7 @@
       "source_count": 2,
       "verification_status": "corrected",
       "verification_note": "Previous wording overclaimed dangerous gaze deviation and removal as a documented consequence. Revised to longer gaze/fixation evidence with the authors' caveat that safety hazard cannot be concluded from the available data alone.",
-      "tags": [
-        "fahrablenkung",
-        "dooh",
-        "autobahn",
-        "schweden",
-        "eye-tracking",
-        "verkehrssicherheit",
-        "2013",
-        "peer-reviewed"
-      ],
+      "tags": [],
       "summary": "Trafikverket had twelve digital billboards installed on a trial basis on a three-lane urban motorway section in Stockholm. An instrumented vehicle study with 41 drivers using eye-tracking documented longer and more frequent fixations on electronic billboards than on other road signs.",
       "finding": "The real-road, instrumented-vehicle, eye-tracking design is methodologically stronger than pure simulator work. The measurements showed longer dwell time, greater fixation count and longer maximum fixation duration for electronic billboards. At the same time, the publication found no effect on measured driving-performance variables and concluded cautiously that the safety-hazard question could not be answered conclusively from the available data.",
       "file": "data/safety/safety-006.md"
@@ -3324,18 +2918,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "clear-channel",
-        "radar",
-        "überwachung",
-        "tracking",
-        "mobiltelefon",
-        "datenschutz",
-        "usa",
-        "eu",
-        "senat",
-        "2016"
-      ],
+      "tags": [],
       "summary": "Clear Channel Outdoor Americas launched the program \"RADAR\" in 2016: anonymized location data from mobile phones (via partners such as AT&T, Placed, PlaceIQ) are linked with the reach of Clear Channel billboards in order to analyze the movement patterns of passers-by. US Senator Charles Schumer publicly described the system as \"spy billboards.\" Senator Al Franken formally requested written information on consent mechanisms, data sharing, and security measures. RADAR was subsequently also rolled out in Europe (UK, Spain, Sweden).",
       "finding": "RADAR uses mobile phone location data to create behavioral patterns and movement profiles of people in public space — without their knowledge and without direct consent. Privacy advocates criticized: the claim of \"anonymization\" is unverifiable. In Europe, RADAR was adapted for GDPR compliance; the fundamental problem — commercial surveillance of public spaces without active consent — remains structurally unchanged. DOOH displays effectively function as data points in a private surveillance network.",
       "file": "data/privacy/priv-004.md"
@@ -3356,18 +2939,7 @@
       "source_count": 2,
       "verification_status": "corrected",
       "verification_note": "Previous wording implied direct causal proof and fixed headline percentages. Revised to the US DOT repository abstract: digital billboard presence was correlated with increased crash rates in influence zones across 18 Alabama/Florida sites.",
-      "tags": [
-        "verkehrsunfall",
-        "digital-billboard",
-        "highway",
-        "fahrablenkung",
-        "usa",
-        "florida",
-        "alabama",
-        "crashrate",
-        "2015",
-        "peer-reviewed"
-      ],
+      "tags": [],
       "summary": "A government-funded US study analysed 18 digital billboard locations in Alabama and Florida. The crash analysis found higher crash rates in digital-billboard influence zones compared with downstream control areas on the same routes.",
       "finding": "The study compared crash data at 18 DOOH sites with control points downstream. Result: the presence of digital billboards was correlated with increased crash rates in billboard influence zones, and sideswipe and rear-end crashes were overrepresented. Important caveat: the source frames the finding as correlation and notes that the relationship between digital billboards and traffic safety is complex.",
       "file": "data/safety/safety-007.md"
@@ -3387,17 +2959,7 @@
       "source_count": 1,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "frankfurt",
-        "ströer",
-        "unterbewertung",
-        "öffentlicher-raum",
-        "vertragskonditionen",
-        "hamburg",
-        "marktpreis",
-        "2017",
-        "deutschland"
-      ],
+      "tags": [],
       "summary": "A W&V (Werben & Verkaufen, a German advertising industry trade publication) investigation (2017) found: Ströer DSM held outdoor advertising rights in Frankfurt at a fixed lease rate of only €409,000 annually plus revenue sharing — a total of approximately €2.6 million per year for the city. By comparison: Hamburg had re-tendered its OOH rights in 2007 and has since received approximately €34 million per year. Frankfurt was thus receiving, by calculation, **1/13 of the Hamburg market price** for comparable-sized public space.",
       "finding": "The disparity — €2.6 million vs. €34 million for comparable municipal advertising rights — demonstrates how strongly municipal revenues depend on negotiating power and transparency during the award process. Frankfurt was contractually obligated to re-tender by January 1, 2018. The study implies that without this comparative pressure, many German cities are permanently ceding public space to OOH corporations at far below market value — without democratic oversight of the foregone value.",
       "file": "data/politics/pol-015.md"
@@ -3452,19 +3014,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "eu-richtlinie",
-        "greenwashing",
-        "co2-neutral",
-        "klimafreundlich",
-        "werbung",
-        "ooh",
-        "dooh",
-        "verbraucher",
-        "2024",
-        "2026",
-        "eu"
-      ],
+      "tags": [],
       "summary": "EU Directive 2024/825 (\"Empowering Consumers for the Green Transition\"), adopted on 27 March 2024, bans generic environmental claims in advertising without specific evidence on the same medium. Banned from September 2026 (national transposition required by March 2026): statements such as \"CO2-neutral\", \"climate-friendly\", \"energy-efficient\", \"green\", \"biodegradable\" without quantified substantiation. Also banned: climate neutrality claims based solely on CO₂ offset projects.",
       "finding": "The Directive applies to all advertising formats — including OOH and DOOH. Since billboards offer physically limited space, generic greenwashing claims on DOOH screens will in practice become impossible: a \"CO2-neutral\" claim on a digital display without detailed supporting evidence on the same medium will be EU-unlawful from 2026. The associated Green Claims Directive (more detailed regulation) was withdrawn by the Commission in 2025 — but Directive 2024/825 remains in force.",
       "file": "data/regulation/reg-026.md"
@@ -3487,14 +3037,7 @@
       "source_count": 4,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "children",
-        "food-marketing",
-        "outdoor-advertising",
-        "who",
-        "regulation",
-        "public-health"
-      ],
+      "tags": [],
       "summary": "In July 2023, the WHO published its first normative guidance on food marketing to children. For the first time, the WHO explicitly recommends mandatory statutory measures — not voluntary self-regulation — and expressly includes outdoor advertising in public spaces as a regulatory target.",
       "finding": "The WHO finds that industry self-regulation has failed and that \"effective mandatory measures by member states\" are required. The guideline covers all marketing channels including OOH advertising and calls for clear nutrient profiling to define HFSS products (high in fat, sugar, salt) that must not be marketed to children.",
       "file": "data/health/health-014.md"
@@ -3516,14 +3059,7 @@
       "source_count": 3,
       "verification_status": "corrected",
       "verification_note": "Previous wording incorrectly described the UK 2026 HFSS rules as a national OOH ban. Official guidance supports TV/ODPS/IPTV watershed and paid-online restrictions; OOH remains a regulatory gap.",
-      "tags": [
-        "hfss",
-        "food-marketing",
-        "outdoor-advertising",
-        "uk",
-        "regulation",
-        "children"
-      ],
+      "tags": [],
       "summary": "Since 5 January 2026, the United Kingdom has enforced statutory advertising restrictions for less healthy food and drink products (HFSS/LHF): a 9pm watershed for TV/ODPS/IPTV and a total ban on paid online advertising for identifiable in-scope products. Official GOV.UK guidance does not create a nationwide outdoor advertising ban. OOH therefore remains a major regulatory gap, even though WHO guidance and London TfL evidence support OOH restrictions as a public-health tool.",
       "finding": "The UK rules apply to TV and online media: identifiable less healthy food and drink products may not be advertised before 9pm in regulated TV/on-demand/IPTV environments, and paid online advertising is prohibited at all times. Classic billboards, digital OOH screens, and transit advertising are not covered by an equivalent national rule. This leaves an avoidance channel: HFSS advertising budgets can still move into outdoor media unless local restrictions apply.",
       "file": "data/health/health-015.md"
@@ -3545,15 +3081,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "fossil-fuel",
-        "arms",
-        "outdoor-advertising",
-        "edinburgh",
-        "scotland",
-        "regulation",
-        "climate"
-      ],
+      "tags": [],
       "summary": "In May 2024, the City of Edinburgh Council resolved to no longer permit advertising for fossil fuels and arms products on all municipal advertising spaces. Edinburgh thereby became the first city to explicitly ban both categories simultaneously from public advertising space.",
       "finding": "The Edinburgh ban applies to all municipal advertising contracts and council-owned spaces. The city references its climate commitments and the Edinburgh Climate Pledge. The ban covers airlines, oil companies, and arms manufacturers, and affects contracts with JCDecaux and Clear Channel, which operate municipal advertising spaces in Edinburgh.",
       "file": "data/regulation/reg-027.md"
@@ -3635,16 +3163,7 @@
       "source_count": 2,
       "verification_status": "corrected",
       "verification_note": "Previous wording overstated Article 5 as a blanket ban on biometric categorisation in public space. Revised to describe high-risk/prohibited-practice boundaries and the need for AI Act/GDPR review.",
-      "tags": [
-        "ai-act",
-        "biometrics",
-        "surveillance",
-        "dooh",
-        "eu",
-        "regulation",
-        "privacy",
-        "audience-measurement"
-      ],
+      "tags": [],
       "summary": "The EU AI Act (Regulation 2024/1689), in force since August 2024, creates significant compliance risk for camera-based DOOH audience measurement. Article 5 prohibits specific biometric practices, including biometric categorisation used to infer sensitive attributes and tightly limited forms of real-time remote biometric identification in public spaces. Age or gender estimation for reach measurement is not automatically banned, but may trigger AI, data protection, and transparency obligations depending on the technical implementation and data flow.",
       "finding": "Article 5 has applied to prohibited AI practices since February 2025. For DOOH, the key issue is not a blanket ban on every camera- or AI-based audience count, but the boundary between anonymous counting, biometric categorisation, sensitive-attribute inference, emotion recognition, and identification. Systems that process faces, age, gender, emotion, or other biometrically derived categories in real time require concrete legal review under the AI Act, GDPR, and national data-protection law. Systems that infer sensitive attributes or combine biometric signals with mobile IDs/profiling are especially risky.",
       "file": "data/privacy/priv-005.md"
@@ -3693,14 +3212,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "greenwashing",
-        "regulation",
-        "uk",
-        "cma",
-        "penalties",
-        "enforcement"
-      ],
+      "tags": [],
       "summary": "With the entry into force of the Digital Markets, Competition and Consumers Act, the UK competition authority CMA received from April 2025 the power to impose direct fines of up to 10% of global annual turnover on companies making misleading environmental claims in advertising campaigns — including OOH advertising. Previously, the CMA could only bring court proceedings.",
       "finding": "The CMA's Green Claims Code prohibits vague statements such as \"sustainable\", \"eco-friendly\", or \"carbon-neutral\" without scientifically verifiable evidence. The new enforcement powers allow direct sanctions without litigation. For large OOH operators and their advertising clients, this means that any greenwashing campaign can now directly lead to billion-pound fines.",
       "file": "data/regulation/reg-031.md"
@@ -3722,14 +3234,7 @@
       "source_count": 3,
       "verification_status": "corrected",
       "verification_note": "Previous wording overstated the April 2025 interim ruling as an EU-wide precedent. Revised to a preliminary Dutch court decision with persuasive value for municipal regulation.",
-      "tags": [
-        "fossil-fuel",
-        "outdoor-advertising",
-        "den-haag",
-        "netherlands",
-        "court-ruling",
-        "regulation"
-      ],
+      "tags": [],
       "summary": "The Hague introduced the world's first APV-based ban on fossil outdoor advertising. Since 1 January 2025, the ban applies to advertising in public space for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines. In April 2025, Rechtbank Den Haag rejected interim claims by ANVR, TUI, D-Reizen, and Prijsvrij and let the ban stand.",
       "finding": "The court held that the municipality had sufficiently substantiated that the advertising ban can contribute to protecting health and reducing negative climate impacts. It also held that, in these interim proceedings, the ban was not evidently unlawful or incompatible with Dutch constitutional or EU rules. Important caveat: this is a preliminary interim ruling, not a binding EU-wide precedent.",
       "file": "data/regulation/reg-032.md"
@@ -3809,15 +3314,7 @@
       "source_count": 2,
       "verification_status": "corrected",
       "verification_note": "Previous wording named the wrong rapporteur and was too OOH-specific. Revised to Elisa Morgera's A/HRC/59/42 recommendations to ban fossil advertising/promotion/sponsorship and criminalize fossil-fuel disinformation/greenwashing.",
-      "tags": [
-        "un",
-        "greenwashing",
-        "fossil-fuel",
-        "criminalization",
-        "outdoor-advertising",
-        "human-rights",
-        "climate"
-      ],
+      "tags": [],
       "summary": "UN Special Rapporteur on human rights and climate change Elisa Morgera called in report A/HRC/59/42 of 15 May 2025 for far-reaching action against fossil-fuel disinformation. The recommendations include banning fossil-fuel advertising, promotion and sponsorship, and criminalising misinformation and greenwashing by the fossil-fuel industry.",
       "finding": "Morgera recommends that states ban fossil-fuel advertising, promotion and sponsorship, including cross-border advertising. She also recommends that media and advertising firms can be criminalised when they amplify disinformation or misinformation by fossil-fuel companies. The report is not OOH-specific, but outdoor advertising is part of the fossil-fuel advertising and promotion system it targets.",
       "file": "data/regulation/reg-034.md"
@@ -3839,15 +3336,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "body-image",
-        "advertising",
-        "meta-analysis",
-        "adolescents",
-        "psychological-harm",
-        "causal-evidence",
-        "outdoor-advertising"
-      ],
+      "tags": [],
       "summary": "A systematic review published in Frontiers in Psychology in 2025 synthesises 95 peer-reviewed studies on the influence of advertising on women's self-perception. The review links traditional and digital advertising to body dissatisfaction, self-objectification, reduced self-esteem, and gender-role norms.",
       "finding": "The review is not a meta-analysis and does not prove OOH-specific causality. It is still relevant because it synthesises evidence that idealised and stereotyped advertising imagery can negatively affect body image, self-esteem, self-objectification, and gender-role attitudes, while more authentic or stereotype-challenging representations tend to perform better in the literature.",
       "file": "data/psychology/psych-010.md"
@@ -3992,16 +3481,7 @@
       "source_count": 2,
       "verification_status": "verified",
       "verification_note": "Added during AI Act audit. Article 50 explicitly requires deployers of emotion-recognition or biometric-categorisation systems to inform exposed natural persons and process personal data under EU data-protection law.",
-      "tags": [
-        "ai-act",
-        "article-50",
-        "biometrics",
-        "transparency",
-        "emotion-recognition",
-        "audience-measurement",
-        "dooh",
-        "gdpr"
-      ],
+      "tags": [],
       "summary": "Article 50 of the EU AI Act requires deployers of emotion recognition systems or biometric categorisation systems to inform the natural persons exposed to those systems about their operation. The information must be clear, distinguishable and accessible no later than the first exposure. Personal data must also continue to be processed under the GDPR and related EU data-protection rules.",
       "finding": "Article 50 is central for DOOH audience measurement because many systems do not operate with individual consent; they capture people in public space as they pass by. Once a system recognises emotions or categorises persons based on biometric data, an internal claim of anonymisation is not enough: exposed persons must be informed about the operation of the system. This duty applies even if the operator later analyses results only in aggregate form.",
       "file": "data/privacy/priv-007.md"
@@ -4022,16 +3502,7 @@
       "source_count": 2,
       "verification_status": "verified",
       "verification_note": "Added during AI Act audit. Article 5 prohibits biometric categorisation used to infer sensitive attributes; this gives DOOH due diligence a precise red line rather than a blanket ban claim.",
-      "tags": [
-        "ai-act",
-        "article-5",
-        "biometrics",
-        "sensitive-attributes",
-        "prohibited-ai",
-        "audience-measurement",
-        "dooh",
-        "privacy"
-      ],
+      "tags": [],
       "summary": "Article 5 of the EU AI Act prohibits certain AI practices, including biometric categorisation where it is used to infer sensitive attributes. For DOOH audience measurement, this means that systems must not derive protected sensitive categories from faces or other biometric data.",
       "finding": "The boundary is not every anonymous count, but the kind of attribute inferred. Age or gender estimation is already regulatory-relevant and subject to transparency duties; inferring sensitive characteristics such as ethnic origin, political opinion, religious belief, sexual orientation or comparable protected categories falls into the prohibited zone. DOOH systems marketed with 'gender', 'ethnicity', 'emotion' or similar classifications therefore need to prove technically and legally that no sensitive characteristics are inferred.",
       "file": "data/privacy/priv-008.md"
@@ -4131,16 +3602,7 @@
       "source_count": 4,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "amsterdam",
-        "jcdecaux",
-        "clear-channel",
-        "contract-risk",
-        "fossil-fuel",
-        "concession",
-        "regulatory-risk",
-        "stranded-asset"
-      ],
+      "tags": [],
       "summary": "Amsterdam's city council adopted a ban on advertising for meat and fossil products in public space on January 22, 2026. The ban is implemented through an amendment to the city's General Local Regulation (APV) and is scheduled to apply from May 1, 2026.",
       "finding": "The ban covers streets, metro and railway stations, and other public advertising spaces. It includes meat products, air travel, cruises, fossil fuels, and cars with combustion engines. Reporting on the council debate explicitly noted legal and implementation risks for outdoor advertising operators because an APV rule may affect existing advertising contracts and concessions.",
       "file": "data/regulation/reg-035.md"
@@ -4224,15 +3686,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "stroer",
-        "afd",
-        "parteienfinanzierung",
-        "politische-werbung",
-        "korruption",
-        "deutschland",
-        "correctiv"
-      ],
+      "tags": [],
       "summary": "CORRECTIV documents: Between 2016 and 2018, AfD billboard campaigns worth approximately €3 million were booked with Ströer — without the party itself paying. Unknown third-party donors financed the campaigns directly, without proper disclosure. Ströer briefly withdrew from party-political advertising before resuming.",
       "finding": "Between 2016 and 2018, unnamed external donors booked outdoor advertising campaigns for the AfD through Ströer worth approximately €3 million. The AfD itself did not appear as the paying client — the financing ran outside official party accounts and thus outside the legally required transparency obligations. After the scandal became public, Ströer announced it would no longer accept party-political advertising. CORRECTIV documented in 2022 that the company had reversed this decision and was again accepting party-political orders.",
       "file": "data/politics/pol-018.md"
@@ -4254,15 +3708,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "kinder",
-        "lebensmittelwerbung",
-        "verlangen",
-        "kinderperspektive",
-        "qualitativ",
-        "schule",
-        "ooh"
-      ],
+      "tags": [],
       "summary": "A 2025 Appetite study examined children's views on outdoor advertising for unhealthy food and beverages near schools. Participants were aware of such advertising and many reported that it affected food preferences and diet.",
       "finding": "This is qualitative and perception-based evidence, not an EMA causal study. The robust finding is that children notice unhealthy outdoor food and beverage advertising around schools, regard it as ethically problematic, and support restrictions such as limiting ads near school precincts or on public transport.",
       "file": "data/health/health-018.md"
@@ -4312,17 +3758,7 @@
       "source_count": 3,
       "verification_status": "verified",
       "verification_note": "Added during UK HFSS audit. ASA/CAP confirms the enforceable media scope: TV/ODPS before 9pm and paid online at any time, not general OOH.",
-      "tags": [
-        "hfss",
-        "lhf",
-        "asa",
-        "cap",
-        "ofcom",
-        "tv",
-        "paid-online",
-        "outdoor-advertising",
-        "regulatory-gap"
-      ],
+      "tags": [],
       "summary": "In December 2025, ASA and CAP published the final rules and guidance implementing the UK restrictions for less healthy food and drink (LHF). Since 5 January 2026, identifiable LHF products must not appear on TV between 5:30am and 9pm, in Ofcom-regulated on-demand services during the same window, or in paid online advertising at any time. Outdoor advertising is not included in this list of regulated channels.",
       "finding": "Enforcement operates through the UK Advertising Codes with ASA, CAP and Ofcom involvement. The key word is 'identifiable' less healthy products: the rules apply to concrete products, not every form of brand communication. The regulated media channels are narrow: TV, ODPS/IPTV and paid online. OOH/DOOH, billboards and transit advertising remain outside the national rule even though the same product categories can still be advertised there.",
       "file": "data/health/health-020.md"
@@ -4343,17 +3779,7 @@
       "source_count": 2,
       "verification_status": "verified",
       "verification_note": "Added during UK HFSS enforcement audit. ASA confirms first rulings applying the LHF identifiability test to Iceland and Lidl ads.",
-      "tags": [
-        "hfss",
-        "lhf",
-        "asa",
-        "enforcement",
-        "iceland",
-        "lidl",
-        "paid-online",
-        "influencer",
-        "identifiable-products"
-      ],
+      "tags": [],
       "summary": "In April 2026, the ASA published its first four rulings applying the new less healthy food and drink rules in practice. Two prominent cases — Iceland Foods and Lidl Northern Ireland — were upheld because paid online or influencer ads made specific less healthy products identifiable. The rule is therefore no longer merely theoretical; it is being applied to real advertising materials.",
       "finding": "In the Iceland case, confectionery products were identifiable in banner and display ads; in the Lidl case, a paid Instagram post made a Pain Suisse identifiable as a less healthy product. In both cases the ASA applied the two-stage test: the product must be HFSS under the Nutrient Profile Model and fall into a legally defined category. The deciding issue is not general brand presence, but whether consumers can identify the concrete product.",
       "file": "data/health/health-021.md"
@@ -4435,21 +3861,7 @@
       "source_count": 4,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "greenwashing",
-        "bushaltestelle",
-        "stroer",
-        "jcdecaux",
-        "gründach",
-        "sedum",
-        "co2",
-        "energieverbrauch",
-        "pvc",
-        "vinyl",
-        "deutschland",
-        "münster",
-        "utrecht"
-      ],
+      "tags": [],
       "summary": "Green-roofed bus shelters are often marketed as an ecological contribution to urban greening. The better-supported claim is not that green roofs are useless, but that the direct CO₂ uptake of a few square metres of sedum is small, while advertising displays consume electricity and classic poster systems can generate recurring material waste.",
       "finding": "Seyedabadi et al. (2021) show that green-roof plants can bind CO₂, but direct uptake per square metre depends strongly on plant type, climate, and maintenance. The study reports 0.14 kg CO₂/m²/year for Sedum acre. On a small shelter roof of roughly 3.6–5.4 m², that is a very small direct CO₂ uptake. Adfree Cities reports much larger energy orders of magnitude for digital outdoor advertising screens: 11,501 kWh/year for a double-sided six-sheet screen and 41,627 kWh/year for a large DOOH screen. Classic poster systems can also create recurring material impacts through campaign replacement.",
       "file": "data/regulation/reg-036.md"
@@ -4471,18 +3883,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "greenwashing",
-        "klimaneutral",
-        "carbon-offset",
-        "bgh",
-        "stroer",
-        "jcdecaux",
-        "klimaschutz",
-        "recht",
-        "deutschland",
-        "verra"
-      ],
+      "tags": [],
       "summary": "Several OOH/DOOH operators advertise their campaigns as 'climate neutral' — achieved by purchasing carbon offset certificates. The German Federal Court of Justice (BGH) ruled on 27 June 2024 (Az. I ZR 98/23): advertising with the term 'climate neutral' without concrete and directly accessible explanation of the method is misleading and therefore unlawful under § 5 UWG. A joint investigative report by The Guardian, Die Zeit and SourceMaterial (January 2023) found that over 90% of the most widely used carbon offset certificates (Verra REDD+) have no verifiable climate impact. JCDecaux proactively dropped its 'carbon neutral' claim in October 2023 — explicitly citing upcoming EU regulation.",
       "finding": "BGH ruling 27.06.2024 (Az. I ZR 98/23, 'Katjes'): advertising products as 'climate neutral' without direct and understandable explanation of how and with what limitations neutrality is achieved is a misleading commercial practice under § 5(1) UWG. OOH operators' documented method: 'CO₂ emissions that cannot be avoided are fully offset with certified climate protection projects' (using ClimatePartner/Verra VCS certificates). Guardian/Zeit/SourceMaterial investigation (January 2023, nine months of research): >90% of Verra REDD+ forest carbon credits have no verifiable climate impact; deforestation reduction overstated by average 400%. Companies using the same certificates included Gucci, Shell, Salesforce, easyJet. JCDecaux reversal (October 2023): dropped 'carbon neutral' claim citing 'new sustainability reporting legislation and the banning of climate-neutral terms in Europe.' EU Directive 2024/825 (reg-026) bans offset-based climate-neutral product claims from September 2026.",
       "file": "data/regulation/reg-037.md"
@@ -4503,18 +3904,7 @@
       "source_count": 2,
       "verification_status": "source_critique",
       "verification_note": "Industry-funded report is the object of critique. Do not present as independent evidence for low OOH emissions.",
-      "tags": [
-        "greenwashing",
-        "co2",
-        "impression",
-        "kpmg",
-        "outsmart",
-        "jcdecaux",
-        "clear-channel",
-        "energie",
-        "industrie-studie",
-        "methodik"
-      ],
+      "tags": [],
       "summary": "Since March 2024, the OOH industry has promoted a KPMG study with the headline finding: outdoor advertising emits only 0.25g CO₂e per impression — the lowest figure of all advertising media. The study was commissioned by Outsmart, the UK Out-of-Home trade body whose members include JCDecaux, Clear Channel, Global and Ocean Outdoor. The metric used ('per impression') structurally conceals absolute energy consumption: a single 6-Sheet digital screen consumes 11,501 kWh/year (Adfree Cities 2022, res-001) — regardless of how many people walk past it.",
       "finding": "Study commissioned by Outsmart (UK OOH trade body, members: JCDecaux UK, Clear Channel UK, Global, Ocean Outdoor); published March 2024 via KPMG. Core claim: OOH emits 0.25g CO₂e/impression — lowest of all measured media. Structural flaw: screen runs 24/7/365 regardless of audience; absolute energy is fixed; per-impression figure only improves with more viewers (which the industry measures and reports itself). Independent absolute data (Adfree Cities 2022): 6-Sheet digital screen 11,501 kWh/year = 3 UK households; large-format DOOH 41,627 kWh/year = 11 UK households; double-sided city screen ~14,000 kWh/year. Outsmart report's own methodology note: 'Impression is used colloquially... includes visibility reduction' — this caveat is not cited in industry marketing materials.",
       "file": "data/regulation/reg-038.md"
@@ -4535,18 +3925,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "jcdecaux",
-        "konzession",
-        "bushaltestelle",
-        "öffentlicher-raum",
-        "städte",
-        "vertrag",
-        "los-angeles",
-        "chicago",
-        "infrastruktur",
-        "versprechen"
-      ],
+      "tags": [],
       "summary": "The business model of major OOH operators is based on the promise of providing cities with free urban furniture (bus shelters, kiosks, public toilets) in exchange for exclusive, long-term advertising concessions in public space. Investigative reports from Los Angeles and Chicago document that this promise is systematically unmet: a 20-year JCDecaux contract with Los Angeles delivered only 52% of promised revenue and approximately half the contracted bus shelters at the end of its term. Chicago found that shelters installed under advertising contracts were practically immovable without paying a relocation fee of up to $100,000 per unit.",
       "finding": "Los Angeles 20-year contract with JCDecaux (2001–2021): promised up to 1,285 new bus shelters → ~660 delivered (~51%); promised $150 million city revenue → ~$78 million (~52%). Result: over 75% of bus stops in the City of Los Angeles have no shelter (LAist 2023). Worst-served stops are in lowest-income neighborhoods. City attempted to renegotiate contract since 2003 without success during the contract term. JCDecaux attributed underperformance to permit approval processes and public backlash against advertising. Chicago: relocation fees up to $100,000 per unit for shelters installed under JCDecaux contracts; city council members described 2020 contract extension as 'making a bad deal worse' (Chicago Sun-Times 2020). Structural issue: exclusive concession rights take effect immediately and completely; operator delivery obligations are difficult to enforce in practice.",
       "file": "data/regulation/reg-039.md"
@@ -4567,17 +3946,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "greenwashing",
-        "ökostrom",
-        "herkunftsnachweis",
-        "erneuerbare-energien",
-        "stroer",
-        "dooh",
-        "energiewende",
-        "deutschland",
-        "zertifikate"
-      ],
+      "tags": [],
       "summary": "Ströer advertises the procurement of 'approximately 80% renewable electricity' for its outdoor advertising infrastructure in its sustainability report. Germany's Federal Environment Agency (Umweltbundesamt) states that renewable electricity labels based on Guarantees of Origin (Herkunftsnachweise) do not guarantee any physical connection to the renewable generation facility. These certificates are tradeable instruments; actual electricity supply continues to come from the general grid energy mix. The UBA: these certificates make 'no contribution to the energy transition' as they create no additional renewable generation.",
       "finding": "Ströer Sustainability Report 2023: 'approximately 80% renewable electricity to power public infrastructure.' Method: purchase of Guarantees of Origin (HKN). Umweltbundesamt (German Federal Environment Agency, 2023): HKN are predominantly imported hydropower certificates from Scandinavia; no physical connection guaranteed; actual grid supply unchanged; 'no contribution to the energy transition.' The certificate system allows any conventional electricity supplier to label delivered power as 'green' by purchasing separately traded certificates — without generating any additional renewable energy. UBA distinguishes between HKN-based 'green electricity' (no added climate value) and genuinely additional green electricity (direct supply from new installations, verified by labels such as OK Power or Grüner Strom Label). Ströer's certificates are not independently verified; specific origin, type, and country of certificates not disclosed in sustainability report.",
       "file": "data/regulation/reg-040.md"
@@ -4626,15 +3995,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "linguistic-landscape",
-        "commodification",
-        "chinatown",
-        "gentrification",
-        "minority-culture",
-        "signage",
-        "public-space"
-      ],
+      "tags": [],
       "summary": null,
       "finding": null,
       "file": "data/culture/culture-006.md"
@@ -4681,15 +4042,7 @@
       "source_count": 1,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "visual-pollution",
-        "billboards",
-        "3d-isovist",
-        "voxel",
-        "spatial-analysis",
-        "planning",
-        "regulation"
-      ],
+      "tags": [],
       "summary": null,
       "finding": null,
       "file": "data/urban/urban-010.md"
@@ -4796,16 +4149,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "digital-ooh",
-        "material-geographies",
-        "hardware",
-        "software",
-        "code",
-        "image-recognition",
-        "urban-space",
-        "affective-affordance"
-      ],
+      "tags": [],
       "summary": null,
       "finding": null,
       "file": "data/urban/urban-012.md"
@@ -4827,16 +4171,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "tobacco",
-        "outdoor-advertising",
-        "schools",
-        "youth-exposure",
-        "boston",
-        "low-income",
-        "racial-equity",
-        "public-health"
-      ],
+      "tags": [],
       "summary": null,
       "finding": null,
       "file": "data/health/health-022.md"
@@ -4857,17 +4192,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "outdoor-advertising",
-        "consumable-products",
-        "poverty",
-        "racial-equity",
-        "sugary-drinks",
-        "tobacco",
-        "alcohol",
-        "nyc",
-        "street-level"
-      ],
+      "tags": [],
       "summary": null,
       "finding": null,
       "file": "data/equity/equity-006.md"
@@ -5161,17 +4486,7 @@
       "source_count": 2,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "clear-channel",
-        "clear-media",
-        "fcpa",
-        "bribery",
-        "china",
-        "public-contracts",
-        "bus-shelters",
-        "outdoor-displays",
-        "sec"
-      ],
+      "tags": [],
       "summary": null,
       "finding": null,
       "file": "data/politics/pol-024.md"
@@ -5255,17 +4570,7 @@
       "source_count": 3,
       "verification_status": null,
       "verification_note": null,
-      "tags": [
-        "ghatkopar",
-        "mumbai",
-        "billboard-collapse",
-        "illegal-hoarding",
-        "structural-safety",
-        "fatalities",
-        "weak-foundation",
-        "permits",
-        "india"
-      ],
+      "tags": [],
       "summary": null,
       "finding": null,
       "file": "data/safety/safety-010.md"

@@ -1,6 +1,6 @@
 ---
 id: psych-002
-title: "Werbung verursacht Body-Shame, Depression und Angststörungen bei Jugendlichen"
+title: "Werbung und Schönheitsinhalte in sozialen Medien sind mit Body-Shame, Depression und Angst bei Jugendlichen assoziiert"
 category: psychology
 subcategory: mental-health
 impact_score: 8
