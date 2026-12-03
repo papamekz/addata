@@ -98,7 +98,7 @@
       "impact_score": 8,
       "year": 2006,
       "source_type": "peer-reviewed",
-      "institution": "PubMed Central / NIH",
+      "institution": "PubMed Central / National Institutes of Health",
       "open_access": true,
       "file": "data/psychology/psych-001.md"
     },
@@ -131,7 +131,7 @@
       "impact_score": 7,
       "year": 2018,
       "source_type": "peer-reviewed",
-      "institution": "PubMed Central / Neuroscience",
+      "institution": "PubMed Central / Neuroscience research",
       "open_access": true,
       "file": "data/psychology/psych-004.md"
     },
@@ -153,8 +153,8 @@
       "impact_score": 6,
       "year": 2015,
       "source_type": "peer-reviewed",
-      "institution": "International Journal of Advertising / Taylor & Francis",
-      "open_access": false,
+      "institution": "Crossref / International Journal of Advertising",
+      "open_access": true,
       "file": "data/psychology/psych-006.md"
     },
     {
@@ -164,7 +164,7 @@
       "impact_score": 8,
       "year": 2023,
       "source_type": "ngo",
-      "institution": "DarkSky International",
+      "institution": "DarkSky International (International Dark-Sky Association)",
       "open_access": true,
       "file": "data/environment/env-001.md"
     },
@@ -208,7 +208,7 @@
       "impact_score": 8,
       "year": 2014,
       "source_type": "book",
-      "institution": "University College London / Routledge",
+      "institution": "University College London, The Bartlett School of Planning / Routledge",
       "open_access": false,
       "file": "data/urban/urban-001.md"
     },
@@ -219,7 +219,7 @@
       "impact_score": 7,
       "year": 2016,
       "source_type": "peer-reviewed",
-      "institution": "IJGIS, Taylor & Francis",
+      "institution": "International Journal of Geographical Information Science, Taylor & Francis",
       "open_access": false,
       "file": "data/urban/urban-002.md"
     },
@@ -252,7 +252,7 @@
       "impact_score": 7,
       "year": 2024,
       "source_type": "peer-reviewed",
-      "institution": "Land, MDPI",
+      "institution": "IDEAS/RePEc",
       "open_access": true,
       "file": "data/urban/urban-005.md"
     },
@@ -274,7 +274,7 @@
       "impact_score": 8,
       "year": 2005,
       "source_type": "peer-reviewed",
-      "institution": "Quantitative Marketing and Economics, Springer",
+      "institution": "Quantitative Marketing and Economics, Springer Nature",
       "open_access": false,
       "file": "data/economy/econ-002.md"
     },
@@ -296,7 +296,7 @@
       "impact_score": 7,
       "year": 2020,
       "source_type": "peer-reviewed",
-      "institution": "Wharton School, University of Pennsylvania",
+      "institution": "Wharton School of Business, University of Pennsylvania",
       "open_access": true,
       "file": "data/economy/econ-004.md"
     },
@@ -340,7 +340,7 @@
       "impact_score": 9,
       "year": 2023,
       "source_type": "who-report",
-      "institution": "World Health Organization",
+      "institution": "World Health Organization (WHO)",
       "open_access": true,
       "file": "data/health/health-004.md"
     },
@@ -395,7 +395,7 @@
       "impact_score": 9,
       "year": 2022,
       "source_type": "peer-reviewed",
-      "institution": "Health & Place",
+      "institution": "Otago University Research Archive / Health & Place",
       "open_access": false,
       "file": "data/equity/equity-001.md"
     },
@@ -417,7 +417,7 @@
       "impact_score": 9,
       "year": 2021,
       "source_type": "government",
-      "institution": "Universität Hamburg / AOK / DANK",
+      "institution": "Universität Hamburg, Fachbereich BWL, im Auftrag von DANK und AOK-Bundesverband",
       "open_access": true,
       "file": "data/health/health-006.md"
     },
@@ -426,9 +426,9 @@
       "title": "50 % der Jugendlichen in Deutschland kauften Produkte aufgrund von Influencer-Werbung",
       "category": "health",
       "impact_score": 7,
-      "year": 2025,
+      "year": 2024,
       "source_type": "government",
-      "institution": "Fraunhofer ISI",
+      "institution": "Fraunhofer-Institut für System- und Innovationsforschung (ISI), Karlsruhe",
       "open_access": true,
       "file": "data/health/health-007.md"
     },
@@ -439,7 +439,7 @@
       "impact_score": 9,
       "year": 2018,
       "source_type": "peer-reviewed",
-      "institution": "Leibniz IGB Berlin",
+      "institution": "Leibniz-Institut für Gewässerökologie und Binnenfischerei (IGB), Berlin",
       "open_access": true,
       "file": "data/environment/env-005.md"
     },
@@ -450,7 +450,7 @@
       "impact_score": 9,
       "year": 2025,
       "source_type": "peer-reviewed",
-      "institution": "Senckenberg Gesellschaft für Naturforschung",
+      "institution": "Senckenberg Gesellschaft für Naturforschung, Frankfurt",
       "open_access": true,
       "file": "data/environment/env-006.md"
     },
@@ -461,7 +461,7 @@
       "impact_score": 8,
       "year": 2019,
       "source_type": "government",
-      "institution": "ANL Bayern",
+      "institution": "Bayerische Akademie für Naturschutz und Landschaftspflege (ANL Bayern)",
       "open_access": true,
       "file": "data/environment/env-007.md"
     },
@@ -483,7 +483,7 @@
       "impact_score": 8,
       "year": 2020,
       "source_type": "government",
-      "institution": "The Local / Tobacco Control Laws",
+      "institution": "Deutscher Bundestag",
       "open_access": true,
       "file": "data/regulation/reg-002.md"
     },
@@ -505,7 +505,7 @@
       "impact_score": 8,
       "year": 2015,
       "source_type": "government",
-      "institution": "World Without Fossil Ads / Euronews",
+      "institution": "Ville de Grenoble",
       "open_access": true,
       "file": "data/regulation/reg-004.md"
     },
@@ -527,7 +527,7 @@
       "impact_score": 7,
       "year": 2000,
       "source_type": "peer-reviewed",
-      "institution": "SpringerLink",
+      "institution": "SpringerLink / Peer-reviewed",
       "open_access": false,
       "file": "data/regulation/reg-006.md"
     },
@@ -538,7 +538,7 @@
       "impact_score": 6,
       "year": 2021,
       "source_type": "government",
-      "institution": "Bundesumweltministerium",
+      "institution": "Bundesumweltministerium / Geography Realm",
       "open_access": true,
       "file": "data/regulation/reg-007.md"
     },
@@ -571,7 +571,7 @@
       "impact_score": 8,
       "year": 2022,
       "source_type": "ngo",
-      "institution": "AV Interactive",
+      "institution": "AV Interactive / AV Magazine",
       "open_access": true,
       "file": "data/resources/res-003.md"
     },
@@ -591,7 +591,7 @@
       "title": "PVC-Werbebanner: Toxisch über den gesamten Lebenszyklus — Produktion, Nutzung, Entsorgung",
       "category": "resources",
       "impact_score": 9,
-      "year": 2009,
+      "year": 2025,
       "source_type": "peer-reviewed",
       "institution": "PubMed",
       "open_access": true,
@@ -626,7 +626,7 @@
       "impact_score": 7,
       "year": 2025,
       "source_type": "peer-reviewed",
-      "institution": "arXiv / Cornell University",
+      "institution": "arXiv (Cornell University preprint server)",
       "open_access": true,
       "file": "data/resources/res-008.md"
     },
@@ -844,7 +844,7 @@
       "title": "Der fließende Umbau von beleuchteten Werbeflächen zu digitalen Screens umgeht Regulationsprozesse",
       "category": "regulation",
       "impact_score": 8,
-      "year": 2025,
+      "year": 2023,
       "source_type": "ngo",
       "institution": "Adfree Cities",
       "open_access": true,
@@ -987,7 +987,7 @@
       "title": "Digitale Screens kollidieren in Deutschland mit den strengen Vorgaben zum Insekten- und Immissionsschutz",
       "category": "environment",
       "impact_score": 8,
-      "year": 2021,
+      "year": 2012,
       "source_type": "government",
       "institution": "Bund/Länder-Arbeitsgemeinschaft für Immissionsschutz (LAI)",
       "open_access": true,
@@ -1022,7 +1022,7 @@
       "impact_score": 8,
       "year": 2015,
       "source_type": "peer-reviewed",
-      "institution": "Procedia CIRP / Crossref",
+      "institution": "Semantic Scholar / Procedia CIRP",
       "open_access": true,
       "file": "data/environment/env-013.md"
     },
@@ -1031,7 +1031,7 @@
       "title": "Physische Invasion des Privatraums durch Licht-Immission (Light Trespass)",
       "category": "urban",
       "impact_score": 8,
-      "year": 2022,
+      "year": 2019,
       "source_type": "ngo",
       "institution": "International Dark-Sky Association (IDA)",
       "open_access": true,
@@ -1075,7 +1075,7 @@
       "title": "Billboards können Fahrer von Verkehrsschildern ablenken und die Reaktionszeit erhöhen",
       "category": "safety",
       "impact_score": 9,
-      "year": 2021,
+      "year": 2015,
       "source_type": "government",
       "institution": "National Center for Transportation Systems Productivity and Management / USDOT",
       "open_access": true,
@@ -1130,9 +1130,9 @@
       "title": "Frankreich begrenzt Außenwerbung in kleinen Gemeinden und außerhalb von Agglomerationen streng",
       "category": "regulation",
       "impact_score": 8,
-      "year": 2016,
+      "year": 2025,
       "source_type": "government",
-      "institution": "Pappers Justice",
+      "institution": "Service-Public.fr / Direction de l'information légale et administrative",
       "open_access": true,
       "file": "data/regulation/reg-017.md"
     },
@@ -1154,7 +1154,7 @@
       "impact_score": 9,
       "year": 2022,
       "source_type": "ngo",
-      "institution": "Purpose Disruptors / Badvertising",
+      "institution": "Purpose Disruptors",
       "open_access": true,
       "file": "data/economy/eco-006.md"
     },
@@ -1251,9 +1251,9 @@
       "title": "Visuelle Integrität von Weltkulturerbe-Stätten wird durch Werbung und bauliche Überformung beeinträchtigt",
       "category": "culture",
       "impact_score": 8,
-      "year": 2019,
+      "year": 2025,
       "source_type": "grey-literature",
-      "institution": "UNESCO World Heritage Centre",
+      "institution": "The Times of India",
       "open_access": true,
       "file": "data/culture/culture-004.md"
     },
@@ -1297,7 +1297,7 @@
       "impact_score": 8,
       "year": 2021,
       "source_type": "ngo",
-      "institution": "freiheitsfoo.de",
+      "institution": "freiheitsfoo.de (Bürgerrechtsblog)",
       "open_access": true,
       "file": "data/politics/pol-010.md"
     },
@@ -1317,9 +1317,11 @@
       "title": "Hamburg verkauft öffentlichen Raum für 508 Mio. Euro an JCDecaux & Ströer — Verträge öffentlich einsehbar",
       "category": "politics",
       "impact_score": 9,
-      "year": 2023,
+      "year": 2009,
       "source_type": "government",
-      "file": "data/politics/pol-011.md"
+      "file": "data/politics/pol-011.md",
+      "institution": "Transparenzportal Hamburg / Hamburgische Bürgerschaft",
+      "open_access": true
     },
     {
       "id": "pol-012",
@@ -1328,7 +1330,9 @@
       "impact_score": 8,
       "year": 2016,
       "source_type": "commercial-research",
-      "file": "data/politics/pol-012.md"
+      "file": "data/politics/pol-012.md",
+      "institution": "Muddy Waters Research",
+      "open_access": true
     },
     {
       "id": "env-015",
@@ -1337,7 +1341,9 @@
       "impact_score": 9,
       "year": 2024,
       "source_type": "ngo",
-      "file": "data/environment/env-015.md"
+      "file": "data/environment/env-015.md",
+      "institution": "Otto Brenner Stiftung / Universität Leipzig",
+      "open_access": true
     },
     {
       "id": "reg-021",
@@ -1346,7 +1352,9 @@
       "impact_score": 10,
       "year": 2025,
       "source_type": "court_ruling",
-      "file": "data/regulation/reg-021.md"
+      "file": "data/regulation/reg-021.md",
+      "institution": "Rechtbank Den Haag / Rechtspraak",
+      "open_access": true
     },
     {
       "id": "reg-022",
@@ -1355,7 +1363,9 @@
       "impact_score": 9,
       "year": 2024,
       "source_type": "ngo",
-      "file": "data/regulation/reg-022.md"
+      "file": "data/regulation/reg-022.md",
+      "institution": "Deutsche Umwelthilfe e.V. / Landgericht Hamburg",
+      "open_access": true
     },
     {
       "id": "reg-023",
@@ -1364,7 +1374,9 @@
       "impact_score": 10,
       "year": 2024,
       "source_type": "court_ruling",
-      "file": "data/regulation/reg-023.md"
+      "file": "data/regulation/reg-023.md",
+      "institution": "Court of Justice of the European Union / European Commission",
+      "open_access": true
     },
     {
       "id": "pol-013",
@@ -1373,7 +1385,9 @@
       "impact_score": 7,
       "year": 2000,
       "source_type": "government",
-      "file": "data/politics/pol-013.md"
+      "file": "data/politics/pol-013.md",
+      "institution": "City of Palo Alto public letter archive",
+      "open_access": true
     },
     {
       "id": "pol-014",
@@ -1382,7 +1396,9 @@
       "impact_score": 8,
       "year": 2019,
       "source_type": "government",
-      "file": "data/politics/pol-014.md"
+      "file": "data/politics/pol-014.md",
+      "institution": "FragDenStaat / Verwaltungsgericht Berlin",
+      "open_access": true
     },
     {
       "id": "reg-024",
@@ -1391,7 +1407,9 @@
       "impact_score": 10,
       "year": 2024,
       "source_type": "court_ruling",
-      "file": "data/regulation/reg-024.md"
+      "file": "data/regulation/reg-024.md",
+      "institution": "Ville de Vernier / Tribunal fédéral",
+      "open_access": true
     },
     {
       "id": "reg-025",
@@ -1401,7 +1419,8 @@
       "year": 2026,
       "source_type": "government",
       "institution": "Rijksoverheid / Ministerie van Economische Zaken en Klimaat",
-      "file": "data/regulation/reg-025.md"
+      "file": "data/regulation/reg-025.md",
+      "open_access": true
     },
     {
       "id": "env-016",
@@ -1410,7 +1429,9 @@
       "impact_score": 9,
       "year": 2022,
       "source_type": "industry",
-      "file": "data/environment/env-016.md"
+      "file": "data/environment/env-016.md",
+      "institution": "invidis",
+      "open_access": true
     },
     {
       "id": "safety-006",
@@ -1419,7 +1440,9 @@
       "impact_score": 8,
       "year": 2013,
       "source_type": "peer-reviewed",
-      "file": "data/safety/safety-006.md"
+      "file": "data/safety/safety-006.md",
+      "institution": "Schwedische Transportverwaltung (Trafikverket) / Accident Analysis & Prevention",
+      "open_access": false
     },
     {
       "id": "priv-004",
@@ -1428,7 +1451,9 @@
       "impact_score": 8,
       "year": 2016,
       "source_type": "ngo",
-      "file": "data/privacy/priv-004.md"
+      "file": "data/privacy/priv-004.md",
+      "institution": "NPR / US-Senat (Schumer, Franken) / Private Internet Access",
+      "open_access": true
     },
     {
       "id": "safety-007",
@@ -1437,7 +1462,9 @@
       "impact_score": 8,
       "year": 2015,
       "source_type": "government",
-      "file": "data/safety/safety-007.md"
+      "file": "data/safety/safety-007.md",
+      "institution": "Georgia Institute of Technology / US Department of Transportation",
+      "open_access": true
     },
     {
       "id": "pol-015",
@@ -1446,7 +1473,9 @@
       "impact_score": 8,
       "year": 2017,
       "source_type": "ngo",
-      "file": "data/politics/pol-015.md"
+      "file": "data/politics/pol-015.md",
+      "institution": "W&V (Werben & Verkaufen)",
+      "open_access": false
     },
     {
       "id": "health-013",
@@ -1455,7 +1484,9 @@
       "impact_score": 9,
       "year": 2023,
       "source_type": "peer-reviewed",
-      "file": "data/health/health-013.md"
+      "file": "data/health/health-013.md",
+      "institution": "Public Health / Elsevier DOI",
+      "open_access": true
     },
     {
       "id": "reg-026",
@@ -1464,7 +1495,9 @@
       "impact_score": 9,
       "year": 2024,
       "source_type": "government",
-      "file": "data/regulation/reg-026.md"
+      "file": "data/regulation/reg-026.md",
+      "institution": "Europäische Kommission / EUR-Lex",
+      "open_access": true
     },
     {
       "id": "health-014",
@@ -1814,7 +1847,7 @@
       "impact_score": 8,
       "year": 2022,
       "source_type": "investigative_journalism",
-      "institution": "fink.hamburg / Hamburger Stadtdaten",
+      "institution": "fink.hamburg (unter Berufung auf Hamburger Stadtdaten)",
       "open_access": true,
       "file": "data/resources/res-013.md"
     },
@@ -1825,7 +1858,7 @@
       "impact_score": 9,
       "year": 2024,
       "source_type": "un_report",
-      "institution": "UNITAR / WHO",
+      "institution": "UNITAR / United Nations Institute for Training and Research",
       "open_access": true,
       "file": "data/environment/env-017.md"
     },
@@ -1858,7 +1891,7 @@
       "impact_score": 7,
       "year": 2024,
       "source_type": "industry_report",
-      "institution": "KPMG / Outsmart (UK OOH Trade Body)",
+      "institution": "KPMG / Outsmart (UK Out-of-Home Trade Body)",
       "open_access": true,
       "file": "data/regulation/reg-038.md"
     },
@@ -1869,7 +1902,7 @@
       "impact_score": 8,
       "year": 2021,
       "source_type": "investigative_journalism",
-      "institution": "PBS SoCal / LAist",
+      "institution": "PBS SoCal",
       "open_access": true,
       "file": "data/regulation/reg-039.md"
     },
@@ -1880,7 +1913,7 @@
       "impact_score": 7,
       "year": 2023,
       "source_type": "government",
-      "institution": "Umweltbundesamt",
+      "institution": "Umweltbundesamt (Federal Environment Agency Germany)",
       "open_access": true,
       "file": "data/regulation/reg-040.md"
     },
@@ -1941,9 +1974,9 @@
     },
     {
       "id": "culture-009",
-      "title": "Straßenwerbung gefährdet lokale Identität, wenn sie nicht streng an kulturelle Ortsmerkmale gebunden wird",
+      "title": "Fallstudie Kyoto, Osaka, Tokyo: Straßenwerbung spiegelt unterschiedliche lokale Kulturpräferenzen; Kyotos Werberestriktionen können lokale Identität stützen",
       "category": "culture",
-      "impact_score": 7,
+      "impact_score": 4,
       "year": 2023,
       "source_type": "peer-reviewed",
       "institution": "Convergences - Journal of Research and Arts Education",
@@ -1954,7 +1987,7 @@
       "id": "urban-011",
       "title": "Außenwerbung wird durch räumliche, zeitliche und interaktive Formate Teil der Stadtbeziehung selbst",
       "category": "urban",
-      "impact_score": 7,
+      "impact_score": 6,
       "year": 2014,
       "source_type": "peer-reviewed",
       "institution": "Journal of Marketing Management / University of Manchester",
@@ -1965,10 +1998,10 @@
       "id": "urban-012",
       "title": "Digitale Außenwerbung ist ein materielles Stadtobjekt aus Hardware, Software und Code, nicht nur ein Medienkanal",
       "category": "urban",
-      "impact_score": 8,
+      "impact_score": 6,
       "year": 2018,
       "source_type": "peer-reviewed",
-      "institution": "Environment and Planning A / Aberystwyth Research Portal",
+      "institution": "Environment and Planning A, Vol. 50(7), pp. 1425-1442 / Aberystwyth Research Portal",
       "open_access": false,
       "file": "data/urban/urban-012.md"
     },
@@ -1985,9 +2018,9 @@
     },
     {
       "id": "equity-006",
-      "title": "NYC-Studie: Street-Level-Werbung für Konsumprodukte ist in retail-dichten Straßen allgegenwärtig und variiert nach Nachbarschaftsdemografie",
+      "title": "NYC-Studie: Street-Level-Werbung für Konsumprodukte ist in retail-dichten Straßen allgegenwärtig und variiert leicht nach einzelnen Nachbarschaftsmerkmalen",
       "category": "equity",
-      "impact_score": 8,
+      "impact_score": 7,
       "year": 2019,
       "source_type": "peer-reviewed",
       "institution": "BMC Public Health",
@@ -2100,7 +2133,7 @@
       "impact_score": 10,
       "year": 2023,
       "source_type": "government",
-      "institution": "Corruption, Crime & Compliance / Volkov Law",
+      "institution": "Stanford FCPA Clearinghouse",
       "open_access": true,
       "file": "data/politics/pol-024.md"
     },

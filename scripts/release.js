@@ -16,6 +16,7 @@ const ROOT = path.join(__dirname, '..');
 const args = new Set(process.argv.slice(2));
 
 const build = [
+  'sync-index.js',
   'build-data.js',
   'export-rag-jsonl.js',
   'export-csv.js',

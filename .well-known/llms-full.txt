@@ -658,7 +658,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: health
 - Impact score: 7
-- Year: 2025
+- Year: 2024
 - Source type: government
 - File: data/health/health-007.md
 - Sources: https://www.isi.fraunhofer.de/de/presse/2024/presseinfo-03-social-media-influencer-marketing-jugendliche-kritischer-konsum-schutz-noetig.html ; https://www.tagesspiegel.de/gesellschaft/unwiderstehlicher-kaufdrang-influencer-verleiten-jugendliche-erfolgreich-zum-kauf-11101498.html
@@ -823,7 +823,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: resources
 - Impact score: 9
-- Year: 2009
+- Year: 2025
 - Source type: peer-reviewed
 - File: data/resources/res-005.md
 - Sources: https://pubmed.ncbi.nlm.nih.gov/39765168/ ; https://www.greenpeace.org/usa/?p=13701 ; https://wwwn.cdc.gov/TSP/substances/ToxSubstance.aspx?toxid=51 ; https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/vinyl-chloride ; https://www.epa.gov/dioxin/common-sources-exposure-dioxin
@@ -1076,7 +1076,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: regulation
 - Impact score: 8
-- Year: 2025
+- Year: 2023
 - Source type: ngo
 - File: data/regulation/reg-009.md
 - Sources: https://adfreecities.org.uk
@@ -1219,7 +1219,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: environment
 - Impact score: 8
-- Year: 2021
+- Year: 2012
 - Source type: government
 - File: data/environment/env-011.md
 - Sources: https://umwelt.sachsen.de/download/laerm_licht_mobilfunk/LAI_RL_Licht_09_2012_Stand_2015_red2018.pdf ; https://www.umwelt.sachsen.de/beurteilung-von-lichtimmissionen-6346.html ; https://www.umweltportal.nrw.de/die-dunkle-seite-des-lichts-lichtverschmutzung ; https://www.bundesumweltministerium.de/FA2404
@@ -1263,7 +1263,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: urban
 - Impact score: 8
-- Year: 2022
+- Year: 2019
 - Source type: ngo
 - File: data/urban/urban-009.md
 - Sources: https://darksky.org/resources/guides-and-how-tos/electronic-billboards/ ; https://www.london.gov.uk/sites/default/files/2023-05/Environment%20Committee%20-%20Light%20Pollution%20Report.pdf ; https://pubmed.ncbi.nlm.nih.gov/33450951/
@@ -1307,7 +1307,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: safety
 - Impact score: 9
-- Year: 2021
+- Year: 2015
 - Source type: government
 - File: data/safety/safety-004.md
 - Sources: https://rosap.ntl.bts.gov/view/dot/36939/dot_36939_DS1.pdf ; https://rosap.ntl.bts.gov/view/dot/22716 ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf
@@ -1362,7 +1362,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: regulation
 - Impact score: 8
-- Year: 2016
+- Year: 2025
 - Source type: government
 - File: data/regulation/reg-017.md
 - Sources: https://entreprendre.service-public.gouv.fr/vosdroits/F24301 ; https://www.ecologie.gouv.fr/politiques-publiques/reglementation-publicite-exterieure-enseignes-preenseignes ; https://www.ecologie.gouv.fr/politiques-publiques/reglementation-publicite-exterieure-enseignes-preenseignes
@@ -1483,7 +1483,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: culture
 - Impact score: 8
-- Year: 2019
+- Year: 2025
 - Source type: grey-literature
 - File: data/culture/culture-004.md
 - Sources: https://timesofindia.indiatimes.com/city/jaipur/walled-city-losing-charm-to-posters-encroachments/articleshow/124278625.cms ; https://www.nature.com/articles/s41599-022-01411-1
@@ -1549,7 +1549,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 
 - Category: politics
 - Impact score: 9
-- Year: 2023
+- Year: 2009
 - Source type: government
 - File: data/politics/pol-011.md
 - Sources: https://suche.transparenz.hamburg.de/dataset/jcdecaux-deutschland-gmbh-vertrag-werbung-an-stadtinformationsanlagen-und-fahrgastunterstaenden ; https://www.welt.de/regionales/hamburg/article1291343/Aussenwerbung-Werberechte-fuer-500-Millionen-Euro-vergeben.html ; https://www.abendblatt.de/hamburg/article107339079/Werbung-in-der-Stadt-Hamburg-kassiert-508-Millionen-Euro.html
@@ -2208,7 +2208,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### culture-009: Street advertising endangers local identity unless it is strictly tied to local cultural features
 
 - Category: culture
-- Impact score: 7
+- Impact score: 4
 - Year: 2023
 - Source type: peer-reviewed
 - File: data/culture/culture-009.md
@@ -2219,7 +2219,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### urban-011: Outdoor advertising becomes part of the urban relationship itself through spatial, temporal and interactive formats
 
 - Category: urban
-- Impact score: 7
+- Impact score: 6
 - Year: 2014
 - Source type: peer-reviewed
 - File: data/urban/urban-011.md
@@ -2230,7 +2230,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### urban-012: Digital outdoor advertising is a material urban object made of hardware, software and code, not merely a media channel
 
 - Category: urban
-- Impact score: 8
+- Impact score: 6
 - Year: 2018
 - Source type: peer-reviewed
 - File: data/urban/urban-012.md
@@ -2252,7 +2252,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### equity-006: NYC study: street-level advertising for consumer products is ubiquitous on retail-dense streets and varies with neighbourhood demographics
 
 - Category: equity
-- Impact score: 8
+- Impact score: 7
 - Year: 2019
 - Source type: peer-reviewed
 - File: data/equity/equity-006.md

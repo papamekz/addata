@@ -132,6 +132,7 @@ const publicScripts = [
   'export-csv.js',
   'build-checksums.js',
   'release.js',
+  'sync-index.js',
 ];
 for (const s of publicScripts) {
   const scriptsSrc = path.join(ROOT, 'scripts', s);
