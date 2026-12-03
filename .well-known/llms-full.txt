@@ -1974,7 +1974,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: A mapping study by Adfree Cities proves that billboards are systematically placed more frequently in poorer urban neighborhoods, while wealthier areas remain largely ad-free.
 - Finding: Spatial analysis shows a correlation between the deprivation index of a neighborhood and the density of outdoor advertising installations. Residents in socially disadvantaged areas are exposed to a significantly higher 'visual load' from advertising, especially for harmful products such as fast food, gambling, and alcohol. This reinforces existing health and social inequalities, as the affected population groups can hardly avoid the commercial pressure in their immediate living environment.
 
-### eco-009: OOH/DOOH-Umsatzexposition gegenüber regulierten Kategorien ist plausibel, aber öffentlich nicht auditierbar
+### eco-009: OOH/DOOH revenue exposure to regulated categories is plausible but not publicly auditable
 
 - Category: economy
 - Impact score: 7
@@ -1982,6 +1982,8 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: industry_report
 - File: data/economy/eco-009.md
 - Sources: https://www.jcdecaux.com/news-media/press-releases/publication-2024-universal-registration-document ; https://www.jcdecaux.com/jcdecaux/download-file?url=public%3A%2F%2Fblocks%2Fdownloadable_file%2F2025-04%2F2024_JCDecaux_URD.pdf ; https://investor.clearchannel.com/financials/sec-filings/content/0001334978-24-000006/cco-20231231.htm ; https://www.statista.com/topics/12929/digital-out-of-home-advertising-in-europe/
+- Summary: The earlier 40–50% estimate for fossil-fuel, HFSS and gambling categories cannot be audited publicly, because operators do not publish consistent booking volumes by these risk categories. What can be documented, however, is a structural risk: large OOH operators themselves point to regulatory risks, local advertising restrictions, the social acceptance of advertising and risks for digital deployments.
+- Finding: JCDecaux identifies “societal acceptability of advertising displays” and possible growth in regulatory frameworks for OOH/DOOH as a risk. Clear Channel states in its 10-K that new restrictions on digital billboards could have material adverse effects on existing digital inventory and expansion plans. At the same time, market sources show that DOOH makes up a growing share of OOH revenue in Europe. This increases sensitivity to categories that are increasingly addressed by regulation: fossil products, high-emission mobility, gambling and unhealthy food advertising.
 
 ### reg-035: Amsterdam adopts APV ban on meat and fossil advertising in public space from May 1, 2026
 
@@ -1994,7 +1996,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Amsterdam's city council adopted a ban on advertising for meat and fossil products in public space on January 22, 2026. The ban is implemented through an amendment to the city's General Local Regulation (APV) and is scheduled to apply from May 1, 2026.
 - Finding: The ban covers streets, metro and railway stations, and other public advertising spaces. It includes meat products, air travel, cruises, fossil fuels, and cars with combustion engines. Reporting on the council debate explicitly noted legal and implementation risks for outdoor advertising operators because an APV rule may affect existing advertising contracts and concessions.
 
-### eco-010: Digitale OOH-Investitionen stehen unter Genehmigungs-, Regulierungs- und Konzessionsrisiko
+### eco-010: Digital OOH investments are subject to permit, regulatory and concession risk
 
 - Category: economy
 - Impact score: 8
@@ -2002,8 +2004,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: industry_report
 - File: data/economy/eco-010.md
 - Sources: https://investor.clearchannel.com/financials/sec-filings/content/0001334978-24-000006/cco-20231231.htm ; https://www.jcdecaux.com/news-media/press-releases/publication-2024-universal-registration-document ; https://www.marketscreener.com/news/stroer-annual-report-2025-23-03-2026-ce7e5edcde8df220
+- Summary: Digital OOH investments are not merely technical CapEx projects. They depend on permits, local rules, concession agreements, energy and operating costs, and the social acceptance of digital advertising displays.
+- Finding: Clear Channel states in its 10-K that new restrictions on digital billboards could materially affect existing digital inventory and digital expansion plans. Converting printed billboards to digital installations may require new permits, hearings, zoning changes or environmental reviews. JCDecaux names increasing regulatory frameworks and the social acceptance of OOH/DOOH as risks; Ströer describes long-term contracts with municipalities and infrastructure partners as the basis of its OOH business.
 
-### pol-017: JCDecaux, Clear Channel und Ströer: Parallele Kartell-, Regulierungs- und Governance-Risikosignale bei großen OOH-Betreibern
+### pol-017: JCDecaux, Clear Channel and Ströer: parallel antitrust, regulatory and governance risk signals at major OOH operators
 
 - Category: politics
 - Impact score: 7
@@ -2011,6 +2015,8 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: industry_report
 - File: data/politics/pol-017.md
 - Sources: https://www.jcdecaux.com/news-media/press-releases/publication-2024-universal-registration-document ; https://www.concurrences.com/fr/bulletin/news-issues/february-2024/the-spanish-competition-authority-initiates-an-in-depth-investigation-into-the ; https://investor.clearchannel.com/financials/sec-filings/content/0001334978-24-000006/cco-20231231.htm ; https://muddywatersresearch.com/research/sax/mw-is-short-stroeer/
+- Summary: The earlier formulation of a unified “Legal Risk Tracker” could not be substantiated publicly. What can be documented instead is a pattern of parallel risk indicators: major OOH operators are simultaneously under antitrust, regulatory, governance and acceptance pressure, even though these risks arise from different proceedings, markets and time periods.
+- Finding: The CNMC review of JCDecaux’s planned acquisition of Clear Channel Spain documents antitrust scrutiny of market concentration. Clear Channel itself describes material regulatory risks for digital billboards and permits. JCDecaux names social acceptance and growing regulatory frameworks as an OOH/DOOH risk. For Ströer there are public governance and accounting criticisms, such as the Muddy Waters short thesis; such sources are interest-driven and must be read as market-participant analysis, not as a court finding.
 
 ### pol-018: Ströer Financed AfD Billboard Campaigns Through Anonymous Donors for ~€3 Million — CORRECTIV Investigation (2022)
 
@@ -2144,7 +2150,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Ströer advertises the procurement of 'approximately 80% renewable electricity' for its outdoor advertising infrastructure in its sustainability report. Germany's Federal Environment Agency (Umweltbundesamt) states that renewable electricity labels based on Guarantees of Origin (Herkunftsnachweise) do not guarantee any physical connection to the renewable generation facility. These certificates are tradeable instruments; actual electricity supply continues to come from the general grid energy mix. The UBA: these certificates make 'no contribution to the energy transition' as they create no additional renewable generation.
 - Finding: Ströer Sustainability Report 2023: 'approximately 80% renewable electricity to power public infrastructure.' Method: purchase of Guarantees of Origin (HKN). Umweltbundesamt (German Federal Environment Agency, 2023): HKN are predominantly imported hydropower certificates from Scandinavia; no physical connection guaranteed; actual grid supply unchanged; 'no contribution to the energy transition.' The certificate system allows any conventional electricity supplier to label delivered power as 'green' by purchasing separately traded certificates — without generating any additional renewable energy. UBA distinguishes between HKN-based 'green electricity' (no added climate value) and genuinely additional green electricity (direct supply from new installations, verified by labels such as OK Power or Grüner Strom Label). Ströer's certificates are not independently verified; specific origin, type, and country of certificates not disclosed in sustainability report.
 
-### culture-005: Kommerzielle Beschilderung kann historische Straßenbilder kulturell entwerten; nutzerbasierte Signage-Kontrollen verbessern die Wahrnehmung
+### culture-005: Commercial signage can diminish the cultural value of historic streetscapes; user-based signage controls improve perception
 
 - Category: culture
 - Impact score: 8
@@ -2152,8 +2158,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: grey-literature
 - File: data/culture/culture-005.md
 - Sources: https://discovery.ucl.ac.uk/10817/ ; https://researchportal.hw.ac.uk/en/publications/visual-pollution-advertising-signage-and-environmental-quality-3/
+- Summary: The dissertation examines commercial signage in historic town centres and asks how advertising and signage controls influence perceptions of environmental quality. The focus is not on advertising effects in general, but on historic streetscapes as a cultural asset.
+- Finding: Commercial signs can visually cover or fragment historic facades, proportions and street-space qualities. Portella’s empirical work shows that signage rules are not merely a matter of aesthetic detail: they influence whether users perceive historic streets as coherent, high-quality and culturally legible.
 
-### culture-006: Kommerzielle Signage kann Minderheitenkultur zur Kulisse machen: Chinatown-Studie zeigt Kommodifizierung von Sprache im Stadtraum
+### culture-006: Commercial signage can turn minority culture into a backdrop: Chinatown study shows commodification of language in urban space
 
 - Category: culture
 - Impact score: 8
@@ -2161,8 +2169,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/culture/culture-006.md
 - Sources: https://cir.nii.ac.jp/crid/1360302870439621632 ; https://www.semanticscholar.org/paper/Commodified-language-in-Chinatown%3A-A-contextualized-Leeman-Modan/b6601d79885bcb5d6eb26d560428e6b4608b101e
+- Summary: Leeman and Modan analyse Washington, D.C.’s gentrified Chinatown as a linguistic landscape. They show that newer commercial chains often use Chinese characters as a design feature, although their target audiences and operators are not necessarily Chinese-speaking or locally rooted.
+- Finding: Language in public space is not neutral. Commercial signage can make minority culture visible, but can also use it as a marketable atmosphere at the same time. In Chinatown, Chinese is partly turned into an aesthetic backdrop for consumption and place marketing, while the real Chinese population and local businesses are displaced.
 
-### culture-007: Outdoor-Werbung in Altstadtbereichen ist als visuelle Verschmutzung messbar und kann historische Ortswahrnehmung überlagern
+### culture-007: Outdoor advertising in historic old-town areas is measurable as visual pollution and can overlay historic perception of place
 
 - Category: culture
 - Impact score: 7
@@ -2170,8 +2180,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/culture/culture-007.md
 - Sources: https://www.nature.com/articles/s41598-024-56403-9
+- Summary: The Scientific Reports study examines visual pollution caused by outdoor advertising in a European old-town/inner-city area. It combines more objective assessment approaches with user perception in order to make advertising density and visual burden in the street space comparable.
+- Finding: Outdoor advertising is a central factor of visual pollution in the historic urban area studied. The defensible point is not that every single advertisement destroys cultural heritage, but that advertising installations in old-town areas can quantifiably contribute to overlaying the historic perception of a place.
 
-### urban-010: Billboard-Wirkung auf Stadtraum-Offenheit kann mit 3D-Isovist- und Voxelmethoden quantifiziert werden
+### urban-010: Billboard impact on urban spatial openness can be quantified with 3D isovist and voxel methods
 
 - Category: urban
 - Impact score: 7
@@ -2179,8 +2191,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/urban/urban-010.md
 - Sources: https://www.semanticscholar.org/paper/Towards-Managing-Visual-Pollution%3A-A-3D-Isovist-and-Chmielewski/0c1d0f0bb0b404e5f5f5d4d0a4b3f0f9d0ab9d87
+- Summary: The study develops a 3D isovist and voxel method to measure the visual impact of billboard infrastructure on landscape and urban spatial openness. It shifts assessment from a mere matter of taste to spatially quantifiable planning.
+- Finding: Billboards affect not only attention and aesthetics but also the perceived visual volume of a place. The method shows that OOH infrastructure can be modelled as a measurable intervention in visibility, openness and visual landscape quality.
 
-### culture-008: Kommerzielle Zeichenlandschaften spiegeln und formen Gentrifizierung: Prenzlauer-Berg-Studie zeigt öffentlichen Raum als umkämpftes Kulturfeld
+### culture-008: Commercial sign landscapes reflect and shape gentrification: Prenzlauer Berg study shows public space as a contested cultural field
 
 - Category: culture
 - Impact score: 8
@@ -2188,8 +2202,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/culture/culture-008.md
 - Sources: https://research.lancaster-university.uk/en/publications/commercial-discourses-gentrification-and-citizens-protest-the-lin/ ; https://eprints.lancs.ac.uk/id/eprint/50935/
+- Summary: The study examines the sign landscape of Prenzlauer Berg after reunification: new shop and restaurant signs, upscale consumer offerings, graffiti and protest slogans appear together in visible urban space.
+- Finding: Papen shows that commercial signage does not merely reflect change, but also co-shapes social and cultural transformation. The visible dominance of “posh shops” and trendy bars is associated with gentrification; at the same time, public space remains contested through graffiti, slogans and protest signs.
 
-### culture-009: Straßenwerbung gefährdet lokale Identität, wenn sie nicht streng an kulturelle Ortsmerkmale gebunden wird
+### culture-009: Street advertising endangers local identity unless it is strictly tied to local cultural features
 
 - Category: culture
 - Impact score: 7
@@ -2197,8 +2213,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/culture/culture-009.md
 - Sources: https://convergencias.ipcb.pt/index.php/convergences/article/view/36
+- Summary: The case study compares street advertising in Kyoto, Osaka and Tokyo and shows that outdoor advertising touches on different cultural and aesthetic preferences depending on the local context. This makes visible that standardised global brand formats can weaken local identity if they are not strictly tied to local features, urban design rules and cultural sensitivity.
+- Finding: The authors analysed 180 advertising objects per city and found different cultural patterns. Kyoto in particular shows that advertising restrictions and subdued design are needed to protect historic urban aesthetics and local identity from visual uniformisation. Brand adaptation thus appears not as a positive end in itself, but as a minimum requirement for damage limitation.
 
-### urban-011: Außenwerbung wird durch räumliche, zeitliche und interaktive Formate Teil der Stadtbeziehung selbst
+### urban-011: Outdoor advertising becomes part of the urban relationship itself through spatial, temporal and interactive formats
 
 - Category: urban
 - Impact score: 7
@@ -2206,26 +2224,32 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/urban/urban-011.md
 - Sources: https://research.manchester.ac.uk/en/publications/outdoor-advertising-in-urban-context-spatiality-temporality-and-i/
+- Summary: The study describes outdoor advertising not merely as a two-dimensional poster, but as a development toward spatial, temporal, multimodal and interactive formats. Product marketing uses buildings, movement, mapping, mobile media and location-based interaction as components of its communication strategy.
+- Finding: Koeck and Warnaby argue that this development changes the relationship between advertising, city and people. Outdoor advertising thereby becomes more of an urban experience: it can appear as spectacle, portal or fluid spatial format and thus not only promote products, but also co-organise the perception of a place.
 
-### urban-012: Digitale Außenwerbung ist ein materielles Stadtobjekt aus Hardware, Software und Code, nicht nur ein Medienkanal
+### urban-012: Digital outdoor advertising is a material urban object made of hardware, software and code, not merely a media channel
 
 - Category: urban
 - Impact score: 8
 - Year: 2018
 - Source type: peer-reviewed
 - File: data/urban/urban-012.md
-- Sources: https://research.aber.ac.uk/en/publications/the-material-geographies-of-advertising-concrete-objects-affectiv ; https://ideas.repec.org/a/sae/envira/v50y2018i7p1425-1442.html
+- Sources: https://research.aber.ac.uk/en/publications/the-material-geographies-of-advertising-concrete-objects-affectiv
+- Summary: Dekeyser examines outdoor advertising as concrete technical infrastructure. The focus is on materiality: hardware, software and code change how advertising objects interact with bodies and urban spaces.
+- Finding: The study names, among other things, image recognition, anti-hacking functions and thermal management as central technical conditions of modern outdoor advertising. These technologies make advertising objects more adaptable to urban environments and increase their capacity to influence bodies, attention and spatial relationships.
 
-### health-022: Outdoor-Tabakwerbung konzentrierte sich in Boston nahe Schulen und in sozial benachteiligten Nachbarschaften
+### health-022: Outdoor tobacco advertising was concentrated near schools and in socially disadvantaged neighbourhoods in Boston
 
 - Category: health
 - Impact score: 8
 - Year: 1998
 - Source type: peer-reviewed
 - File: data/health/health-022.md
-- Sources: https://pubmed.ncbi.nlm.nih.gov/9713672/ ; https://pubmed.ncbi.nlm.nih.gov/9713672/ ; https://truthinitiative.org/research-resources/tobacco-industry-marketing/after-school-smoke-problem-tobacco-retailers-near
+- Sources: https://pubmed.ncbi.nlm.nih.gov/9713672/
+- Summary: The study mapped stationary outdoor advertising for cigarettes in six Boston neighbourhoods and examined its proximity to public schools. It thus examined a concrete exposure environment for children and adolescents.
+- Finding: Adolescents were heavily exposed to stationary tobacco outdoor advertising, particularly in the vicinity of schools. Exposure was more intense in neighbourhoods with more children, a higher share of Black and Hispanic/Latino residents, and lower socioeconomic status. The authors conclude that protection from exposure is practically achievable only through removal of the advertising from the community.
 
-### equity-006: NYC-Studie: Street-Level-Werbung für Konsumprodukte ist in retail-dichten Straßen allgegenwärtig und variiert nach Nachbarschaftsdemografie
+### equity-006: NYC study: street-level advertising for consumer products is ubiquitous on retail-dense streets and varies with neighbourhood demographics
 
 - Category: equity
 - Impact score: 8
@@ -2233,8 +2257,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/equity/equity-006.md
 - Sources: https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-7821-y ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2078248/
+- Summary: The BMC Public Health study photographed stationary street-level advertising for consumer products on 953 retail-dense street segments in New York City. Among others, beverages, food, tobacco/ENDS and alcohol were recorded.
+- Finding: The researchers documented 16,305 advertisements with 50,673 product images. Almost half of the product images were attributable to clearly unhealthy categories such as sugar-sweetened beverages, confectionery, tobacco/ENDS and alcohol. Density varied by neighbourhood characteristics: in areas with a higher share of Black residents, the prevalence of product images was higher; tobacco/ENDS images were markedly more common in high-poverty areas than in low-poverty areas.
 
-### pol-019: Brüssel/Molenbeek: JCDecaux-Werbetafel lief laut Recherche 18 Jahre ohne Genehmigung weiter
+### pol-019: Brussels/Molenbeek: according to an investigation, a JCDecaux billboard kept operating for 18 years without a permit
 
 - Category: politics
 - Impact score: 8
@@ -2242,8 +2268,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: investigative_journalism
 - File: data/politics/pol-019.md
 - Sources: https://www.bruzz.be/stedenbouw/reclamepaneel-ninoofsepoort-heeft-al-18-jaar-geen-vergunning-2021-09-13 ; https://www.thebulletin.be/billboard-operating-without-permit-suddenly-dismantled-following-media-inquiry
+- Summary: BRUZZ reported in 2021 that a JCDecaux billboard at Ninoofsepoort in Molenbeek had not held a valid permit since 2003. According to the report, a later permit application from 2017 was rejected; nevertheless, the site continued to be marketed until media coverage triggered political pressure.
+- Finding: The case shows a structural enforcement problem: a highly visible billboard could be used commercially for years although its permit had expired. The Bulletin additionally reported that the landowner received considerable rental income each year and that the municipality collected taxes on the advertising site.
 
-### reg-041: Brüsseler Regierung strich 26 JCDecaux-Digitalscreens nach kommunalen Beschwerden wegen Verkehrssicherheit
+### reg-041: Brussels government removed 26 JCDecaux digital screens after municipal traffic-safety complaints
 
 - Category: regulation
 - Impact score: 8
@@ -2251,8 +2279,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: investigative_journalism
 - File: data/regulation/reg-041.md
 - Sources: https://www.bruzz.be/mobiliteit/regering-schrapt-alsnog-26-reclameborden-van-jc-decaux-2020-02-20 ; https://www.thebulletin.be/saint-gilles-covers-illegal-billboards-see-through-foil ; https://www.thebulletin.be/animated-billboards-are-illegal-says-belgian-road-safety-institute
+- Summary: Several Brussels municipalities opposed the digitisation of classic JCDecaux billboards as part of a Villo e-bike deal. BRUZZ reported in 2020 that the Brussels government had withdrawn 26 digital billboards after complaints from municipalities, as they were assessed as a traffic-safety hazard.
+- Finding: The dispute shows how DOOH expansion reaches urban space through infrastructure deals: JCDecaux was to electrify part of the Villo bicycle fleet and in return was permitted to digitise analogue advertising sites. Municipalities such as Ixelles, Saint-Gilles and Schaerbeek objected on grounds of traffic safety, energy consumption and burden on public space. In Saint-Gilles, individual screens were temporarily covered with foil.
 
-### reg-042: Valencianische Antifraud-Agentur untersuchte Orihuela wegen mehr als 50 mutmaßlich illegaler Werbeanlagen
+### reg-042: Valencian Anti-Fraud Agency investigated Orihuela over more than 50 alleged illegal advertising structures
 
 - Category: regulation
 - Impact score: 8
@@ -2260,8 +2290,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: investigative_journalism
 - File: data/regulation/reg-042.md
 - Sources: https://alicanteplaza.es/antifraude-investiga-la-instalacion-en-orihuela-de-mas-de-50-vallas-y-totems-ilegales ; https://www.diariodelavega.com/antifraude-investiga-la-colocacion-mas-de-50-vallas-publicitarias-y-totems-ilegales-en-orihuela-costa/ ; https://www.elperiodic.com/orihuela/ayuntamiento-orihuela-intensifica-acciones-contra-vallas-publicitarias-ilegales_992089
+- Summary: In 2024, Spanish media reported, citing the Agencia Valenciana Antifraude (AVAF), that Orihuela was under investigation over the alleged illegal installation of more than 50 advertising elements, including billboards and totems. The structures were concentrated particularly along the N-332 and adjacent roads.
+- Finding: According to the reports, the investigation found only three applications for a licence or permit, although considerably more advertising structures were actually present. The Anti-Fraud Agency recommended that the Ayuntamiento initiate procedures to restore urban-planning legality and prioritise the N-332 area because of its high density.
 
-### safety-009: Tschechien: Tausende illegale Straßen-Billboards bleiben trotz Sicherheitsverboten ein Vollzugsproblem
+### safety-009: Czech Republic: thousands of illegal roadside billboards remain an enforcement problem despite safety bans
 
 - Category: safety
 - Impact score: 8
@@ -2269,8 +2301,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: government
 - File: data/safety/safety-009.md
 - Sources: https://english.radio.cz/illegal-billboard-owners-still-playing-cat-and-mouse-game-authorities-8793476 ; https://www.idnes.cz/praha/zpravy/nelegalni-bilbord-reklama-odstraneni-silnice-dalnice-silnicari-rsd.A250512_150203_domaci_lysa ; https://www.tyden.cz/kolem-silnic-jsou-tisice-nelegalnich-billboardu-obcas-i-kradou-elektrinu
+- Summary: The Czech Republic has banned billboards in protection zones of motorways and first-class roads since 2017. Nevertheless, Radio Prague International reported that operators of illegal billboards played a “cat-and-mouse game” with authorities for years, relocating sites, concealing owners or failing to respond to orders.
+- Finding: According to Radio Prague, almost 5,000 illegal billboards have been removed since the rule took effect, while new or relocated installations continued to cause problems. In 2025 Czech media additionally reported a case at the Prague Ring, in which the removal of an illegal billboard took place under police supervision and an alleged illegal power supply was discovered.
 
-### reg-043: Lufthansa-Poster mit Klima-Slogan wurde von der ASA als irreführende Umweltwerbung untersagt
+### reg-043: Lufthansa poster with climate slogan was banned by the ASA as misleading environmental advertising
 
 - Category: regulation
 - Impact score: 8
@@ -2278,8 +2312,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: government
 - File: data/regulation/reg-043.md
 - Sources: https://www.asa.org.uk/rulings/deutsche-lufthansa-ag-a22-1169419-deutsche-lufthansa-ag.html ; https://www.theguardian.com/business/2023/mar/01/airline-green-adverts-banned-uk-lufthansa-asa
+- Summary: In 2023 the UK Advertising Standards Authority banned a Lufthansa poster bearing the claim “Connecting the world. Protecting its future. #MakeChangeFly”. The ASA examined on its own initiative whether the poster created a misleading impression of flying’s environmental impact.
+- Finding: The ASA decided that consumers could understand the claim as an environmental promise that Lufthansa had already taken significant steps to render the net environmental impact of its business harmless. The authority found that aviation causes high CO₂ and non-CO₂ emissions, and that many of the initiatives cited by Lufthansa would only take effect years or decades later. The poster breached rules on misleading advertising and environmental claims.
 
-### pol-020: Prag: JCDecaux wurde rechtskräftig wegen Beeinflussung eines Werbeflächen-Auftrags im Metrobereich verurteilt
+### pol-020: Prague: JCDecaux legally convicted of influencing an advertising-space contract in the metro area
 
 - Category: politics
 - Impact score: 9
@@ -2287,8 +2323,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: investigative_journalism
 - File: data/politics/pol-020.md
 - Sources: https://ct24.ceskatelevize.cz/clanek/domaci/za-ovlivneni-pronajmu-reklamnich-ploch-v-metru-rozdal-soud-tresty-ve-vysi-50-tisic-korun-29371 ; https://www.novinky.cz/clanek/ekonomika-firma-jcdecaux-pravomocne-odsouzena-za-manipulaci-s-verejnou-zakazkou-40372267
+- Summary: The Prague City Court confirmed in 2021 fines against JCDecaux, its then technical director Tomáš Tenzer and the former deputy mayor of Prague 1, Michal Valenta. The case concerned influencing a contract for leasing advertising space in the Staroměstská metro area.
+- Finding: According to ČT24/ČTK, JCDecaux as well as the two individuals involved each had to pay CZK 50,000. The case revolved around internal information about a planned competing bid, which gave JCDecaux an advantage in the subsequent award. The court found the legal classification of the first-instance judgment to be correct.
 
-### pol-021: Tirana: BIRN-Recherche beschreibt City-Light-Monopol kurz vor Wahlkampf als politisches Klientelismusrisiko
+### pol-021: Tirana: BIRN investigation describes a city-light monopoly shortly before an election campaign as a political clientelism risk
 
 - Category: politics
 - Impact score: 9
@@ -2296,8 +2334,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: investigative_journalism
 - File: data/politics/pol-021.md
 - Sources: https://www.balkanweb.com/en/birn-monopoli-i-reklamave-city-lights-kufizoi-garen-elektorale-per-bashkine-e-tiranes/ ; https://dosja.al/politike/birn-monopoli-i-reklamave-city-lights-kufizoi-garen-elektorale-per-bash-i471236
+- Summary: BIRN reported in 2025 that the city of Tirana granted hundreds of City Light and LED advertising permits to BNI before the 2023 local elections. According to the investigation, the permits were issued through many individual decisions without a tender procedure, and some ran for seven to ten years.
+- Finding: The investigation describes the series of permits as a de facto monopoly, or a concession not openly designated as such, over visual urban space. At the same time, according to BIRN, BNI worked on political advertising for the ruling Socialist Party. Election observers and opposition representatives viewed the structure as a political clientelism risk and as a possible limitation on fair visibility during the election campaign.
 
-### pol-022: Posterscope/Aegis-USA: Ex-Präsident wegen $19,75-Mio.-Accounting-Fraud im Outdoor-Advertising-Geschäft verurteilt
+### pol-022: Posterscope/Aegis USA: former president convicted over $19.75 million accounting fraud in the outdoor advertising business
 
 - Category: politics
 - Impact score: 8
@@ -2305,8 +2345,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: government
 - File: data/politics/pol-022.md
 - Sources: https://www.justice.gov/usao-sdny/pr/former-president-international-outdoor-advertising-company-sentenced-manhattan-federal ; https://archives.fbi.gov/archives/newyork/press-releases/2013/former-president-of-international-outdoor-advertising-company-sentenced-in-manhattan-federal-court-to-four-months-in-prison-for-orchestrating-19.75-million-accounting-fraud-scheme ; https://www.mediapost.com/publications/article/169743/former-posterscope-execs-arraigned-on-fraud-charge.html
+- Summary: The US Department of Justice announced in 2013 the conviction of Todd Hansen, former president of the US division of an international outdoor advertising company. Spanish industry reporting identified the case as involving Posterscope USA, an outdoor advertising specialist within the Aegis group.
+- Finding: According to the DOJ, Hansen took part in a five-year accounting fraud scheme that inflated net revenues by around $19.75 million. The aim was to create the impression that the company was meeting performance targets, which enabled higher salary increases and bonuses. Hansen pleaded guilty and was sentenced to four months in prison, probation, restitution and forfeiture.
 
-### pol-023: Billboard-Lizenzverwalter All Vision zahlte $2,85 Mio. zur Beilegung von Betrugsvorwürfen gegenüber dem US Postal Service
+### pol-023: Billboard licence manager All Vision paid $2.85 million to settle fraud allegations relating to the US Postal Service
 
 - Category: politics
 - Impact score: 8
@@ -2314,8 +2356,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: government
 - File: data/politics/pol-023.md
 - Sources: https://www.justice.gov/usao-co/pr/billboard-licensing-company-pays-285-million-resolve-allegations-it-defrauded-postal
+- Summary: The US Department of Justice announced in 2019 that All Vision LLC, a manager of billboard and outdoor advertising licences, paid $2.85 million to settle fraud allegations relating to the U.S. Postal Service. In addition, the company had already repaid around $5.2 million in arrears.
+- Finding: The U.S. Postal Service leases land for billboard advertising. All Vision was to collect payments under licence agreements and forward them to USPS, less its own fees. According to the DOJ’s allegations, All Vision misrepresented the amounts actually collected in its reports and did not properly forward millions of dollars in percentage rents and flat payments. The settlement was civil in nature; All Vision admitted no liability.
 
-### pol-024: Clear Channel Outdoor zahlte über $26 Mio. zur Beilegung von SEC-Vorwürfen wegen Bestechung für OOH-Verträge in China
+### pol-024: Clear Channel Outdoor paid over $26 million to settle SEC allegations of bribery for OOH contracts in China
 
 - Category: politics
 - Impact score: 10
@@ -2323,8 +2367,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: government
 - File: data/politics/pol-024.md
 - Sources: https://fcpa.stanford.edu/fcpac-reports/2023-fcpa-q3-report.pdf ; https://static.cahill.com/docs/CGR%20Memo%20-%20Clear%20Channel%20and%20Albemarle%20FCPA%20Settlements%20%E2%80%93%20Key%20Takeaways%20for%20Compliance%20Officers.pdf
+- Summary: In 2023 the U.S. Securities and Exchange Commission brought FCPA allegations against Clear Channel Outdoor Holdings Inc. in a settled administrative proceeding. The NYU SEED database documents the case as “In the Matter of Clear Channel Outdoor Holdings, Inc.”, with the allegation type Foreign Corrupt Practices Act and a resolution on 28 September 2023. According to the SEC press release, Clear Channel Outdoor paid more than $26 million to settle the allegations.
+- Finding: According to SEC findings, Clear Media bribed Chinese government officials from at least 2012 to 2017 in order to obtain contracts needed to sell advertising on public bus shelters and other outdoor advertising surfaces. The SEC further found that sham intermediaries, false invoices and off-book “customer development” consultants were used. According to the same findings, Clear Channel did not ensure adequate internal controls at Clear Media despite internal warning signs. The company consented to the SEC order without admitting or denying the findings.
 
-### pol-025: TfL-Junk-Food-Werbeverbot: Lebensmittel- und Werbeindustrie übertrieb Kosten und lieferte wenig Evidenz für eigene Gegenclaims
+### pol-025: TfL junk-food advertising ban: food and advertising industry exaggerated costs and offered little evidence for its counter-claims
 
 - Category: politics
 - Impact score: 8
@@ -2332,8 +2378,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/politics/pol-025.md
 - Sources: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003695 ; https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003915
+- Summary: A PLOS Medicine study used freedom-of-information (FOI) documents to examine how commercial actors responded to the ban on HFSS advertising on the Transport for London network. The TfL sites count among the most valuable out-of-home advertising inventories worldwide.
+- Finding: The majority of the food and advertising industry actors consulted rejected the restriction and promoted voluntary approaches. The study found typical corporate political activity patterns: the benefits of regulation were downplayed, costs and negative consequences were overemphasised, and the evidence base of the policy was challenged. At the same time, opponents offered little evidence for their own counter-claims. Some advertising actors also raised the possibility of legal action.
 
-### priv-009: Cadillac Fairview: 'Anonymous Video Analytics' in digitalen Kiosken sammelte laut Datenschutzbehörden 5 Mio. Gesichtsbilder ohne gültige Einwilligung
+### priv-009: Cadillac Fairview: “Anonymous Video Analytics” in digital kiosks collected 5 million facial images without valid consent, according to privacy authorities
 
 - Category: privacy
 - Impact score: 10
@@ -2341,8 +2389,10 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: government
 - File: data/privacy/priv-009.md
 - Sources: https://www.priv.gc.ca/en/opc-news/news-and-announcements/2020/nr-c_201029/?wbdisable=true ; https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2020/pipeda-2020-004/?wbdisable=true
+- Summary: Canadian privacy authorities found in 2020 that Cadillac Fairview used cameras in digital information kiosks in twelve shopping centres, thereby capturing around 5 million images of shoppers without valid consent. The company described the technology as “Anonymous Video Analytics” and stated that it only wanted to analyse age and gender.
+- Finding: The privacy authorities rejected the exculpatory narrative that no personal data was processed because images were only briefly analysed and then deleted. The investigation found that biometric information was processed and that a service provider had stored around 5 million numerical facial representations on a decommissioned server. The authorities required either explicit, meaningful opt-in consent or the discontinuation of this AVA technology.
 
-### safety-010: Mumbai/Ghatkopar: Einsturz einer illegalen Großwerbetafel tötete 17 Menschen; Ermittlungen fanden schwache Fundamente und Genehmigungsversagen
+### safety-010: Mumbai/Ghatkopar: collapse of an illegal large-format billboard killed 17 people; investigations found weak foundations and permit failures
 
 - Category: safety
 - Impact score: 10
@@ -2350,3 +2400,5 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: investigative_journalism
 - File: data/safety/safety-010.md
 - Sources: https://www.newindianexpress.com/nation/2024/Jun/06/ghatkopar-hoarding-that-claimed-17-lives-was-installed-on-weak-foundation-mumbai-institute-report ; https://www.hindustantimes.com/cities/mumbai-news/vjti-report-ghatkopar-billboard-was-installed-on-weak-foundation-101717614448557.html ; https://www.hindustantimes.com/cities/mumbai-news/panel-blames-ips-officer-officials-for-ghatkopar-hoarding-collapse-101774380422870.html
+- Summary: On 13 May 2024 a very large billboard collapsed onto a petrol station in Ghatkopar, Mumbai. 17 people died and more than 70 were injured. The case became one of the most serious known physical safety incidents associated with outdoor advertising.
+- Finding: According to reports citing technical investigations, the structure had been installed on an inadequate and weak foundation; missing or deficient soil tests and structural deficiencies played a central role. Further reports on the police charge sheet and a later government committee described permit and control failures as well as alleged collusion between private parties and authorities. Parts of the proceedings were still pending under criminal or administrative law at the time of reporting.

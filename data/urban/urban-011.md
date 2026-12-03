@@ -3,7 +3,7 @@ id: urban-011
 title: "Außenwerbung wird durch räumliche, zeitliche und interaktive Formate Teil der Stadtbeziehung selbst"
 category: urban
 subcategory: urban-experience
-impact_score: 7
+impact_score: 6
 impact_type:
   - urban
   - cultural
@@ -39,8 +39,8 @@ Die Studie beschreibt Außenwerbung nicht nur als zweidimensionales Plakat, sond
 
 ## Kernbefund
 
-Koeck und Warnaby argumentieren, dass diese Entwicklung die Beziehung zwischen Werbung, Stadt und Menschen verändert. Außenwerbung wird dadurch stärker zu einer urbanen Erfahrung: Sie kann als Spektakel, Portal oder fluides Raumformat auftreten und damit nicht nur Produkte bewerben, sondern die Wahrnehmung des Ortes mitorganisieren.
+Koeck und Warnaby argumentieren in diesem konzeptionellen Beitrag, dass diese Entwicklung die Beziehung zwischen Außenwerbung, Stadt und Menschen verändern könnte, mit möglichen Folgen für die Verbindung der Menschen zu den Orten, an denen sie leben. Als prägende Tendenzen aktueller und künftiger Außenwerbung schlagen sie Spektakel, Portal und fluiden Raum vor.
 
 ## Relevanz für Außenwerbung
 
-Für DOOH ist das eine wichtige Abgrenzung: Digitale Außenwerbung ist kein bloßes Update statischer Poster. Wenn Screens, Gebäude, Bewegung und interaktive Elemente zusammenwirken, wird Werbeinfrastruktur Teil der Stadtgestaltung und sollte auch so geplant, geprüft und reguliert werden.
+Für DOOH ist das eine wichtige Abgrenzung: Interaktive und raumbezogene Außenwerbung ist laut den Autoren mehr als ein zweidimensionales Plakat. Wenn Screens, Gebäude, Bewegung und interaktive Elemente zusammenwirken, berührt Werbeinfrastruktur die Stadtgestaltung; daraus leitet dieser Datensatz (nicht die Studie selbst) ab, dass sie auch unter stadtplanerischen Gesichtspunkten geprüft werden sollte.

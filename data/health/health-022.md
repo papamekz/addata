@@ -21,21 +21,6 @@ source:
   type: peer-reviewed
   open_access: false
   independent: true
-corroborating_sources:
-  - title: "Outdoor tobacco advertising in six Boston neighborhoods"
-    institution: "NCBI Bookshelf"
-    year: 1998
-    url: "https://pubmed.ncbi.nlm.nih.gov/9713672/"
-    type: peer-reviewed
-    open_access: true
-    independent: true
-  - title: "After School Smoke: The problem of tobacco retailers near schools"
-    institution: "Truth Initiative"
-    year: 2024
-    url: "https://truthinitiative.org/research-resources/tobacco-industry-marketing/after-school-smoke-problem-tobacco-retailers-near"
-    type: ngo
-    open_access: true
-    independent: true
 verified: true
 tags:
   - tobacco
@@ -56,8 +41,8 @@ Die Studie kartierte stationäre Außenwerbung für Zigaretten in sechs Bostoner
 
 ## Kernbefund
 
-Jugendliche waren stark stationärer Tabakaußenwerbung ausgesetzt, besonders in der Nähe von Schulen. Die Exposition war intensiver in Nachbarschaften mit mehr Kindern, höherem Anteil Schwarzer und hispanischer/lateinamerikanischer Bewohner sowie niedrigerem sozioökonomischem Status. Die Autoren folgern, dass Schutz vor Exposition praktisch nur durch Entfernung aus der Community erreichbar ist.
+Die Querschnitts-Feldstudie fand, dass Jugendliche in den sechs Stadtteilen stark stationärer Zigaretten-Außenwerbung ausgesetzt waren, besonders in der Nähe von Schulen. Die Exposition war intensiver in Nachbarschaften mit mehr Kindern, höherem Anteil Schwarzer und hispanischer/lateinamerikanischer Bewohner sowie niedrigerem sozioökonomischem Status. Die Autoren folgern angesichts der Allgegenwart dieser Werbung, dass es offenbar nur einen Weg gibt, Jugendliche vor der Exposition zu schützen: sie aus der Community zu entfernen.
 
 ## Relevanz für Außenwerbung
 
-Der Claim ist historisch, aber methodisch wichtig: Selbst wenn klassische Großbillboards reguliert werden, können kleinere stationäre Außenformate in der Straßenumgebung weiter Kinder erreichen. Für heutige OOH-Regeln spricht das für produktbezogene Verbote in sensiblen Zonen statt nur für Format- oder Abstandsvorgaben.
+Der Claim ist historisch, aber methodisch wichtig: Selbst wenn klassische Großbillboards reguliert werden, können kleinere stationäre Außenformate in der Straßenumgebung weiter Kinder erreichen. Für heutige OOH-Regeln spricht das aus Sicht dieses Datensatzes für produktbezogene Verbote in sensiblen Zonen statt nur für Format- oder Abstandsvorgaben.
