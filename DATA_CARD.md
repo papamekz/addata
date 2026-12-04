@@ -11,7 +11,7 @@ and urban-planning work.
 
 ## Composition
 
-- 189 empirical research claims across 13 categories
+- 219 empirical research claims across 13 categories
 - 25 advertising quote/context records for cultural and ethical framing
 - German source claim files with English digest and browser-facing translations
 - Machine-readable indexes, RAG chunks, JSON schema, Croissant metadata, and

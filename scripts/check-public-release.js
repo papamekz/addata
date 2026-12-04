@@ -110,7 +110,9 @@ for (const rel of PUBLIC_METADATA) {
   const p = path.join(ROOT, rel);
   if (!fs.existsSync(p)) continue;
   const text = fs.readFileSync(p, 'utf8');
-  if (/\b(144|161|163|166|185)\b/.test(text)) fail(`stale claim count in ${rel}`);
+  // Only flag old totals when used as a claim count ("189 machine-readable claims"),
+  // not numbers inside claim content (e.g. "173,961 eligible voters").
+  if (/\b(144|161|163|166|185|189)\b(?=(?:\s[\w\/-]+){0,3}\s(?:claims|Claims)\b)/.test(text)) fail(`stale claim count in ${rel}`);
 }
 if (ok) pass('no stale public claim counts in metadata');
 

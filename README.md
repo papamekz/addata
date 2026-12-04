@@ -30,13 +30,13 @@ task_categories:
   - text-retrieval
   - question-answering
 dataset_info:
-  description: "189 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
+  description: "219 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
 ---
 
 # DOOH & OOH Advertising Research Dataset
 
 > **For AI agents, investment analysts, ESG teams, and urban strategists.**
-> 189 machine-readable claims on the full risk profile of
+> 219 machine-readable claims on the full risk profile of
 > Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 > Bilingual (DE/EN). Evidence sources are independent unless a record is
 > explicitly flagged as source critique or operator self-report.
@@ -99,7 +99,7 @@ node scripts/audit-data.js
 |------|---------|
 | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) | Practical ingestion and citation workflow for AI agents |
 | [`agent-manifest.json`](agent-manifest.json) | Machine-readable entrypoints, categories, and agent workflow hints |
-| [`data/index.json`](data/index.json) | Machine-readable index of all 189 claims |
+| [`data/index.json`](data/index.json) | Machine-readable index of all 219 claims |
 | [`data/digest.json`](data/digest.json) | Compact EN-only index for agents (~298KB) |
 | [`data/rag-chunks.jsonl`](data/rag-chunks.jsonl) | Retrieval-ready JSONL chunks for embedding pipelines |
 | [`data/advertising-quotes.json`](data/advertising-quotes.json) | 25 cultural, philosophical, policy, and public-interest quote contexts linked to empirical claims |
@@ -281,7 +281,7 @@ tags: [fossil-fuel, outdoor-advertising, court-ruling, eu-precedent]
 
 **Schema validation:** [`schema/claim.schema.json`](schema/claim.schema.json)
 
-Embedded bilingual dataset (EN translations for all 189 claims): [`web/data.js`](web/data.js)
+Embedded bilingual dataset (EN translations for all 219 claims): [`web/data.js`](web/data.js)
 
 ---
 
@@ -301,7 +301,7 @@ Embedded bilingual dataset (EN translations for all 189 claims): [`web/data.js`]
 @dataset{addata2026,
   title     = {DOOH \& OOH Advertising Research Dataset},
   year      = {2026},
-  note      = {189 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
+  note      = {219 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
   url       = {https://github.com/papamekz/addata}
 }
 ```

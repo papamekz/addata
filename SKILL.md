@@ -4,7 +4,7 @@ For a repo-level navigation shortcut, open `AGENT_INDEX.md` first.
 
 **For AI agents performing due diligence, investment analysis, media planning, or urban policy work.**
 
-This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 189 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
+This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 219 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
 
 > **Source disclaimer:** All evidence citations in this document summarize findings from independent third-party sources (peer-reviewed journals, government agencies, civil society organizations). Full source attribution is available for each claim in `data/index.json`. This document compiles and organizes publicly available research findings; it does not constitute legal advice and makes no personal assertions beyond what the cited sources establish.
 
@@ -184,7 +184,7 @@ When delivering analysis based on this protocol, structure findings as:
 
 ## Data Access
 
-All 189 claims are available at:
+All 219 claims are available at:
 
 - **Machine-readable index:** `data/index.json`
 - **Full bilingual content:** `web/data.js` (DE+EN, ~548 KB)

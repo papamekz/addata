@@ -1,21 +1,20 @@
 ---
 id: health-007
-title: "50 % der Jugendlichen in Deutschland kauften Produkte aufgrund von Influencer-Werbung"
+title: "FAIR-Studie (Fraunhofer ISI u. a., 2024): Etwa die Hälfte von 1.007 befragten Jugendlichen hat schon ein von Influencer:innen beworbenes Produkt gekauft"
 category: health
 subcategory: youth-marketing
-impact_score: 7
+impact_score: 5
 impact_type:
   - psychological
   - economic
   - health
 source:
   title: "Kritischer Konsum wegen Social-Media-Influencer:innen: Politische Maßnahmen zum Schutz von Jugendlichen nötig (FAIR-Projekt)"
-  authors:
-    - "Multiple authors"
-  institution: "Fraunhofer-Institut für System- und Innovationsforschung (ISI), Karlsruhe"
+  authors: []
+  institution: "Fraunhofer-Institut für System- und Innovationsforschung (ISI), Karlsruhe, mit Hochschule Darmstadt und Universität Mannheim (Pressemitteilung; Ansprechpartnerin Dr. Pia Niessen)"
   year: 2024
   url: "https://www.isi.fraunhofer.de/de/presse/2024/presseinfo-03-social-media-influencer-marketing-jugendliche-kritischer-konsum-schutz-noetig.html"
-  type: government
+  type: grey-literature
   open_access: true
   independent: true
 corroborating_sources:
@@ -41,13 +40,12 @@ languages:
 
 ## Zusammenfassung
 
-DFG-gefördertes FAIR-Projekt (Fraunhofer ISI, Hochschule Darmstadt, Universität Mannheim) untersucht die Wirkung von Influencer-Marketing auf Jugendliche in Deutschland. Befragung von über 1.000 Jugendlichen.
+Im Forschungsprojekt FAIR (Förderung adoleszenter Influencer:innen-Resilienz) untersuchten Fraunhofer ISI, Hochschule Darmstadt und Universität Mannheim, unter welchen Bedingungen sich Jugendliche durch Influencer-Werbung zum Kauf animieren lassen. Grundlage waren 24 qualitative Interviews und eine Fragebogenerhebung unter 1.007 Jugendlichen. Die Ergebnisse sind in einer Pressemitteilung des Fraunhofer ISI (2024) zusammengefasst.
 
 ## Kernbefund
 
-Etwa 50 % der befragten Jugendlichen hatten Produkte gekauft, die von Influencern beworben wurden. Über die Hälfte hatte innerhalb von 6 Monaten mehr als 50 Euro für von Influencern beworbene Produkte ausgegeben. Jugendliche sind besonders vulnerabel durch intensive Social-Media-Nutzung und weniger entwickelte Werberkenntniskompetenz.
+Etwa die Hälfte der befragten Jugendlichen hat bereits ein Produkt gekauft, das von einem Influencer oder einer Influencerin beworben wurde (die Erhebung weist damit einen Kauf beworbener Produkte nach, nicht dass die Werbung allein kaufauslösend war). Mehr als die Hälfte hatte innerhalb der vergangenen sechs Monate **bis zu 50 Euro** für von (Lieblings-)Influencer:innen beworbene Produkte ausgegeben; Ausgaben von mehr als 100 Euro waren bei Produkten der Lieblingsinfluencer:innen häufiger (15,5 %) als bei anderen Influencer:innen (7,4 %). 10,7 % berichteten, regelmäßig Kaufimpulse oder sich aufdrängende Gedanken an ein Produkt zu erleben; 10,3 % verspürten oft, 4 % immer einen unwiderstehlichen Drang, ein bei Lieblingsinfluencer:innen gesehenes Produkt zu besitzen. Starke parasoziale Beziehungen, Nachahmungswunsch und materialistische Werte gingen mit mehr negativen (maladaptiven) Reaktionen einher; Werbekompetenz, Selbstkontrolle und höheres Alter mit weniger (Querschnittsbefragung, korrelative Zusammenhänge). Die Forschenden empfehlen u. a., die seit 2021 fehlende Kennzeichnungspflicht für unbezahlte Empfehlungen zu überprüfen.
 
 ## Relevanz für Außenwerbung
 
-Influencer-Marketing und Außenwerbung sind Teil desselben Werbesystems. Beide nutzen ähnliche psychologische Mechanismen (parasoziale Beziehungen, Aufmerksamkeitsfang, Statusappelle). Die Vulnerabilität Jugendlicher gegenüber Werbebotschaften im öffentlichen Raum ist analog zu ihrer Anfälligkeit für Influencer-Marketing.
-
+Die Studie betrifft ausschließlich Influencer-Marketing in sozialen Medien, nicht Außenwerbung. Übertragbar ist allenfalls der allgemeine Befund, dass Jugendliche eine wegen geringerer Werbekompetenz besonders anfällige Zielgruppe für Werbung sind; ob dies in gleicher Weise für Werbung im öffentlichen Raum gilt, untersucht die Studie nicht.

@@ -5,7 +5,7 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 
 ## Dataset Snapshot
 
-- Claims: 189
+- Claims: 219
 - Quote/context records: 25
 - Languages: en, de
 - License: CC-BY-4.0
@@ -17,7 +17,7 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 
 > Agent entrypoint for retrieval, due diligence, ESG, regulatory-risk, public-health, and urban-planning analysis involving Out-of-Home (OOH) or Digital Out-of-Home (DOOH) advertising.
 
-This repository contains 189 machine-readable claims on OOH/DOOH advertising infrastructure risks. The dataset is bilingual (DE/EN) and built for AI-agent ingestion.
+This repository contains 219 machine-readable claims on OOH/DOOH advertising infrastructure risks. The dataset is bilingual (DE/EN) and built for AI-agent ingestion.
 
 Selection criteria: this is an adverse-evidence corpus, not a representative sample of the literature. Records were collected by searching for documented harms, risks, and regulatory actions; studies reporting null or beneficial effects were not sought and are largely absent, and industry sources are excluded as evidence. Treat corpus-level counts and `impact_score` distributions as properties of this collection, not as scientific consensus. Individual claims remain independently verifiable via their source URLs. Full statement: `DATA_CARD.md` ("Selection Criteria and Known Bias").
 
@@ -73,7 +73,7 @@ should not be used as the only source for commercial forecasting.
 
 ## Current Quality Snapshot
 
-- Empirical claims: 189
+- Empirical claims: 219
 - Cultural quote context records: 25
 - Retrieval chunks: 214
 - Languages: German source summaries plus English agent-facing digest
@@ -643,82 +643,82 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Environmental justice (the fair distribution of environmental benefits and burdens) study in Los Angeles on the spatial inequality of harmful outdoor advertising (alcohol, tobacco, junk food). Reveals structural racism and class inequality in the placement of outdoor advertising.
 - Finding: Low-income neighborhoods and neighborhoods with a high proportion of people of color bear a disproportionately high burden of harmful outdoor advertising. The distribution is not random but follows patterns that correlate with existing social inequalities — outdoor advertising reinforces and perpetuates these inequalities.
 
-### health-006: 92% of food advertising targeting children in Germany promotes unhealthy products
-
-- Category: health
-- Impact score: 9
-- Year: 2021
-- Source type: government
-- File: data/health/health-006.md
-- Sources: https://www.bwl.uni-hamburg.de/irdw/dokumente/kindermarketing2021effertzunihh.pdf ; https://www.dank-allianz.de/pressemeldung/studie-kinder-sehen-pro-tag-15-werbungen-fuer-ungesundes-essen.html ; https://www.aerzteblatt.de/news/kinder-sehen-pro-tag-15-werbeanzeigen-fuer-ungesunde-lebensmittel-9b4343cf-e767-4eb1-a3cb-2bdd5343d2f2 ; https://www.bips-institut.de/forschung/forschungsergebnisse/hamburger-studie-schutz-fuer-kinder-vor-gezielter-werbung-fuer-ungesundes-essen.html
-- Summary: Study by the University of Hamburg, commissioned by the Deutsche Allianz Nichtübertragbare Krankheiten (DANK — German Alliance for Non-Communicable Diseases) and the AOK-Bundesverband (national health insurer federation). Systematically analyzes food advertising directed at children in Germany.
-- Finding: A child between 3 and 13 years of age in Germany sees an average of 15 food advertisements for unhealthy products per day (5 online, 10 on television). 92% of all food advertisements directed at children concern unhealthy products (89% on TV, 98% online).
-
-### health-007: 50% of adolescents in Germany purchased products due to influencer advertising
+### health-006: University of Hamburg study (2021): 92% of the food advertising seen by children in Germany on TV and online is for unhealthy products
 
 - Category: health
 - Impact score: 7
+- Year: 2021
+- Source type: grey-literature
+- File: data/health/health-006.md
+- Sources: https://www.bwl.uni-hamburg.de/irdw/dokumente/kindermarketing2021effertzunihh.pdf ; https://www.dank-allianz.de/pressemeldung/studie-kinder-sehen-pro-tag-15-werbungen-fuer-ungesundes-essen.html ; https://www.aerzteblatt.de/news/kinder-sehen-pro-tag-15-werbeanzeigen-fuer-ungesunde-lebensmittel-9b4343cf-e767-4eb1-a3cb-2bdd5343d2f2 ; https://www.bips-institut.de/forschung/forschungsergebnisse/hamburger-studie-schutz-fuer-kinder-vor-gezielter-werbung-fuer-ungesundes-essen.html
+- Summary: Project report by PD Dr Tobias Effertz (University of Hamburg, March 2021), funded among others by the AOK-Bundesverband, the German Alliance for Non-Communicable Diseases (DANK) and medical societies and associations. The study estimates how much food advertising children aged 3 to 13 in Germany actually see on TV and online and what share is for unhealthy products (according to the WHO nutrient profile model). It is a non-peer-reviewed project report; outdoor advertising was not studied.
+- Finding: Averaged across all children aged 3–13 (including children who do not use TV or the internet), children see about 8.4 food ads per day, of which 92% (about 7.7 per day) are for unhealthy products. Counting only children who use TV and the internet, it is almost 17 food ads per day, of which about 15.5 are for unhealthy products (roughly 10 on TV, 5 online). On TV (7,804 recorded spots on the five channels most popular with children, April–June 2019), 88% of food spots were for unhealthy foods (97% excluding supplements, infant food, tea/coffee and retailer advertising); 70.7% used child-marketing techniques. Online, depending on the estimation method, about 85–93% of the food ad impressions seen by children were for unhealthy products. The figures are model-based extrapolations from advertising and media-use data. The author recommends a ban on advertising for unhealthy foods directed at children in the mass media.
+
+### health-007: FAIR study (Fraunhofer ISI et al., 2024): about half of 1,007 surveyed adolescents have bought a product promoted by influencers
+
+- Category: health
+- Impact score: 5
 - Year: 2024
-- Source type: government
+- Source type: grey-literature
 - File: data/health/health-007.md
 - Sources: https://www.isi.fraunhofer.de/de/presse/2024/presseinfo-03-social-media-influencer-marketing-jugendliche-kritischer-konsum-schutz-noetig.html ; https://www.tagesspiegel.de/gesellschaft/unwiderstehlicher-kaufdrang-influencer-verleiten-jugendliche-erfolgreich-zum-kauf-11101498.html
-- Summary: DFG (Deutsche Forschungsgemeinschaft — German Research Foundation)-funded FAIR project (Fraunhofer ISI, Darmstadt University of Applied Sciences, University of Mannheim) examining the impact of influencer marketing on adolescents in Germany. Survey of more than 1,000 adolescents.
-- Finding: Approximately 50% of surveyed adolescents had purchased products advertised by influencers. More than half had spent over 50 euros on influencer-promoted products within 6 months. Adolescents are particularly vulnerable due to intensive social media use and less developed advertising literacy.
+- Summary: In the research project FAIR (promoting adolescent influencer resilience), Fraunhofer ISI, Darmstadt University of Applied Sciences and the University of Mannheim examined under which conditions adolescents are prompted by influencer advertising to buy products. The basis was 24 qualitative interviews and a questionnaire survey of 1,007 adolescents. The results are summarised in a Fraunhofer ISI press release (2024).
+- Finding: About half of the surveyed adolescents have already bought a product advertised by an influencer (the survey thus shows purchase of promoted products, not that the advertising alone triggered the purchase). More than half had spent up to 50 euros within the past six months on products promoted by (favourite) influencers; spending of more than 100 euros was more common for products of favourite influencers (15.5%) than for other influencers (7.4%). 10.7% reported regularly experiencing purchase impulses or intrusive thoughts about a product; 10.3% often and 4% always felt an irresistible urge to own a product seen with their favourite influencers. Strong parasocial relationships, desire to imitate and materialistic values were associated with more negative (maladaptive) reactions; advertising literacy, self-control and older age with fewer (cross-sectional survey, correlational associations). The researchers recommend, among other things, reviewing the absence since 2021 of a labelling requirement for unpaid recommendations.
 
-### env-005: IGB: artificial light at night is a plausible driver of insect decline
+### env-005: IGB review: artificial light at night could be a reason for insect decline
 
 - Category: environment
-- Impact score: 9
+- Impact score: 7
 - Year: 2018
 - Source type: peer-reviewed
 - File: data/environment/env-005.md
 - Sources: https://www.igb-berlin.de/en/news/light-pollution-reason-insect-decline ; https://api.crossref.org/works/10.1111/aab.12440 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6262936/ ; https://phys.org/news/2018-06-pollution-insect-decline.html
-- Summary: IGB research identifies artificial light at night as a plausible and underexamined driver of insect decline, especially where high light pollution overlaps with strong declines in flying insects.
-- Finding: The supported finding is a credible mechanistic and spatial association, not a definitive proof that light pollution alone causes insect die-off. Artificial light at night can disrupt reproduction, foraging, orientation, and predator-prey interactions, making it a plausible contributor among several pressures on insects.
+- Summary: A review by researchers at the Leibniz Institute of Freshwater Ecology and Inland Fisheries (IGB) Berlin (Grubisic et al. 2018, Annals of Applied Biology) argues that artificial light at night could be a possible, so far underexamined reason for the decline of flying insects. The authors call for light pollution to be considered as a potential disturbance factor in future studies of the causes of insect decline.
+- Finding: The starting point was the 2017 Krefeld study (decline of more than 75% in flying-insect biomass in protected areas), whose authors considered climate and habitat change alone insufficient to explain the decline. According to the IGB press release, the areas studied there lie in conurbations with above-average light pollution. IGB states that its review of existing studies found strong evidence for a credible link between light pollution and insect decline: flying insects are attracted to lights and thereby removed from other ecosystems, die from exhaustion or as prey, and rows of lights can hinder dispersal. This is a literature review plus a spatial plausibility argument, not causal proof; the press release says light 'could be a reason'. Advertising lighting is not examined separately in the source.
 
-### env-006: Artificial night light alters 1,564 genes in non-biting midge larvae — delayed development and reduced reproduction
+### env-006: Lab study: constant light altered expression of 1,564 genes in non-biting midge larvae — delayed development and reduced fertility
 
 - Category: environment
-- Impact score: 9
+- Impact score: 7
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/environment/env-006.md
 - Sources: https://www.senckenberg.de/de/pressemeldungen/die-dunkle-seite-des-lichts-beleuchtung-in-der-nacht-bedroht-insekten/ ; https://www.senckenberg.de/en/press-releases/the-dark-side-of-light-night-time-illumination-threatens-insects/ ; https://pubmed.ncbi.nlm.nih.gov/39923976/ ; https://api.crossref.org/works/10.1016/j.envpol.2025.125827
-- Summary: Senckenberg and partner researchers report molecular effects of artificial light at night on non-biting midge larvae, showing broad gene-expression changes and developmental consequences.
-- Finding: Artificial light at night altered 1,564 genes in Chironomus riparius larvae. Reported effects include delayed development, oxidative stress signals, and reduced reproductive output, with relevance for aquatic and terrestrial food webs that depend on insect emergence.
+- Summary: A study by Senckenberg and the University of Mainz (Eberhardt et al. 2025, Environmental Pollution) examined in the laboratory how artificial light at night (ALAN) affects the midge Chironomus riparius at the level of gene expression and fitness. Midges were exposed to constant light or control conditions for one generation in life-cycle experiments.
+- Finding: Larvae exposed to night-time illumination (in the experiment: constant light) showed expression changes in 1,564 genes, including genes for circadian rhythm, moulting, catabolism and oxidative stress. Hypotheses derived from the transcriptomic data (increased oxidative stress, earlier onset of moulting) were confirmed in two follow-up experiments. Reduced fertility was observed; on this basis the authors project a decline in population size to 1% after 200 days (model projection, not a field observation). Because midges are an important food source for aquatic, terrestrial and aerial animals, the researchers warn of possible cascading effects in ecosystems. Limitation: constant-light laboratory conditions do not directly correspond to real outdoor lighting situations.
 
-### env-007: Light pollution as a cause of insect decline — Bavarian state authority confirms the link
+### env-007: ANL/LfU Bavaria (2019): light pollution is a considerable risk for nocturnal insects — but 'hardly plausible' as the main cause of general insect decline
 
 - Category: environment
-- Impact score: 8
+- Impact score: 5
 - Year: 2019
 - Source type: government
 - File: data/environment/env-007.md
 - Sources: https://www.anl.bayern.de/publikationen/anliegen/doc/an41122voith_et_al_2019_lichtverschmutzung.pdf ; https://sites.warnercnr.colostate.edu/soundandlightecologyteam/wp-content/uploads/sites/146/2020/11/biologicalconservation2020.pdf ; https://www.buglife.org.uk/campaigns/light-pollution/
-- Summary: A comprehensive analysis by the Bayerische Akademie für Naturschutz und Landschaftspflege (ANL Bayern) (Bavarian Academy for Nature Conservation and Landscape Management) on light pollution as a factor in insect decline. This state Bavarian authority officially documents the connection.
-- Finding: Light pollution is a significant factor in insect decline. The study analyzes all relevant types of lighting in urban and rural spaces. Billboards are explicitly identified as a relevant light source.
+- Summary: A review article in the journal ANLiegen Natur (Voith & Hoiß 2019; authors from the Bavarian State Office for the Environment (LfU) and the Bavarian Academy for Nature Conservation and Landscape Management (ANL)) summarises, based on an LfU literature search, the state of knowledge on the effects of light pollution on insects. Result: light pollution has considerable hazard potential, especially for nocturnal species; however, the authors consider it 'hardly plausible' (wenig plausibel) as the main cause of the general decline in insects.
+- Finding: According to the article, about 60% of native invertebrates are nocturnal, and over 80% of butterflies/moths. Artificial light causes direct losses (flight to lights, exhaustion, predators at light sources) and can alter communities, predator-prey relationships and pollination; for nocturnal moths light pollution is 'a serious population risk', and in extreme cases small isolated populations may disappear. The authors also stress that not all studies confirm strong effects, that quantification is only partly possible, and that no major influence has been found so far on strongly declining day-active groups such as butterflies and bees. 'As the main cause of general insect decline, light pollution appears hardly plausible.' Cumulative effects with habitat loss, intensive land use and pesticides should nevertheless urgently be avoided. Recommendations: warm-white LEDs, shielded luminaires, limiting duration and intensity, switching off unnecessary lighting, and statutory regulation of skybeamers. Advertising installations are not mentioned in the article.
 
-### reg-001: Hamburg citizens' initiative against outdoor advertising: Constitutional Court declares initiative admissible (2024)
+### reg-001: Hamburg Werbefrei: Constitutional Court finds popular initiative largely admissible in 2024 — 2025 petition falls short with just over 50,000 of the required 80,000 signatures
 
 - Category: regulation
-- Impact score: 7
+- Impact score: 5
 - Year: 2024
 - Source type: ngo
 - File: data/regulation/reg-001.md
 - Sources: https://www.worldwithoutfossilads.org/listing/hamburg-popular-initiative-wins-in-court-referendum-to-ban-outdoor-ads-moves-to-next-phase/ ; https://adfreecities.org.uk/2025/05/hamburg-initiative-to-remove-outdoor-advertising-screens-growing-european-movement/
-- Summary: Since 2024, a popular initiative (Hamburg Werbefrei — Hamburg Ad-Free) has been underway in Hamburg to restrict outdoor advertising, in particular digital advertising screens. The Hamburg Constitutional Court (Hamburgisches Verfassungsgericht) declared the initiative legally admissible in September 2024.
-- Finding: The Hamburg Constitutional Court ruled that the initiative "Hamburg Werbefrei" (Hamburg Ad-Free) is constitutionally permissible. Around 400 activists collected over 50,000 signatures in 3 weeks (target: 80,000 = 5% of eligible voters, required for a binding referendum — Volksentscheid). The initiative calls for a ban on digital advertising screens and a reduction in poster advertising on grounds of environmental, public health, and urban landscape protection.
+- Summary: The Hamburg popular initiative 'Hamburg Werbefrei' (Hamburg Ad-Free) aims to significantly reduce outdoor advertising and ban digital advertising screens. In September 2024 the Hamburg Constitutional Court essentially rejected the Senate's application against the initiative and declared the draft law admissible — except for the transitional provision § 84. In the subsequent petition for a referendum (23 April to 13 May 2025), just over 50,000 signatures were collected according to Adfree Cities; around 80,000 would have been required. The threshold for a referendum was therefore missed.
+- Finding: The draft law provides, among other things, for: a ban on digital advertising installations (with four exceptions), a ban on backlit advertising, a size limit of DIN A0, and use of half of the space for event notices and non-commercial information. The court found § 84 inadmissible, under which lawfully erected existing installations would have had to be removed by 31 December 2026; the judgment outlines what a constitutional transitional rule could look like. In the first stage, the initiative had collected about 15,000 signatures in October 2022. In the 2025 petition, around 400 campaigners collected just over 50,000 paper signatures in about three weeks — below the required 80,000 (about 5% of eligible voters).
 
-### reg-002: Germany was the last EU country without an outdoor tobacco advertising ban — ban only took effect 2022–2024
+### reg-002: Germany banned outdoor tobacco advertising as the last EU country — in stages from 2022 (tobacco), 2023 (heated tobacco) and 2024 (e-cigarettes)
 
 - Category: regulation
-- Impact score: 8
+- Impact score: 7
 - Year: 2020
 - Source type: government
 - File: data/regulation/reg-002.md
 - Sources: https://www.bundestag.de/webarchiv/textarchiv/2020/kw27-de-tabakerzeugnisgesetz-701734 ; https://www.thelocal.de/20200918/germany-set-to-ban-cigarette-street-ads-from-2022
-- Summary: Germany was the last EU member state to ban outdoor tobacco advertising. The ban was introduced in stages: tobacco products from January 2022, heated tobacco products from January 2023, and e-cigarettes from January 2024.
-- Finding: The tobacco industry spent approximately 100 million euros per year on street and cinema advertising in Germany. For decades Germany was a special case within the EU: while other member states had long since banned outdoor tobacco advertising, Germany's politically influential tobacco industry blocked the prohibition. The ban only came following significant public and EU pressure.
+- Summary: On 2 July 2020 the Bundestag adopted a phased ban on outdoor tobacco advertising: for tobacco products from 1 January 2022, heated tobacco products from 1 January 2023 and e-cigarettes from 1 January 2024. According to The Local, this made Germany the last EU country to ban outdoor tobacco advertising. Outdoor advertising by specialist tobacco retailers on exterior walls and in shop windows remains exempt.
+- Finding: According to the Bundestag, the tobacco industry spent around €100 million a year on outdoor and cinema advertising. In addition, tobacco advertising in cinemas before films that children and young people may attend was banned, and free samples were prohibited from 2021. The law passed with the votes of CDU/CSU, SPD, Die Linke and the Greens; the FDP voted against and the AfD abstained. According to The Local, a similar attempt failed in 2016 due to opposition from the CDU/CSU parliamentary group, which changed its position at the end of 2019; tobacco advertising in print and other media has been banned EU-wide since 2005.
 
 ### reg-003: São Paulo: Lei Cidade Limpa (2006) removed most outdoor advertising from the public realm
 
@@ -753,27 +753,27 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Analysis by the European consumer organisation BEUC (Bureau Européen des Unions de Consommateurs) of the EU Pledge — the food industry's voluntary commitment not to advertise unhealthy products to children. Conclusion: total failure of self-regulation.
 - Finding: 21 companies responsible for over 80% of European food advertising expenditure have signed up to the EU Pledge. Nevertheless, 85% of the products these companies market to children would be prohibited from advertising under WHO nutritional criteria. Voluntary self-regulatory commitments are ineffective.
 
-### reg-006: Deutscher Werberat: self-regulation without consumer representation and without enforcement authority
+### reg-006: German Advertising Council (Deutscher Werberat): industry body without consumer representation that cannot issue bans — criticism of wrong decisions and procedure length (Beier 1979)
 
 - Category: regulation
-- Impact score: 7
-- Year: 2000
+- Impact score: 5
+- Year: 1979
 - Source type: peer-reviewed
 - File: data/regulation/reg-006.md
-- Sources: https://link.springer.com/article/10.1007/BF02386023 ; https://www1.wdr.de/stichtag/stichtag-deutscher-werberat-100.html
-- Summary: Academic analysis of the structural weaknesses of German advertising self-regulation (Deutscher Werberat — German Advertising Standards Council). Documents structural deficiencies that prevent effective consumer protection.
-- Finding: The Deutscher Werberat (German Advertising Standards Council) has no consumer representation on its board — only a liaison committee. It can demand voluntary compliance but has no binding enforcement powers. Advertising practices can continue unimpeded while proceedings are in progress. In 2023 the Council issued only 8 formal reprimands (Rügen) despite thousands of advertisements in circulation.
+- Sources: https://link.springer.com/article/10.1007/BF02386023 ; https://werberat.de/bilanzen/bilanz-2023/ ; https://werberat.de/entscheidungsgremium/ ; https://www1.wdr.de/stichtag/stichtag-deutscher-werberat-100.html
+- Summary: A journal analysis by Udo Beier (University of Hamburg, Journal of Consumer Policy, 1979) examines weaknesses of advertising self-regulation using the example of the Deutscher Werberat (DWR), founded in 1972 by the Central Association of the German Advertising Industry (ZAW). It is based on 321 complaints the author himself filed between June 1976 and December 1978 against advertisements mainly in general-interest magazines. The findings describe the practice at that time; current figures come from the Werberat's own statements.
+- Finding: Beier (1979): the then ten-member body consisted of representatives of advertisers, media and agencies; consumers were not represented, there was only a coordinating committee with the consumer federation Arbeitsgemeinschaft der Verbraucher. The Werberat could hardly impose sanctions and could only ask for voluntary compliance with its decisions. The author identified as weaknesses the long processing time (on average about 32 days for successful complaints, during which the challenged advertising could keep running), many decisions he considered wrong (73.9% of his complaints were not accepted; 52 ads approved by the Werberat were stopped via other institutions) and an advertiser-friendly interpretation of ambiguous cases. Today, according to the Werberat, its decision-making body consists of 15 experts from the advertising industry (advertisers, media, agencies, advertising professions, market research), elected by the ZAW presidium; no consumer representation is mentioned. The Werberat cannot issue bans; where companies refuse to comply it issues public reprimands (Rügen). For 2023 the Werberat reports 355 decided cases: no violation in 262, in 85 companies withdrew or changed campaigns after being contacted, and in 8 it issued public reprimands (self-reported 'enforcement rate' 91%).
 
-### reg-007: BNatSchG § 41a: Germany enshrines light emission protection in nature conservation law — implementation 2027
+### reg-007: BNatSchG § 41a: light-protection duties adopted in 2021, also covering illuminated advertising, apply only once an ordinance not yet issued takes effect; new illuminated advertising has been banned in nature reserves since March 2022
 
 - Category: regulation
 - Impact score: 6
-- Year: 2021
+- Year: 2025
 - Source type: government
 - File: data/regulation/reg-007.md
-- Sources: https://www.geographyrealm.com/germany-plans-to-curb-light-pollution-to-save-insects/ ; https://www.bundesumweltministerium.de/faq/was-macht-das-insektenschutzgesetz ; https://dserver.bundestag.de/btd/19/281/1928182.pdf
-- Summary: In 2021, §41a was inserted into the Bundesnaturschutzgesetz (BNatSchG — Federal Nature Conservation Act), providing for protection against light emissions. The provision is not yet in force — it requires an implementing ordinance (Durchführungsverordnung) announced for 2027 as part of the national biodiversity strategy.
-- Finding: The German legislature has officially recognised light pollution as a nature conservation problem and incorporated it into the Federal Nature Conservation Act. Illuminated advertising panels and digital DOOH screens in Germany are in urban areas almost twice as numerous as street lamps, and contribute substantially to light pollution.
+- Sources: https://www.bundesumweltministerium.de/faq/was-macht-das-insektenschutzgesetz ; https://dserver.bundestag.de/btd/19/281/1928182.pdf ; https://www.gesetze-im-internet.de/bnatschg_2009/BJNR254210009.html
+- Summary: The Insect Protection Act (promulgated 30 August 2021, BGBl. I p. 3908) inserted § 41a into the Federal Nature Conservation Act (BNatSchG). It requires new street and path lighting, exterior lighting of buildings and premises, and illuminated or light-emitting advertising installations to be installed and operated so that wild animals and plants are protected from adverse light immissions. According to the environment ministry (BMUV), however, § 41a applies only once the ordinance under § 54(4d) BNatSchG, which is to set limit values and technical requirements, has been issued; gesetze-im-internet.de still lists § 41a as 'to enter into force in future'. Already in force (since 1 March 2022) is § 23(4) BNatSchG: in nature reserves, the construction of new street and path lighting and of illuminated or light-emitting advertising installations in the outer zone (Außenbereich) is prohibited.
+- Finding: According to the government bill (Bundestag printed paper 19/28182), § 41a covers not only new installations but also substantial modifications; authorities that already approve advertising installations are to issue protective orders at the same time, and lighting not requiring approval but with potentially significant effects is to be notified to the nature-conservation authority. Limit values, technical requirements and details of the notification duty are left to the ordinance, which according to the sources checked has not yet been issued; no date for it is given in the sources checked. The ban on new installations in nature reserves (§ 23(4)) allows exemptions on application where the protective purposes cannot be impaired or where traffic or public safety requires it.
 
 ### res-001: One large digital advertising display consumes as much electricity as 11 households per year (41,627 kWh)
 
@@ -797,16 +797,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: A city-wide measurement of the electricity consumption of digital advertising screens in Leeds (UK) by Adfree Cities. Compared with the electricity consumption of the city's population.
 - Finding: The digital advertising screens in Leeds consume a total of **4.1 GWh per year** — enough to power 3,300 residents. This is the measured electricity consumption solely for commercial out-of-home advertising in a medium-sized British city.
 
-### res-003: Germany switched off digital advertising screens at night in 2022 — due to the energy crisis
+### res-003: Energy crisis 2022/23: Germany temporarily banned night-time operation of illuminated advertising (EnSikuMaV § 11), with exemptions including for public-transport stops
 
 - Category: resources
-- Impact score: 8
+- Impact score: 6
 - Year: 2022
-- Source type: ngo
+- Source type: government
 - File: data/resources/res-003.md
-- Sources: https://www.avinteractive.com/territories-news/europe/germany-switches-digital-signs-off-at-night-to-save-energy-22-08-2022/ ; https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/09/20220928-cabinet-adopts-changes-to-energy-saving-ordinance.html
-- Summary: During the energy crisis of 2022 (triggered by Russia's halt of gas supplies), Germany, together with Austria, Spain and France, mandated that digital advertising screens be switched off between 10 pm and 6 am. Berlin's Kurfürstendamm (a major commercial boulevard) and other high-visibility advertising sites went dark at night.
-- Finding: During the 2022 energy crisis, digital advertising displays in several EU countries were classified as non-essential energy consumers and shut down at night. This constitutes an explicit government acknowledgement that outdoor advertising ranks below essential energy consumers.
+- Sources: http://web.archive.org/web/20260305210741/https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/09/20220928-cabinet-adopts-changes-to-energy-saving-ordinance.html ; https://www.bmwk.de/Redaktion/DE/Downloads/E/ensikumav.pdf?__blob=publicationFile&v=1 ; https://www.buzer.de/s1.htm?a=11&g=EnSikuMaV ; https://www.avinteractive.com/territories-news/europe/germany-switches-digital-signs-off-at-night-to-save-energy-22-08-2022/
+- Summary: To save energy during the 2022 energy crisis (as a precaution against a gas shortage), the German government prohibited night-time operation of illuminated or light-emitting advertising installations under § 11 of the Short-Term Energy Supply Security Measures Ordinance (EnSikuMaV). The ordinance applied from 1 September 2022 to 15 April 2023. The ban covered both illuminated analogue and digital advertising installations; exemptions applied, among others, to advertising at stops and waiting shelters.
+- Finding: In the original version the ban applied from 22:00 to 16:00 the following day; with effect from 1 October 2022 it was narrowed to 22:00–06:00. Lighting needed for traffic safety or averting dangers was exempt; according to the ministry (BMWK) this covered regularly illuminated advertising at passenger shelters, waiting halls, stops and railway underpasses. From October 2022, on-premises advertising during opening hours and advertising at sporting and cultural events were also exempt. The explanatory memorandum expects electricity savings but does not quantify them for advertising installations. According to AV Magazine, Spain had a few weeks earlier required shops and public offices to switch off displays and (shop-window) lighting after 22:00. The sources checked provide no evidence for other countries or specific Berlin locations.
 
 ### res-004: ECOBOARD project: paper-based billboards generate paper, ink, and glue waste
 
@@ -874,16 +874,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The earlier 3.5x manufacturing comparison for digital billboards could not be reliably re-verified. What is supportable is that DOOH must be assessed as a lifecycle system covering manufacturing, materials, operation, maintenance, disposal, and e-waste.
 - Finding: Genoptic describes digital LED billboards as infrastructure with material, energy, and e-waste impacts across their lifecycle; however, the source is an industry supplier, not an independent LCA study. Methodological sources such as Scope3 and the UPE CO2 calculator confirm the same accounting frame: outdoor advertising should include production, distribution, operation, maintenance, and disposal, not only paper savings or LED efficiency.
 
-### pol-001: The OOH market is shaped by a small number of large global providers
+### pol-001: OOH market shaped by a few large operators; UK competition authority examined Clear Channel and JCDecaux street-furniture contracts in 2011–2012
 
 - Category: politics
-- Impact score: 8
+- Impact score: 6
 - Year: 2025
 - Source type: commercial-research
 - File: data/politics/pol-001.md
-- Sources: https://www.statista.com/statistics/323692/revenue-outdoor-advertising-companies/ ; https://www.theguardian.com/media/2011/feb/03/oft-clear-channel-jcdecaux
-- Summary: Global OOH revenue rankings show that the market is shaped by a small group of very large operators, including JCDecaux, Clear Channel, Outfront, Lamar, and Ströer.
-- Finding: The evidence supports a market-concentration and procurement-risk claim rather than a blanket global monopoly claim. Large operators have scale advantages in municipal concessions, street furniture, and transport advertising, while competition conditions remain jurisdiction-specific.
+- Sources: https://www.statista.com/statistics/323692/revenue-outdoor-advertising-companies/ ; https://www.gov.uk/cma-cases/street-furniture-outdoor-advertising-contracts-between-media-owners-and-local-authorities
+- Summary: Internationally, the outdoor advertising market is shaped by a small number of large operators. Statista lists JCDecaux, Clear Channel Outdoor and Ströer among the highest-revenue OOH companies (the Statista table is paywalled; exact revenue figures could not be viewed during the audit). Competition concerns are concentrated in local concession and street-furniture markets.
+- Finding: The robust statement is not a uniform global monopoly share but a concentration and concession-risk situation. The UK Office of Fair Trading (OFT) opened a Competition Act 1998 case on 1 February 2011 into street-furniture advertising contracts between Clear Channel UK / JCDecaux and local authorities. Concerns: contracts were tendered infrequently, and exclusivity clauses prevented authorities from contracting with rivals. The OFT closed the case on 17 May 2012 on administrative-priority grounds after both companies gave voluntary assurances (including not enforcing exclusivity clauses for sites more than 25 m from existing advertising sites and not enforcing tacit renewal clauses). The OFT made no infringement finding; closure is not a statement on whether any party acted illegally.
 
 ### pol-002: Municipalities privatize public space through 'bus shelter contracts'
 
@@ -951,38 +951,38 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: A comprehensive study in the United Kingdom shows that commercial outdoor advertising appears up to six times more frequently in low-income areas than in affluent neighborhoods.
 - Finding: The report "Unavoidable Impact" documents that people in poorer neighborhoods are not only more frequently exposed to advertising for junk food, alcohol, and gambling, but also suffer more severely from visual pollution and light pollution (DOOH). Affluent residential areas often successfully repel advertising billboards.
 
-### env-009: LANUV NRW Technical Report 113: commercial outdoor lighting drives regional light pollution
+### env-009: LANUV NRW Technical Report 113 (2021): large cities on the Rhine and Ruhr are the main sources of light pollution; large illuminated advertising installations named as reduction potential
 
 - Category: environment
-- Impact score: 8
+- Impact score: 5
 - Year: 2021
 - Source type: government
 - File: data/environment/env-009.md
 - Sources: https://www.lanuk.nrw.de/fileadmin/lanuvpubl/3_fachberichte/30113.pdf ; https://www.gov.uk/guidance/light-pollution ; https://www.london.gov.uk/sites/default/files/2023-05/Environment%20Committee%20-%20Light%20Pollution%20Report.pdf
-- Summary: The Landesamt für Natur, Umwelt und Verbraucherschutz NRW (LANUV) (State Office for Nature, Environment and Consumer Protection of North Rhine-Westphalia) conducted a state-wide survey of sky glow in NRW. Commercial outdoor lighting and illuminated advertising are identified as significant emission factors.
-- Finding: The technical report and the associated guidelines (the 'Licht-Erlass' NRW, i.e., the NRW Light Ordinance) show that artificial outdoor lighting — including intensely luminous DOOH installations — contributes to massive disruptions of human biorhythms and to insect decline. The authority recommends strict limits on luminance levels and nighttime switch-offs to reduce emissions.
+- Summary: The North Rhine-Westphalia State Office for Nature, Environment and Consumer Protection (LANUV) published a first state-wide inventory of light pollution in August 2021. It is based mainly on satellite data (VIIRS) on upward light emission, analysed by city and district. Advertising installations are not measured separately but are mentioned as a reduction potential.
+- Finding: According to the report, hardly any areas in NRW still have an unimpaired natural night sky. LANUV names the densely populated large cities on the Rhine and Ruhr (typically the city centres), large industrial facilities and, in rural areas, large unshielded greenhouses as particularly light-intensive and thus major sources of light immissions. The data are intended to help identify potentials for reducing unnecessary light immissions, 'in particular also from "vertical" emitters such as large illuminated advertising installations, whose light emissions show up only indirectly in the satellite analyses'. Time-varying light, e.g. from changing-image or video advertising installations, can only be captured to a limited extent by the method. In general terms the report describes nuisance and glare for people, attraction of insects and disturbance of birds and bats, and refers to § 41a BNatSchG adopted in 2021, whose requirements (including for light-emitting advertising installations) still have to be set by ordinance. The report does not quantify advertising lighting's share of light pollution and does not recommend specific luminance limits or switch-off duties for advertising.
 
-### pol-004: Cologne-based advertising group Ströer secures monopoly position in NRW municipalities through lobbying
+### pol-004: Ströer is registered in the German Bundestag lobby register — interest areas include advertising, urban development and data protection
 
 - Category: politics
-- Impact score: 8
-- Year: 2021
-- Source type: ngo
+- Impact score: 4
+- Year: 2026
+- Source type: government
 - File: data/politics/pol-004.md
-- Sources: https://correctiv.org
-- Summary: The Cologne (NRW)-based outdoor advertising giant Ströer SE & Co. KGaA uses its financial power and direct political lobbying to secure exclusive, long-term concessions for advertising space on public land.
-- Finding: Investigations by investigative NGOs such as Correctiv show that the company's market power is so great that cities effectively have no real alternatives when awarding street furniture contracts (bus shelters). Ströer is also officially registered in the Lobbyregister (the federal lobbying register) and exerts direct influence on urban development policy matters and data protection guidelines.
+- Sources: https://www.lobbyregister.bundestag.de/suche/R005503
+- Summary: Cologne-based Ströer SE has been registered in the German Bundestag's lobby register since 30 November 2022 (register number R005503). The entry lists 17 interest areas, including advertising, urban development, data protection and information security, digitalisation, road traffic, and 'political life, parties'.
+- Finding: According to the register entry, lobbying expenditure for the 2025 financial year was €90,001–100,000, with 2.25 full-time equivalents. The listed regulatory project is the planned children's food advertising act (Kinder-Lebensmittel-Werbegesetz); Ströer states that it supports a 'fundamental right to advertise in public space'. An earlier version of this claim asserted that Correctiv investigations showed Ströer had secured a monopoly position in NRW municipalities through lobbying; no such investigation could be found, so that statement was removed.
 
-### reg-008: Cologne uses municipal advertising restrictions to protect sensitive urban spaces
+### reg-008: Cologne regulates advertising installations in the old-town area between the cathedral, Rhine bank and Heumarkt through a municipal advertising bylaw
 
 - Category: regulation
-- Impact score: 7
-- Year: 2016
-- Source type: investigative_journalism
+- Impact score: 4
+- Year: 2006
+- Source type: government
 - File: data/regulation/reg-008.md
-- Sources: https://www.ksta.de/koeln/koelner-innenstadt/werbefrei-stadt-ersetzt-700-fahrradstaender-in-der-koelner-innenstadt-140631
-- Summary: Cologne has used municipal advertising restrictions to protect sensitive urban spaces, including the cathedral and old-town context, from commercial advertising pressure.
-- Finding: Reporting on Cologne's replacement of ad-financed bicycle racks describes a municipal approach in which public-space contracts can exclude advertising at sensitive locations. The claim is therefore about concrete municipal restriction and contract design, not a citywide DOOH ban.
+- Sources: https://www.stadt-koeln.de/mediaasset/content/satzungen/werbesatzung-altstadt-nord20060113.pdf
+- Summary: Cologne uses municipal bylaws to control advertising installations in areas that shape the townscape. The advertising bylaw for part of Köln-Altstadt/Nord (adopted 16 April 2002, version of 13 January 2006) applies to the area between the cathedral, the Rhine bank, Heumarkt, Gürzenich and Marspfortengasse and regulates the location, dimensions and design of advertising installations.
+- Finding: According to its structure, the bylaw contains a permit requirement (§ 2), permit conditions (§ 3), rules for special advertising structures (§ 4) and for existing installations (§ 5), exceptions (§ 6) and administrative-offence provisions (§ 7). The individual substantive requirements could not be read in full text during the audit. An earlier version of this claim relied on a Kölner Stadt-Anzeiger report about replacing 700 ad-financed bicycle racks and an advertising-free zone around the cathedral and Romanesque churches in the Ströer advertising-use contract; that article could not be retrieved or verified, so those statements were removed.
 
 ### priv-001: DOOH screens can capture biometric and movement data for audience analysis
 
@@ -1501,82 +1501,82 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: DOOH (Digital Out-of-Home) hardware (LED screens, control units, power supply) has a real service life of 5–7 years, after which the hardware must be replaced. The disposal costs for electronic waste from commercial signage have so far been largely externalised — onto municipalities, taxpayers, and developing countries.
 - Finding: The UN E-Waste Monitor 2020 documents that commercial electronic signage waste is one of the fastest-growing e-waste streams. DOOH hardware contains hazardous substances (lead, mercury in older LEDs, indium) for whose proper disposal no adequate take-back systems exist. Cities and municipalities bear the follow-on costs of advertising installations that are disposed of or illegally abandoned in public space.
 
-### pol-008: Berlin sells advertising rights in public space for €350 million — 20,643 advertising surfaces in one city
+### pol-008: Berlin awards advertising rights on public streets from 2019 — about €350 million in revenue over the contract terms, largely exclusive
 
 - Category: politics
-- Impact score: 9
+- Impact score: 6
 - Year: 2018
 - Source type: government
 - File: data/politics/pol-008.md
-- Sources: https://www.tagesspiegel.de/berlin/berliner-senat-vergibt-rechte-fuer-aussenwerbung-einnahmen-des-landes-durch-werbung-steigen-signifikant/20834244.html ; https://www.tagesspiegel.de/berlin/einnahmen-des-landes-durch-werbung-steigen-signifikant-4109344.html ; https://www.parlament-berlin.de/ados/18/Haupt/vorgang/h18-1224.A-v.pdf
-- Summary: Berlin sold its advertising rights in public street space in 2018: for the next 15 years (from 2019), the state collects 350 million euros from advertising corporations. Berlin is the most heavily commercialized outdoor advertising city in Germany — 18.5% of total German OOH advertising revenues flow through a single city.
-- Finding: Berlin has **20,643 advertising surfaces** that generate annual poster revenues of **272 million euros**. This represents 18.5% of all German outdoor advertising revenues. The rights were awarded in lots to Wall/JCDecaux (169 large-format illuminated panels + 883 display cases), ILG-Außenwerbung (2,500 Litfaßsäulen (round advertising columns)), Mediateam Stadtservice (4,100 poster sites), and Ströer (430 clock locations). Contract terms: 10–15 years. The previous model of "infrastructure in exchange for advertising rights" (Wall maintained public toilets and fountains in exchange for advertising space) was replaced by direct payments — with the consequence that the Senate must now fund this infrastructure itself.
+- Sources: https://www.parlament-berlin.de/ados/18/Haupt/vorgang/h18-1224.A-v.pdf ; https://www.tagesspiegel.de/berlin/berliner-senat-vergibt-rechte-fuer-aussenwerbung-einnahmen-des-landes-durch-werbung-steigen-signifikant/20834244.html
+- Summary: In January 2018 the State of Berlin concluded its tender for advertising rights on public street land for the period from 2019. According to the Senate's report to the Main Committee (27 March 2018), revenues over the full contract terms total around €350 million; together with self-promotion space for Berlin worth €6 million a year, the Senate puts the total volume at around €440 million. The rights were awarded in three lots, largely with exclusivity, to three companies.
+- Finding: Award per the Senate report: Lot 1 (free-standing backlit and digital advertising media, up to 169 large-format and up to 883 standard showcases or advertising columns, 15-year term) to Wall GmbH (JCDecaux group); Lot 2 (pasted advertising on up to 2,500 Litfaß columns, 15 years) to ILG-Außenwerbung GmbH; Lot 3 (permanent advertising on mast signs, 10 years) to mediateam Stadtservice GmbH. The fourth lot (advertising on about 430 clocks) was cancelled for lack of economically viable bids; negotiations were held with the current operator. The state receives a share of the companies' net advertising revenue, so the figures are forecasts. For Lot 1 an annual minimum payment of €11 million was also agreed (reduced to 1/3 and 2/3 in the first two years). The Senate lists further outcomes: large-format showcases are reduced by more than 30%, standard showcases and backlit columns by more than 10%; moving images, flashing sequences and sexist or violence-glorifying content are prohibited. The former coupling of advertising rights to operating public toilets and fountains was dropped; according to the Senate, advertising revenue is available in the general budget, among other things to finance toilets and fountains. Advertising in BVG bus/tram shelters is not included in these figures.
 
-### pol-009: Ströer booking system used as channel for €3 million in illegal AfD campaign donations — company refuses to provide information
+### pol-009: CORRECTIV/Spiegel/ZDF: anonymously financed pro-AfD poster campaigns worth about €3.5 million booked via Ströer — AfD partly listed as 'direct customer'; AfD and Ströer reject the allegations
 
 - Category: politics
-- Impact score: 9
+- Impact score: 7
 - Year: 2021
-- Source type: ngo
+- Source type: investigative_journalism
 - File: data/politics/pol-009.md
-- Sources: https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/ ; https://www.tagesschau.de/investigativ/ndr-wdr/afd-spenden-135.html
-- Summary: Investigative research by CORRECTIV, ZDF Frontal, and Der Spiegel: Between 2016 and 2018, more than 9,400 large-format posters for the AfD (Alternative für Deutschland, a right-wing political party) were booked in approximately 70 German cities via Ströer's booking system — paid for by anonymous donors for over 3 million euros. The AfD was registered in the booking system as a "direct customer." Ströer left the catalogue of questions unanswered.
-- Finding: The investigation documents: **over 3 million euros** of anonymous campaign support for the AfD via Ströer surfaces, of which 1.9 million euros were for the 2017 federal election (Bundestagswahl) (approx. 4,900 posters), 521,000 euros for the NRW state election (Landtagswahl), and 221,000 euros for Baden-Württemberg. Party law expert Sophie Schönberger stated: *"We now have proof that the campaign was coordinated at least at the level of the poster producer"* — a possible illegal party donation structure. Ströer regarded itself as a "neutral service provider" and refused to comment.
+- Sources: https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/ ; https://correctiv.org/aktuelles/afd-spendenskandal/2021/09/15/afd-spendenaffaere-dokumente-doppelte-spiel/
+- Summary: According to an investigation by CORRECTIV with Der Spiegel and ZDF Frontal (15 September 2021), around 9,400 posters for anonymously financed pro-AfD campaigns worth almost €3.5 million were booked with Ströer between 2016 and 2018, in almost 70 cities according to the booking records. For around €3 million of this, CORRECTIV reports that the AfD was entered in Ströer's system as a 'direct customer' (Direktkunde). The AfD denies any connection; Ströer describes itself as a 'neutral service provider'.
+- Finding: CORRECTIV documents, among other things, bookings of 956 posters for about €436,000 (15 February 2017) plus a further ~€85,000 before the 2017 NRW state election (together ~€521,000), and three bookings totalling just over €221,000 before the 2016 Baden-Württemberg state election. Party-law scholar Sophie Schönberger: 'We now have the evidence that the campaign was at least coordinated at the poster manufacturer' and 'If that is the case, we would have an illegal party donation.' This does not establish that an illegal party donation occurred; it is a conditional assessment. Responses: Ströer did not comment on the individual bookings but responded with a statement: it sees itself as a 'neutral service provider', carries out political advertising orders 'as long as there is no unlawful content', and regarded the questions as an attempt to push Ströer or its employees 'arbitrarily and incorrectly into political proximity to the AfD'. Ströer described meetings with AfD campaign strategists as usual client meetings and announced it would withdraw from political advertising. Through its lawyer, the AfD said any such campaign had been placed 'without the knowledge' of the party and called the reporting a 'created story'.
 
-### pol-010: Hannover: Ströer triples advertising infrastructure in 7 years — city refuses to disclose contract details
+### pol-010: Hanover: civil-liberties blog roughly estimates a tripling of Ströer advertising installations in seven years — city refers questions to the company
 
 - Category: politics
-- Impact score: 8
+- Impact score: 5
 - Year: 2021
 - Source type: ngo
 - File: data/politics/pol-010.md
 - Sources: https://freiheitsfoo.de/2021/01/20/hannover-in-der-hand-von-stroeer/
-- Summary: Documentation of the creeping commercialization of public space in Hanover (Hannover) by Ströer (subsidiary DSM — Deutsche Städte Medien GmbH): Between 2014 and 2021, Ströer tripled its advertising infrastructure in the city. The city refuses to provide information about contract details, claiming that the companies themselves should communicate their plans.
-- Finding: Ströer's presence in Hanover in 2021 (according to the investigation): **90 City-Star columns, 1,200 large-format posters, 350 Mega-Light installations** (growth from 70 to 210 = ×3 since 2014), **2,200 City-Light post boxes, 11 LED billboards, 200 clock locations, 350 traditional Litfaßsäulen (round advertising columns)**. Origin: In 2009, DSM received approval for 7 City-Star systems in exchange for free election poster spaces at 45 locations. From those 7, the number grew to over 90. When asked about contract details, the city's press spokesperson replied: *"Companies should communicate their own plans."*
+- Summary: The civil-liberties blog freiheitsfoo documents (20 January 2021) the expansion of advertising installations by Ströer subsidiary DSM (Deutsche Städte Medien) in Hanover. Based on Ströer price lists, the number of Mega-Lights rose from 70 (2014) to 210 (2021) and City-Light posters from 600 to about 2,200; the blog roughly summarises this as a 'tripling of advertising installations within seven years'. Neither the city nor Ströer answered questions about the number and locations of installations in substance.
+- Finding: Rough inventory in the city area according to Ströer's location map (as reported by freiheitsfoo): about 90 City-Star columns, 1,200 large poster sites, about 350 Mega-Lights, about 2,200 City-Light posters, 11 large LED screens, 200 clock sites, about 350 Litfaß columns and 200 full columns. The map figure of about 350 Mega-Lights differs from the price-list figure (210 for 2021); the blog does not resolve this discrepancy. Origin according to the minutes of the Mitte district council of 21 September 2009: DSM set up election-poster sites at 45 locations free of charge and in return received approval for seven double-sided City-Star installations; the blog now counts about 90. Asked which and how many sites the city had approved for DSM/Ströer, the city's press spokesperson replied: 'As a matter of principle, the company concerned should comment on a company's plans.' Ströer's press office had not answered a request of 27 November 2020 by the time of publication.
 
-### reg-020: JCDecaux CEO: 'We know how to deal with decision-makers' — company openly discusses political influence
+### reg-020: Tagesspiegel interview (2016) with JCDecaux head Jean-François Decaux headlined 'We know how to deal with decision-makers'
 
 - Category: regulation
-- Impact score: 8
-- Year: 2012
-- Source type: ngo
+- Impact score: 3
+- Year: 2016
+- Source type: investigative_journalism
 - File: data/regulation/reg-020.md
-- Sources: https://www.tagesspiegel.de/wirtschaft/wir-wissen-wie-man-mit-entscheidungstragern-umgeht-3779758.html ; https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/05/lobbying-in-the-21st-century_bb7a371a/c6d8eff8-en.pdf ; https://www.lboro.ac.uk/media/media/subjects/politics-international-studies/images/staff-profiles/downloads/friendorfoe.pdf
-- Summary: A Tagesspiegel interview with the JCDecaux CEO: the managing director of the world's largest outdoor advertising company openly admits that the corporation deliberately cultivates networks with political decision-makers in cities in order to secure advertising rights contracts. This is the structural foundation of the "street furniture" (Stadtmöbel) business model.
-- Finding: JCDecaux's business model is explicitly based on building relationships with political decision-makers in municipalities who decide on the allocation of advertising rights. The CEO stated: *"We know how to deal with decision-makers."* JCDecaux holds a 15-year exclusive contract in Cologne (Köln) for 1,550 passenger shelters and 350 city information systems. In Berlin, JCDecaux/Wall held the dominant street furniture contract for decades. Karlsruhe also renewed its advertising rights contracts with Wall/JCDecaux.
+- Sources: https://www.tagesspiegel.de/wirtschaft/wir-wissen-wie-man-mit-entscheidungstragern-umgeht-3779758.html
+- Summary: Der Tagesspiegel published (as of 4 December 2016) an interview by Kevin P. Hoffmann with Jean-François Decaux, co-owner and head of JCDecaux, under the headline 'We know how to deal with decision-makers'. The occasion included the future of JCDecaux's Wall brand in Berlin after the 2016 Berlin state election and the red-red-green coalition agreement.
+- Finding: Only the headline, standfirst and first question are freely visible; according to the standfirst, topics include 'discounts for Berlin politicians', 'cash-strapped city budgets' and 'bus shelters with USB ports'. The interview text is behind a paywall. The context in which Decaux made the quoted statement, and what he meant by it, could therefore not be checked. An earlier version of this claim interpreted the headline as an open admission of targeted influence and gave contract details for Cologne (1,550 bus shelters, 350 information panels) and Karlsruhe; these details are not in the source and were removed, as were two unrelated lobbying studies (OECD 2021, Loughborough 2005).
 
-### pol-011: Hamburg sells public space for €508M: JCDecaux and Ströer share exclusive contract
+### pol-011: Hamburg awards advertising rights from 2009 to JCDecaux and Ströer in 2007 — €508 million guaranteed revenue for the city over 15 years; contract in the transparency portal
 
 - Category: politics
-- Impact score: 9
-- Year: 2009
+- Impact score: 6
+- Year: 2021
 - Source type: government
 - File: data/politics/pol-011.md
-- Sources: https://suche.transparenz.hamburg.de/dataset/jcdecaux-deutschland-gmbh-vertrag-werbung-an-stadtinformationsanlagen-und-fahrgastunterstaenden ; https://www.welt.de/regionales/hamburg/article1291343/Aussenwerbung-Werberechte-fuer-500-Millionen-Euro-vergeben.html ; https://www.abendblatt.de/hamburg/article107339079/Werbung-in-der-Stadt-Hamburg-kassiert-508-Millionen-Euro.html
-- Summary: Hamburg sold its public space advertising rights for 508 million euros to JCDecaux and Ströer following a Europe-wide tender in 2007/2009. JCDecaux received approximately 2,150 bus shelters (Fahrgastunterstände) and 350 city information systems (Stadtinformationsanlagen) (2009–2024). The contracts are publicly accessible in Hamburg's Transparenzportal (Transparency Portal) — one of the few German cities that publishes contract details.
-- Finding: Hamburg guaranteed advertising corporations **508 million euros** in advertising revenues over the contract term in exchange for street furniture. Although the contracts stipulated that advertising systems were to be integrated into bus shelters, freestanding advertising systems flooded the cityscape — at nearly every major intersection in prominent locations. The Hamburgisches Transparenzportal (Hamburg Transparency Portal) publishes the contract documents for both lots (JCDecaux Lot 1: city information systems; JCDecaux Lot 2: 18/1 large-format advertising installations).
+- Sources: https://suche.transparenz.hamburg.de/dataset/jcdecaux-deutschland-gmbh-vertrag-werbung-an-stadtinformationsanlagen-und-fahrgastunterstaenden ; https://www.horizont.net/medien/nachrichten/-Hamburg-vergibt-Aussenwerbung-ab-2009-an-JC-Decaux-und-Stroeer-72838 ; https://www.hamburg.de/politik-und-verwaltung/behoerden/bvm/aktuelles/pressemeldungen/neue-werbevertraege-der-freien-und-hansestadt-hamburg-1208086
+- Summary: After a tender, Hamburg awarded its municipal advertising rights in October 2007 to JCDecaux and Ströer for 15 years from 2009. According to HORIZONT, the contracts guarantee the city treasury €508 million in revenue — compared with around €30 million in the preceding 15 years. JCDecaux's permit contract (Lot 1: 4/1-format advertising on city information panels and bus shelters) is published in Hamburg's Transparency Portal.
+- Finding: Allocation according to HORIZONT (22 October 2007): JCDecaux received the City-Light posters at just under 2,200 bus shelters (to be expanded to 2,500) and at 350 city information panels; 140 illuminated 18/1 large-format boards were split between JCDecaux and Ströer subsidiary Hamburger Außenwerbung (DSM); Ströer DSM received the remaining municipal advertising sites, including about 1,700 Litfaß columns (500 of which were to be removed) and about 300 pasting areas. Pasted posters on municipal land were to be removed; the winners had to invest a high double-digit million amount in new street furniture and its upkeep. The Transparency Portal gives a time reference of 1 January 2009 – 31 December 2026 for the JCDecaux contract (Lot 1). In 2026 Hamburg re-awarded the advertising rights to Wall GmbH (JCDecaux group) and DSM (Ströer group), running until the end of 2041, with estimated revenue of about €30 million per year; the new contracts provide, among other things, for removing 1.5 analogue units per new digital unit and for night-time switch-off or dimming of digital advertising.
 
-### pol-012: Hedge fund Muddy Waters accuses Ströer of IFRS accounting fraud — stock drops 25% in 45 minutes
+### pol-012: Short seller Muddy Waters questioned Ströer's reported digital organic growth in 2016 — share closed 18% down; Ströer rejected the report as 'defamatory'
 
 - Category: politics
-- Impact score: 8
+- Impact score: 5
 - Year: 2016
 - Source type: commercial-research
 - File: data/politics/pol-012.md
-- Sources: https://muddywatersresearch.com/research/sax/mw-is-short-stroeer/ ; https://www.institutionalinvestor.com/article/2bsvwyj3bm86748gykvsw/portfolio/muddy-waters-ends-2016-with-a-big-gain
-- Summary: In April 2016, the US short-seller Muddy Waters Research (known for uncovering accounting scandals at Chinese companies) published a report accusing Ströer SE & Co. KGaA of serious IFRS violations. The Ströer share price lost over 25% of its value within 45 minutes of publication (falling from €52 to below €35).
-- Finding: Muddy Waters claimed that Ströer's reported organic growth, EBITDA, operating cash flow, and free cash flow were **substantially lower than reported** and violated IFRS (International Financial Reporting Standards) accounting standards — creating the false impression that the company was financing itself from its own resources. Specifically: digital organic growth rates were allegedly presented in a manipulated manner. Ströer rejected all allegations; the Frankfurt public prosecutor's office subsequently investigated Muddy Waters for possible market manipulation. WirtschaftsWoche (a German business weekly) reported again in 2021 on "suspicious financial conduct" by the corporation.
+- Sources: https://muddywatersresearch.com/research/sax/mw-is-short-stroeer/ ; https://www.boerse-online.de/nachrichten/aktien/stroeer-aktie-bricht-nach-attacke-von-us-investor-um-18-prozent-ein-20270697.html ; https://www.boersen-zeitung.de/unternehmen-branchen/stroer-wehrt-sich-gegen-us-investor ; https://www.institutionalinvestor.com/article/2bsvwyj3bm86748gykvsw/portfolio/muddy-waters-ends-2016-with-a-big-gain
+- Summary: On 21 April 2016 the US short seller Muddy Waters Research (Carson Block) published a report on Ströer SE & Co. KGaA. Source note: Muddy Waters was short Ströer securities at the time of publication and profits from price declines; the report is labelled as opinion ('opinion journalism'). According to Börse Online, the share fell by up to a third shortly after publication and closed the trading day 18% lower. Ströer rejected the report.
+- Finding: Muddy Waters alleged that Ströer's reported digital organic growth rates (34.3% for 2014, 23.5% for 2015) were far above what could be recalculated (its own figure: 2.2% for 2014), and accused insiders of questionable related-party dealings ('self-dealing'). The report does not use the terms 'IFRS' or 'fraud'; these are allegations by a market participant with a financial interest, not findings by any authority. According to Börse Online, Ströer called the report 'far-fetched, contains nothing new and is defamatory', confirmed its 2016 guidance, announced a substantive response and considered legal action; according to Börsen-Zeitung, the company was in contact with BaFin on the matter. According to Institutional Investor, by year-end 2016 the share was almost 12% below its price on the day of the report.
 
-### env-015: Study: 30% of all German TV commercials are climate killers — violates the State Media Treaty (2024)
+### env-015: OBS study (2024): 30.3% of 9,779 TV and YouTube commercials advertised climate-damaging products; authors see a breach of § 8 of the German Interstate Media Treaty
 
 - Category: environment
-- Impact score: 9
+- Impact score: 7
 - Year: 2024
 - Source type: ngo
 - File: data/environment/env-015.md
 - Sources: https://www.otto-brenner-stiftung.de/reklame-fuer-klimakiller/ ; https://www.deutschlandfunk.de/viele-spots-werben-fuer-klimaschaedliche-produkte-studie-sieht-verstoss-gegen-medienstaatsvertrag-102.html
-- Summary: The Otto Brenner Stiftung (Otto Brenner Foundation) and the University of Leipzig analyzed 9,779 advertising spots from German TV channels and YouTube. Result: **30.3% of all advertising spots** promote climate-damaging products and services — and in the assessment of the researchers, thereby violate the Medienstaatsvertrag (Interstate Media Treaty), which prohibits advertising for highly environmentally harmful behavior.
-- Finding: 9,779 spots were manually coded (approx. 52 hours of video material). **Every third spot** advertises climate killers — primarily automobiles, aviation, and food. Particularly absurd according to the study: advertising for climate-damaging products frequently conveys the message that one is doing something good for the environment (greenwashing). The study authors call for strict regulation or a complete advertising ban for climate-damaging product categories. Although the study examines TV and YouTube, the product categories (cars, flights, fossil energy) apply equally to OOH/DOOH advertising.
+- Summary: A team led by communication scholar Uwe Krüger (Leipzig University) analysed 9,779 commercials from five major TV channels and 20 major German YouTube channels for the trade-union-affiliated Otto Brenner Foundation (OBS working paper 66, May 2024). Result: 30.3% of the spots (about 3,000) advertised goods and services the authors classify as climate-damaging. In the authors' assessment this advertising practice breaches § 8 of the Interstate Media Treaty (Medienstaatsvertrag), which prohibits advertising for behaviour that 'seriously endangers the protection of the environment'. This is the study authors' legal assessment, not a finding by a regulator or court.
+- Finding: Method: quantitative content analysis; TV programming of Das Erste, ZDF, RTL, Sat.1 and ProSieben during two constructed weeks (17:00–23:00) plus commercials in the most-viewed videos of the 20 largest German YouTube channels during four constructed weeks (2022/2023); almost 52 hours of material, each spot coded manually. The climate impact of advertised goods was estimated or, where possible, calculated via carbon footprint. The share of climate-damaging spots was higher on TV than on YouTube (about one in seven there). Highest shares: 'chocolate, ice cream & gummy bears' 86%, 'cars & car services' 78%, 'personal care, hygiene & beauty' 72%, 'vouchers and gifts' 62%, 'travel & tourism' 60%. 21% of spots for climate-damaging products used images of natural landscapes and wildlife; the authors call such messages misleading greenwashing. As options for media policy they list warning labels, price/levy systems and, depending on carbon footprint, advertising bans for certain products or product groups. Outdoor advertising was not studied.
 
 ### reg-021: The Hague: APV-based ban on fossil fuel OOH advertising in public space from 2025
 
@@ -1596,9 +1596,9 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2024
 - Source type: ngo
 - File: data/regulation/reg-022.md
-- Sources: https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/ ; https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/ ; https://www.worldwithoutfossilads.org/listing/german-court-bans-shell-ads-for-co2-neutral-driving/
-- Summary: According to Deutsche Umwelthilfe, the Hamburg Regional Court prohibited Shell Deutschland on 9 August 2024 from continuing to advertise allegedly CO2-neutral driving and CO2-neutral motor oil. The concrete claim was that CO2-neutral driving was possible for 1.1 cents per litre. DUH had filed suit in 2022 after Shell refused to submit a cease-and-desist declaration.
-- Finding: Shell promised CO2 neutrality through offset projects, including forest protection in Peru and Indonesia. DUH argued that the claim was misleading because Shell did not transparently explain how neutrality was achieved and because short- to medium-term forest-protection credits are unsuitable for compensating CO2 that remains in the atmosphere for centuries. The case was heard by the Hamburg Regional Court under file no. 315 O 108/22. Separately, a 2021 Greenpeace/DeSmog analysis found that across six European fossil-fuel companies, an average 63% of analysed online posts qualified as greenwashing; Shell was among the companies with a particularly high share.
+- Sources: https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/ ; https://www.worldwithoutfossilads.org/listing/german-court-bans-shell-ads-for-co2-neutral-driving/
+- Summary: According to Deutsche Umwelthilfe (DUH), the Hamburg Regional Court on 9 August 2024 prohibited Shell Deutschland from continuing to advertise allegedly CO2-neutral driving and CO2-neutral motor oil. The specific claim was that CO2-neutral driving was possible for 1.1 cents per litre. DUH had sued in 2022 after Shell declined to sign a cease-and-desist declaration.
+- Finding: Shell promised CO2 neutrality through offset projects, including forest protection in Peru and Indonesia. DUH argued the claim was misleading because of a lack of transparency about how neutrality was achieved, and because short- to medium-term forest-protection credits are unsuitable for offsetting CO2 that remains in the atmosphere for centuries. The case was heard by the Hamburg Regional Court under file no. 315 O 108/22. The DUH press release does not state whether the judgment is final. According to World Without Fossil Ads, Shell Deutschland changed its wording after the ruling from 'CO2-neutral' to 'CO2 compensation' and removed the page following a further cease-and-desist letter in 2025.
 
 ### reg-023: CJEU confirms EU state-aid case against JCDecaux Brussels: advertising displays without rent or taxes created unlawful advantage
 
@@ -1622,16 +1622,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Jean-Claude Decaux, founder and chairman of JCDecaux, was convicted by the Tribunal de Bordeaux (Bordeaux Criminal Court, France) for "favoritisme" (favoritism/cronyism) and corruption in the awarding of public contracts. The trigger: a contract worth 39.8 million francs (approx. 6 million euros) for school clocks in 204 schools of the Aquitaine Regional Council was awarded without competitive tender to a Decaux subsidiary. Senator Jacques Verlade was convicted of bribery. Decaux received a six-month suspended sentence and a fine of 100,000 francs. He lodged an appeal.
 - Finding: The case documents the direct personal involvement of the JCDecaux group chairman in the manipulation of public procurement procedures. Instead of a competitive tender, a Decaux company obtained the contract through personal relationships with an elected politician. The criminal court found the award to be unlawful and issued convictions.
 
-### pol-014: Berlin: court allows JCDecaux to keep financial terms of BVG advertising contract secret
+### pol-014: Berlin Administrative Court (2019): revenue share in the State of Berlin's advertising contract with Wall may stay secret — despite a 'no trade secrets' contract clause
 
 - Category: politics
-- Impact score: 8
+- Impact score: 6
 - Year: 2019
-- Source type: government
+- Source type: ngo
 - File: data/politics/pol-014.md
 - Sources: https://fragdenstaat.de/blog/2019/09/02/senuvk-werbevertrage/
-- Summary: FragDenStaat (a German freedom-of-information platform, comparable to "Ask the State") filed a freedom of information request for the disclosure of advertising rights contracts between the BVG (Berliner Verkehrsbetriebe, Berlin's public transport operator) and Wall GmbH (a JCDecaux subsidiary) as well as Ströer. The Berlin Administrative Court ruled in 2019: the financial terms of the contracts do not have to be disclosed — even though the contracts themselves contained a clause stating they held "no trade secrets." The court nonetheless weighed JCDecaux's interest in confidentiality more heavily than the public interest in transparency.
-- Finding: The public finances public infrastructure through taxes (BVG buses, trams, metro stations), on which JCDecaux exclusively places advertising. The precise financial terms — that is, how much the city receives for the use of its infrastructure — remain secret. The only publicly known figure: BVG advertising revenues amounted to approximately 10 million euros per year according to the authority's own statements. JCDecaux's original bid from 2006 is reported to have been 103 million euros over the contract term. The contract was renewed in 2021 for a further five years without a public tender.
+- Summary: FragDenStaat sued for disclosure of the advertising contract of 9 January 2018 between the State of Berlin (represented by the Senate Department for Environment, Transport and Climate Protection) and Wall GmbH (JCDecaux group) on backlit and digital advertising on public street land. Only the percentage net revenue share that Wall pays Berlin (§ 13(1)) was in dispute. The Berlin Administrative Court (2nd chamber, case VG 2 K 168.18, judgment of 15 February 2019) dismissed the action: the percentage may remain redacted.
+- Finding: Section 22, sentence 3 of the contract states: 'The contracting parties agree that the content of this contract contains no operating or business secrets or other confidential information.' According to FragDenStaat, before signing the Senate had proposed exempting the percentage from this clause; the parties did not agree to this. The court nonetheless treated the percentage as a business secret under § 7 sentence 1 of the Berlin Freedom of Information Act: Wall had shown a legitimate interest in confidentiality, and the public interest (including in connection with the 'Berlin werbefrei' referendum initiative) did not outweigh it; the contract clause was only an indication, and Wall could object in the third-party hearing. FragDenStaat paid the court fees (€438). The source does not say whether an appeal was filed.
 
 ### reg-024: Switzerland: Federal Supreme Court confirms advertising ban for commercial posters in Vernier — 172 billboards removed
 
@@ -1655,16 +1655,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Amsterdam passed a law in January 2026 (by 27:17 council votes) — the first statutory ban by a capital city on OOH advertising for fossil fuels, meat, flights, petrol/diesel vehicles, and gas heating — covering all public surfaces including trams, trains, buses, and digital screens. In force from 1 May 2026. A second phase bans, from April 2028, corporate image advertising by high-emission companies as well. The city council withstood intensive lobbying pressure from industry and the national government.
 - Finding: Amsterdam goes beyond The Hague (fossil fuels only) by including meat and flights for the first time. The vote was passed despite a final lobbying offensive. The ban covers all DOOH networks in public space. The 2028 second phase explicitly targets "Corporate Image Advertising" by companies with high CO₂ emissions — a precedent for corporate brand communications. The city council described lobbying by industry and government as inappropriate interference in democratic decision-making processes.
 
-### env-016: German Energy Saving Ordinance restricted illuminated outdoor advertising — the industry points to high DOOH electricity use
+### env-016: EnSikuMaV: Germany temporarily banned night-time operation of illuminated advertising in 2022/23; the DOOH industry criticised the rule, citing DOOH's energy efficiency
 
 - Category: environment
-- Impact score: 9
+- Impact score: 7
 - Year: 2022
-- Source type: industry
+- Source type: government
 - File: data/environment/env-016.md
-- Sources: https://invidis.de/2022/09/energieeinsparverordnung-kampagne-zeigt-dooh-effizienz/ ; https://www.bmwk.de/Redaktion/DE/Pressemitteilungen/2022/08/20220824-habeck-treiben-energieeinsparung-weiter-voran-bundeskabinett-billigt-energieeinspar-verordnungen.html ; https://www.bmwk.de/Redaktion/DE/Downloads/E/ensikumav.pdf?__blob=publicationFile&v=1
-- Summary: In September 2022, Germany's Short-Term Energy Supply Security Measures Ordinance (EnSikuMaV) came into force. Section 11 initially prohibited operation of illuminated or light-emitting advertising installations from 22:00 to 16:00; from October 2022 the duty was amended to 22:00 to 6:00. The figure **113,000 MWh/year** is not a government figure, but an industry figure for annual energy consumption by digital outdoor advertising in Germany.
-- Finding: The EnSikuMaV shows that the German state treated illuminated advertising as switchable consumption during the energy crisis. ADZINE reported the reactions of IDOOH and FAW; the reporting confirms that affected DOOH providers implemented the requirements and that digital screens were explicitly within scope unless exceptions such as traffic or public safety applied. The 113,000 MWh figure should be read as an industry-side magnitude, not an independently verified official measurement.
+- Sources: https://www.bmwk.de/Redaktion/DE/Downloads/E/ensikumav.pdf?__blob=publicationFile&v=1 ; http://web.archive.org/web/20260305210741/https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/09/20220928-cabinet-adopts-changes-to-energy-saving-ordinance.html ; https://www.buzer.de/s1.htm?a=11&g=EnSikuMaV ; https://www.bmwk.de/Redaktion/DE/Pressemitteilungen/2022/08/20220824-habeck-treiben-energieeinsparung-weiter-voran-bundeskabinett-billigt-energieeinspar-verordnungen.html ; https://invidis.de/2022/09/energieeinsparverordnung-kampagne-zeigt-dooh-effizienz/
+- Summary: Germany's Short-Term Energy Supply Security Measures Ordinance (EnSikuMaV, ordinance of 26 Aug 2022, BGBl. I p. 1446) applied from 1 September 2022 until the end of 15 April 2023 (originally until 28 February 2023, extended by amending ordinance of 13 Feb 2023). Section 11 initially prohibited operating illuminated or light-emitting advertising installations from 22:00 until 16:00 the following day; with effect from 1 October 2022 the ban was narrowed to 22:00–06:00 and exemptions were added. The DOOH industry (IDOOH) criticised the rule, arguing that digital out-of-home advertising is particularly energy-efficient.
+- Finding: Exemptions applied where lighting was necessary for traffic safety or averting other dangers and could not quickly be replaced; according to the explanatory memorandum and the ministry (BMWK), this covered illuminated advertising at passenger shelters, waiting halls, stops and railway underpasses, to be treated like street lighting. From October 2022 further exemptions covered on-premises advertising during opening hours, advertising during sporting and cultural events, and lighting needed to prevent technical damage. The explanatory memorandum expects electricity savings from night-time switch-off but gives no separate figure for advertising installations. According to invidis (a trade publication), IDOOH launched a campaign with more than 30 providers ('I run on 100 percent green electricity', 'I am switched off at night to save electricity'); IDOOH cited the Mediaplus agency's Green GRP calculator, according to which DOOH, assuming green electricity, has the lowest CO2 emissions per 1,000 contacts of all media, and complained that the ordinance 'massively' restricts DOOH and shifts advertising to less efficient media. These efficiency figures are industry statements and have not been independently verified.
 
 ### safety-006: Swedish Trafikverket study: digital billboards on motorways attract longer driver glances
 
@@ -1699,16 +1699,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: A government-funded US study analysed 18 digital billboard locations in Alabama and Florida. The crash analysis found higher crash rates in digital-billboard influence zones compared with downstream control areas on the same routes.
 - Finding: The study compared crash data at 18 DOOH sites with control points downstream. Result: the presence of digital billboards was correlated with increased crash rates in billboard influence zones, and sideswipe and rear-end crashes were overrepresented. Important caveat: the source frames the finding as correlation and notes that the relationship between digital billboards and traffic safety is complex.
 
-### pol-015: Frankfurt: Ströer contract at 1/13 of Hamburg market price — public space for €2.6 million/year instead of €34 million/year
+### pol-015: Frankfurt: disputed termination of the Ströer advertising contract blocked a re-tender for years — city received about €2.6 million a year according to trade reports
 
 - Category: politics
-- Impact score: 8
+- Impact score: 5
 - Year: 2017
-- Source type: ngo
+- Source type: grey-literature
 - File: data/politics/pol-015.md
-- Sources: https://www.fr.de/politik/cdu-org26591/kuriose-fall-einer-kuendigung-11092564.html
-- Summary: A W&V (Werben & Verkaufen, a German advertising industry trade publication) investigation (2017) found: Ströer DSM held outdoor advertising rights in Frankfurt at a fixed lease rate of only €409,000 annually plus revenue sharing — a total of approximately €2.6 million per year for the city. By comparison: Hamburg had re-tendered its OOH rights in 2007 and has since received approximately €34 million per year. Frankfurt was thus receiving, by calculation, **1/13 of the Hamburg market price** for comparable-sized public space.
-- Finding: The disparity — €2.6 million vs. €34 million for comparable municipal advertising rights — demonstrates how strongly municipal revenues depend on negotiating power and transparency during the award process. Frankfurt was contractually obligated to re-tender by January 1, 2018. The study implies that without this comparative pressure, many German cities are permanently ceding public space to OOH corporations at far below market value — without democratic oversight of the foregone value.
+- Sources: https://invidis.de/2017/07/aussenwerbung-deutschland-frankfurt-am-main-entscheidet-bald-ueber-werberechte/ ; https://www.wuv.de/Archiv/Str%C3%B6er-wirbt-in-Frankfurt-zum-Schn%C3%A4ppchenpreis
+- Summary: The City of Frankfurt am Main terminated its outdoor advertising contract with Ströer (Deutsche Städte Medien) in 2008. According to invidis (July 2017), the validity of the termination was disputed for years and never conclusively resolved; Ströer remained responsible for municipal outdoor advertising until the end of 2017 and paid the city about €2.6 million a year during this period. According to W&V (2017), this amount consisted of a fixed rent of €409,000 plus revenue shares.
+- Finding: The advertising rights were re-tendered EU-wide in four lots in 2017 (term January 2018 to December 2025). According to invidis, Lot 1 included up to 60 Mega-Lights, 105 City-Light columns and 150 poster showcases; Lot 2 covered large-format billboards and advertising columns. The city hoped for higher revenue. An earlier version of this claim compared Frankfurt with 'about €34 million a year' in Hamburg and spoke of '1/13 of the Hamburg market price' for a city of 'comparable size'. This comparison is not contained in the sources checked (arithmetically, Hamburg's €508 million guarantee over 15 years equals about €34 million a year, but Hamburg is considerably larger than Frankfurt) and has been removed.
 
 ### health-013: Umbrella review: gambling advertising is associated with attitudes, gambling intention and gambling activity
 
@@ -1886,7 +1886,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Ströer SE & Co. KGaA reported consolidated revenue above €2 billion for the first time in the 2024 financial year. The company put DOOH's share of its core OOH revenue at around 41%; Invidis estimates that Ströer screens account for roughly 80% of German DOOH revenue.
 - Finding: Ströer describes DOOH and programmatic DOOH as key growth drivers: the core OOH business grew organically by 11.5% in 2024 and pDOOH by 34%. Ströer itself described the acquisition of RBL Media as a further contribution to consolidation in the German out-of-home market.
 
-### health-017: German Children's Food Advertising Act: Original BMEL Draft Covered Outdoor Advertising; OOH Industry Lobbied Against It
+### health-017: Children's Food Advertising Act: BMEL draft provided for an outdoor-advertising ban within 100 m of children's facilities; outdoor-media association and Ströer registered lobbying against it
 
 - Category: health
 - Impact score: 8
@@ -1894,8 +1894,8 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Source type: peer-reviewed
 - File: data/health/health-017.md
 - Sources: https://link.springer.com/article/10.1007/s41025-024-00281-6 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0000463 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0002234 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0004643
-- Summary: The BMEL draft presented in 2023 for a Children's Food Advertising Act was intended to restrict advertising for foods high in sugar, fat, or salt to children under 14. Outdoor advertising was explicitly part of the original approach, including around schools, daycare centres, playgrounds, and leisure facilities.
-- Finding: The German Bundestag lobby register documents that both food-industry associations and Ströer addressed the regulatory proposal in 2024. Ströer explicitly described its interest in preserving the general right to advertise in public space and stated that the KLWG could conflict with that goal.
+- Summary: Federal Food Minister Cem Özdemir (BMEL) presented a ministerial draft for a Children's Food Advertising Act (KLWG) in February 2023, intended to restrict advertising for foods high in sugar, fat or salt to children under 14. According to Haucap, Loebert and Thorwarth (2024), besides time windows for broadcast and on-demand advertising, the draft also provided for a ban on such outdoor advertising within 100 metres of facilities mainly or typically visited by children (including schools, daycare centres, playgrounds, zoos, amusement parks and toy shops). The Bundestag lobby register documents that the Bundesverband Aussenmedien (outdoor media association) and Ströer registered lobbying activities on this proposal.
+- Finding: According to Haucap et al., the first draft of 14 February 2023 was followed by several revisions; a fourth version dated 28 June 2024 remained unpublished as of late October 2024. The broadcast window was narrowed from originally 06:00–23:00 to 17:00–22:00 (plus weekend periods); the 100 m outdoor-advertising ban (§ 4(2) sentence 2 no. 3 KLWG-E) is described for the version analysed. The authors criticise the draft as a near-general advertising ban and estimate gross advertising revenue losses of up to €2.94 billion; by their own statement the article is based on an expert opinion commissioned by the Markenverband (brand manufacturers' association), and the estimate was disputed by DIW Econ (commissioned by foodwatch). In the lobby register, B|A|M Bundesverband Aussenmedien lists the regulatory project 'No ban on outdoor advertising in the planned Children's Food Advertising Act (KLWG)' (active 25 Apr 2024 to 30 Jun 2026), aiming to prevent 'media and advertising-law restrictions that go beyond the intended purpose of regulating advertising directed at children'. Ströer lists the project 'General right to advertise in public space (Children's Food Advertising Act)' and states that the regulatory proposal 'may conflict' with this aim. The Wirtschaftsvereinigung Alkoholfreie Getränke (soft-drinks association) also registered lobbying on the KLWG. Lobby-register content is based solely on the lobbyists' own statements. Adoption of the KLWG is not documented in the sources checked.
 
 ### safety-008: EU Commission: Roadside Advertising Identified as a Significant Source of Driver Distraction (2023)
 
@@ -2018,16 +2018,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The earlier formulation of a unified “Legal Risk Tracker” could not be substantiated publicly. What can be documented instead is a pattern of parallel risk indicators: major OOH operators are simultaneously under antitrust, regulatory, governance and acceptance pressure, even though these risks arise from different proceedings, markets and time periods.
 - Finding: The CNMC review of JCDecaux’s planned acquisition of Clear Channel Spain documents antitrust scrutiny of market concentration. Clear Channel itself describes material regulatory risks for digital billboards and permits. JCDecaux names social acceptance and growing regulatory frameworks as an OOH/DOOH risk. For Ströer there are public governance and accounting criticisms, such as the Muddy Waters short thesis; such sources are interest-driven and must be read as market-participant analysis, not as a court finding.
 
-### pol-018: Ströer Financed AfD Billboard Campaigns Through Anonymous Donors for ~€3 Million — CORRECTIV Investigation (2022)
+### pol-018: CORRECTIV (2022): Ströer accepts party-political advertising again after announced withdrawal — background: anonymously financed pro-AfD campaigns worth about €3 million
 
 - Category: politics
-- Impact score: 9
+- Impact score: 6
 - Year: 2022
 - Source type: investigative_journalism
 - File: data/politics/pol-018.md
-- Sources: https://correctiv.org/aktuelles/afd-spendenskandal/2022/07/01/rueckzug-vom-rueckzug-plakatwerber-stroeer-nimmt-wieder-auftraege-fuer-parteipolitische-werbung-an/ ; https://www.tagesschau.de/investigativ/ndr-wdr/afd-spenden-135.html
-- Summary: CORRECTIV documents: Between 2016 and 2018, AfD billboard campaigns worth approximately €3 million were booked with Ströer — without the party itself paying. Unknown third-party donors financed the campaigns directly, without proper disclosure. Ströer briefly withdrew from party-political advertising before resuming.
-- Finding: Between 2016 and 2018, unnamed external donors booked outdoor advertising campaigns for the AfD through Ströer worth approximately €3 million. The AfD itself did not appear as the paying client — the financing ran outside official party accounts and thus outside the legally required transparency obligations. After the scandal became public, Ströer announced it would no longer accept party-political advertising. CORRECTIV documented in 2022 that the company had reversed this decision and was again accepting party-political orders.
+- Sources: https://correctiv.org/aktuelles/afd-spendenskandal/2022/07/01/rueckzug-vom-rueckzug-plakatwerber-stroeer-nimmt-wieder-auftraege-fuer-parteipolitische-werbung-an/ ; https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/
+- Summary: According to CORRECTIV, advertising orders worth around €3 million were booked with Ströer between 2016 and 2018 in which the AfD was listed as 'direct customer'; they were paid not by the party but by unknown backers, commissioned through a Swiss company. The AfD denies any connection to the privately financed campaign. In September 2021 Ströer announced it would accept no party-political advertising until an agreement was reached at a round table, and reversed this in January 2022.
+- Finding: According to CORRECTIV (1 July 2022), Ströer stated on 28 January 2022 that advertising whose sender is a party, or which parties book directly, would be displayed again. The announced round table with all parties had not taken place by publication; Ströer said it had held individual talks with all Bundestag parties except the AfD. In the 2022 NRW state election campaign, the SPD and — according to AfD officials — the AfD advertised on Ströer sites. After the 2021 reporting, the Bundestag administration and the public prosecutor opened reviews/investigations into the donations. That indications of coordination would point to illegal party donations is CORRECTIV's characterisation; the article reports no judgment, fine or official finding.
 
 ### health-018: Appetite 2025: Children Recognise Unhealthy Outdoor Food Advertising Near Schools and Report Influence on Preferences
 
@@ -2073,49 +2073,49 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: In April 2026, the ASA published its first four rulings applying the new less healthy food and drink rules in practice. Two prominent cases — Iceland Foods and Lidl Northern Ireland — were upheld because paid online or influencer ads made specific less healthy products identifiable. The rule is therefore no longer merely theoretical; it is being applied to real advertising materials.
 - Finding: In the Iceland case, confectionery products were identifiable in banner and display ads; in the Lidl case, a paid Instagram post made a Pain Suisse identifiable as a less healthy product. In both cases the ASA applied the two-stage test: the product must be HFSS under the Nutrient Profile Model and fall into a legally defined category. The deciding issue is not general brand presence, but whether consumers can identify the concrete product.
 
-### res-013: Hamburg Study: Digital City Light Poster Consumes up to 9,000 kWh/Year — Six Times the Annual Consumption of a Single-Person Household
+### res-013: Manufacturer data (via FAW/Senate inquiry, reported by fink.hamburg 2022): a digital city light poster needs 2,300–9,000 kWh/year — arithmetically 1.5 to 6 times a single-person household
 
 - Category: resources
-- Impact score: 8
+- Impact score: 6
 - Year: 2022
 - Source type: investigative_journalism
 - File: data/resources/res-013.md
 - Sources: https://fink.hamburg/2022/11/licht-aus-werbung-raus/
-- Summary: Hamburg city data document: a single digital city light poster (DCLP, 2–3.25 m²) consumes between 2,300 and 9,000 kWh per year. A German single-person household uses an average of 1,300–1,500 kWh/year. A single DCLP therefore consumes 1.5 to 6 times as much as a one-person household — around the clock, exclusively for commercial advertising purposes.
-- Finding: A digital city light poster consumes depending on brightness, operating hours, and model: lower value (modern, energy-efficient unit): ~2,300 kWh/year; upper value (older/brighter unit, continuous operation): ~9,000 kWh/year. Comparison: single-person household Germany: 1,300–1,500 kWh/year. This means: one single DCLP consumes as much energy as 1.5 to 6 single-person households — 365 days a year, 24 hours a day, for no function other than commercial advertising. Extrapolated to the thousands of digital advertising spaces in Hamburg or Berlin alone, this represents a significant share of total urban electricity consumption.
+- Summary: An article by fink.hamburg (November 2022) on the debate about digital outdoor advertising in Hamburg gives electricity consumption figures that, according to the article, are based on manufacturer data as found on the website of the outdoor-advertising trade association FAW and in an inquiry to the Hamburg Senate: a digital city light poster (DCLP, 2–3.25 m²) needs 2,300 to 9,000 kWh per year. For comparison the article uses 1,300–1,500 kWh/year for a single-person household; one DCLP thus arithmetically equals 1.5 to 6 times that. This is neither a study nor measured municipal data.
+- Finding: According to the manufacturer figures cited in the article: digital city light poster (2–3.25 m²): 2,300–9,000 kWh/year; large digital screens: 8,000–20,000 kWh/year (a single-sided 9 m² LED board equals 5 to 15 private households according to the article); city light boards: approx. 2,500–3,700 kWh/year; comparison: single-person household 1,300–1,500 kWh/year. The article does not break down which factors (brightness, operating hours, model) drive the range. According to Senate inquiries by Die Linke, Hamburg had a good 1,000 digital advertising installations (FAW: 808 in public space). The initiative Hamburg Werbefrei calculated its own estimate of 6.5 to 21 million kWh/year for all advertising installations in Hamburg (around 10 million kWh, comparable to a district such as Veddel). Energy economist Mark Andor (RWI), by contrast, estimated that digital outdoor advertising 'in all likelihood accounts for less than 0.1 percent of total electricity consumption'; whether it is ecologically worse than paper posters is unclear without a life-cycle comparison, though switching off during acute power shortages makes sense. FAW rejected switch-offs, citing the screens' information and warning functions.
 
-### env-017: WHO/UNITAR 2024: Global E-Waste Reaches 62 Million Tonnes — Only 22.3% Recycled, Uncontrolled Disposal Releases up to 1,000 Toxic Substances
+### env-017: Global E-waste Monitor 2024 (ITU/UNITAR) and WHO: 62 million tonnes of e-waste in 2022 — only 22.3% documented as recycled; unsound recycling can release up to 1,000 chemicals
 
 - Category: environment
-- Impact score: 9
+- Impact score: 6
 - Year: 2024
 - Source type: un_report
 - File: data/environment/env-017.md
 - Sources: https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling ; https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)
-- Summary: The Global E-Waste Monitor 2024 (UNITAR/UNU) documents: globally, 62 million tonnes of e-waste were generated in 2022 — an increase of 82% since 2010, growing five times faster than documented recycling. Only 22.3% is formally and safely disposed of. According to WHO, improper disposal releases up to 1,000 different pollutants, including neurotoxins such as lead. DOOH displays — with a service life of 3–8 years — are a directly affected segment.
-- Finding: 62 million tonnes of e-waste globally (2022); forecast for 2030: 82 million tonnes. Only 22.3% formally collected and safely recycled (2022). Uncontrolled disposal releases up to 1,000 chemicals, including lead, mercury, cadmium, brominated flame retardants. Plastics in e-waste: decomposition time up to 1 million years. Metals: aluminum 50–500 years, rare earths practically non-degradable. Annual increase: 2.6 million tonnes per year.
+- Summary: The fourth Global E-waste Monitor (ITU and UNITAR, March 2024) puts global e-waste generation in 2022 at 62 million tonnes — 82% more than in 2010. According to the report, generation is growing five times faster than documented recycling; only 22.3% of the mass was documented as properly collected and recycled. WHO notes that unsound (informal) recycling can release up to 1,000 different chemical substances, including neurotoxicants such as lead.
+- Finding: 62 million tonnes of e-waste worldwide (2022), +82% vs. 2010; projection for 2030: 82 million tonnes. Annual growth: about 2.6 million tonnes. Only 22.3% was documented as formally collected and recycled in 2022; the report expects this rate to fall to 20% by 2030. The fate of the remainder is undocumented (including landfilling, informal recycling, storage, export). According to UNITAR, 2022 e-waste contained about 31 Mt of metals, 17 Mt of plastics and 14 Mt of other materials; the metals were worth about US$91 billion. Only 1% of rare-earth demand is met by e-waste recycling. WHO: recycling with unsound methods (e.g. open burning) can release up to 1,000 different chemical substances, including lead and mercury; children and pregnant women are particularly at risk. E-waste continues to be moved, frequently illegally, to low- and middle-income countries.
 
-### reg-036: Greenwashing Risk: Green-Roofed Bus Shelters Have Small Direct CO₂ Uptake While Ad Displays and Poster Changes Add Material Environmental Loads
+### reg-036: Greenwashing risk: measured CO2 uptake of green-roof plants per m² is small — scaled to bus-shelter roofs it is minor compared with the electricity use of digital ad screens (own comparison)
 
 - Category: regulation
-- Impact score: 9
+- Impact score: 6
 - Year: 2021
 - Source type: peer-reviewed
 - File: data/regulation/reg-036.md
-- Sources: https://ui.adsabs.harvard.edu/abs/2021EnvCh...400119S/abstract ; https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/ ; https://www.itsnicethat.com/news/empire-of-signs-point-of-reference-graphic-design-101121 ; https://pubmed.ncbi.nlm.nih.gov/39765168/
-- Summary: Green-roofed bus shelters are often marketed as an ecological contribution to urban greening. The better-supported claim is not that green roofs are useless, but that the direct CO₂ uptake of a few square metres of sedum is small, while advertising displays consume electricity and classic poster systems can generate recurring material waste.
-- Finding: Seyedabadi et al. (2021) show that green-roof plants can bind CO₂, but direct uptake per square metre depends strongly on plant type, climate, and maintenance. The study reports 0.14 kg CO₂/m²/year for Sedum acre. On a small shelter roof of roughly 3.6–5.4 m², that is a very small direct CO₂ uptake. Adfree Cities reports much larger energy orders of magnitude for digital outdoor advertising screens: 11,501 kWh/year for a double-sided six-sheet screen and 41,627 kWh/year for a large DOOH screen. Classic poster systems can also create recurring material impacts through campaign replacement.
+- Sources: https://doi.org/10.1016/j.envc.2021.100119 ; https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/ ; https://www.itsnicethat.com/news/empire-of-signs-point-of-reference-graphic-design-101121 ; https://pubmed.ncbi.nlm.nih.gov/39765168/
+- Summary: Green-roofed bus shelters are often marketed as an ecological contribution to urban greening. This claim is an own comparison drawn from several sources, not a study of green bus shelters: a field study of green roofs shows that the plants' direct CO2 uptake per square metre is small, while electricity use of thousands to tens of thousands of kWh per year is reported for digital advertising screens. Sustainability communication is therefore risky when it promotes the green roof in isolation without accounting for the advertising technology.
+- Finding: Seyedabadi, Eicker and Karimi (2021) planted green roofs on a four-storey building in a field test in Mashhad (Iran, cold and dry climate) and estimated photosynthetic CO2 uptake over one year: 0.14 kg CO2 per m² per year for Sedum acre, 2.07 kg for Frankenia thymifolia and 0.61 kg for Vinca major. In addition, in a building model the green roofs reduced the building's energy demand (8.5%, 8.0% and 7.1%) and thus its emissions by 23–28 kg CO2 per m²; this effect relates to a heated/cooled building and cannot simply be transferred to unheated shelter roofs. Scaling the measured plant values to an assumed roof area of 3.6–5.4 m² (assumption, not from the study) gives about 0.5–0.8 kg for Sedum and even for Frankenia only about 7–11 kg CO2 per year; climate conditions in Germany also differ from the study site. Adfree Cities (NGO, 2022) reports much larger energy magnitudes for digital outdoor advertising: a double-sided six-sheet digital screen in Manchester used on average 11,501 kWh per year according to a Guardian analysis of freedom-of-information requests and JCDecaux data; for a large-format DOOH screen Adfree Cities calculates about 41,627 kWh per year from its power rating at typical round-the-clock operation. These figures do not come from a study of green bus shelters and apply only to shelters with digital screens. Changeable posters also involve material use: a 6-sheet format of 2.16 m² with an assumed two-weekly change gives about 56 m² of printed material per year (own calculation). Whether this is paper, PVC vinyl or another material depends on the operator. It's Nice That cites an unspecified European Commission study according to which more than six million m² of poster paper are discarded in Europe every two weeks and paper, inks and glue are problematic; a review by Campisi, La Motta and Napierska (2025) describes health and environmental risks of PVC and its additives where vinyl is used. No life-cycle assessment for specific green bus shelters exists in the sources used. The supported core is therefore narrow: green roofs have real ecological functions (e.g. biodiversity, rainwater retention, not quantified here), but their direct CO2 sequestration on a few square metres is small; a sustainability balance is incomplete if electricity use, lighting, poster changes, materials, maintenance and disposal of the advertising unit are not disclosed.
 
-### reg-037: German Supreme Court 2024: Advertising as 'Climate Neutral' via Carbon Offsets Is Misleading — OOH Operators Use This Model; Carbon Offsets Over 90% Ineffective (Guardian/Zeit 2023); JCDecaux Quietly Dropped the Claim in 2023
+### reg-037: German Federal Court of Justice 2024: blanket 'climate neutral' advertising is misleading — relevance for offset-based climate claims in OOH; JCDecaux announced in 2023 it would drop its own 'carbon neutral' claim
 
 - Category: regulation
-- Impact score: 9
+- Impact score: 7
 - Year: 2024
 - Source type: court_ruling
 - File: data/regulation/reg-037.md
-- Sources: https://www.wettbewerbszentrale.de/bgh-untersagt-werbung-mit-klimaneutral-wettbewerbszentrale-setzt-sich-mit-forderung-nach-erlaeuterung-von-green-claims-durch/ ; https://www.theguardian.com/environment/2023/jan/18/revealed-forest-carbon-offsets-biggest-provider-worthless-verra-aoe ; https://www.mi-3.com.au/30-10-2023/jcdecaux-wont-be-carbon-neutral-anymore-heres-why-you-shouldnt-be-either
-- Summary: Several OOH/DOOH operators advertise their campaigns as 'climate neutral' — achieved by purchasing carbon offset certificates. The German Federal Court of Justice (BGH) ruled on 27 June 2024 (Az. I ZR 98/23): advertising with the term 'climate neutral' without concrete and directly accessible explanation of the method is misleading and therefore unlawful under § 5 UWG. A joint investigative report by The Guardian, Die Zeit and SourceMaterial (January 2023) found that over 90% of the most widely used carbon offset certificates (Verra REDD+) have no verifiable climate impact. JCDecaux proactively dropped its 'carbon neutral' claim in October 2023 — explicitly citing upcoming EU regulation.
-- Finding: BGH ruling 27.06.2024 (Az. I ZR 98/23, 'Katjes'): advertising products as 'climate neutral' without direct and understandable explanation of how and with what limitations neutrality is achieved is a misleading commercial practice under § 5(1) UWG. OOH operators' documented method: 'CO₂ emissions that cannot be avoided are fully offset with certified climate protection projects' (using ClimatePartner/Verra VCS certificates). Guardian/Zeit/SourceMaterial investigation (January 2023, nine months of research): >90% of Verra REDD+ forest carbon credits have no verifiable climate impact; deforestation reduction overstated by average 400%. Companies using the same certificates included Gucci, Shell, Salesforce, easyJet. JCDecaux reversal (October 2023): dropped 'carbon neutral' claim citing 'new sustainability reporting legislation and the banning of climate-neutral terms in Europe.' EU Directive 2024/825 (reg-026) bans offset-based climate-neutral product claims from September 2026.
+- Sources: https://www.wettbewerbszentrale.de/bgh-untersagt-werbung-mit-klimaneutral-wettbewerbszentrale-setzt-sich-mit-forderung-nach-erlaeuterung-von-green-claims-durch/ ; https://www.theguardian.com/environment/2023/jan/18/revealed-forest-carbon-offsets-biggest-provider-worthless-verra-aoe ; https://www.mi-3.com.au/30-10-2023/jcdecaux-wont-be-carbon-neutral-anymore-heres-why-you-shouldnt-be-either ; https://www.climatepartner.com/sites/default/files/2024-04/Einblick_Green%20Media.pdf
+- Summary: On 27 June 2024 the Federal Court of Justice (BGH) ruled (case I ZR 98/23), in proceedings brought by the Wettbewerbszentrale against a confectionery manufacturer, that advertising with the blanket term 'climate neutral' is misleading and therefore impermissible (§ 5 UWG) unless the advertisement itself explains what is meant; reduction and offsetting of emissions are not equivalent. The ruling is relevant for OOH operators and advertisers that promote campaigns or companies as 'climate neutral' by reference to carbon offsetting. In October 2023 JCDecaux publicly announced that it would stop using its 'carbon neutral' claim from 2024.
+- Finding: BGH ruling (27 June 2024, I ZR 98/23): the challenged newspaper ad read 'Since 2021, K. has produced all products climate-neutrally' with a 'Klimaneutral Produkt' logo and QR code. According to the Wettbewerbszentrale, the BGH requires the meaning of the ambiguous term to be explained in the advertisement itself; explanations outside the ad (e.g. via a linked website) are insufficient. Strict standards apply to environmental advertising. The written reasons were not yet available when the notice was published. Ströer and carbon accounting: according to a ClimatePartner media briefing (April 2024), Ströer has calculated the CO2 emissions of digital projects together with ClimatePartner since 2021, works on reduction measures and financially supports climate projects in the Global South. The source does not name the project types or certificate standards used; a link to the Verra REDD+ credits described below is not established. Quality of forest-protection credits — Verra investigation 2023: a nine-month investigation by The Guardian, Die Zeit and SourceMaterial (January 2023), based on studies, concluded that more than 90% of the examined rainforest (REDD+) credits of the largest certifier, Verra, were likely not genuine emission reductions ('phantom credits'); according to a Cambridge study, the threat to the forests had been overstated by around 400% on average. Named buyers of such credits included Disney, Shell and Gucci. Verra rejected the claim that 90% of its REDD+ credits are worthless as incorrect and criticised the methodology of the underlying studies. JCDecaux — dropping the 'carbon neutral' claim (October 2023): in a partner article on Mi3 written by the ESG head of JCDecaux Australia/New Zealand, JCDecaux announced that from 2024 it would no longer claim the carbon neutrality it had communicated since 2015 and would instead focus on a science-based net-zero target. Reasons given include that offsetting does not neutralise a company's climate impact, new sustainability reporting requirements and the forthcoming ban on 'climate neutral' terms in Europe. The step was communicated publicly, not quietly. EU law: Directive (EU) 2024/825 (see reg-026) prohibits, from 27 September 2026, claims that a product has a neutral, reduced or positive climate impact on the basis of offsetting.
 
 ### reg-038: 'OOH Has the Lowest Carbon Footprint of All Ad Media': KPMG Study Commissioned by JCDecaux/Clear Channel Trade Body — Per-Impression Metric Conceals Absolute Energy Consumption of 11,501–41,627 kWh/Year per Screen
 
@@ -2139,16 +2139,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The business model of major OOH operators is based on the promise of providing cities with free urban furniture (bus shelters, kiosks, public toilets) in exchange for exclusive, long-term advertising concessions in public space. Investigative reports from Los Angeles and Chicago document that this promise is systematically unmet: a 20-year JCDecaux contract with Los Angeles delivered only 52% of promised revenue and approximately half the contracted bus shelters at the end of its term. Chicago found that shelters installed under advertising contracts were practically immovable without paying a relocation fee of up to $100,000 per unit.
 - Finding: Los Angeles 20-year contract with JCDecaux (2001–2021): promised up to 1,285 new bus shelters → ~660 delivered (~51%); promised $150 million city revenue → ~$78 million (~52%). Result: over 75% of bus stops in the City of Los Angeles have no shelter (LAist 2023). Worst-served stops are in lowest-income neighborhoods. City attempted to renegotiate contract since 2003 without success during the contract term. JCDecaux attributed underperformance to permit approval processes and public backlash against advertising. Chicago: relocation fees up to $100,000 per unit for shelters installed under JCDecaux contracts; city council members described 2020 contract extension as 'making a bad deal worse' (Chicago Sun-Times 2020). Structural issue: exclusive concession rights take effect immediately and completely; operator delivery obligations are difficult to enforce in practice.
 
-### reg-040: '~80% Renewable Electricity' for DOOH Network: Germany's Federal Environment Agency States That Guarantees of Origin Do Not Guarantee Physical Connection to Renewable Generation and Make 'No Contribution to the Energy Transition'
+### reg-040: Ströer Sustainability Report 2023: about 98% green electricity for digital advertising media — according to Germany's Federal Environment Agency, guarantees of origin certify renewable generation of a quantity of electricity in Europe, not physical delivery or additional ecological benefit
 
 - Category: regulation
-- Impact score: 7
-- Year: 2023
+- Impact score: 5
+- Year: 2025
 - Source type: government
 - File: data/regulation/reg-040.md
 - Sources: https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/hintergrundwissen-oekostrom-stromkennzeichen ; https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_sustainabilityreport2023.pdf
-- Summary: Ströer advertises the procurement of 'approximately 80% renewable electricity' for its outdoor advertising infrastructure in its sustainability report. Germany's Federal Environment Agency (Umweltbundesamt) states that renewable electricity labels based on Guarantees of Origin (Herkunftsnachweise) do not guarantee any physical connection to the renewable generation facility. These certificates are tradeable instruments; actual electricity supply continues to come from the general grid energy mix. The UBA: these certificates make 'no contribution to the energy transition' as they create no additional renewable generation.
-- Finding: Ströer Sustainability Report 2023: 'approximately 80% renewable electricity to power public infrastructure.' Method: purchase of Guarantees of Origin (HKN). Umweltbundesamt (German Federal Environment Agency, 2023): HKN are predominantly imported hydropower certificates from Scandinavia; no physical connection guaranteed; actual grid supply unchanged; 'no contribution to the energy transition.' The certificate system allows any conventional electricity supplier to label delivered power as 'green' by purchasing separately traded certificates — without generating any additional renewable energy. UBA distinguishes between HKN-based 'green electricity' (no added climate value) and genuinely additional green electricity (direct supply from new installations, verified by labels such as OK Power or Grüner Strom Label). Ströer's certificates are not independently verified; specific origin, type, and country of certificates not disclosed in sustainability report.
+- Summary: In its 2023 sustainability report Ströer states that around 98% (precisely 97.6%) of the electricity for its digital advertising media was green electricity; for traditional (illuminated) advertising media the green share was 66.9%. Across both categories this gives an arithmetic share of about 78% (own calculation from the report's figures). The report does not state which certificates (e.g. guarantees of origin, additional green-power labels) or countries of origin underlie this. The Federal Environment Agency (UBA) explains that guarantees of origin certify that the relevant quantity of electricity was generated from renewables in Europe and fed into the grid — not that exactly this electricity is physically delivered, and without assessing the ecological quality of the generation.
+- Finding: Ströer Sustainability Report 2023 (self-reported): electricity use of digital advertising media in 2023 about 22.5 million kWh, of which 97.6% green electricity; traditional advertising media about 38.6 million kWh, of which 66.9% green. The report cites the higher green share as one reason for falling market-based scope 2 emissions: in 2023 these were 11,442 t CO2e, while location-based scope 2 emissions were 30,656 t CO2e. According to the report, unavoidable advertising-related emissions have been offset since 2021. UBA on guarantees of origin (GoO): they guarantee that electricity from renewables was produced in Europe and fed into the grid, and prevent double marketing; what is guaranteed is renewable generation of the quantity used, 'but not that exactly this electricity comes out of my socket'; GoOs can be traded together with or separately from the electricity, usually independently of physical transport; because of high demand and few German GoOs (only unsubsidised plants receive them), GoOs are imported from across Europe; a GoO contains no assessment of the ecological quality of generation — only additional green-power labels can provide that, e.g. certifying electricity from new plants. Whether Ströer's green electricity is sourced through plain GoOs, labelled products with additional criteria (e.g. new plants) or direct supply contracts cannot be determined from the report. The significance of the green-electricity figure for the actual climate effect therefore depends on information that is not public. UBA itself describes GoOs as indispensable for the transparency of electricity labelling; a statement that they make 'no contribution to the energy transition' does not appear on the UBA page checked.
 
 ### culture-005: Commercial signage can diminish the cultural value of historic streetscapes; user-based signage controls improve perception
 
@@ -2194,16 +2194,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The study develops a 3D isovist and voxel method to measure the visual impact of billboard infrastructure on landscape and urban spatial openness. It shifts assessment from a mere matter of taste to spatially quantifiable planning.
 - Finding: Billboards affect not only attention and aesthetics but also the perceived visual volume of a place. The method shows that OOH infrastructure can be modelled as a measurable intervention in visibility, openness and visual landscape quality.
 
-### culture-008: Commercial sign landscapes reflect and shape gentrification: Prenzlauer Berg study shows public space as a contested cultural field
+### culture-008: Prenzlauer Berg case study (Papen 2012): the linguistic landscape reflects and shapes gentrification — public space remains contested despite commercial discourses
 
 - Category: culture
-- Impact score: 8
+- Impact score: 5
 - Year: 2012
 - Source type: peer-reviewed
 - File: data/culture/culture-008.md
 - Sources: https://research.lancaster-university.uk/en/publications/commercial-discourses-gentrification-and-citizens-protest-the-lin/ ; https://eprints.lancs.ac.uk/id/eprint/50935/
-- Summary: The study examines the sign landscape of Prenzlauer Berg after reunification: new shop and restaurant signs, upscale consumer offerings, graffiti and protest slogans appear together in visible urban space.
-- Finding: Papen shows that commercial signage does not merely reflect change, but also co-shapes social and cultural transformation. The visible dominance of “posh shops” and trendy bars is associated with gentrification; at the same time, public space remains contested through graffiti, slogans and protest signs.
+- Summary: The qualitative case study by Uta Papen (Lancaster University, Journal of Sociolinguistics 2012) examines the 'linguistic landscape' — the visible landscape of language and signs — of Prenzlauer Berg in Berlin, which since reunification has turned from a cheap, neglected area into a popular middle-class neighbourhood. Methodologically the study combines textual and visual analysis with interviews with the producers of signs (e.g. shop owners).
+- Finding: According to Papen, the neighbourhood's new character is reflected in its linguistic landscape: the signs of 'posh shops' and trendy bars adorn the streets. At the same time, alternative voices are visible: graffiti even on expensively refurbished buildings and residents' protest slogans against their flats being refurbished and sold. The study concludes that, despite the strong influence of commercial discourses, public space remains an area of contestation between civil society and the state, and that the linguistic landscape both reflects and shapes social change and urban development since reunification. It is an interpretive single case study, not a quantitative or causal analysis.
 
 ### culture-009: Street advertising endangers local identity unless it is strictly tied to local cultural features
 
@@ -2402,3 +2402,333 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Sources: https://www.newindianexpress.com/nation/2024/Jun/06/ghatkopar-hoarding-that-claimed-17-lives-was-installed-on-weak-foundation-mumbai-institute-report ; https://www.hindustantimes.com/cities/mumbai-news/vjti-report-ghatkopar-billboard-was-installed-on-weak-foundation-101717614448557.html ; https://www.hindustantimes.com/cities/mumbai-news/panel-blames-ips-officer-officials-for-ghatkopar-hoarding-collapse-101774380422870.html
 - Summary: On 13 May 2024 a very large billboard collapsed onto a petrol station in Ghatkopar, Mumbai. 17 people died and more than 70 were injured. The case became one of the most serious known physical safety incidents associated with outdoor advertising.
 - Finding: According to reports citing technical investigations, the structure had been installed on an inadequate and weak foundation; missing or deficient soil tests and structural deficiencies played a central role. Further reports on the police charge sheet and a later government committee described permit and control failures as well as alleged collusion between private parties and authorities. Parts of the proceedings were still pending under criminal or administrative law at the time of reporting.
+
+### health-023: University of Hohenheim: gambling advertising pervasive in Euro 2024 and Bundesliga broadcasts – perimeter boards account for two thirds of placements
+
+- Category: health
+- Impact score: 7
+- Year: 2026
+- Source type: grey-literature
+- File: data/health/health-023.md
+- Sources: https://www.presseportal.de/pm/118695/6286622 ; https://gluecksspiel.uni-hohenheim.de/fileadmin/einrichtungen/gluecksspiel/Forschung/Bristol_Poster_JS_V5.pdf ; https://www.evangelisch.de/inhalte/256012/02-06-2026/fussball-im-tv-werbung-fuer-sportwetten-nahezu-dauerhaft-praesent
+- Summary: Two content analyses by the University of Hohenheim's Gambling Research Center quantified gambling (mainly sports-betting) advertising in German football broadcasts and on social media. In regular Bundesliga coverage, stadium perimeter advertising was the dominant format.
+- Finding: Euro 2024 (11 matches): 5,914 gambling messages in TV coverage, almost 195 minutes or about 7.4% of broadcast time; the poster reports an average of 2.3 ads per minute, 8,559 messages in total incl. 2,645 on social media, paid ads targeted at more than 127 million users mainly aged 18–24, and only 3% of TV messages carrying age or harm warnings. Bundesliga matchday 31, 2024/25 (9 matches): 18,708 gambling ad items, 15,089 of them in live coverage; visible for almost 500 minutes, on average about one third of broadcast time; perimeter advertising made up two thirds of all placements and 72% came from sports-betting operators. Age/warning notices were below 4% in TV coverage; shirt and perimeter sponsorship carry no labelling obligation. Descriptive exposure data only, no behavioural outcomes; the Bundesliga analysis is so far only reported in a press release.
+
+### reg-044: Germany's children's food advertising bill (KLWG) was never adopted: proposed 100-metre billboard exclusion zone around schools and daycare centres remains unregulated
+
+- Category: regulation
+- Impact score: 6
+- Year: 2025
+- Source type: ngo
+- File: data/regulation/reg-044.md
+- Sources: https://www.vzbv.de/politik/regierungsbilanz/2021-2025-ampel-koalition/kinder-gerichtetes-lebensmittelmarketing-streng ; https://www.aerzteblatt.de/nachrichten/141309/Oezdemir-plant-Beschraenkung-von-an-Kinder-gerichtete-Lebensmittelwerbung ; https://idw-online.de/de/news850837 ; https://www.vzbv.de/politik/verbraucherpolitikcheck/2025-2029-kabinett-merz/gesunde-ernaehrung-von-kindern-und/1-jahr
+- Summary: On 27 February 2023 the Federal Food Ministry (BMEL) presented a plan that would, among other things, ban billboard advertising for foods high in fat, sugar or salt within 100 metres of schools and daycare centres. The plan never became law under the 2021–2025 coalition, and the 2025 CDU/CSU–SPD coalition agreement contains no binding restrictions according to the NCD alliance DANK.
+- Finding: Deutsches Ärzteblatt (27 Feb 2023) reported the proposal covered poster advertising for such products within 100 m of schools and daycare centres (plus playgrounds/leisure facilities), protecting children under 14. The consumer federation vzbv concludes for the 2021–2025 coalition that none of the core demands were implemented and no comprehensive draft bill was tabled or put into inter-ministerial coordination. DANK (16 Apr 2025) criticised the absence of binding advertising restrictions for HFSS foods aimed at children in the new coalition agreement; vzbv rates the related goal as 'not started' after one year. As far as researched (end 2026), Germany has no statutory restriction on HFSS outdoor advertising near schools; only industry self-regulation applies. This documents a failed/not-tabled proposal, not law in force.
+
+### health-024: DKFZ survey 2025/26: almost one third of outdoor cigarette vending machines in Heidelberg and Mannheim stand within 100 metres of schools and daycare centres
+
+- Category: health
+- Impact score: 7
+- Year: 2026
+- Source type: government
+- File: data/health/health-024.md
+- Sources: https://www.dkfz.de/fileadmin/user_upload/Krebspraevention/Download/pdf/PB/PB_2026_Kinder-und-Jugendliche-vor-dem-Rauchen-sch%C3%BCtzen.pdf ; https://www.verbraucherzentrale-bawue.de/sites/default/files/2026-03/olg-stuttgart-vom-12.03.2026-az.-2-u-64_25.pdf ; https://www.uni-bremen.de/en/university/university-communication-and-marketing/all-news/details/tobacco-on-the-route-to-school-study-indicates-need-for-action
+- Summary: In winter 2025/2026 the German Cancer Research Center (DKFZ) mapped all outdoor cigarette vending machines in Mannheim and Heidelberg. Almost one third stand within 100 m of schools and daycare centres, contrary to the vending operators' voluntary commitment. Following the WHO FCTC Article 13 guidelines, the DKFZ treats vending machines as tobacco advertising and promotion that undermines Germany's public tobacco advertising ban.
+- Finding: Mannheim: 173 of 517 outdoor machines less than 100 m from educational institutions; 43% of institutions have a machine within 100 m; one machine per about 580 residents. Heidelberg: 52 of 170 machines; 30% of institutions affected; one machine per about 955 residents. One Mannheim machine stands directly opposite a school entrance. Nationally, the trade association BDTA reports about 250,000 machines (indoor and outdoor). Nine EU states and the UK ban vending machines. Separately, the Stuttgart Higher Regional Court (12 Mar 2026, not final, appeal on points of law allowed) ordered a wholesaler operating 6,500 machines in public space to stop selling via pack-like selection buttons lacking health warnings. The survey did not measure smoking outcomes. A University of Bremen GIS analysis (2025) found on average 7.46 tobacco outlets within 500 m and 1.27 within 200 m of each Bremen school, including 264 cigarette vending machines.
+
+### reg-045: Germany's outdoor tobacco advertising ban is circumvented via the specialist-retailer exemption: courts prohibit tobacco ads on petrol-station window screens and kiosk windows
+
+- Category: regulation
+- Impact score: 6
+- Year: 2024
+- Source type: court_ruling
+- File: data/regulation/reg-045.md
+- Sources: https://assets.tobaccocontrollaws.org/uploads/litigation/Germany/DE_20240801_Outdoor-Advertising-Case_ENunoff.pdf ; https://www.lto.de/recht/nachrichten/n/2ukl224-olg-stuttgart-tabak-tankstellen-werbung-tabakwaren ; https://www.dr-bahr.com/news/wettbewerbsrecht/tabakwerbung-im-schaufenster-eines-kiosks-ist-unzulaessig.html
+- Summary: Germany has banned outdoor tobacco advertising since 2022, with an exemption for exterior and window surfaces of specialist retailers. Consumer associations have had to enforce the ban case by case: in 2024 the Stuttgart Higher Regional Court prohibited cigarette ads on a petrol station screen visible from outside; in 2026 the Celle Higher Regional Court upheld an injunction against kiosk window posters for cigarettes, e-cigarettes and nicotine sticks.
+- Finding: OLG Stuttgart (1 Aug 2024, 2 UKl 2/24; claimant: consumer association Pro Rauchfrei; interim-injunction judgment at first instance; ECLI:DE:OLGSTUT:2024:0801.2UKL2.24.00; headnote: decisive is 'the place where the advertising is perceived as intended or can be expected'): a screen behind a petrol station's exterior window showed ads for two cigarette brands. The court read 'outdoor advertising' broadly (decisive is whether the ad can be perceived outside) and held that a petrol station is not commonly understood as a specialist tobacco retailer. OLG Celle (23 Jul 2026, 13 U 52/26, reported as notice of intended dismissal of appeal against a preliminary injunction): the § 20a sentence 2 TabakerzG exemption must be construed narrowly given youth and health protection; a kiosk oriented toward beverages is not a specialist retailer. Industry commentary argues outlets with more than 50% tobacco turnover qualify. Frequency of such violations is not quantified.
+
+### health-025: Alcohol billboard advertising in Germany is barely restricted by law: EUR 465 million ad spend in 2024 – German Cancer Research Center calls for a ban on outdoor alcohol advertising
+
+- Category: health
+- Impact score: 7
+- Year: 2026
+- Source type: government
+- File: data/health/health-025.md
+- Sources: https://www.dkfz.de/fileadmin/user_upload/Krebspraevention/Download/2026_Appell_DKFZ-an-CDU_Werbeschranken.pdf ; https://dkfz.de/de/krebspraevention/Downloads/pdf/PB/PB_2024_Schluss-mit-der-Manipulation.pdf ; https://www.dkfz.de/de/krebspraevention/Downloads/pdf/AdWfdP/AdWfdP_2023_Zustimmung-Verbot-Werbung-fuer-alkoholische-Getraenke_2022-2023.pdf
+- Summary: The German Cancer Research Center (DKFZ) documents that alcohol advertising in Germany is ubiquitous on TV, radio, cinema, online and on billboards, restricted essentially only by industry self-regulation. Producers spent EUR 465 million on advertising in 2024 according to industry data. The DKFZ calls, among other things, for a ban on outdoor alcohol advertising.
+- Finding: DKFZ appeal (2026): alcohol producers spent EUR 465 million on advertising in 2024 (figure from the spirits industry association BSI; total spend, no outdoor breakdown). More than 14,000 deaths per year from wholly alcohol-attributable diseases; societal costs about EUR 57 billion per year versus about EUR 3 billion alcohol tax revenue; more than 6,500 hospital admissions of 10–17-year-olds for acute alcohol poisoning in 2024 (a long-term declining figure). Policy brief 2024: beer, wine and spirits advertising is ubiquitous including on posters; voluntary industry commitments are judged ineffective. DKFZ surveys: 68% (2022) and 64% (2023) support a comprehensive advertising and sponsorship ban; recommendation explicitly includes banning outdoor alcohol advertising. Causal claims rely on cited longitudinal literature, not new DKFZ data.
+
+### health-026: German states' interim evaluation of the 2021 State Treaty on Gambling: expert advisory board calls the expansion of gambling advertising 'extremely critical'; addiction services call for a ban on perimeter and shirt advertising
+
+- Category: health
+- Impact score: 7
+- Year: 2024
+- Source type: government
+- File: data/health/health-026.md
+- Sources: https://www.im.nrw/system/files/media/document/file/zwischenbericht-zur-evaluation-glustv-2021.pdf ; https://www.presseportal.de/pm/118695/6286622
+- Summary: The 2021 State Treaty on Gambling largely legalised advertising for online gambling and sports betting in Germany. In the Länder's official interim evaluation (January 2024), the statutory expert advisory board calls this expansion 'extremely critical'; addiction counselling services report that advertising acts as a separate risk factor and relapse trigger for people with gambling problems and call, among other things, for a ban on perimeter and shirt advertising.
+- Finding: The report lists posters, ambient media (e.g. public transport info screens) and transport media (ads on buses and trains) among gambling advertising channels; measured ad spend fell from EUR 929m to EUR 495m between 2018 and 2022 (−47%), excluding social media and sponsorship. Advisory board: the far-reaching expansion of gambling advertising enabled by GlüStV 2021 is to be viewed as extremely critical; study results suggest adolescents, especially problem gamblers among them, are addressed by advertising. The Länder note that the ban on betting ads during live broadcasts may largely miss its goal given extensive use of umbrella-brand advertising, and that ad volume may normalise betting. Counsellors: advertising is a separate risk factor contributing to relapse dynamics; they call for a ban on perimeter and shirt advertising. Caveat: practitioners disagree whether advertising independently contributes to addiction onset; these are expert judgements, not an effect study; the GGL-commissioned impact study was pending.
+
+### health-027: Lower Saxony gambling counselling data 2024: about one third of clients report a strong advertising influence on continued gambling
+
+- Category: health
+- Impact score: 6
+- Year: 2025
+- Source type: grey-literature
+- File: data/health/health-027.md
+- Sources: https://idw-online.de/de/news861252 ; https://www.im.nrw/system/files/media/document/file/zwischenbericht-zur-evaluation-glustv-2021.pdf
+- Summary: The annual client documentation of outpatient gambling counselling services in Lower Saxony (analysed by the University of Bremen, 2025) shows that many clients experience advertising as a relevant influence on starting and especially on continuing to gamble, with digital channels cited most often.
+- Finding: 876 cases from 24 counselling centres (2024). Among clients with multiple contacts, 147 of 529 valid answers (about 28%) reported a rather strong to very strong advertising influence on starting, and 126 of 378 (about 33%) a strong influence on continuing. Among those strongly influenced, 63% named internet advertising, 51% social media campaigns, 44% personalised advertising; TV advertising was named disproportionately by more highly educated clients. Outdoor/poster/stadium advertising is not reported separately. Self-reports; the authors state no causal inference is possible and conclude regulation should not only address first contact.
+
+### health-028: Longitudinal study of 4,529 German adolescents: exposure to e-cigarette advertising is associated with subsequent initiation of e-cigarettes, cigarettes and hookah
+
+- Category: health
+- Impact score: 7
+- Year: 2020
+- Source type: peer-reviewed
+- File: data/health/health-028.md
+- Sources: https://pubmed.ncbi.nlm.nih.gov/31855726/ ; https://pubmed.ncbi.nlm.nih.gov/30510958/ ; https://www.eurekalert.org/news-releases/588785
+- Summary: In an IFT-Nord cohort of 4,529 German students (mean age 12.5), higher contact with e-cigarette advertising was associated with higher rates of first use of e-cigarettes, conventional cigarettes and hookah one year later. Data were collected when e-cigarettes could still be advertised on billboards in Germany (outdoor ban only from 2024).
+- Finding: Adjusted for age, gender, school type, subjective SES, sensation seeking, lifetime smoking and peer use, higher ad contact was associated with initiation of e-cigarettes (aOR 1.37, CI 1.04–1.81), cigarettes (aOR 1.44, CI 1.09–1.91) and hookah (aOR 1.82, CI 1.37–2.42). About 14% of baseline never-users initiated e-cigarettes within one year. The cross-sectional companion study (n=6,902) found 38.8% of students had been exposed to e-cigarette ads, with a clear exposure-behaviour link but no causal interpretation possible. Limitations: self-reported recall of three ad images; channel (billboard vs online) not distinguished; observational design.
+
+### reg-046: BfN Report 772 (2026): Section 41a of Germany's Nature Conservation Act still not in force — study proposes first luminance caps for self-luminous advertising displays
+
+- Category: regulation
+- Impact score: 7
+- Year: 2026
+- Source type: government
+- File: data/regulation/reg-046.md
+- Sources: https://bfn.bsz-bw.de/frontdoor/index/index/docId/2197 ; https://www.gesetze-im-internet.de/bnatschg_2009/__23.html
+- Summary: A 2026 study funded by Germany's Federal Agency for Nature Conservation (BfN) and carried out by IGB Berlin confirms that Section 41a of the Federal Nature Conservation Act (inserted by the 2021 Insect Protection Act) only enters into force once an implementing ordinance is issued, which had not happened at publication. The study lays the scientific and legal groundwork for that ordinance and proposes, for the first time, concrete maximum luminance values for self-luminous and illuminated advertising installations.
+- Finding: Using an ecological risk assessment, the authors report that even very small amounts of artificial light cause relevant impacts, and that there are currently hardly any legally binding requirements on light use. For self-luminous advertising (e.g., LED/DOOH screens) they propose tiered caps by ambient brightness, panel size and protection category, e.g. 50 cd/m² mean luminance where ambient luminance is below 1 cd/m² (category S1), down to 1–10 cd/m² in the most sensitive category (S6). They note such displays run at very high luminance during the day and need a transition rule for dusk and night. The existing ban on new illuminated advertising in nature reserves (Section 23(4) BNatSchG, fines up to EUR 50,000) is described as having 'considerable protection gaps'. Caveat: these are regulatory proposals, not binding limits.
+
+### reg-047: Bavaria: ban on illuminated advertising outside built-up areas (Art. 9(2) BayImSchG) — state government reports only 16 installations removed by order and no enforcement programme
+
+- Category: regulation
+- Impact score: 5
+- Year: 2021
+- Source type: government
+- File: data/regulation/reg-047.md
+- Sources: https://www.bayern.landtag.de/www/ElanTextAblage_WP18/Drucksachen/Schriftliche%20Anfragen/18_0016572.pdf ; https://www.gesetze-bayern.de/Content/Document/BayImSchG-9 ; https://www.gesetze-bayern.de/Content/Document/BayNatSchG-11a
+- Summary: Since 2019 Bavaria has banned illuminated or light-emitting advertising in undeveloped outer areas (Section 35 Federal Building Code); municipalities may allow exceptions until 23:00 at most for restaurants and on-premises businesses (Art. 9(2) Bavarian Immission Control Act). Art. 11a of the Bavarian Nature Conservation Act bans sky beamers. Answering a parliamentary question in February 2021, the state environment ministry reported that only 16 such advertising installations had been removed by official order and that no dedicated enforcement programme was planned.
+- Finding: Ministry answer of 3 Feb 2021 (Landtag printed paper 18/16572): 16 illuminated advertising installations in outer areas removed by official order; the share of illuminated advertising located in outer areas cannot be determined with reasonable effort; six municipal exemptions granted, all to businesses; 45 sky beamers still operating (33 in Garmisch-Partenkirchen district); 317 public building facades lit after 23:00; no plan to extend the advertising ban to built-up areas; no effectiveness study; 'a separate control programme is not indicated'. Caveat: preliminary data as of January 2021.
+
+### reg-048: Baden-Württemberg (Sec. 21 Nature Conservation Act): advertising installations banned in outer areas, facade lighting of all buildings banned April–September — Karlsruhe regional authority, 2026
+
+- Category: regulation
+- Impact score: 5
+- Year: 2026
+- Source type: government
+- File: data/regulation/reg-048.md
+- Sources: https://rpk.baden-wuerttemberg.de/fileadmin/RP-Internet/Karlsruhe/Abteilung_5/Referat_56/Lichtverschmutzung/PM/PM_Fassenbeleuchtung_-_Insektenschutz_vom_30.03.2026.pdf ; https://www.landtag-bw.de/resource/blob/249096/4bb802ad4d2238400e43b99f3ea50635/16_8272_D.pdf ; https://dejure.org/gesetze/NatSchG/21.html
+- Summary: Baden-Württemberg's Nature Conservation Act (Sec. 21) contains one of Germany's strictest state rules on light pollution: advertising installations, sky beamers and similar devices are generally prohibited in outer (undeveloped) areas, and facade lighting of buildings is banned all day from 1 April to 30 September and from 22:00 to 06:00 from 1 October to 31 March. According to the Karlsruhe regional authority (March 2026), the facade ban has applied to all buildings, including commercial ones, since 2023.
+- Finding: Sec. 21(4): advertising installations are inadmissible in outer areas, with exceptions (on-premises advertising, trade fairs, airports, motorway service areas, sports grounds) if no significant harm to nature and landscape. Sec. 21(2): facade lighting banned all day April–September and 22:00–06:00 October–March, with safety exceptions and case-by-case exemptions. Sec. 21(9) empowers the state to regulate illuminated advertising in outer areas by ordinance. The 2020 bill (printed paper 16/8272) estimated EUR 0.27 million annual electricity savings for public facades alone. The authority cites insect attraction, melatonin suppression and energy waste, noting LED efficiency gains are often not used for savings. Caveat: the facade rule covers floodlit facades; it does not explicitly address self-luminous screens, and inner-city illuminated advertising is not time-restricted by Sec. 21.
+
+### res-014: Hamburg Senate (printed paper 22/9057): digital ad panel uses 2,300–20,000 kWh/year per operators vs. 500–700 kWh for analogue — digitisation exempted by agreement from building-code ban on changing-light advertising
+
+- Category: resources
+- Impact score: 7
+- Year: 2022
+- Source type: government
+- File: data/resources/res-014.md
+- Sources: https://www.buergerschaft-hh.de/parldok/dokument/80770/genehmigung_fuer_beleuchtete_rotierende_und_vor_allem_fuer_digitale_werbetraeger_monitore_im_oeffentlichen_raum.pdf ; https://taz.de/Hoher-Stromverbrauch-von-Aussenwerbung/!5870457/
+- Summary: Answering a parliamentary question in August 2022, the Hamburg Senate, relying on data from operators Ströer/DSM and Wall, stated annual electricity use of digital advertising panels: 2,300–9,000 kWh for a 2–3.25 m² screen and 8,000–20,000 kWh for a 9 m² screen, versus 500–700 kWh for an analogue backlit panel. The Senate also confirmed that a contractual 'digitisation agreement' with the operators allows existing panels to be digitised even outside the zones where the building code permits changing-light advertising.
+- Finding: Senate figures: small digital panel = 1.2–4.7 single-person households; large 9 m² = 4.2–10.5 households; analogue panel = 0.26–0.36 households, i.e. roughly 3–18 times more electricity for a small digital screen (own calculation from Senate ranges). No total 2021 consumption given. Districts generally do not record digital-advertising permits statistically. Despite Sec. 13(3) no. 5 Hamburg Building Code restricting changing-light advertising to designated zones, the digitisation agreement (2014, updated 2021) can also cover panels outside those zones. Caveat: operator-supplied figures, not city measurements; operators claim 100% renewable electricity.
+
+### env-018: Nature Cities 2025 (GFZ / Ruhr University Bochum): in German city centres more light sources serve advertising and decoration than street lighting — 78 million lights still on at midnight
+
+- Category: environment
+- Impact score: 7
+- Year: 2025
+- Source type: peer-reviewed
+- File: data/environment/env-018.md
+- Sources: https://www.nature.com/articles/s44284-025-00239-5 ; https://idw-online.de/de/news853842
+- Summary: A 2025 Nature Cities study led by Christopher Kyba (GFZ / Ruhr University Bochum) used citizen scientists to count and classify 234,044 light sources, mainly in Germany. It finds that in German city centres more light sources are used for advertising and aesthetic purposes than for street lighting, with roughly one illuminated sign and one shop window per streetlight in the early evening, and estimates that 78 ± 3 million light sources remain lit at midnight across Germany.
+- Finding: Sign density (illuminated signs, self-luminous signs and video screens) rises faster with satellite radiance than streetlight density; in commercial and industrial areas over a quarter of signs were reported as exceptionally bright. Many signs switch off late at night but their relative share stays similar. The authors cite French advertising switch-off rules as a way to cut emissions without harming advertisers. Caveats: the study counts light sources, not emitted light flux, so it does not quantify advertising's share of total light emissions; private windows are the most common source overall; brightness ratings are subjective; the Germany-wide figure is an extrapolation.
+
+### env-019: Bundestag Technology Assessment report on light pollution (printed paper 19/22433): media screens often run at high intensity without night-time dimming — advertising permits assess construction, not operation
+
+- Category: environment
+- Impact score: 6
+- Year: 2020
+- Source type: government
+- File: data/environment/env-019.md
+- Sources: https://dserver.bundestag.de/btd/19/224/1922433.pdf ; https://pardok.parlament-berlin.de/starweb/adis/citat/VT/18/SchrAnfr/s18-16691.pdf
+- Summary: The Bundestag's Office of Technology Assessment (TAB) report on light pollution (September 2020) treats advertising light as a distinct category and states that media screens and media facades in cities are often run at high light intensities to remain visible by day and frequently are not dimmed at night. It also finds that permitting of advertising installations focuses mainly on construction rather than operation.
+- Finding: Printed paper 19/22433: media screens are 'often operated at high light intensities to be visible during the day; a reduction at night often does not take place'. Revenue from illuminated outdoor advertising in Berlin grew 307% between 2007 and 2012 (Senate figure). Permits focus on construction, not operation; e.g. in Berlin whether an illuminated ad moves or flashes plays 'no explicit role'. The report cites a glare limit of 730 cd/m² from the German Commission on Radiological Protection, to be lowered for older people, and lower luminance in darker areas. The Berlin Senate confirmed in 2018 there are 'so far no requirements' on energy efficiency of illuminated advertising. Caveat: 2020 report; later state laws not covered.
+
+### res-015: Braunschweig: 25 digital advertising displays on public land used 418,874 kWh in 2021 according to the city (operator figure) — about 16,800 kWh per unit
+
+- Category: resources
+- Impact score: 6
+- Year: 2023
+- Source type: investigative_journalism
+- File: data/resources/res-015.md
+- Sources: https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/
+- Summary: Responding to a council question in 2023, the city of Braunschweig confirmed, after consulting its contractor Ströer/DSM, that its 25 digital advertising displays on public land consumed an estimated 418,874 kWh in 2021 — about 16,800 kWh per unit on average. The city declined to remove them, citing revenue loss and displacement of advertising to private sites.
+- Finding: Per the local report of 6 Sept 2023: 25 digital displays, 2021 consumption 418,874 kWh (operator figure), i.e. ~16,755 kWh per unit (own calculation; format mix unknown). The council group equated this to about 180 single-person households (their framing). The city countered that printed leaflet advertising uses more resources and that Ströer states it mainly uses green electricity. The DSM/Ströer contract ran to 30 June 2024 with a re-tender in preparation. Caveats: secondary report; operator data; original council document not directly accessible.
+
+### reg-049: Schleswig-Holstein (printed paper 20/2682, 2024): state government has no light-pollution data — advertising lighting only addressable via non-binding LAI guidance, further measures 'not yet finalised'
+
+- Category: regulation
+- Impact score: 4
+- Year: 2024
+- Source type: government
+- File: data/regulation/reg-049.md
+- Sources: https://ssw-sh.de/fileadmin/user_upload/daten/aktuelles/drucksache-20-02682_Lichtverschmutzung.pdf
+- Summary: Answering a parliamentary question in November 2024, the Schleswig-Holstein state government stated there are no statewide surveys of light pollution trends. As tools for municipalities, including for advertising installations, it points only to non-binding LAI guidance on light immissions and the BfN outdoor lighting guide; further measures are being planned but 'not yet finalised'.
+- Finding: No statewide data on affected areas or 2019–2023 trends; LAI guidance measures 'can be applied e.g. to advertising installations'; no legal norms for light in road construction; reductions in commercial areas are not reportable to the state; no cross-border cooperation; planning of further measures not finalised. Studies show light attracts migrating birds mainly in poor visibility. Caveat: advertising is mentioned only as an example; no data on it.
+
+### res-016: German Environment Agency: Germany clearly misses EU e-waste collection target — 28.7% vs 65% (2024); screens a separate category with 138,541 t placed on the market
+
+- Category: resources
+- Impact score: 4
+- Year: 2026
+- Source type: government
+- File: data/resources/res-016.md
+- Sources: https://www.umweltbundesamt.de/daten/ressourcen-abfall/verwertung-entsorgung-ausgewaehlter-abfallarten/elektro-elektronikaltgeraete ; https://www.umweltbundesamt.de/daten/umweltzustand-trends/ressourcen-abfall/verwertung-entsorgung-ausgewaehlter-abfallarten/bildschirme-lampen
+- Summary: According to the German Environment Agency (UBA), Germany collected only 28.7% of waste electrical and electronic equipment in reporting year 2024, against an EU minimum collection target of 65% in force since 2019, and well below 2019–2021 levels. For the screens category (displays over 100 cm²), 138,541 t were placed on the market and 83,280 t collected in 2024.
+- Finding: UBA: the 65% target 'was clearly missed at 28.7%'. Screens 2024: 138,541 t placed on market, 83,280 t collected, ~88.3% preparation for reuse + recycling. Caveats: statistics do not distinguish advertising displays; the screens category performs better than average (~60% collected vs. same-year placed-on-market, own calculation, not the official three-year-average method); coverage of B2B large-format displays is unclear.
+
+### pol-026: Berlin: 'Berlin Werbefrei' popular petition fails in 2026 after an eight-year procedure — Senate's rejection cited ~€350m in advertising-concession revenue
+
+- Category: politics
+- Impact score: 6
+- Year: 2026
+- Source type: government
+- File: data/politics/pol-026.md
+- Sources: https://www.berlin.de/wahlen/pressemitteilungen/2026/pressemitteilung.1673504.php ; https://www.parlament-berlin.de/adosservice/19/IIIPlen/vorgang/d19-2618.pdf ; https://www.berlin.de/wahlen/abstimmungen/volksbegehren-werbefrei/allgemeine-informationen/artikel.1620202.php ; https://taz.de/Volksentscheid-in-Berlin/!6135602/
+- Summary: The 'Berlin Werbefrei' initiative sought a popular law banning digital and backlit outdoor advertising in Berlin's public space and commercial advertising in public institutions. After the Senate refused admission in 2019, the Berlin Constitutional Court (18 Nov 2020, VerfGH 173/19) found no breach of the single-subject rule; the Senate only admitted the petition in August 2025 while rejecting it on the merits. The petition failed the quorum in May 2026.
+- Finding: Per the state returning officer (22 May 2026), 46,333 signatures were submitted against a required 173,961 (7% of 2,485,161 eligible voters); of 27,736 checked, 23,046 were valid. The Senate's statement (Drs. 19/2618, 13 Aug 2025) cited ~€350m revenue over the terms of Berlin's 2019 advertising-rights contracts (10–15 years), >€20m/year at stake, possible compensation claims 'in the multi-million range', and BVG losses 'in the double-digit millions'; it also cited an industry association (FAW) figure of €270m gross OOH revenue in Berlin (2017). The official cost estimate printed on signature forms states €48.5m/year in lost revenue; according to taz the Senate initially listed €325m including €275m industry losses, which the initiative challenged before the Constitutional Court (court decision itself not reviewed). Caveat: the failure also shows insufficient mobilisation.
+
+### pol-027: Hamburg 2025: industry association ran image campaign on screens on state land during the 'Hamburg Werbefrei' petition — Constitutional Court rejects urgent application; petition fails
+
+- Category: politics
+- Impact score: 6
+- Year: 2025
+- Source type: court_ruling
+- File: data/politics/pol-027.md
+- Sources: https://www.hamburgisches-verfassungsgericht.de/fileadmin/documents/judgements/2025/hverfg_5-25_beschluss_2025-05-06_anonymisiert.pdf ; https://www.hamburg.de/resource/blob/890736/1532bedd9b6b5874e5b78682dcc155cf/uebersicht-ueber-volksabstimmungen-in-hamburg-data.pdf ; https://taz.de/Stimmen-sammeln-fuer-Volksbegehren/!6078844/
+- Summary: 'Hamburg Werbefrei' sought a popular law banning digital outdoor advertising. During the petition signature period (23 Apr–13 May 2025), the industry association FAW ran its image campaign 'More than advertising – outdoor advertising makes it possible' (from 20 Mar 2025) on digital screens of two member companies, including on state land and in Hamburger Hochbahn stations and trains. The Hamburg Constitutional Court rejected the initiative's urgent application as manifestly inadmissible (6 May 2025). The petition failed.
+- Finding: Per the facts recited in HVerfG 5/25, Hamburg had granted the two companies exclusive rights to advertise on state land via concession contracts; the FAW campaign ran on these screens. Hamburg's finance senator urged citizens on LinkedIn (13 Apr 2025) not to sign. The court did not rule on the merits: interim relief is unavailable, review only after the petition concludes. Official record: petition 'did not come about'; ~66,000 signatures (5%) were required per taz. FAW's managing director told taz the timing was coincidental and the campaign had been planned for 2024.
+
+### pol-028: Bundestag Lobby Register: OOH association B|A|M (formerly FAW) funded by ~€1m in member fees with Ströer and Wall as major contributors — interest areas incl. emission control and food
+
+- Category: politics
+- Impact score: 4
+- Year: 2026
+- Source type: government
+- File: data/politics/pol-028.md
+- Sources: https://www.lobbyregister.bundestag.de/media/d5/57/790442/Lobbyregister-Registereintraege-Detailansicht-R003791-2026-06-30_12-45-02.pdf ; https://www.lobbyregister.bundestag.de/media/f7/e7/785367/Lobbyregister-Registereintraege-Detailansicht-R005503-2026-06-29_15-55-45.pdf ; https://www.lobbyregister.bundestag.de/media/08/92/785368/Lobbyregister-Regelungsvorhaben-Detailansicht-RV0002234-2026-06-29_15-55-45.pdf
+- Summary: The German OOH industry association (formerly FAW, now B|A|M Bundesverband Aussenmedien, R003791) and market leader Ströer (R005503) are registered in the Bundestag Lobby Register, documenting funding, staff and policy areas of their federal lobbying.
+- Finding: B|A|M (as of 30 Jun 2026, FY2025): lobbying spend €90,001–100,000, 1.5 FTE; member fees €990,001–1,000,000, with Ströer Media Deutschland GmbH and Wall GmbH (JCDecaux) each listed as paying >€10,000 and >10% of the total; 53 members; interest areas incl. advertising, emission control, digitalisation, press freedom, agriculture & food; no specific legislative project listed. Ströer SE (29 Jun 2026, FY2025): €90,001–100,000, 2.25 FTE, 17 interest areas incl. 'political life, parties', climate, biodiversity, road traffic, urban development; one listed project: a 'fundamental right to advertise in public space' vs. the Children's Food Advertising Act (filed 14 Jun 2024). Caveat: self-reported ranges, federal level only.
+
+### pol-029: Berlin Administrative Court 2026: €2.35m in-kind donation of 6,395 large-format billboards for the AfD in the 2025 federal election was unlawful — true donor unidentifiable
+
+- Category: politics
+- Impact score: 7
+- Year: 2026
+- Source type: court_ruling
+- File: data/politics/pol-029.md
+- Sources: https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1669167.php ; https://www.bundestag.de/parlament/praesidium/parteienfinanzierung/fundstellen50000/2025/2025-inhalt-1032412 ; https://correctiv.org/aktuelles/parteispenden/2025/02/06/einfluss-bundestagswahl-millionenspende-afd-werbeplakate/
+- Summary: Ahead of the February 2025 federal election, an Austrian national financed 6,395 large-format billboards supporting the AfD; the party reported an in-kind donation of €2,349,906.62. The Bundestag President ordered the AfD to surrender the amount (Aug 2025). On 7 May 2026 the Berlin Administrative Court largely dismissed the AfD's suit: the donation was unlawful because the true donor could not be identified.
+- Finding: Per VG Berlin (VG 2 K 410/25): third-party-funded poster campaign costs are a donation; the Party Act bans donations whose donor is unidentifiable. Indicators for a different (German) true donor: a €2.6m 'gift' transfer to the Austrian in late Dec 2024, the AfD notice of a slightly smaller donation days later, a gift contract without apparent motive, timing with the snap election. Party fault is irrelevant; the party could not have recognised the straw-donor arrangement. The ~€2.35m stays with the Bundestag. Appeal possible (not final).
+
+### pol-030: Bremen: exclusivity clause in Ströer advertising-rights contract shapes permit decisions — Senate refuses third-party displays over damages risk; sports office without own ad revenue on municipal pitches since 2011
+
+- Category: politics
+- Impact score: 6
+- Year: 2022
+- Source type: government
+- File: data/politics/pol-030.md
+- Sources: https://rathaus.bremen.de/sixcms/media.php/13/top%2010_20221115_Petition_Ablehnung_LED_Werbeflaechen.pdf ; https://www.rathaus.bremen.de/sixcms/media.php/13/20250325_top%2019_Werbung_auf_oeffentlichen_Sportplaetzen.pdf ; https://bau.bremen.de/sixcms/media.php/13/BdV_S_Dienstleistungskonzession_Endf.pdf
+- Summary: Bremen granted exclusive advertising rights on public land to Deutsche Telekom in 2011; Ströer took over the terms via a tripartite contract in 2016. In 2022 the Senate refused a private applicant's smaller, more efficient LED display, partly because Ströer could sue for damages; in 2025 it stated that the sports office has issued no advertising permits and earned no revenue on municipal sports grounds since 2011, referring requests to Ströer.
+- Finding: Senate (15 Nov 2022): the contract grants 'the sole right of the contracting partner to place third-party advertising in public space'; approval would risk 'that Ströer would sue the city for damages'; other legacy displays would be refused on renewal due to the exclusivity clause. Senate (25 Mar 2025): perimeter advertising on municipal sports grounds 'can be provided by Ströer'; clubs displaying ads do so without permit (exceptions: Werder Bremen via contract with Ströer; two clubs with Ströer exemptions); 'since 2011 no permits issued or revenue generated' by the sports office. The 2010/11 award set a minimum rent of €3.9m/year plus turnover share (current figure not found). Senate's counter-view: the contract enables content control and limits third-party advertising.
+
+### pol-031: Munich 2025: city booked Ströer-operated U-Bahn infoscreens to campaign before the Olympics referendum — administration refuses to disclose MVG advertising contracts citing trade secrets
+
+- Category: politics
+- Impact score: 5
+- Year: 2026
+- Source type: government
+- File: data/politics/pol-031.md
+- Sources: https://www.muenchen-transparent.de/dokumente/9652645/datei ; https://www.muenchen-transparent.de/dokumente/9304214/datei ; https://www.muenchen.de/aktuell/olympia-buergerentscheid-ob-dieter-reiter-verkuendet-klare-mehrheit-fuer-olympiabewerbung
+- Summary: Ahead of Munich's 26 Oct 2025 council-initiated referendum on an Olympic bid, the city booked airtime on Ströer-operated infoscreens in U-Bahn stations for 'OlympiJA' spots. A council faction (ÖDP/München-Liste) sought to classify this as impermissible political advertising and have MVG and Ströer warned. The city's economic department rejected this on 10 Apr 2026 and refused to disclose the contract wording.
+- Finding: Per the department's reply: the city 'booked airtime at usual municipal rates with the infoscreen operator (Ströer)'; spots carried the 'OlympiJA' mark, a vote reminder and a QR code to the city's bid site. City and MVG consider this a presentation of the council's view, not party-political advertising; MVG contracts ban advertising by parties and party-political groups, unchanged. Contract wording withheld 'for reasons of confidentiality and protection of trade secrets'. MVG says opponents never requested airtime. Referendum result per the city: 66.4% yes, 42.0% turnout. No legal violation established.
+
+### culture-010: Administrative Court Cottbus (2026): billboard for third-party advertising 130 m from a listed station building is impermissible because it would impair the monument
+
+- Category: culture
+- Impact score: 5
+- Year: 2026
+- Source type: court_ruling
+- File: data/culture/culture-010.md
+- Sources: https://gerichtsentscheidungen.brandenburg.de/gerichtsentscheidung/28728 ; https://www.gesetze-bayern.de/Content/Rtf/Y-300-Z-BECKRS-B-2021-N-167?all=False
+- Summary: The Administrative Court of Cottbus dismissed an action for a building permit for a static, unlit 2.80 m × 3.80 m billboard for rotating third-party advertising in Mittenwalde, about 130 m from a listed railway station building.
+- Finding: The court found violations of both the building-code prohibition on disfigurement and the monument-law protection of a monument's surroundings. Despite the ~130 m distance, there was a relevant line of sight across open land; the size and exposed position of the sign would substantially impair the monument's appearance, and because third-party advertising is not tied to this location, the applicant's interest did not prevail. Limitations: single first-instance ruling on a conventional (non-digital) sign; the court left open whether there was an impermissible clustering of signs.
+
+### urban-013: Administrative Court Munich (2025): 90 m² LED-lit advertising banner on a firewall disfigures a uniform streetscape and acts "like a foreign body"
+
+- Category: urban
+- Impact score: 4
+- Year: 2025
+- Source type: court_ruling
+- File: data/urban/urban-013.md
+- Sources: https://www.gesetze-bayern.de/Content/Rtf/Y-300-Z-BECKRS-B-2025-N-27511?all=False
+- Summary: The Administrative Court of Munich dismissed an action for a permit for a roughly 90 m² advertising banner lit by three LED spotlights on a windowless firewall (about 3rd–5th floor), with creatives changing monthly or fortnightly.
+- Finding: The refusal was upheld solely on the Bavarian building-code prohibition of disfigurement of the street and townscape (Art. 8 sentence 2 BayBO). The test is an average observer open to aesthetic impressions who would perceive the sign as burdensome or displeasing (para. 19). The street is characterised by uniform eaves heights and ground-floor shopfronts; the sign "dominates the surroundings by its size" (para. 23). Limitations: single first-instance ruling; lit banner rather than a digital screen; the street is not a listed monument.
+
+### reg-050: Regensburg (2024): new advertising bylaw bans moving images on digital advertising displays city-wide and digital advertising displays entirely in residential areas
+
+- Category: regulation
+- Impact score: 5
+- Year: 2024
+- Source type: government
+- File: data/regulation/reg-050.md
+- Sources: https://www.regensburg.de/sixcms/media.php/140/17.4.1.pdf
+- Summary: In 2024 the City of Regensburg replaced its 2003 advertising bylaw and added specific requirements for digital advertising displays (§ 5). The bylaw covers the city area except a zone delimited in its annexes (the relevant passage is partly illegible in the published PDF; the old-town ensemble appears to be regulated separately).
+- Finding: § 5(1): digital advertising displays may not show moving images, films, cinemagraphs or scrolling text; transitions only by soft cross-fade; no glare, brightness must adapt to ambient light, LAI light-immission guidance applies. In mixed-use zones, image changes more frequent than every 15 seconds are prohibited (§ 7). In predominantly residential zones digital advertising displays are prohibited entirely (§ 8(1) no. 3(i)). Signs that substantially impair townscape-defining sightlines are prohibited (§ 4). Violations can be fined up to EUR 500,000 under Art. 79 BayBO (§ 11); exemptions under Art. 63 BayBO remain possible (§ 10). Limitation: the bylaw records the city's assessment, not empirically measured harm.
+
+### equity-007: Berlin jury against discriminatory and sexist advertising: 76 complaints in 2022, mostly about sexualised depictions of women; poster advertising the most common medium
+
+- Category: equity
+- Impact score: 5
+- Year: 2022
+- Source type: government
+- File: data/equity/equity-007.md
+- Sources: https://www.berlin.de/sen/lads/beratung/diskriminierung/diskriminierende-werbung/taetigkeitsbericht-2022-der-jury-gegen-diskriminierende-werbung_barrierefrei.pdf ; https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-20002.pdf ; https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-20658.pdf
+- Summary: Berlin's Senate adopted a framework against discriminatory and sexist advertising on 8 Sept 2020; a ban on such advertising on Berlin state-owned advertising space has applied since 2019 according to the report. A jury constituted in 2021 assesses public complaints.
+- Finding: 76 complaints were received in 2022; 38 were within scope, of which 15 were rated discriminatory by at least a simple majority and 11 had critical elements. Most complaints concerned gender discrimination, mostly sexualised depictions of women without product relevance; 13 concerned ethnic origin/racist attribution. Most reported ads were offline (e.g. posters, flyers, radio, vehicle ads). Advertisers were contacted in 26 cases: 54% positive outcome, 35% no response by report closing. By 15 July 2024 the jury had assessed 97 cases and contacted 61 advertisers. Counter-points: assessments are not legally binding, ignoring them has no consequences, and the Senate has no plans to make them binding; the jury is politically contested. Complaint counts reflect perception, not prevalence.
+
+### reg-051: Munich and Cologne exclude sexist advertising from municipal advertising space via advertising-use contracts; on private sites they can only appeal
+
+- Category: regulation
+- Impact score: 4
+- Year: 2025
+- Source type: government
+- File: data/regulation/reg-051.md
+- Sources: https://stadt.muenchen.de/infos/sexistische-werbung.html ; https://www.stadt-koeln.de/leben-in-koeln/soziales/gleichstellung/sexistische-werbung-koeln-nein-danke
+- Summary: Munich's city council decided in 2018 not to tolerate sexist advertising; it is not allowed on municipal space and contract partners of municipal advertising-use agreements commit not to provide space for it. Cologne states it explicitly rejected advertising with sexist messages when concluding its advertising-use contract (public streets, subway/light-rail areas, city-owned land and car parks).
+- Finding: Munich uses six criteria (e.g. reducing women to one-sided stereotyped roles, sexual attractiveness unrelated to the product, depicting violence against women and children); complaints have been handled by a Sexism Unit since spring 2025. For non-municipal sites the city only informs advertisers and asks them to desist. Cologne requires immediate removal on contract sites; for private property and vehicles it can only appeal. Limitations: neither city publishes case numbers; effectiveness is not evaluated; brothel advertising is not generally banned in Cologne.
+
+### priv-010: Databroker Files (2024): free sample of about 3.6 billion location points from Germany linked to about 11 million advertising IDs revealed visits to clinics, prisons and brothels
+
+- Category: privacy
+- Impact score: 7
+- Year: 2024
+- Source type: investigative_journalism
+- File: data/privacy/priv-010.md
+- Sources: https://netzpolitik.org/2024/databroker-files-firma-verschleudert-36-milliarden-standorte-von-menschen-in-deutschland ; https://datenschutzarchiv.org/fileadmin/Dokumente/2025/TB_Hamburg_LfD_34_2025_de.pdf
+- Summary: netzpolitik.org and BR obtained, free of charge via a Berlin-based data marketplace, a sample dataset from a US data broker containing about 3.6 billion location points from phones in Germany over about two months in late 2023, linked to about 11 million Apple/Google advertising IDs.
+- Finding: The data reportedly came from apps and was linked to advertising IDs; the broker did not name source apps. Devices could be located at psychiatric and addiction clinics, prisons (e.g. 272 IDs at JVA Plötzensee) and brothels/swinger clubs, with some profiles traceable to probable home addresses. Berlin's data protection commissioner considered valid consent "extremely unlikely" but called enforcement against foreign brokers a "blunt sword"; the designated federal commissioner spoke of a "legal protection gap". Limitations: IDs may be duplicated (11 million IDs ≠ 11 million people) and the data contain errors; the investigation concerns the mobile ad ecosystem generally, not DOOH operators; use of this data by OOH firms is not shown.
+
+### priv-011: Hamburg and NRW data protection authorities (2025 activity reports): apps passed precise location data to advertising partners without valid consent; NRW opened fine proceedings
+
+- Category: privacy
+- Impact score: 6
+- Year: 2026
+- Source type: government
+- File: data/privacy/priv-011.md
+- Sources: https://datenschutzarchiv.org/fileadmin/Dokumente/2025/TB_Hamburg_LfD_34_2025_de.pdf ; https://datenschutzarchiv.org/fileadmin/Dokumente/2025/TB_Nordrhein-Westfalen_LfD_2025_de.pdf
+- Summary: Following the Databroker Files, Hamburg's DPA examined a Hamburg dating app that transmitted precise location data to advertising partners via real-time bidding despite consent not having been given. NRW's DPA found that an online service had unlawfully forwarded location data to third parties for advertising for years and opened fine proceedings in 2025.
+- Finding: Hamburg: privacy information did not match actual data flows; sharing with ad services was enabled by default contrary to Art. 25(2) GDPR; location data kept flowing even after the "accept" button was removed. The provider stopped the sharing after being confronted (no fine reported). NRW: triggered by leaked data from US broker Gravy Analytics; the authority cites lack of a legal basis and warns that free trade of such data in ad networks and auction platforms leads to complete loss of control. Limitations: companies are not named in the reports; this concerns app/online advertising, not outdoor advertising; the outcome of the NRW fine proceedings is open.

@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-05-02",
+  "last_updated": "2026-12-04",
   "purpose": "Manual verification overlay for claims that are legally, temporally, or source-quality sensitive. This file does not replace the source URLs in claim Markdown; it records audit decisions for agent ingestion.",
   "status_values": {
     "verified": "Primary source or high-quality independent source supports the claim as written.",
@@ -89,9 +89,9 @@
     },
     "reg-022": {
       "status": "corrected",
-      "checked": "2026-05-02",
+      "checked": "2026-12-04",
       "source_checked": "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/",
-      "note": "Claim supported by DUH press release and independent trade coverage, but source is not the court judgment itself. Wording tightened from broad 'OOH greenwashing banned' to fossil-fuel climate-neutrality claims being legally attackable."
+      "note": "Ruling facts (9 Aug 2024, 315 O 108/22, 1.1 ct/l, Peru/Indonesia offsets) confirmed. Removed the Greenpeace/DeSmog 63% figure (in neither cited source) and a duplicate corroborating entry that re-cited the DUH release as 'court_ruling'; added finality caveat and Shell's post-ruling wording change per WWFA."
     },
     "reg-023": {
       "status": "corrected",
@@ -101,9 +101,9 @@
     },
     "env-016": {
       "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.adzine.de/2022/09/energiesparverordnung-trifft-auf-unverstaendnis-bei-den-aussenwerbern/",
-      "note": "Previous wording incorrectly said the German government confirmed 113,000 MWh/year. The shutdown duty is government-backed via EnSikuMaV; the 113,000 MWh figure is an industry self-report and is now labelled accordingly."
+      "checked": "2026-12-04",
+      "source_checked": "https://www.buzer.de/s1.htm?a=11&g=EnSikuMaV",
+      "note": "invidis article says the opposite of 'industry points to high DOOH electricity use' (IDOOH argues DOOH is energy-efficient); the unsourced 113,000 MWh figure in EN removed. § 11 hours confirmed (22-16 Uhr, from 1 Oct 2022 22-6 Uhr); added exemptions (incl. bus shelters/stops) and validity 1 Sep 2022-15 Apr 2023; ordinance made primary source, invidis marked industry/non-independent; impact 9->7."
     },
     "env-001": {
       "status": "corrected",
@@ -119,15 +119,15 @@
     },
     "env-005": {
       "status": "corrected",
-      "checked": "2026-05-02",
+      "checked": "2026-12-04",
       "source_checked": "https://www.igb-berlin.de/en/news/light-pollution-reason-insect-decline",
-      "note": "Previous wording overstated causality and used the wrong year. Revised to credible/plausible link based on IGB's 2018 overview."
+      "note": "Added real authors (Grubisic, van Grunsven, Kyba, Manfrin, Hölker) and DOI 10.1111/aab.12440. 'Driver' softened to 'could be a reason' as in the source; labelled as review/spatial plausibility, not causal proof; removed implication that billboards were studied."
     },
     "env-006": {
-      "status": "verified",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.senckenberg.de/en/press-releases/the-dark-side-of-light-night-time-illumination-threatens-insects/",
-      "note": "Source supports 1,564 affected genes in Chironomus riparius larvae, delayed development, oxidative stress and reduced reproductive capacity. Year corrected to 2025."
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://pubmed.ncbi.nlm.nih.gov/39923976/",
+      "note": "Core numbers (1,564 genes, delayed development, oxidative stress, reduced fertility) confirmed. Added authors (Eberhardt, Doria, Bulut, Feldmeyer, Pfenninger) and DOI; specified lab design with constant light over one generation and labelled the 1%-after-200-days figure as a model projection."
     },
     "health-005": {
       "status": "verified",
@@ -185,15 +185,15 @@
     },
     "pol-012": {
       "status": "source_critique",
-      "checked": "2026-05-02",
-      "source_checked": "https://muddywatersresearch.com/research/sax/mw-is-short-stroeer/",
-      "note": "Commercial short-seller research with independent=false and documented conflict. Retain only as an allegation/market-event claim with careful hedging."
+      "checked": "2026-12-04",
+      "source_checked": "https://www.boerse-online.de/nachrichten/aktien/stroeer-aktie-bricht-nach-attacke-von-us-investor-um-18-prozent-ein-20270697.html",
+      "note": "Source remains non-independent short-seller research (source_critique). Report alleges overstated digital organic growth and self-dealing, not IFRS fraud — title/body corrected. 25%/45-min/€52→€35 figures replaced with sourced 'up to a third intraday, closed −18%'; Ströer's denial added from Börse Online/Börsen-Zeitung; Frankfurt prosecutor (only Wikipedia), 'no charges' and WiWo 2021 statements removed as unsourced; impact 8→5."
     },
     "pol-016": {
       "status": "source_critique",
-      "checked": "2026-05-03",
+      "checked": "2026-12-04",
       "source_checked": "https://www.stroeer.de/newsroom/presse/stroeer-2024-mit-rekordwerten-bei-umsatz-erstmals-ueber-2-milliarden-euro-und-ebitda/",
-      "note": "Operator source with independent=false. Retain only for Ströer's own reported 2024 revenue and strategy language; the ~80% German DOOH share remains an Invidis market estimate, not an audited company metric."
+      "note": "Ströer press release (06.03.2025) confirms €2.05bn revenue (preliminary, unaudited), ~41% DOOH share of core OOH, +11.5% organic OOH, +34% pDOOH and RBL Media consolidation wording; invidis (Florian Rotberg) confirms the estimated ~80% German DOOH revenue share, explicitly as an estimate. Operator source remains non-independent (see earlier source_critique)."
     },
     "eco-009": {
       "status": "source_critique",
@@ -217,6 +217,354 @@
       "status": "source_critique",
       "checked": "2026-05-02",
       "note": "Industry-funded report is the object of critique. Do not present as independent evidence for low OOH emissions."
+    },
+    "env-007": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.anl.bayern.de/publikationen/anliegen/doc/an41122voith_et_al_2019_lichtverschmutzung.pdf",
+      "note": "Source contradicted the headline: it calls light pollution 'wenig plausibel' as main cause of general insect decline and never mentions advertising/billboards. Rewritten to what the article says (considerable risk for nocturnal insects, recommendations), authors corrected to Voith & Hoiß, impact lowered 8->5."
+    },
+    "env-009": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.lanuk.nrw.de/fileadmin/lanuvpubl/3_fachberichte/30113.pdf",
+      "note": "Claim attributed to the report things it does not say (commercial lighting 'drives' light pollution, 'massive' biorhythm disruption, a 'Licht-Erlass', strict luminance limits and night switch-offs). Rewritten: report names big cities, industry and greenhouses as main sources and mentions large illuminated ads only as reduction potential under-captured by satellites; authors added, impact 8->5."
+    },
+    "env-015": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://archiv.otto-brenner-stiftung.de/fileadmin/user_data/stiftung/02_Wissenschaftsportal/03_Publikationen/AP66_Klimakiller_Vierseiter.pdf",
+      "note": "9,779 spots, 52 hours and 30.3% confirmed (TV + YouTube). Corrected product categories (sweets 86%, cars 78%, personal care 72% - not 'aviation and food'), added method (5 channels/20 YouTube channels, constructed weeks), labelled MStV breach as authors' assessment, removed unsourced Badvertising/initiative references and the claim that results apply equally to OOH; impact 9->7."
+    },
+    "env-017": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling",
+      "note": "62 Mt, +82%, 22.3%, 82 Mt by 2030, 2.6 Mt/yr and WHO 'up to 1,000 chemicals' confirmed. Removed unsourced plastics 'up to 1 million years', aluminium 50-500 years, cadmium/BFR list, '>75% uncontrolled' and DOOH lifespan figures (not in UNITAR/WHO); clarified the 1,000-chemicals figure refers to unsound recycling; impact 9->6."
+    },
+    "health-006": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.bwl.uni-hamburg.de/irdw/dokumente/kindermarketing2021effertzunihh.pdf",
+      "note": "92% refers to the share of food ads actually seen by children (avg. 8.4/day, 7.7 unhealthy), not ads 'directed at' children; TV share is 88% (not 89%); the '98% internet' figure is not in the report (85-93%); 15 ads/day applies only to media-using children. Source type changed from government to grey literature (funded project report), funders listed; impact 9->7."
+    },
+    "health-007": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.isi.fraunhofer.de/de/presse/2024/presseinfo-03-social-media-influencer-marketing-jugendliche-kritischer-konsum-schutz-noetig.html",
+      "note": "Source says 'up to 50 euros', not 'more than 50 euros'; 'DFG-funded' not in source and removed; title changed from 'bought because of influencer ads' to 'bought a product promoted by influencers'. Added sample (1,007 + 24 interviews), correlational design, source type grey literature; impact 7->5."
+    },
+    "health-017": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0000463",
+      "note": "Outdoor-ad scope (100 m around children's facilities, § 4(2) s.2 no.3 KLWG-E) and lobby entries RV0000463 (BAM) and RV0002234 (Ströer) confirmed with exact wording. Haucap et al. article is based on an opinion commissioned by the Markenverband - independent set to false; 'original draft' wording narrowed; draft history and open status added."
+    },
+    "res-003": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "http://web.archive.org/web/20260305210741/https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/09/20220928-cabinet-adopts-changes-to-energy-saving-ordinance.html",
+      "note": "Austria, France and Kurfürstendamm not supported by any checked source and removed; Spain narrowed to what AV Magazine reports (shops/offices after 22:00). Corrected hours (22-16 Uhr initially, 22-6 Uhr from 1 Oct 2022), added exemptions and validity; removed evaluative 'luxury'/'switched off first' framing; primary source now BMWK, AV Magazine (wrongly typed ngo) as trade press; impact 8->6."
+    },
+    "res-013": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://fink.hamburg/2022/11/licht-aus-werbung-raus/",
+      "note": "2,300-9,000 kWh is attributed by the article to manufacturer data (FAW website, Senate inquiry), not 'Hamburg city data' or a 'study'. Removed unsourced '24/7', modern/older-device interpretation and 'significant share of urban consumption' (article quotes expert estimate <0.1%); added other formats, Hamburg Werbefrei's own estimate and FAW response; impact 8->6."
+    },
+    "reg-006": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://link.springer.com/article/10.1007/BF02386023",
+      "note": "Source is Beier (1979), J Consum Policy 3:300-313, not a 2000 multi-author paper; findings date from 1976-78 and are now labelled as such. '8 Rügen in 2023' confirmed via Werberat Bilanz 2023 but context added (355 cases, 85 changed/withdrawn); removed unsupported claim that OOH is 'de facto unregulated'; current board composition from Werberat site; impact 7->5."
+    },
+    "reg-007": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.bundesumweltministerium.de/faq/was-macht-das-insektenschutzgesetz",
+      "note": "Confirmed § 41a applies only once the § 54(4d) ordinance is issued (gesetze-im-internet still lists it as 'zukünftig in Kraft'). Removed unsourced '2027' date and 'DOOH screens nearly twice as numerous as street lamps'; replaced blog source (Geography Realm) with BMUV/Bundestag/gesetze-im-internet; added in-force § 23(4) ban on new illuminated advertising in nature reserves."
+    },
+    "reg-036": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://doi.org/10.1016/j.envc.2021.100119",
+      "note": "0.14 kg CO2/m²/yr (Sedum acre) confirmed; added study context (Mashhad field test, 2.07 kg max, building-energy effect not transferable). 3.6-5.4 m² shelter area and 56 m² poster figure labelled as own assumptions/calculations; corrected misattributions ('Greenpeace' -> Campisi et al. 2025; 'ECOBOARD' -> unnamed EC study cited by It's Nice That); Adfree figures labelled (FOI average vs. calculation); removed unsupported Ströer/Münster/Utrecht tags; impact 9->6."
+    },
+    "reg-040": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/hintergrundwissen-oekostrom-stromkennzeichen",
+      "note": "Ströer 2023 report states ~98% (97.6%) green electricity for digital media and 66.9% for traditional media (~78% combined), not a quoted '80%'. The UBA page contains no 'keinen Beitrag zur Energiewende' quote and no 'mostly Scandinavian hydropower' statement; rewritten to what UBA actually says (GoOs certify renewable generation of a quantity, not physical delivery or ecological quality). Added market- vs location-based scope 2 figures; BGH ruling framed as legal interpretation; impact 7->5."
+    },
+    "culture-008": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://research.lancaster-university.uk/en/publications/commercial-discourses-gentrification-and-citizens-protest-the-lin/",
+      "note": "Core content matches the abstract, but 'reflects and shapes' refers to the linguistic landscape as a whole (not commercial signage alone), contestation is 'between civil society and the state', and the study is a qualitative case study of shop signs/graffiti/protest, not of advertising sites. Wording narrowed, design named, impact 8->5."
+    },
+    "pol-001": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.gov.uk/cma-cases/street-furniture-outdoor-advertising-contracts-between-media-owners-and-local-authorities",
+      "note": "Statista ranking paywalled (403); only company names retained. Unverifiable Guardian link replaced by the official OFT/CMA case page; added case outcome (voluntary assurances, no infringement finding). EN no longer names Outfront/Lamar, which were not in DE."
+    },
+    "pol-004": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.lobbyregister.bundestag.de/suche/R005503",
+      "note": "Original source was the Correctiv homepage; no Correctiv investigation on Ströer lobbying/NRW monopoly found. Claim narrowed to what the Bundestag lobby register entry shows (registration, interest areas, spend, regulatory project); monopoly/lobbying-causation statements removed, impact lowered 8→4."
+    },
+    "pol-008": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.parlament-berlin.de/ados/18/Haupt/vorgang/h18-1224.A-v.pdf",
+      "note": "Primary source is now the Senate report 1224 A (27.03.2018), which confirms ~€350M, lots, maxima and terms. Removed unsupported figures (20,643 surfaces, €272M, 18.5%, 4,100 poster sites) and the claim that Ströer won the clock lot (lot was cancelled); added reductions and content rules; Tagesspiegel retyped as journalism, duplicate Tagesspiegel URL removed."
+    },
+    "pol-009": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/",
+      "note": "Ströer did respond (neutral service provider, rejects insinuations, announced exit from political ads) — 'refuses information' framing removed. Schönberger quote corrected to verbatim conditional wording; unsupported €1.9M/4,900-poster breakdown removed; totals corrected to ~€3.5M (≈€3M as 'Direktkunde'); unverifiable tagesschau link replaced by CORRECTIV companion article; source type set to investigative_journalism."
+    },
+    "pol-010": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://freiheitsfoo.de/2021/01/20/hannover-in-der-hand-von-stroeer/",
+      "note": "Spokesperson quote replaced with verbatim wording; question concerned sites/numbers, not contract details, so 'city refuses contract details' framing removed. Mega-Light figures clarified (70→210 per price lists vs ~350 per map, unresolved in source); 'tripling' marked as the blog's rough estimate; impact 8→5."
+    },
+    "pol-011": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.horizont.net/medien/nachrichten/-Hamburg-vergibt-Aussenwerbung-ab-2009-an-JC-Decaux-und-Stroeer-72838",
+      "note": "Transparency Portal confirms only the JCDecaux Lot 1 contract (time reference 2009–2026); €508M, 15-year term and lot split verified via HORIZONT 2007. Fixed reversed statement (city receives the €508M guarantee, not the companies); shelter count corrected to 'just under 2,200'; removed unsupported 'freestanding ads flooded the city', Lot 2 description and penalty claims; unverifiable WELT/Abendblatt links replaced; added 2026 re-award."
+    },
+    "pol-014": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://fragdenstaat.de/blog/2019/09/02/senuvk-werbevertrage/",
+      "note": "Contract party is Land Berlin (SenUVK) and Wall GmbH, not BVG/Ströer; added case VG 2 K 168.18 (judgment 15.02.2019), §13/§22 details and court reasoning. Removed unsupported figures (€10M/yr, €103M 2006 bid, 2021 extension) and the generalisation to Hamburg/Frankfurt; source type government→ngo."
+    },
+    "pol-015": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-04",
+      "source_checked": "https://invidis.de/2017/07/aussenwerbung-deutschland-frankfurt-am-main-entscheidet-bald-ueber-werberechte/",
+      "note": "Cited fr.de URL unrelated/blocked; W&V article gone (410). invidis confirms ~€2.6M/yr, 2008 termination dispute and 2018–2025 re-tender; €409k only via search excerpt of W&V. Removed unsupported Hamburg comparison (€34M, 1/13, 'comparable size'), 'contract was obliged to re-tender' and 'hundreds of millions lost'; title, source and impact (8→5) corrected. Needs Frankfurt council (PARLIS) documents for the contract figures."
+    },
+    "pol-018": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://correctiv.org/aktuelles/afd-spendenskandal/2022/07/01/rueckzug-vom-rueckzug-plakatwerber-stroeer-nimmt-wieder-auftraege-fuer-parteipolitische-werbung-an/",
+      "note": "Title wrongly said Ströer 'financed' the campaigns; legal conclusions ('without proper disclosure', 'outside statutory accountability', 'market-dominant') removed as not in source. Added Jan 2022 reversal details, round-table status, AfD denial and that investigations were opened without reported findings; unverifiable tagesschau link replaced; impact 9→6."
+    },
+    "reg-001": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://adfreecities.org.uk/2025/05/hamburg-initiative-to-remove-outdoor-advertising-screens-growing-european-movement/",
+      "note": "Court ruling (Sept 2024) confirmed but with the § 84 exception, now stated. The 400 campaigners / 50,000 signatures belong to the 2025 petition, which fell short of the 80,000 required — failed outcome added; 'broad public support' wording removed; impact 7→5."
+    },
+    "reg-002": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.bundestag.de/webarchiv/textarchiv/2020/kw27-de-tabakerzeugnisgesetz-701734",
+      "note": "Phases, €100M spend, vote and specialist-retailer exception confirmed by Bundestag; 'last EU country' attributed to The Local. Removed unsupported 'tobacco industry blocked the ban' and 'EU pressure forced it'; replaced with sourced 2016 CDU/CSU opposition. Fixed source title (was a copy of The Local's headline) and corroborating source type."
+    },
+    "reg-008": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.stadt-koeln.de/mediaasset/content/satzungen/werbesatzung-altstadt-nord20060113.pdf",
+      "note": "ksta.de article not retrievable and not found by search; bike-rack/Ströer-contract statements removed and verified set to false. Claim rebased on Cologne's Altstadt-Nord advertising bylaw (title, date, area and section headings confirmed; substantive text not machine-readable). Needs full-text check of the bylaw or the Ströer Werbenutzungsvertrag."
+    },
+    "reg-020": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.tagesspiegel.de/wirtschaft/wir-wissen-wie-man-mit-entscheidungstragern-umgeht-3779758.html",
+      "note": "Interview dated 04.12.2016 (not 2012); only the headline is verifiable, body paywalled. Removed the 'openly admits' interpretation, unsourced Cologne/Berlin/Karlsruhe contract details and unrelated OECD/Loughborough corroborators; source type ngo→journalism; verified set to false, impact 8→3."
+    },
+    "reg-037": {
+      "status": "corrected",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.wettbewerbszentrale.de/bgh-untersagt-werbung-mit-klimaneutral-wettbewerbszentrale-setzt-sich-mit-forderung-nach-erlaeuterung-von-green-claims-durch/",
+      "note": "BGH facts confirmed; 'Katjes' and 'applies to all sectors' not in source (defendant only 'K.'/confectioner) — removed. Unsourced Ströer quote and Ströer→ClimatePartner→Verra REDD+ chain removed; replaced with ClimatePartner 2024 briefing. JCDecaux 'quietly' contradicted the body — it was a public (partner-content) announcement; Mi3 page 403, content checked via search excerpts. Verra 90%/400% attributed with Verra's rebuttal; impact 9→7."
+    },
+    "health-023": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.presseportal.de/pm/118695/6286622",
+      "note": "Added 2026-12-04 via research agent. Design: Quantitative frequency and content analysis (descriptive, no outcome measurement) of TV broadcasts and operator social-media accounts: 11 UEFA Euro 2024 matches (German TV, ARD/ZDF/RTL) and all 9 matches of Bundesliga matchday 31 (25–27 April 2025).. Evidence: \"Besonders dominant war Bandenwerbung, die zwei Drittel aller Platzierungen ausmachte\""
+    },
+    "reg-044": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.vzbv.de/politik/regierungsbilanz/2021-2025-ampel-koalition/kinder-gerichtetes-lebensmittelmarketing-streng",
+      "note": "Added 2026-12-04 via research agent. Design: Policy-status documentation (legislative tracking by consumer federation; contemporaneous press reports of ministry proposal; NGO statement on coalition agreement).. Evidence: \"Weder wurde ein umfangreicher Referentenentwurf vorgelegt, noch ging er in die Abstimmung.\""
+    },
+    "health-024": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.dkfz.de/fileadmin/user_upload/Krebspraevention/Download/pdf/PB/PB_2026_Kinder-und-Jugendliche-vor-dem-Rauchen-sch%C3%BCtzen.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Cross-sectional geographic field survey (GIS mapping of all outdoor cigarette vending machines vs. educational institutions in two cities, winter 2025/2026), published as a policy brief by a publicly funded research centre; not peer-reviewed.. Evidence: \"im Außenbereich fast ein Drittel der Zigarettenautomaten im Umkreis von weniger als 100 Metern von Schulen und Kindertagesstätten aufgestellt ist\""
+    },
+    "reg-045": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://assets.tobaccocontrollaws.org/uploads/litigation/Germany/DE_20240801_Outdoor-Advertising-Case_ENunoff.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Court rulings in interim-injunction proceedings (UKlaG/UWG in conjunction with § 20a TabakerzG) brought by consumer associations; OLG Celle reported via law-firm summary only.. Evidence: \"Entscheidend sei allein die Möglichkeit, die Werbung auch im Außenbereich wahrzunehmen.\""
+    },
+    "health-025": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.dkfz.de/fileadmin/user_upload/Krebspraevention/Download/2026_Appell_DKFZ-an-CDU_Werbeschranken.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Policy documents of a publicly funded research centre (evidence synthesis citing Babor et al. 2022 and longitudinal literature); spend figure taken from the spirits industry association BSI; plus two representative opinion surveys (Kantar, n≈1,000 each, 2022 and 2023). No new outcome study.. Evidence: \"Im Jahr 2024 gaben die Hersteller alkoholischer Getränke 465 Millionen Euro für Werbung aus.\""
+    },
+    "health-026": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.im.nrw/system/files/media/document/file/zwischenbericht-zur-evaluation-glustv-2021.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Official interim evaluation report by the German Länder under § 32 GlüStV 2021, including advertising-spend monitoring (MECN on Nielsen data, commissioned by the Länder), statements of the statutory expert advisory board (Fachbeirat Glücksspiel) and qualitative feedback from outpatient addiction counselling services.. Evidence: \"die mit dem GlüStV 2021 ermöglichte weitreichende Ausweitung der Werbung für Glücksspielangebote extrem kritisch zu betrachten\""
+    },
+    "health-027": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://idw-online.de/de/news861252",
+      "note": "Added 2026-12-04 via research agent. Design: Routine client documentation of 24 outpatient gambling counselling centres (876 cases incl. relatives, 2024), self-reported assessments; descriptive, no causal inference (stated by the authors).. Evidence: \"Viele Betroffene erleben Werbung nicht nur als Einstieg, sondern auch als maßgeblich für die Fortsetzung\""
+    },
+    "health-028": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://pubmed.ncbi.nlm.nih.gov/31855726/",
+      "note": "Added 2026-12-04 via research agent. Design: Prospective school-based cohort (baseline 2016/17, 12-month follow-up), n=4,529, multilevel mixed-effects logistic regression adjusted for age, gender, school type, subjective SES, sensation seeking, lifetime smoking and peer use; exposure = self-rated contact frequency with three real (de-branded) e-cigarette advertising images. Corroborated by cross-sectional survey of 6,902 students (2018). Funded by a statutory health insurer (DAK-Gesundheit).. Evidence: \"exposure to e-cigarette advertisements may increase the likelihood of initial use of e-cigarettes, cigarettes, and hookahs\""
+    },
+    "reg-046": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://bfn.bsz-bw.de/frontdoor/index/index/docId/2197",
+      "note": "Added 2026-12-04 via research agent. Design: Behördlich beauftragtes F&E-Vorhaben (FKZ 3523 82 0600): Literaturauswertung, Ecological Risk Assessment zur Ableitung von Schwellenwerten, rechtswissenschaftliche Analyse und Stakeholder-Workshops; Ergebnis sind Regelungsvorschläge, keine geltenden Grenzwerte.. Evidence: \"konnte nachgewiesen werden, dass bereits sehr geringe Lichtmengen relevante Beeinträchtigungen verursachen\""
+    },
+    "reg-047": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.bayern.landtag.de/www/ElanTextAblage_WP18/Drucksachen/Schriftliche%20Anfragen/18_0016572.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Parlamentarische Anfrage mit Regierungsantwort; Zahlen beruhen auf Meldungen der Kreisverwaltungsbehörden bis 13.01.2021 (vorläufig).. Evidence: \"Aus den Rückmeldungen ergibt sich, dass auf behördliche Anordnung 16 derartige Anlagen entfernt wurden.\""
+    },
+    "reg-048": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://rpk.baden-wuerttemberg.de/fileadmin/RP-Internet/Karlsruhe/Abteilung_5/Referat_56/Lichtverschmutzung/PM/PM_Fassenbeleuchtung_-_Insektenschutz_vom_30.03.2026.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Landesgesetz und behördliche Vollzugsinformation; keine Wirkungsmessung.. Evidence: \"Das Verbot gilt seit 2023 für alle Gebäude – neben öffentlichen Gebäuden auch für Wohnhäuser, Firmengebäude und Kirchen.\""
+    },
+    "res-014": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.buergerschaft-hh.de/parldok/dokument/80770/genehmigung_fuer_beleuchtete_rotierende_und_vor_allem_fuer_digitale_werbetraeger_monitore_im_oeffentlichen_raum.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Parlamentarische Anfrage mit Senatsantwort; Verbrauchswerte sind Angaben der Betreiber (Ströer/DSM, Wall), nicht von der Stadt gemessen; Haushaltsäquivalente vom Senat errechnet.. Evidence: \"Eine analoge Stadtinformationsanlage verbraucht circa 500 bis 700 kWh, je nach technischer Ausstattung.\""
+    },
+    "env-018": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.nature.com/articles/s44284-025-00239-5",
+      "note": "Added 2026-12-04 via research agent. Design: Citizen-Science-Erhebung (App „Nachtlichter“, Herbst 2021): 258 Teilnehmende zählten und klassifizierten 234.044 Lichtquellen in 3.868 Begehungen auf rund 22 km² in 33 Gemeinden; Abgleich mit VIIRS-Satellitenradianz und Hochrechnung auf Deutschland (geschätzt, nicht gemessen für ganz DE). Kategorie „Schilder“ = beleuchtete und selbstleuchtende Schilder sowie Videoscreens.. Evidence: \"We find that in German city centers, more total light sources are used for advertising and aesthetic purposes than for street lighting.\""
+    },
+    "env-019": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://dserver.bundestag.de/btd/19/224/1922433.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Technikfolgenabschätzung im Auftrag des Bundestags auf Basis eines wissenschaftlichen Gutachtens (u. a. Kuechly et al.) und Literaturauswertung; keine eigenen Messungen.. Evidence: \"Häufig werden sie mit hohen Lichtintensitäten betrieben, um auch am Tag sichtbar zu sein (Abb. 2.15); eine Reduktion in der Nacht findet oft nicht statt\""
+    },
+    "res-015": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/",
+      "note": "Added 2026-12-04 via research agent. Design: Kommunale Antwort auf eine Ratsanfrage, gestützt auf Angaben des Betreibers Ströer/DSM für 2021 (Betreiberwert, keine städtische Messung); berichtet durch Lokalmedium. Die Original-Ratsvorlage im Braunschweiger Ratsinformationssystem war für automatisierte Abrufe gesperrt und konnte nicht direkt eingesehen werden.. Evidence: \"für das Jahr 2021 für die 25 in Braunschweig betriebenen digitalen Werbeträger von einem jährlichen Verbrauch von 418.874 Kilowattstunden ausgehe\""
+    },
+    "reg-049": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://ssw-sh.de/fileadmin/user_upload/daten/aktuelles/drucksache-20-02682_Lichtverschmutzung.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Parlamentarische Anfrage mit Antwort der Landesregierung (28.11.2024). Hinweis: Abgerufen über die Website der fragestellenden Partei (Kopie der amtlichen Drucksache); der Landtags-Server wurde nicht direkt geprüft.. Evidence: \"Hierzu gibt es keine landesweiten Erhebungen.\""
+    },
+    "res-016": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.umweltbundesamt.de/daten/ressourcen-abfall/verwertung-entsorgung-ausgewaehlter-abfallarten/elektro-elektronikaltgeraete",
+      "note": "Added 2026-12-04 via research agent. Design: Amtliche Abfallstatistik (ElektroG-/WEEE-Berichterstattung), Berichtsjahr 2024; Seite aktualisiert 24.09.2026.. Evidence: \"Seit dem Jahr 2019 gilt eine Mindestsammelquote von 65 %. Diese Sammelquote wurde mit 28,7 % deutlich verfehlt.\""
+    },
+    "pol-026": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.berlin.de/wahlen/pressemitteilungen/2026/pressemitteilung.1673504.php",
+      "note": "Added 2026-12-04 via research agent. Design: Amtliche Verfahrensdokumente (Ergebnisfeststellung des Landesabstimmungsleiters, Senatsvorlage Drs. 19/2618) plus Presseberichterstattung zum Kostenschätzungsstreit. Evidence: \"Ich stelle fest, dass das Volksbegehren „Berlin Werbefrei“ der Trägerin Public Spaces e.V. nicht zustande gekommen ist.\""
+    },
+    "pol-027": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.hamburgisches-verfassungsgericht.de/fileadmin/documents/judgements/2025/hverfg_5-25_beschluss_2025-05-06_anonymisiert.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Verfassungsgerichtlicher Beschluss (Sachverhaltsdarstellung) plus amtliche Verfahrensübersicht und Presseberichterstattung. Evidence: \"Seit dem 20. März 2025 läuft die Kampagne des Fachverbandes Aussenwerbung e.V. (FAW) „Mehr als Werbung, Außenwerbung macht's möglich“ auf den digitalen Werbeanlagen der Unternehmen A und B\""
+    },
+    "pol-028": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.lobbyregister.bundestag.de/media/d5/57/790442/Lobbyregister-Registereintraege-Detailansicht-R003791-2026-06-30_12-45-02.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Auswertung amtlicher Registereinträge (Selbstangaben der Registrierten nach Lobbyregistergesetz). Evidence: \"Beitragszahler mit mehr als 10.000 Euro und mehr als 10% der Gesamtsumme (2): 1. Ströer Media Deutschland GmbH 2. Wall GmbH\""
+    },
+    "pol-029": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.berlin.de/gerichte/verwaltungsgericht/presse/pressemitteilungen/2026/pressemitteilung.1669167.php",
+      "note": "Added 2026-12-04 via research agent. Design: Verwaltungsgerichtliches Urteil (erstinstanzlich, nicht rechtskräftig) plus amtliche Spendenveröffentlichung des Bundestages. Evidence: \"Plakatspende im Wert von ca. 2,35 Millionen Euro\""
+    },
+    "pol-030": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://rathaus.bremen.de/sixcms/media.php/13/top%2010_20221115_Petition_Ablehnung_LED_Werbeflaechen.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Amtliche Senatsmitteilungen und Verwaltungsberichte (Antworten auf Petition und parlamentarische Anfrage). Evidence: \"Das Sportamt hat aufgrund der städtischen Vertragslage seit 2011 keine Genehmigungen erteilt oder Einnahmen generiert.\""
+    },
+    "pol-031": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.muenchen-transparent.de/dokumente/9652645/datei",
+      "note": "Added 2026-12-04 via research agent. Design: Amtliche Stadtratsdokumente (Antrag einer Fraktion und schriftliche Antwort der Verwaltung). Evidence: \"aus Gründen der Vertraulichkeit und des Schutzes von Betriebs- und Geschäftsgeheimnissen nicht möglich ist, den Wortlaut von vertraglichen Vereinbarungen städtischer Tochtergesellschaften mit externen Dritten bekannt zu geben\""
+    },
+    "culture-010": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://gerichtsentscheidungen.brandenburg.de/gerichtsentscheidung/28728",
+      "note": "Added 2026-12-04 via research agent. Design: Erstinstanzliches verwaltungsgerichtliches Urteil (Einzelrichter) im Baugenehmigungsverfahren; Einzelfallentscheidung, nicht rechtskräftig festgestellt. Evidence: \"Hinzutretende bauliche Anlagen müssen sich aber an dem Maßstab messen lassen, den das Denkmal gesetzt hat und dürfen es nicht gleichsam erdrücken, verdrängen, übertönen\""
+    },
+    "urban-013": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.gesetze-bayern.de/Content/Rtf/Y-300-Z-BECKRS-B-2025-N-27511?all=False",
+      "note": "Added 2026-12-04 via research agent. Design: Erstinstanzliches verwaltungsgerichtliches Urteil mit Augenschein; Einzelfallentscheidung. Evidence: \"Zwischen dem sehr einheitlichen Straßenbild wirkt die geplante Werbeanlage wie ein Fremdkörper. Die Anlage dominiert in ihrer Erscheinung wegen ihrer Größe die Umgebung.\""
+    },
+    "reg-050": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.regensburg.de/sixcms/media.php/140/17.4.1.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Kommunale Satzung (Primärrechtsquelle, Art. 81 BayBO). Evidence: \"Auf digitalen Werbeanlagen dürfen keine bewegten Bilder, Filme, Cinemagramme (animierte Standbilder) und Laufschriften gezeigt werden.\""
+    },
+    "equity-007": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://www.berlin.de/sen/lads/beratung/diskriminierung/diskriminierende-werbung/taetigkeitsbericht-2022-der-jury-gegen-diskriminierende-werbung_barrierefrei.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Behördlicher Tätigkeitsbericht (Beschwerdestatistik eines Fachgremiums) plus parlamentarische Senatsantworten; keine repräsentative Stichprobe der Werbung. Evidence: \"Meistens handelte es sich um sexualisierende Darstellungen von Frauen ohne jeglichen Produktbezug.\""
+    },
+    "reg-051": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://stadt.muenchen.de/infos/sexistische-werbung.html",
+      "note": "Added 2026-12-04 via research agent. Design: Kommunale Regelungen/Verwaltungsinformation (Stadtratsbeschluss, Vertragsklauseln, Beschwerdeverfahren); keine Wirkungsevaluation. Evidence: \"Auf städtischen Flächen ist sexistische Werbung nicht erlaubt.\""
+    },
+    "priv-010": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://netzpolitik.org/2024/databroker-files-firma-verschleudert-36-milliarden-standorte-von-menschen-in-deutschland",
+      "note": "Added 2026-12-04 via research agent. Design: Investigative Datenanalyse eines vom Händler bereitgestellten Probedatensatzes mit Stichproben-Verifikation; Behördenstellungnahmen eingeholt. Evidence: \"Sie hält es zwar für äußerst unwahrscheinlich, dass eine rechtskonforme Einwilligung in die Verarbeitung der Standorte vorliegt.\""
+    },
+    "priv-011": {
+      "status": "verified",
+      "checked": "2026-12-04",
+      "source_checked": "https://datenschutzarchiv.org/fileadmin/Dokumente/2025/TB_Hamburg_LfD_34_2025_de.pdf",
+      "note": "Added 2026-12-04 via research agent. Design: Behördliche Prüfverfahren (Fallberichte in Tätigkeitsberichten zweier Landesdatenschutzbehörden). Evidence: \"Die Dating-App einer Hamburger Betreiberin übermittelte trotz nicht erteilter Einwilligung genaue Standortdaten an Werbepartner.\""
     }
   }
 }

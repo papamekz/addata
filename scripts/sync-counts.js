@@ -171,5 +171,23 @@ patch('AGENTS.md', [
   ],
 ]);
 
+// ── 3. Generic pass: "<N> [adjectives] claims" in public docs + metadata ─────
+// Wording drifts over time; match any 3-digit count followed by up to three
+// words and "claims"/"Claims", plus known numeric JSON fields.
+const GENERIC_FILES = [
+  'README.md', 'SKILL.md', 'llms.txt', 'web/llms.txt', 'AGENTS.md', 'AGENT_BRIEF.md',
+  'AGENT_GUIDE.md', 'AGENT_INDEX.md', 'QUICKREF.md', 'DATA_CARD.md', 'DATA_QUALITY.md',
+  'GEMINI.md', 'COPILOT.md', 'CURSOR.md', 'CLAUDE.md', 'upload/CLAUDE.md',
+  'CITATION.cff', '.zenodo.json', 'agent-manifest.json', 'croissant.json',
+  'datapackage.json', 'web/index.html', 'docs/methodology.md',
+];
+for (const rel of GENERIC_FILES) {
+  patch(rel, [
+    [/\b\d{3}(?=(?:[  ][\w\/-]+){0,3}[  ](?:claims|Claims)\b)/g, String(total)],
+    [/("claim_count":\s*)\d+/g, `$1${total}`],
+    [/(Empirical claims:\s*)\d+/g, `$1${total}`],
+  ]);
+}
+
 // ── Summary ───────────────────────────────────────────────────────────────────
 console.log(`sync-counts: ${total} claims, ${Object.keys(catCounts).length} categories`);

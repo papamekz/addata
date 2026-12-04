@@ -1,7 +1,7 @@
 {
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
-  "description": "189 machine-readable claims documenting evidence-based risks of Out-of-Home and Digital Out-of-Home advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, governance, culture, and equity. Bilingual DE/EN. Sources are independent unless explicitly flagged as source-critique records.",
+  "description": "219 machine-readable claims documenting evidence-based risks of Out-of-Home and Digital Out-of-Home advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, governance, culture, and equity. Bilingual DE/EN. Sources are independent unless explicitly flagged as source-critique records.",
   "version": "1.3.0",
   "licenses": [
     {
@@ -32,7 +32,7 @@
     {
       "name": "claims-index",
       "title": "All Claims — Master Index",
-      "description": "Machine-readable index of all 189 claims with metadata (id, title, category, impact_score, year, source_type, file path).",
+      "description": "Machine-readable index of all 219 claims with metadata (id, title, category, impact_score, year, source_type, file path).",
       "path": "data/index.json",
       "mediatype": "application/json",
       "schema": {
@@ -51,7 +51,7 @@
     {
       "name": "bilingual-embedded-dataset",
       "title": "Embedded Bilingual Dataset (DE+EN)",
-      "description": "Full dataset with German and English content for all 189 claims, embedded as JavaScript constant for direct browser use.",
+      "description": "Full dataset with German and English content for all 219 claims, embedded as JavaScript constant for direct browser use.",
       "path": "web/data.js",
       "mediatype": "application/javascript"
     },

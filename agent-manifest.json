@@ -3,7 +3,7 @@
   "title": "DOOH & OOH Advertising Research Dataset",
   "version": "1.3.0",
   "license": "CC-BY-4.0",
-  "claim_count": 189,
+  "claim_count": 219,
   "languages": ["en", "de"],
   "recommended_for": [
     "RAG retrieval",

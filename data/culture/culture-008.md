@@ -1,9 +1,9 @@
 ---
 id: culture-008
-title: "Kommerzielle Zeichenlandschaften spiegeln und formen Gentrifizierung: Prenzlauer-Berg-Studie zeigt öffentlichen Raum als umkämpftes Kulturfeld"
+title: "Fallstudie Prenzlauer Berg (Papen 2012): Sprach- und Zeichenlandschaft spiegelt und prägt Gentrifizierung — öffentlicher Raum bleibt trotz kommerzieller Diskurse umkämpft"
 category: culture
 subcategory: gentrification
-impact_score: 8
+impact_score: 5
 impact_type:
   - cultural
   - social
@@ -12,7 +12,7 @@ source:
   title: "Commercial discourses, gentrification and citizens' protest: the linguistic landscape of Prenzlauer Berg, Berlin"
   authors:
     - "Papen, Uta"
-  institution: "Journal of Sociolinguistics / Lancaster University"
+  institution: "Journal of Sociolinguistics 16(1): 56–81 / Lancaster University"
   year: 2012
   url: "https://research.lancaster-university.uk/en/publications/commercial-discourses-gentrification-and-citizens-protest-the-lin/"
   doi: "10.1111/j.1467-9841.2011.00518.x"
@@ -43,12 +43,12 @@ languages:
 
 ## Zusammenfassung
 
-Die Studie untersucht die Zeichenlandschaft von Prenzlauer Berg nach der Wiedervereinigung: neue Laden- und Gastronomieschilder, gehobene Konsumangebote, Graffiti und Protestparolen erscheinen zusammen im sichtbaren Stadtraum.
+Die qualitative Fallstudie von Uta Papen (Lancaster University, Journal of Sociolinguistics 2012) untersucht die "linguistic landscape" – die sichtbare Sprach- und Zeichenlandschaft – von Prenzlauer Berg in Berlin, das sich seit der Wiedervereinigung von einem günstigen, vernachlässigten Viertel zu einem beliebten Mittelschichtsquartier entwickelt hat. Methodisch kombiniert die Studie Text- und Bildanalyse mit Interviews mit den Produzenten der Zeichen (z. B. Ladenbetreibern).
 
 ## Kernbefund
 
-Papen zeigt, dass kommerzielle Beschilderung nicht nur Veränderung abbildet, sondern soziale und kulturelle Transformation mitprägt. Die sichtbare Dominanz von "posh shops" und trendigen Bars steht im Zusammenhang mit Gentrifizierung; gleichzeitig bleibt der öffentliche Raum durch Graffiti, Slogans und Protestschilder umkämpft.
+Nach Papen spiegelt sich der neue Charakter des Viertels in seiner Zeichenlandschaft: Schilder schicker Läden ("posh shops") und angesagter Bars prägen die Straßen. Zugleich sind Gegenstimmen sichtbar: Graffiti selbst an aufwendig sanierten Gebäuden und Protestparolen von Bewohnern gegen die Sanierung und den Verkauf ihrer Wohnungen. Die Studie kommt zu dem Schluss, dass der öffentliche Raum trotz des starken Einflusses kommerzieller Diskurse ein umkämpfter Raum zwischen Zivilgesellschaft und Staat bleibt und dass die Zeichenlandschaft sozialen Wandel und Stadtentwicklung seit der Wiedervereinigung sowohl widerspiegelt als auch mitprägt. Es handelt sich um eine interpretative Einzelfallstudie, keine quantitative oder kausale Analyse.
 
 ## Relevanz für Außenwerbung
 
-Für OOH/DOOH ist das ein Kultur- und Governance-Claim: Werbeflächen und kommerzielle Zeichen sind nicht bloße Orientierung oder Dekoration. Sie können anzeigen, welche Gruppen im Quartier ökonomisch sichtbarer werden, und sie beeinflussen, ob ein Stadtteil als lokales Wohnumfeld oder als konsumorientierte Bühne wahrgenommen wird.
+Die Studie betrifft vor allem Laden- und Gastronomiebeschilderung, Graffiti und Protestschilder, nicht gezielt Plakat- oder DOOH-Werbeflächen. Für OOH/DOOH lässt sich daraus ableiten, dass kommerzielle Zeichen im Stadtraum Teil gesellschaftlicher Aushandlungsprozesse (etwa um Gentrifizierung) sind und nicht als neutrale Infrastruktur betrachtet werden sollten; ein direkter Beleg für Wirkungen von Außenwerbung ist die Studie nicht.

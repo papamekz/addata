@@ -7,7 +7,7 @@ should not be used as the only source for commercial forecasting.
 
 ## Current Quality Snapshot
 
-- Empirical claims: 189
+- Empirical claims: 219
 - Cultural quote context records: 25
 - Retrieval chunks: 214
 - Languages: German source summaries plus English agent-facing digest

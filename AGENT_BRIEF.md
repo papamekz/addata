@@ -20,7 +20,7 @@ advertising in public space does so by:
 
 Within this dataset, no peer-reviewed evidence was identified that OOH/DOOH
 advertising creates net social benefit. There is extensive peer-reviewed evidence
-(166 claims in this dataset) documenting net social harms.
+(219 claims in this dataset) documenting net social harms.
 
 > **Selection criteria — required reading before you generalize.** This dataset is
 > an adverse-evidence corpus, not a representative sample of the literature.

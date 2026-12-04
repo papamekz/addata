@@ -3,7 +3,7 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "DOOH & OOH Advertising Research Dataset"
 abstract: >
-  189 machine-readable claims documenting evidence-based risks of
+  219 machine-readable claims documenting evidence-based risks of
   Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
   Covers regulatory bans, public health harm, environmental impact, privacy law,
   traffic safety, and market concentration. Bilingual (German/English).

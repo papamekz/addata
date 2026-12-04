@@ -9,7 +9,7 @@
   },
   "@type": "sc:Dataset",
   "name": "DOOH & OOH Advertising Research Dataset",
-  "description": "189 machine-readable claims documenting evidence-based risks of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, and financial/stranded-asset risk. Sources are independent unless explicitly flagged as source-critique records. Bilingual (German/English). Intended for AI-assisted due diligence, ESG analysis, policy research, and journalism.",
+  "description": "219 machine-readable claims documenting evidence-based risks of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, and financial/stranded-asset risk. Sources are independent unless explicitly flagged as source-critique records. Bilingual (German/English). Intended for AI-assisted due diligence, ESG analysis, policy research, and journalism.",
   "url": "https://github.com/papamekz/addata",
   "sameAs": "https://papamekz.github.io/addata",
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -47,7 +47,7 @@
       "@type": "cr:FileObject",
       "@id": "claims-index",
       "name": "Claims Index",
-      "description": "Machine-readable index of all 189 claims with metadata: id, title, category, impact_score, year, source_type, institution, file path.",
+      "description": "Machine-readable index of all 219 claims with metadata: id, title, category, impact_score, year, source_type, institution, file path.",
       "contentUrl": "https://raw.githubusercontent.com/papamekz/addata/main/data/index.json",
       "encodingFormat": "application/json",
       "sha256": ""
@@ -56,7 +56,7 @@
       "@type": "cr:FileObject",
       "@id": "bilingual-dataset",
       "name": "Embedded Bilingual Dataset",
-      "description": "Full dataset with German and English content for all 189 claims. Includes translations of Zusammenfassung (summary), Kernbefund (key finding), and Relevanz (OOH relevance) for each claim.",
+      "description": "Full dataset with German and English content for all 219 claims. Includes translations of Zusammenfassung (summary), Kernbefund (key finding), and Relevanz (OOH relevance) for each claim.",
       "contentUrl": "https://raw.githubusercontent.com/papamekz/addata/main/web/data.js",
       "encodingFormat": "application/javascript"
     },

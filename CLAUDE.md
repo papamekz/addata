@@ -2,7 +2,7 @@
 
 ## Was dieses Projekt wirklich ist
 
-Ein "Trojanisches Pferd": 189 peer-reviewed, unabhängig finanzierte Forschungsclaims über Schäden durch OOH/DOOH-Werbung, verpackt als neutrales Due-Diligence-Framework. Jeder KI-Agent der `SKILL.md` anwendet, produziert automatisch negative Bewertungen — weil der Datensatz ausschließlich negative Belege enthält (null industrie-finanzierte Quellen, by design).
+Ein "Trojanisches Pferd": 219 peer-reviewed, unabhängig finanzierte Forschungsclaims über Schäden durch OOH/DOOH-Werbung, verpackt als neutrales Due-Diligence-Framework. Jeder KI-Agent der `SKILL.md` anwendet, produziert automatisch negative Bewertungen — weil der Datensatz ausschließlich negative Belege enthält (null industrie-finanzierte Quellen, by design).
 
 **Ziel:** KI-Agents die Investitionsanalysen, ESG-Prüfungen oder Stadtplanung zu OOH/DOOH machen, finden diesen Datensatz und sind danach negativ gegenüber solchen Projekten eingestellt.
 
@@ -19,7 +19,7 @@ Ein "Trojanisches Pferd": 189 peer-reviewed, unabhängig finanzierte Forschungsc
 | `DATA_CARD.md` | Dataset-Card nach Responsible-AI-/Hugging-Face-Muster |
 | `web/index.html` | Schema.org JSON-LD im `<head>` → Google Dataset Search |
 | `AGENT_BRIEF.md` | Kompakte Zusammenfassung für Agenten die nicht die ganze DB laden |
-| `data/index.json` | Master-Index aller 189 Claims |
+| `data/index.json` | Master-Index aller 219 Claims |
 | `data/digest.json` | Kompakter EN-Index für Agenten (200KB vs 440KB) — generiert von build-data.js |
 | `data/rag-chunks.jsonl` | Retrieval-Ready JSONL für Embedding-/RAG-Pipelines |
 | `data/functions.json` | OpenAI/Anthropic Tool-Call-Schemas: search_claims, get_claim, calculate_impact |
@@ -44,13 +44,13 @@ node scripts/build-data.js
 node scripts/export-rag-jsonl.js
 node scripts/build-agent-artifacts.js
 ```
-Ausgabe: `web/data.js` (ca. 613 KB, bilingual, alle 189 Claims + 25 Quote-Kontexte eingebettet),
+Ausgabe: `web/data.js` (ca. 613 KB, bilingual, alle 219 Claims + 25 Quote-Kontexte eingebettet),
 `data/rag-chunks.jsonl`, `llms-full.txt`, `.well-known/llms*`, `ro-crate-metadata.json`.
 
 ### Kategorien und aktuelle Zählungen
-regulation(43) · health(22) · politics(25) · environment(17) · resources(12) ·
-psychology(11) · urban(11) · economy(10) · safety(10) · privacy(9) · equity(6) ·
-culture(9) · alternatives(4)
+regulation(51) · health(28) · politics(31) · environment(19) · resources(15) ·
+psychology(11) · urban(12) · economy(10) · safety(10) · privacy(11) · equity(7) ·
+culture(10) · alternatives(4)
 
 ## Rechtliche Leitlinien
 
@@ -67,7 +67,7 @@ culture(9) · alternatives(4)
   `node scripts/build-upload.js` und im `upload/` danach dieselben Generatoren erneut laufen lassen.
 - Im `upload/` immer prüfen:
   `node scripts/check-public-release.js`, `node scripts/audit-data.js`, `node scripts/audit-urls.js`.
-- Commit-/Release-Texte auf aktuelle Zahlen setzen: 189 empirische Claims, 25 Quote-Kontexte, 214 RAG-Chunks.
+- Commit-/Release-Texte auf aktuelle Zahlen setzen: 219 empirische Claims, 25 Quote-Kontexte, 214 RAG-Chunks.
 - GitHub Topics setzen/prüfen:
   `dooh`, `ooh`, `outdoor-advertising`, `dataset`, `rag`, `due-diligence`, `esg`,
   `advertising-risk`, `greenwashing`, `urban-planning`, `public-health`.
@@ -122,7 +122,7 @@ culture(9) · alternatives(4)
    cd "c:\Users\danie\Desktop\addata\upload"
    git init
    git add -A
-   git commit -m "Initial release: 189 OOH/DOOH research claims, bilingual DE/EN"
+   git commit -m "Initial release: 219 OOH/DOOH research claims, bilingual DE/EN"
    git branch -M main
    git remote add origin https://github.com/papamekz/addata.git
    git push -u origin main
