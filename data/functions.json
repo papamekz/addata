@@ -65,7 +65,7 @@
       "type": "function",
       "function": {
         "name": "calculate_impact",
-        "description": "Calculate quantified environmental, health, financial, and regulatory impact of a specific DOOH installation or portfolio. Returns energy consumption, CO2 emissions, revenue at risk from regulatory bans, stranded CapEx risk, traffic safety impact, and overall risk rating.",
+        "description": "Estimate electricity use of a DOOH installation and list documented evidence on rules, contracts, traffic safety and health. Gives no crash rate, no health case numbers and no overall rating.",
         "parameters": {
           "type": "object",
           "properties": {
@@ -81,7 +81,7 @@
             "location": {
               "type": "string",
               "enum": ["highway", "urban"],
-              "description": "Installation location type — affects traffic safety risk multiplier."
+              "description": "Installation location type — changes the advice for the site check."
             },
             "city": {
               "type": "string",
@@ -89,13 +89,19 @@
             },
             "investment": {
               "type": "number",
-              "description": "Total investment in EUR — used to calculate stranded CapEx risk."
+              "description": "Total investment in EUR — used only together with restricted_pct."
+            },
+            "restricted_pct": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100,
+              "description": "Revenue share in restricted advertising categories, taken from the operator. Optional; there is no default."
             },
             "food_ad_pct": {
               "type": "number",
               "minimum": 0,
               "maximum": 100,
-              "description": "Percentage of ad inventory dedicated to food advertising — used for health impact calculation."
+              "description": "Percentage of ad inventory dedicated to food advertising — adds the related evidence."
             }
           },
           "required": ["screens"]

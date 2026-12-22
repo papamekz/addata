@@ -102,7 +102,7 @@ die sich gegen Außenwerbung oder Werbung im öffentlichen Raum einsetzen.
 ### World Without Fossil Ads
 - **URL:** https://www.worldwithoutfossilads.org/
 - **Was es ist:** Internationale Bewegung/Verzeichnis, das Organisationen und Initiativen gegen Fossile-Brennstoffe-Werbung weltweit aggregiert.
-- **Dokumentiert:** 50+ Städte mit Einschränkungen oder Vorschlägen für Fossile-Brennstoffe-Werbung.
+- **Dokumentiert:** Einschränkungen oder Vorschläge für Fossile-Brennstoffe-Werbung in vielen Städten; eine geprüfte Gesamtzahl liegt nicht vor.
 - **Bemerkenswerte Erfolge:** Amsterdam (erste Hauptstadt mit bindendem Verbot für fossile UND Fleisch-Werbung), Den Haag (erste Stadt mit Verbot von Hochkohlenstoff-Dienstleistungswerbung).
 
 ### Ban Fossil Fuel Ads (Europäische Bürgerinitiative)

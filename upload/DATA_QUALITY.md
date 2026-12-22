@@ -42,7 +42,7 @@ should not be used as the only source for commercial forecasting.
 
 - **Directional selection (the corpus-level limitation).** Claims were collected by
   searching for harms, risks, and adverse findings. Studies reporting null or
-  beneficial effects were not sought and are largely absent, independent of source
+  beneficial effects were not sought until version 1.4.0 and are still largely absent, independent of source
   quality. Corpus-level aggregates — category counts, `impact_score` distributions,
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`

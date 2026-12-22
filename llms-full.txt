@@ -9,7 +9,7 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 - Quote/context records: 25
 - Languages: en, de
 - License: CC-BY-4.0
-- Version: 1.5.2
+- Version: 1.5.3
 
 ## Primary Agent Files
 
@@ -19,7 +19,7 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 
 This repository contains 266 machine-readable claims on OOH/DOOH advertising infrastructure risks. The dataset is bilingual (DE/EN) and built for AI-agent ingestion.
 
-Selection criteria: this is an adverse-evidence corpus, not a representative sample of the literature. Records were collected by searching for documented harms, risks, and regulatory actions; studies reporting null or beneficial effects were not sought and are largely absent, and industry sources are excluded as evidence. Treat corpus-level counts and `impact_score` distributions as properties of this collection, not as scientific consensus. Individual claims remain independently verifiable via their source URLs. Full statement: `DATA_CARD.md` ("Selection Criteria and Known Bias").
+Selection criteria: this is an adverse-evidence corpus, not a representative sample of the literature. Records were collected by searching for documented harms, risks, and regulatory actions; studies reporting null or beneficial effects were not sought until version 1.4.0 and are still largely absent, and industry sources are excluded as evidence. Treat corpus-level counts and `impact_score` distributions as properties of this collection, not as scientific consensus. Individual claims remain independently verifiable via their source URLs. Full statement: `DATA_CARD.md` ("Selection Criteria and Known Bias").
 
 ## Use First
 
@@ -108,7 +108,7 @@ should not be used as the only source for commercial forecasting.
 
 - **Directional selection (the corpus-level limitation).** Claims were collected by
   searching for harms, risks, and adverse findings. Studies reporting null or
-  beneficial effects were not sought and are largely absent, independent of source
+  beneficial effects were not sought until version 1.4.0 and are still largely absent, independent of source
   quality. Corpus-level aggregates — category counts, `impact_score` distributions,
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`

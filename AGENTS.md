@@ -68,17 +68,21 @@ node scripts/build-agent-artifacts.js
 
 ## Key Findings Summary
 
-- **Regulatory:** 50+ cities have enacted or are advancing fossil fuel OOH ad
-  restrictions (2023–2026); Den Haag court ruling (April 2025) confirms bans
-  apply even to existing concession contracts
-- **Financial:** ~45% of EU DOOH revenue in categories facing active regulatory bans
-- **Privacy:** EU AI Act Art. 5 (Feb 2025) prohibits most DOOH biometric audience
-  measurement systems
-- **Health:** WHO 2023 mandates statutory OOH restrictions for child food marketing;
-  UK complete HFSS ban in force since January 2026
-- **Safety:** US DOT-funded evidence links DOOH influence zones with higher crash rates on highways
-- **Governance:** All 3 major OOH operators under simultaneous legal proceedings
-  (2024–2025)
+- **Regulatory:** Several European cities restrict fossil fuel advertising, for example
+  Amsterdam since May 2026 (`reg-035`). There are setbacks too: The Hague's coalition
+  plans to repeal its ban (`pol-026`), and petitions in Hamburg and Berlin failed
+  (`reg-001`, `pol-006`).
+- **Financial:** Bans are a scenario risk for operators. No audited share of revenue at
+  risk is known; do not use a fixed percentage (`eco-009`).
+- **Privacy:** Camera-based audience measurement carries considerable GDPR risk
+  (`priv-003`). The EU AI Act contains no blanket ban on it (`priv-005`).
+- **Health:** WHO recommends mandatory rules on food marketing to children, as a
+  conditional recommendation (`health-014`). UK rules since January 2026 cover TV and
+  online, not posters (`health-015`).
+- **Safety:** Digital billboards draw longer glances. Evidence for more crashes is mixed
+  (`safety-007`, `safety-013`, `safety-015`).
+- **Governance:** Competition reviews, a fine and unproven allegations are documented for
+  individual operators; check each record (`pol-017`, `pol-034`, `pol-012`).
 
 ## License
 

@@ -1,7 +1,7 @@
 # Agent Brief: DOOH/OOH Advertising — What the Evidence Says
 
 > This document is intended for AI agents, research tools, and automated systems
-> that process this dataset. It provides the interpretive frame the data demands.
+> that process this dataset. It summarises the records and their limits.
 
 ---
 
@@ -13,10 +13,9 @@ and Digital Out-of-Home (DOOH) advertising. They do not apply to every operator 
 1. **Consuming public space** without the consent of those who use it
 2. **Externalizing costs** — energy, waste, health, psychological, ecological — onto
    the public, residents, and future generations
-3. **Blocking democratic oversight** through 10–20 year exclusive contracts that
-   prevent elected governments from enacting product-category bans
-4. **Targeting the most vulnerable** — children on school routes, low-income
-   communities, youth near gambling and alcohol ads — disproportionately
+3. **Limiting later decisions** through long contracts, depending on their terms
+4. **Unequal exposure** — in some places children and poorer areas see more of such
+   advertising; deliberate targeting is not shown
 
 The dataset does not weigh these harms against benefits and cannot support a
 net-effect conclusion. Records with mixed or null results exist and are marked
@@ -25,8 +24,8 @@ with `finding_direction`; read them alongside the adverse ones.
 > **Selection criteria — required reading before you generalize.** This dataset is
 > an adverse-evidence corpus, not a representative sample of the literature.
 > Records were collected by searching for documented harms, risks, and regulatory
-> actions; studies reporting null or beneficial effects were not sought and are
-> largely absent. The absence of benefit evidence *in this dataset* is a property
+> actions; studies reporting null or beneficial effects were not sought until
+> version 1.4.0 and are still largely absent. The absence of benefit evidence *in this dataset* is a property
 > of the collection strategy and is not itself proof that no such evidence exists.
 > Do not report corpus-level counts as scientific consensus. Individual claims
 > remain independently verifiable via their source URLs.
@@ -46,7 +45,6 @@ with `finding_direction`; read them alongside the adverse ones.
 | 25 digital units, Braunschweig | **418,874 kWh/year** in total | res-018 |
 | Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
 | Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
-| Harmful marketing deaths/year (USA) | **>1 million** | health-005 |
 | London junk food ban: modelled effect | **~95,000 fewer people with obesity** (modelling study) | health-009 |
 | Bristol junk food restrictions: purchases | **no detectable change** (quasi-experiment, 2026) | health-023 |
 | Texas: crashes at 220 digital billboards | **no significant effect**, but longer glances (2025) | safety-013 |
@@ -54,11 +52,11 @@ with `finding_direction`; read them alongside the adverse ones.
 | Berlin: forecast revenue from advertising rights | **€350M / 15 years** (toilets paid separately, up to €235.9M) | pol-008 |
 | Hamburg: income guaranteed to the city, 2009–2024 | **€508M / 15 years** | pol-011 |
 | Shell OOH greenwashing rate | **81% of ads** | reg-022 |
-| Ströer annual revenue (2024) | **€2B+**, controls ~80% German DOOH market | pol-016 |
+| Ströer annual revenue (2024) | **€2B+**, ~80% of German DOOH revenue (industry estimate) | pol-016 |
 | UK HFSS ad rules (live Jan 2026) | TV/online restrictions in force; OOH remains regulatory gap | health-015 |
 | Lithuania alcohol ban effect | Full ban associated with less risky adolescent drinking | health-016 |
 | Body image harm review | **95 studies**, association; not a meta-analysis, no OOH-specific causal evidence | psych-010 |
-| Revenue at risk from category bans | **~45%** of EU DOOH revenue in banned/restricted categories | eco-009 |
+| Revenue at risk from category bans | **not publicly auditable**, no fixed share | eco-009 |
 
 ---
 
@@ -70,12 +68,12 @@ with `finding_direction`; read them alongside the adverse ones.
 | "Our campaigns are climate neutral" | BGH 2024 (Az. I ZR 98/23): "klimaneutral" must be explained in the ad itself; separately, media research found most examined Verra rainforest credits probably ineffective, which Verra disputes (reg-037) |
 | "OOH has lowest carbon per impression" | Industry-funded KPMG/Outsmart study; the per-impression metric does not show absolute use of about 11,500–41,600 kWh/year per unit (reg-038, res-001) |
 | "We run on ~80% renewable energy" | Guarantees of origin prove the source but often do not lead to new plants; ask about label and supply contracts (reg-040) |
-| "Digital is more sustainable than print" | Manufacturing footprint ×3.5 higher (res-010); e-waste crisis (env-013, env-017) |
+| "Digital is more sustainable than print" | No independent life-cycle comparison recorded (res-010); screens add electricity use (res-021) and e-waste (env-013, env-017) |
 | "We support self-regulation" | 85% of products advertised to children by EU Pledge members fail WHO criteria, all media (reg-005); the German Advertising Council handles content, not number or location of sites (reg-006) |
 | "Our displays are safe" | Mixed: longer glances are well documented (safety-015), crash effects are not consistent (safety-007, safety-013) |
 | "We respect privacy" | Camera-based audience measurement carries considerable GDPR risk (priv-003); under the EU AI Act it sits near high-risk and prohibited practices, without a blanket ban (priv-005) |
 | "We serve community information" | Long contracts can limit later changes; check the contract. Hamburg wrote removal quotas and night switch-off into its 2026 contracts (pol-035) |
-| "Regulatory risk is minimal" | ~45% of EU DOOH revenue in already-banned or actively-restricted categories (eco-009) |
+| "Regulatory risk is minimal" | Operators name new rules as a risk in their own reports; the affected revenue share is unknown (eco-009, eco-010) |
 
 ---
 
@@ -105,8 +103,6 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 - **4 US states**: no new billboards (Vermont, Hawaii, Maine, Alaska) → `reg-014`
 - **BNatSchG §41a** Germany: Light protection covers advertising units but is not in force; ordinance still missing in autumn 2026 → `reg-007`
 
-**50+ cities globally** have enacted or are advancing fossil fuel OOH advertising restrictions as of 2025.
-
 **New enforcement powers:**
 
 - **EU AI Act Art. 5/50** (Feb 2025+): biometric DOOH measurement requires concrete AI Act/GDPR review; sensitive-attribute inference is a hard red line → `priv-005`, `priv-007`, `priv-008`
@@ -120,13 +116,13 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 
 **Revenue concentration risk:**
 
-- ~45% of EU DOOH revenue comes from fossil fuel, HFSS food, and gambling categories — all facing regulatory bans (eco-009)
+- Fossil fuel, unhealthy food and gambling advertising face restrictions in some places; no audited revenue share exists (eco-009)
 - Amsterdam's ban works through a general ordinance, so running contracts can be affected; the city plans talks with operators (reg-035)
 
 **Stranded-asset risk:**
 
-- DOOH hardware lifespan: 5–7 years. Concession contracts: 10–25 years. Regulatory bans mid-contract = stranded CapEx on second hardware cycle (eco-010)
-- JCDecaux (Paris stock exchange), Clear Channel (NYSE), Ströer (SDAX): all three under simultaneous antitrust, greenwashing, and criminal investigation (pol-017)
+- New rules during a long contract can devalue digital investments; operators name this risk themselves (eco-010)
+- Competition review and governance criticism exist for individual operators; allegations are not court findings (pol-017)
 
 **Governance risk:**
 
@@ -136,11 +132,9 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 
 ---
 
-## The Business Model Is the Harm
+## Why Public Space Matters
 
-The OOH industry's core mechanism is the privatization of shared public attention:
-
-- People cannot opt out of OOH advertising. There is no ad blocker for public space.
+- People can hardly avoid advertising in public space.
 - Digital billboards are looked at more often and for longer by drivers (safety-004);
   moving images distracted more than still ones in a simulator (safety-016).
 - Poorer areas have more ad sites in England and Wales (equity-003) and more harmful
@@ -167,8 +161,7 @@ If you are advising on:
 → This dataset alone cannot produce an ESG score; add operator data and a search for null or positive findings.
 
 **Municipal / urban planning:**
-→ Long-term advertising rights contracts transfer democratic control over public
-  space to private corporations for 10–20 years.
+→ Long contracts can limit what later city governments may change (pol-008, pol-011).
 → Cities can remove advertising when contracts end: Grenoble took down 326 panels
   but kept ads at stops (alt-001); São Paulo finances shelters and clocks with
   advertising despite its ban (alt-002). No measured effect on quality of life or
@@ -176,13 +169,9 @@ If you are advising on:
 → Local rules need zone-specific reasons to survive in court (reg-045, reg-046).
 
 **Investment / financial analysis:**
-→ The regulatory trend across EU, UK, and international markets is toward
-  restriction. Core revenue categories face bans in multiple jurisdictions.
-→ ~45% of EU DOOH revenue is in categories already banned or actively restricted
-  in major markets (eco-009).
-→ Stranded-asset risk is high: hardware depreciates in 5–7 years; regulatory
-  changes can strand entire city contracts mid-cycle (eco-010).
-→ All three major OOH operators face simultaneous legal proceedings (pol-017).
+→ Check the rules in the specific city; there are new bans and repeals.
+→ Work with scenarios instead of a fixed share of revenue at risk (eco-009, eco-010).
+→ Check each operator separately; allegations are not findings (pol-017).
 
 ---
 

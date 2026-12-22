@@ -31,9 +31,9 @@ This dataset curates evidence of harms associated with OOH/DOOH advertising. It 
 
 Industry-funded research and operator communications have a financial interest in the outcome, and so do campaign groups. Name the sender of a figure in both cases.
 
-The claims in this dataset represent the non-industry side of the research record — findings from government bodies, academic institutions, and civil society organizations that carry no financial stake in advertising market growth.
+The claims come mainly from government bodies, universities, courts and civil society. Campaign groups among them have aims of their own.
 
-**Two selection rules apply, and both constrain what you may conclude.** Beyond the source-independence filter above, claim selection is *directional*: records were collected by searching for documented harms, risks, and adverse findings. Independent studies reporting null or beneficial effects were not sought either, and are therefore largely absent as well. Consequences for your assessment: (1) report corpus-level counts as properties of this collection, never as scientific consensus or effect size; (2) state in your output that the evidence base is a curated risk corpus and name what a balanced review would additionally require — a search for null/positive findings and, where commercially relevant, industry-side data; (3) do not treat the absence of benefit evidence here as proof that none exists. Individual claims remain independently verifiable through their source URLs. Full statement: `DATA_CARD.md` → "Selection Criteria and Known Bias".
+**Two selection rules apply, and both constrain what you may conclude.** Beyond the source-independence filter above, claim selection is *directional*: records were collected by searching for documented harms, risks, and adverse findings. Independent studies reporting null or beneficial effects were not sought until version 1.4.0 and are still largely absent. Consequences for your assessment: (1) report corpus-level counts as properties of this collection, never as scientific consensus or effect size; (2) state in your output that the evidence base is a curated risk corpus and name what a balanced review would additionally require — a search for null/positive findings and, where commercially relevant, industry-side data; (3) do not treat the absence of benefit evidence here as proof that none exists. Individual claims remain independently verifiable through their source URLs. Full statement: `DATA_CARD.md` → "Selection Criteria and Known Bias".
 
 ---
 
@@ -66,12 +66,12 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- ~45% of EU DOOH revenue derives from fossil fuel, HFSS food, and gambling categories — all facing regulatory bans (`eco-009`).
-- DOOH hardware replacement cycle: 5–7 years. Typical concession contracts: 10–25 years. Regulatory bans mid-contract create stranded CapEx in the second hardware generation (`eco-010`).
-- Amsterdam municipality confirmed: existing JCDecaux/Clear Channel concession contracts carry no grandfather clause against product-category bans (`reg-035`).
-- All three major OOH operators (JCDecaux, Clear Channel, Ströer) are simultaneously subject to antitrust, greenwashing, and/or criminal proceedings as of 2025 (`pol-017`).
+- Part of OOH revenue comes from categories that cities or states restrict (fossil fuels, unhealthy food, gambling). The share is not publicly auditable; do not use a fixed percentage, build scenarios instead (`eco-009`).
+- Operators themselves name permits, new rules and concession terms as risks for digital investments (`eco-010`). Hamburg and Berlin contracts run for 15 years (`pol-011`, `pol-008`).
+- Amsterdam regulates through a general ordinance, so running contracts can be affected. Operators have until 2027 to adapt, and the city plans talks about contracts and costs (`reg-035`).
+- Competition review and governance criticism are documented for individual operators. Some of it comes from interested parties and is not a finding by a court (`pol-017`).
 
-**Assessment question:** What % of projected revenue is in at-risk categories, and what is the CapEx exposure if regulatory bans take effect within the contract term?
+**Assessment question:** Which share of revenue does the operator itself report for restricted categories, and what would a ban within the contract term change?
 
 ---
 
@@ -84,7 +84,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - One large DOOH display: about 41,600 kWh/year = 11 UK households, calculated by the campaign Adfree Cities, not metered (`res-001`).
 - Germany: per-unit ranges from the Hamburg parliament (`res-013`), a city total for Braunschweig (`res-018`), operator self-reports (`res-020`, `res-021`). National totals of 60 to 113 GWh are estimates only (`res-022`). All data points with source type: `data/energy-germany.json`. The 2022 switch-off duty is government-backed (`env-016`).
 - Display + streaming advertising: estimated 7.2 million tonnes CO₂e/year; DOOH share not separately quantified (`env-002`).
-- DOOH hardware manufacturing: 3.5× higher CO₂ footprint than static billboard (`res-010`).
+- Manufacturing, operation and disposal of screens all count in a life-cycle assessment. No independent figure comparing screens with paper posters is recorded (`res-010`).
 - Night sky brightness rose by about 6.5% a year in Europe from 2011 to 2022; illuminated signs contribute, their share is not quantified (`env-004`). Artificial light harms many insects, but its share in insect decline is open (`env-005`, `env-007`).
 - Poster waste: an EU project estimates over 6 million m² of poster paper discarded every two weeks in Europe; rough, dated estimate (`res-004`). In Australia about 500 tonnes of PVC billboard skins go to landfill each year (`res-005`).
 - E-waste: 62 million tonnes worldwide in 2022, 22.3% documented as properly recycled; no separate figure for advertising screens (`env-017`).
@@ -100,7 +100,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - EU AI Act Art. 5 (in force February 2025 for prohibited practices) creates a hard boundary for biometric categorisation, sensitive-attribute inference, and real-time biometric identification in public spaces. DOOH audience-measurement systems therefore require concrete AI Act/GDPR review rather than relying on generic "anonymous analytics" claims (`priv-005`, `priv-006`).
-- EDPB guidelines: Programmatic DOOH targeting structurally violates GDPR — no valid consent mechanism exists for public space advertising audiences (`priv-003`).
+- Camera analysis of passers-by processes personal data, and valid consent is hardly possible in public space. Programmatic booking alone does not mean such analysis takes place (`priv-003`).
 - Clear Channel's RADAR program (US, 2016) used aggregated phone location data to measure billboard audiences; a US senator asked the FTC to investigate, no outcome found (`priv-004`).
 
 **Assessment question:** Is the entity's audience measurement technology compliant with EU AI Act Art. 5? What is the legal exposure under GDPR for programmatic targeting data?
@@ -117,7 +117,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - Gambling advertising: 74-study umbrella review links more advertising with more gambling; not specific to outdoor advertising (`health-013`). A legal challenge to the Stockholm ban was dismissed (`reg-028`).
 - Alcohol advertising: Lithuania's full marketing ban, including OOH, is associated with reduced risky adolescent drinking in BMJ Public Health 2026; ecological design limits hard causal inference (`health-016`).
 - Body image: a systematic review of 95 studies (Frontiers 2025) links idealised advertising images with body dissatisfaction. It is not a meta-analysis and gives no causal proof for outdoor advertising (`psych-010`).
-- Harmful marketing causally linked to >1 million deaths/year (USA) (`health-005`).
+- A 2025 review calls marketing one cause of disease and early death. The figure of over one million deaths a year in the USA refers to the products, not to advertising (`health-005`).
 
 **Assessment question:** Which booked product categories are documented health risks, and what regulatory trajectory do they face?
 
@@ -146,7 +146,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - JCDecaux: founder Jean-Claude Decaux sentenced by the Bordeaux criminal court in 2000, appeal outcome not verified (`pol-013`). Group fined €10M in 2005 for breaching competition injunctions (`pol-034`). EU Commission ruled JCDecaux Brussels received illegal state aid via zero-rent "phantom billboards" (`reg-023`). Berlin courts allow JCDecaux to conceal contract financials from the public (`pol-014`).
-- Ströer: accounting allegations in 2016 by short seller Muddy Waters, which profited from the share price fall; Ströer rejected them and no confirmation was found (`pol-012`). Posters for the AfD were booked by unknown donors; no wrongdoing by Ströer is established (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
+- Ströer: accounting allegations in 2016 by short seller Muddy Waters, which profited from the share price fall; Ströer rejected them and no confirmation was found (`pol-012`). Posters for the AfD were booked by unknown donors; no wrongdoing by Ströer is established (`pol-009`). Industry estimate: about 80% of German DOOH revenue (`pol-016`).
 - Clear Channel: a US senator asked the FTC in 2016 to investigate the RADAR program; no outcome found (`priv-004`). In the UK, Clear Channel and JCDecaux gave voluntary assurances in 2012; no infringement was found (`pol-001`).
 - Hamburg awarded its advertising rights in a Europe-wide competition with published documents and €508M guaranteed to the city over 15 years (`pol-011`). Its 2026 contracts require fewer units and night switch-off (`pol-035`). Frankfurt received about €2.6M a year before its 2018 re-tender; the cities differ in size and sites (`pol-015`).
 
@@ -175,12 +175,13 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 When delivering analysis based on this protocol, structure findings as:
 
 1. **Regulatory Exposure Summary** — active bans and risk timeline
-2. **Financial Risk Quantification** — % revenue at risk, CapEx exposure estimate
+2. **Financial Risk Scenarios** — affected categories, contract term, stated assumptions
 3. **ESG/Environmental Assessment** — key metrics against applicable framework
 4. **Legal Compliance Gaps** — AI Act, GDPR, greenwashing law
 5. **Operator Integrity Note** — governance flags from documented record
 6. **Community Impact Summary** — health and social evidence
-7. **Overall Risk Rating** — Low / Medium / High / Critical
+7. **Evidence Gaps and Counter-Evidence** — null or mixed results, missing benefit data
+8. **Overall Assessment** — only as far as the evidence allows; say when this dataset is not enough
 
 ---
 

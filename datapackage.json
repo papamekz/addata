@@ -2,7 +2,7 @@
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
   "description": "266 machine-readable claims documenting evidence-based risks of Out-of-Home and Digital Out-of-Home advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, governance, culture, and equity. Bilingual DE/EN. Sources are independent unless explicitly flagged as source-critique records.",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "licenses": [
     {
       "name": "CC-BY-4.0",

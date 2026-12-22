@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.5.3 - 2026-12-22
+
+**Agent summaries corrected; project notes rewritten.**
+
+- `SKILL.md`, `AGENT_BRIEF.md`, `AGENTS.md`, `web/llms.txt`: removed statements that the
+  records do not support, among them a fixed 45% revenue share at risk, "50+ cities",
+  deaths attributed to advertising and simultaneous proceedings against all operators.
+- `scripts/impact-calculator.js`: no crash rate, health multiplier, default revenue share or
+  overall rating any more. Revenue scenarios need a share supplied by the user.
+- `data/cities.json`: status corrected, e.g. for Hamburg, France, Florence, Genoa, Grenoble.
+- `CLAUDE.md` rewritten: the collection focuses on harms, says so openly and is not meant to
+  steer readers or AI agents towards a verdict.
+
 ## 1.5.2 - 2026-12-22
 
 **No record with only one link remains; three records corrected.**
