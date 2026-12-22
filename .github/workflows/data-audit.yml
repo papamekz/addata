@@ -30,6 +30,7 @@ jobs:
           cd upload
           node scripts/build-data.js
           node scripts/export-rag-jsonl.js
+          node scripts/build-agent-artifacts.js
           node scripts/check-public-release.js
 
   url-audit:
