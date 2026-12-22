@@ -21,6 +21,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Road Signs Perception: Eye Tracking Case Study in Real Road Traffic"
+    institution: "SciTePress"
+    year: 2025
+    url: "https://www.scitepress.org/publishedPapers/2025/134810/pdf/index.html"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - led-screens

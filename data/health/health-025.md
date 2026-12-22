@@ -17,6 +17,20 @@ source:
   type: peer-reviewed
   open_access: false
   independent: true
+corroborating_sources:
+  - title: "Where are the alcohol advertising hotspots near schools? (full text)"
+    institution: "Health Promotion Journal of Australia"
+    year: 2025
+    url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11729215/"
+    type: peer-reviewed
+    open_access: true
+    independent: true
+  - title: "Unhealthy bus shelter advertisements near schools in Perth"
+    institution: "PubMed"
+    url: "https://www.pubmed.gov/29577507/"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - australia

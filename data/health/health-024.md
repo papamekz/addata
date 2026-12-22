@@ -23,6 +23,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Is Youth Smoking Related to the Density and Proximity of Outdoor Tobacco Advertising Near Schools? Evidence from Indonesia"
+    institution: "Int. J. Environ. Res. Public Health"
+    year: 2021
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7967388"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - indonesia
@@ -48,4 +56,4 @@ Beschreibender Querschnitt, September 2022 bis April 2023: 6.715 Befragte aus 50
 
 ## Relevanz für Außenwerbung
 
-In diesen Bezirken war Tabakwerbung im Freien für Jugendliche sichtbarer als im Fernsehen oder Internet. Die vier Bezirke stehen nicht für ganz Indonesien, und die Angaben beruhen auf Erinnerung.
+In diesen Bezirken war Tabakwerbung im Freien für Jugendliche sichtbarer als im Fernsehen oder Internet. Die vier Bezirke stehen nicht für ganz Indonesien, und die Angaben beruhen auf Erinnerung. Eine andere Studie mit 400 Schülern in Semarang fand mehr Raucher an Schulen mit viel Tabakwerbung in der Nähe (bis zu 2,16-mal so hohe Chance). Beide sind Momentaufnahmen und beweisen keine Ursache.

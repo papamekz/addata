@@ -17,6 +17,21 @@ source:
   type: government
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Planning appeals in Stockton-on-Tees"
+    institution: "Plota"
+    year: 2025
+    url: "https://plota.co.uk/planning-appeals/stockton-on-tees/"
+    type: grey-literature
+    open_access: true
+    independent: true
+  - title: "Planning inspector turns down proposal for digital advertising hoarding in conservation area"
+    institution: "Brighton and Hove News"
+    year: 2025
+    url: "https://www.brightonandhovenews.org/2025/06/12/planning-inspector-turns-down-proposal-for-digital-advertising-hoarding-in-conservation-area/"
+    type: investigative_journalism
+    open_access: true
+    independent: true
 verified: true
 tags:
   - united-kingdom

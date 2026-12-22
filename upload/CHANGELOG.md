@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.5.2 - 2026-12-22
+
+**No record with only one link remains; three records corrected.**
+
+- `reg-009`: the word "often" was not supported. English law added: the old consent can
+  lapse when a poster becomes a screen.
+- `res-008`: the authors are not documented as economists; conference version added.
+- `psych-012`: the advertising companies Exterion and JCDecaux were to co-finance the
+  study. Marked `source_critique`.
+- Independent studies or measurements added, among others for `equity-010`, `health-024`,
+  `health-028`, `env-020`, `env-024`, `safety-018`, `psych-013` and `urban-017`.
+- For `equity-008`, `env-022`, `reg-065`, `safety-017` and `psych-014` the second link
+  belongs to the same work. For `res-018` the city's answer was not found; figures from
+  Hamburg serve only as a comparison.
+
 ## 1.5.1 - 2026-12-22
 
 **15 duplicate records merged, second sources for 18 records.**

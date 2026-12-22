@@ -47,9 +47,9 @@ should not be used as the only source for commercial forecasting.
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`
   ("Selection Criteria and Known Bias"); the citation rules are in `SOURCES_POLICY.md`.
-- 29 claims still have only one source URL. This is not a structural error, but
-  high-impact claims should receive corroborating official or academic links
-  first.
+- Every claim has at least two source URLs, but these are not always independent.
+  Some second links are another copy or part of the same work. The note in
+  `data/verification.json` says so for the entries checked since 1.5.1.
 - Some claims are jurisdiction-specific. Agents should not generalize a local
   court ruling, city policy, or national advertising rule to all markets unless a
   claim explicitly supports that scope.

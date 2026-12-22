@@ -27,6 +27,19 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Bristol Evaluation of Advertising Restrictions (BEAR): baseline findings"
+    institution: "University of Bristol"
+    url: "https://www.bristol.ac.uk/population-health-sciences/centres/cph/research-areas/bristol-evaluation-of-advertising-restrictions-bear/"
+    type: grey-literature
+    open_access: true
+    independent: true
+  - title: "Change in advertising exposure of unhealthy commodities after the implementation of an outdoor advertising restrictions policy in Bristol"
+    institution: "University of Bristol"
+    url: "https://research-information.bris.ac.uk/en/publications/change-in-advertising-exposure-of-unhealthy-commodities-after-the/"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - bristol
@@ -53,4 +66,4 @@ Querschnittsbefragung, 2.543 ausgewertete Fragebögen. 58,2 % hatten Werbung fü
 
 ## Relevanz für Außenwerbung
 
-Die Studie beschreibt eine ungleiche Verteilung der wahrgenommenen Werbung. Sie misst weder die tatsächliche Zahl der Flächen noch gesundheitliche Folgen.
+Die Studie beschreibt eine ungleiche Verteilung der wahrgenommenen Werbung. Sie misst weder die tatsächliche Zahl der Flächen noch gesundheitliche Folgen. Eine Nachfolgestudie zählte Werbung an Bushaltestellen: In Bristol sank der Anteil ungesunder Werbung von 11,3 auf 0,8 Prozent. Im Nachbargebiet ohne Regel stieg er von 0,9 auf 18,1 Prozent (siehe reg-044). Ob sich dadurch Ernährung oder Gesundheit ändern, ist damit nicht gezeigt.

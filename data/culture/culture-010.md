@@ -19,6 +19,19 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Vizuālais piesārņojums un tā ietekme Vecrīgā"
+    institution: "Latvijas Universitāte"
+    url: "https://dspace.lu.lv/handle/7/47473"
+    type: grey-literature
+    open_access: true
+    independent: true
+  - title: "Riga tightens advertising rules: what will be banned on facades"
+    institution: "Neighborhood.lv"
+    url: "https://neighborhood.lv/?p=41816"
+    type: investigative_journalism
+    open_access: true
+    independent: true
 verified: true
 tags:
   - heritage
@@ -45,4 +58,4 @@ An der Straßenbefragung 2018–2019 nahmen 135 Personen teil, 20 % davon aus de
 
 ## Relevanz für Außenwerbung
 
-Die Befragten lehnen Werbung nicht grundsätzlich ab, wünschen aber fast einhellig Regeln. Das stützt Gestaltungssatzungen für historische Zentren. Untersucht wurden vor allem Ladenschilder und Schaufensterwerbung, nicht Großflächen oder digitale Säulen; die Übertragung auf Außenwerbung Dritter ist daher begrenzt.
+Die Befragten lehnen Werbung nicht grundsätzlich ab, wünschen aber fast einhellig Regeln. Das stützt Gestaltungssatzungen für historische Zentren. Untersucht wurden vor allem Ladenschilder und Schaufensterwerbung, nicht Großflächen oder digitale Säulen; die Übertragung auf Außenwerbung Dritter ist daher begrenzt. Riga hat seine Regeln verschärft: In der Altstadt sind laut einem Bericht digitale Bildschirme und Werbung auf Hintergrundtafeln an Fassaden verboten.

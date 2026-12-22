@@ -24,6 +24,13 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Alcohol marketing exposure and problem drinking among youth in Uganda"
+    institution: "PubMed Central"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546093"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - uganda

@@ -42,6 +42,10 @@ jobs:
         with:
           path: ./_site
 
+      # The artifact is sometimes not listed yet right after the upload.
+      - name: Wait until the artifact is available
+        run: sleep 20
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

@@ -22,6 +22,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Comparing the number of outdoor sugar-sweetened beverage and caffeinated beverage advertisements near schools"
+    institution: "PLOS ONE"
+    year: 2024
+    url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11115223/"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - mexico

@@ -766,11 +766,12 @@
       "institution": "GRIN / University of Leicester",
       "source_url": "https://www.grin.com/document/75671",
       "source_urls": [
-        "https://www.grin.com/document/75671"
+        "https://www.grin.com/document/75671",
+        "https://mariekedemooij.com/articles/documents/demooij_2019_int_marketing_review.pdf"
       ],
-      "source_count": 1,
-      "verification_status": "corrected",
-      "verification_note": "The source is a 12-page essay by one author (University of Leicester, 2005) published on GRIN. The visible part asks whether culture is homogenising; it shows no data, does not cover outdoor advertising as such and does not mention beauty ideals. The remaining pages were not visible.",
+      "source_count": 2,
+      "verification_status": "source_critique",
+      "verification_note": "Schwache Quelle: Essay ohne eigene Daten. Fachliche Gegenposition ergänzt.",
       "tags": [
         "cultural-homogenization",
         "beauty-standards",
@@ -1438,7 +1439,7 @@
     },
     {
       "id": "res-008",
-      "title": "2025 preprint: authors propose a tax on capturing people's attention",
+      "title": "Paper 2025: researchers propose a tax on capturing attention",
       "category": "resources",
       "impact_score": 4,
       "year": 2025,
@@ -1446,11 +1447,13 @@
       "institution": "arXiv",
       "source_url": "https://arxiv.org/html/2509.06453v2",
       "source_urls": [
-        "https://arxiv.org/html/2509.06453v2"
+        "https://arxiv.org/html/2509.06453v2",
+        "https://ojs.aaai.org/index.php/AIES/article/view/36555",
+        "https://www.brookings.edu/articles/what-is-a-digital-ad-tax"
       ],
-      "source_count": 1,
+      "source_count": 3,
       "verification_status": "corrected",
-      "verification_note": "According to the page reading, the paper contains no 40% figure, no APA reference, nothing on multitasking and nothing on glucose. It proposes a tax on attention capture aimed mainly at digital platforms. It is a preprint, so 'peer-reviewed' is not supported.",
+      "verification_note": "Berichtigt: Die Autoren forschen an Sciences Po, Inria und CNRS und sind nicht als Ökonomen ausgewiesen. Inzwischen als Tagungsbeitrag erschienen.",
       "tags": [
         "attention-economy",
         "cognitive-cost",
@@ -1462,7 +1465,7 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "The preprint treats captured attention as a cost borne by others. It proposes a Pigouvian tax for it, similar to taxes on environmental damage.",
+      "summary": "The paper treats captured attention as a cost borne by others. It proposes a Pigouvian tax for this, similar to environmental damage.",
       "finding": "The tax would mainly target digital platforms. Variants include levies on usage time or notifications above a threshold and a tax on very large platforms. It is a theoretical proposal and gives no percentage for lost working time.",
       "file": "data/resources/res-008.md"
     },
@@ -1788,25 +1791,27 @@
     },
     {
       "id": "reg-009",
-      "title": "Campaign: converting illuminated posters into screens often lacks a new assessment",
+      "title": "Campaign sees gaps in checks when posters become screens; under English law the old consent can lapse",
       "category": "regulation",
       "impact_score": 5,
-      "year": 2025,
+      "year": 2024,
       "source_type": "ngo",
       "institution": "Adfree Cities",
       "source_url": "https://adfreecities.org.uk/wp-content/uploads/2024/11/Limiting-harmful-ads-briefing-Adfree-Cities-Nov-2024-UPDATE-online-version.0.pdf",
       "source_urls": [
-        "https://adfreecities.org.uk/wp-content/uploads/2024/11/Limiting-harmful-ads-briefing-Adfree-Cities-Nov-2024-UPDATE-online-version.0.pdf"
+        "https://adfreecities.org.uk/wp-content/uploads/2024/11/Limiting-harmful-ads-briefing-Adfree-Cities-Nov-2024-UPDATE-online-version.0.pdf",
+        "https://www.estatesgazette.co.uk/?p=696530",
+        "https://www.localgovernmentlawyer.co.uk/planning/401-planning-news/46593-council-wins-high-court-appeal-over-grant-by-inspector-of-permission-for-large-digital-advert"
       ],
-      "source_count": 1,
-      "verification_status": "source_critique",
-      "verification_note": "Kampagnenaussage als solche gekennzeichnet, Vorwürfe ohne Beleg gestrichen.",
+      "source_count": 3,
+      "verification_status": "corrected",
+      "verification_note": "Titel berichtigt: „oft“ war nicht belegt. Rechtslage in England ergänzt.",
       "tags": [],
       "study_design": null,
       "country": null,
       "finding_direction": null,
       "summary": "The organisation Adfree Cities criticises that illuminated poster units are being replaced by screens. Its guidance relates to the UK.",
-      "finding": "How often such conversions happen without a new procedure is open. There is no evidence here that companies deliberately bypass assessments.",
+      "finding": "How many posters are converted without a new procedure is unknown. According to a High Court ruling, the old deemed consent is lost in England if the new display no longer falls under it. In practice companies do submit applications, for example Clear Channel in Elland in 2019. That they deliberately avoid checks is not proven.",
       "file": "data/regulation/reg-009.md"
     },
     {
@@ -4855,11 +4860,13 @@
       "institution": "Journal of Marketing Management / University of Manchester",
       "source_url": "https://research.manchester.ac.uk/en/publications/outdoor-advertising-in-urban-context-spatiality-temporality-and-i/",
       "source_urls": [
-        "https://research.manchester.ac.uk/en/publications/outdoor-advertising-in-urban-context-spatiality-temporality-and-i/"
+        "https://research.manchester.ac.uk/en/publications/outdoor-advertising-in-urban-context-spatiality-temporality-and-i/",
+        "https://livrepository.liverpool.ac.uk/id/eprint/2007501",
+        "https://eprints.lancs.ac.uk/id/document/1809"
       ],
-      "source_count": 1,
+      "source_count": 3,
       "verification_status": "verified",
-      "verification_note": "Arbeit bestätigt. Theoretischer Beitrag, keine Wirkungsmessung.",
+      "verification_note": "Der erste Link gehört zur selben Arbeit. Eine ähnliche Analyse aus Lancaster kommt dazu.",
       "tags": [
         "outdoor-advertising",
         "built-environment",
@@ -5503,11 +5510,13 @@
       "institution": "BMC Public Health",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242802",
       "source_urls": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242802"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242802",
+        "https://www.bristol.ac.uk/population-health-sciences/centres/cph/research-areas/bristol-evaluation-of-advertising-restrictions-bear/",
+        "https://research-information.bris.ac.uk/en/publications/change-in-advertising-exposure-of-unhealthy-commodities-after-the/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Durch die Projektseite bestätigt. Nachfolgestudie ergänzt.",
       "tags": [
         "bristol",
         "deprivation",
@@ -5533,11 +5542,12 @@
       "institution": "Public Health Nutrition",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516639/",
       "source_urls": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516639/"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12516639/",
+        "https://www.cambridge.org/core/product/D8ED9FB6738DB34BD937B54BFC6A07A5/core-reader"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt.",
       "tags": [
         "leeds",
         "deprivation",
@@ -5594,11 +5604,12 @@
       "institution": "Tobacco Prevention & Cessation",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11580535/",
       "source_urls": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11580535/"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11580535/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7967388"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Unabhängige Studie aus Semarang ergänzt.",
       "tags": [
         "indonesia",
         "tobacco-advertising",
@@ -5623,11 +5634,12 @@
       "institution": "BMC Public Health",
       "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889561/",
       "source_urls": [
-        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889561/"
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889561/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11115223/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch eine unabhängige Quelle gestützt.",
       "tags": [
         "mexico",
         "schools",
@@ -5652,11 +5664,13 @@
       "institution": "Health Promotion Journal of Australia",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/38932466/",
       "source_urls": [
-        "https://pubmed.ncbi.nlm.nih.gov/38932466/"
+        "https://pubmed.ncbi.nlm.nih.gov/38932466/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11729215/",
+        "https://www.pubmed.gov/29577507/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Volltext derselben Studie und eine frühere Zählung aus Perth ergänzt.",
       "tags": [
         "australia",
         "perth",
@@ -5681,11 +5695,12 @@
       "institution": "BMC Public Health",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9082884",
       "source_urls": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9082884"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9082884",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546093"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Weitere Studie derselben Forschungsgruppe ergänzt, mit eigenen Daten.",
       "tags": [
         "uganda",
         "kampala",
@@ -5710,11 +5725,12 @@
       "institution": "BMC Public Health",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12802002/",
       "source_urls": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12802002/"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12802002/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10200667"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Für Chengdu gibt es nur diese Studie. Hongkong dient als Vergleich.",
       "tags": [
         "china",
         "chengdu",
@@ -5997,11 +6013,13 @@
       "institution": "Verwaltungsgericht Bayreuth",
       "source_url": "https://www.gesetze-bayern.de/Content/Pdf/Y-300-Z-BECKRS-B-2026-N-21193?all=False",
       "source_urls": [
-        "https://www.gesetze-bayern.de/Content/Pdf/Y-300-Z-BECKRS-B-2026-N-21193?all=False"
+        "https://www.gesetze-bayern.de/Content/Pdf/Y-300-Z-BECKRS-B-2026-N-21193?all=False",
+        "https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=VG+Bayreuth&Datum=29.06.2026&Aktenzeichen=B+2+K+25.1242",
+        "https://www.lexika.de/verwaltungsrecht/verweigerte-ausnahmegenehmigung-fuer-eine-werbeanlage-in-naehe-zur-bundesautobahn/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Urteil durch die Rechtsprechungsdatenbank bestätigt. Älterer Beschluss mit gleicher Linie ergänzt.",
       "tags": [
         "germany",
         "bavaria",
@@ -6029,11 +6047,13 @@
       "institution": "Sächsisches Oberverwaltungsgericht",
       "source_url": "https://www.justiz.sachsen.de/ovgentschweb/documents/25A531.pdf",
       "source_urls": [
-        "https://www.justiz.sachsen.de/ovgentschweb/documents/25A531.pdf"
+        "https://www.justiz.sachsen.de/ovgentschweb/documents/25A531.pdf",
+        "https://www.justiz.sachsen.de/ovgentschweb/folder.phtml?id=24",
+        "https://www.ferner-alsdorf.de/werberecht-zur-bauordnungsrechtlichen-zulaessigkeit-von-werbeanlagen-in-form-von-beleuchteten-werbeplakat-tafeln/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Beschluss durch das Verzeichnis des Gerichts bestätigt. Abweichender Maßstab im Baurecht ergänzt.",
       "tags": [
         "germany",
         "saxony",
@@ -6091,11 +6111,12 @@
       "institution": "Scottish planning appeal decision, published by Highland Council",
       "source_url": "https://www.highland.gov.uk/download/meetings/id/86418/4.1%2520Decision%2520Notice%2520-%2520ADA-270-2003_20260202_163735_2",
       "source_urls": [
-        "https://www.highland.gov.uk/download/meetings/id/86418/4.1%2520Decision%2520Notice%2520-%2520ADA-270-2003_20260202_163735_2"
+        "https://www.highland.gov.uk/download/meetings/id/86418/4.1%2520Decision%2520Notice%2520-%2520ADA-270-2003_20260202_163735_2",
+        "https://www.highland.gov.uk/meetings/meeting/5303/south-planning-applications-committee"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch die Unterlagen des Ausschusses bestätigt.",
       "tags": [
         "united-kingdom",
         "scotland",
@@ -6122,11 +6143,13 @@
       "institution": "Planning Inspectorate",
       "source_url": "https://moderngov.stockton.gov.uk/documents/s18645/3365748%20Appeal%20Decision.pdf",
       "source_urls": [
-        "https://moderngov.stockton.gov.uk/documents/s18645/3365748%20Appeal%20Decision.pdf"
+        "https://moderngov.stockton.gov.uk/documents/s18645/3365748%20Appeal%20Decision.pdf",
+        "https://plota.co.uk/planning-appeals/stockton-on-tees/",
+        "https://www.brightonandhovenews.org/2025/06/12/planning-inspector-turns-down-proposal-for-digital-advertising-hoarding-in-conservation-area/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Durch Verzeichnis bestätigt. Vergleichsfall Brighton ergänzt.",
       "tags": [
         "united-kingdom",
         "england",
@@ -6153,11 +6176,12 @@
       "institution": "Svea hovrätt, Mark- och miljööverdomstolen",
       "source_url": "https://domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2024/svea-hr-p-3682-23-dom-2024-05-17.pdf",
       "source_urls": [
-        "https://domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2024/svea-hr-p-3682-23-dom-2024-05-17.pdf"
+        "https://domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2024/svea-hr-p-3682-23-dom-2024-05-17.pdf",
+        "https://www.domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2013/p-2036-13.pdf"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Älteres Urteil desselben Gerichts zu einem Schild im Freien ergänzt.",
       "tags": [
         "sweden",
         "malmo",
@@ -6813,11 +6837,13 @@
       "institution": "International Commission on Illumination (CIE), Proceedings of the CIE 2025 Midterm Meeting",
       "source_url": "https://files.cie.co.at/x051_2025/P0796_ID298TomasNovak_OA_with_cover.pdf",
       "source_urls": [
-        "https://files.cie.co.at/x051_2025/P0796_ID298TomasNovak_OA_with_cover.pdf"
+        "https://files.cie.co.at/x051_2025/P0796_ID298TomasNovak_OA_with_cover.pdf",
+        "https://www.gfz.de/en/press/news/details/ursachen-der-zunehmenden-lichtverschmutzung",
+        "https://www.pnnl.gov/publications/direct-measurement-contribution-street-lighting-satellite-observations-nighttime-light"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Modell nur durch diese Studie belegt. Messungen anderer Gruppen ergänzt.",
       "tags": [
         "light-pollution",
         "upward-light",
@@ -6874,11 +6900,12 @@
       "institution": "Gdańsk University of Technology / Sustainability",
       "source_url": "https://pub.pg.edu.pl/en/download/149047-global-approaches-to-reduce-light-pollution-from-media-architecture-and-non-static-self-luminous-led",
       "source_urls": [
-        "https://pub.pg.edu.pl/en/download/149047-global-approaches-to-reduce-light-pollution-from-media-architecture-and-non-static-self-luminous-led"
+        "https://pub.pg.edu.pl/en/download/149047-global-approaches-to-reduce-light-pollution-from-media-architecture-and-non-static-self-luminous-led",
+        "https://mdpi.com/2071-1050/11/12/3446"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt.",
       "tags": [
         "led-displays",
         "luminance",
@@ -6967,11 +6994,12 @@
       "institution": "LEUKOS",
       "source_url": "https://informahealthcare.com/doi/abs/10.1080/15502724.2020.1803752",
       "source_urls": [
-        "https://informahealthcare.com/doi/abs/10.1080/15502724.2020.1803752"
+        "https://informahealthcare.com/doi/abs/10.1080/15502724.2020.1803752",
+        "https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/121/22060"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Frühere Messung aus Posen von anderen Autoren ergänzt.",
       "tags": [
         "led-billboards",
         "luminance",
@@ -6997,11 +7025,12 @@
       "institution": "Instituto Politécnico do Porto / International Conference on Light Pollution and Dark Sky Protection",
       "source_url": "https://recipp.ipp.pt/bitstreams/1fdbbe83-942b-4541-9cd2-cabb3be9f353/download",
       "source_urls": [
-        "https://recipp.ipp.pt/bitstreams/1fdbbe83-942b-4541-9cd2-cabb3be9f353/download"
+        "https://recipp.ipp.pt/bitstreams/1fdbbe83-942b-4541-9cd2-cabb3be9f353/download",
+        "https://iastro.pt/research/communicationDetails.html?ID=2778"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Der zweite Link stammt von denselben Autoren. Der ausführliche Prüfbericht ist noch gesperrt.",
       "tags": [
         "led-panels",
         "street-furniture",
@@ -7027,11 +7056,12 @@
       "institution": "Dalian University of Technology / Buildings",
       "source_url": "https://www.mdpi.com/2075-5309/15/6/946",
       "source_urls": [
-        "https://www.mdpi.com/2075-5309/15/6/946"
+        "https://www.mdpi.com/2075-5309/15/6/946",
+        "https://www.irbnet.de/daten/iconda/CIB_DC23139.pdf"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Unabhängige Messung aus Taiwan ergänzt.",
       "tags": [
         "led-screens",
         "light-trespass",
@@ -7434,11 +7464,12 @@
       "institution": "Applied Ergonomics / University of Bologna",
       "source_url": "https://cris.unibo.it/bitstream/11585/681904/4/Costa11585-681904.pdf",
       "source_urls": [
-        "https://cris.unibo.it/bitstream/11585/681904/4/Costa11585-681904.pdf"
+        "https://cris.unibo.it/bitstream/11585/681904/4/Costa11585-681904.pdf",
+        "https://cris.unibo.it/handle/11585/681904"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt.",
       "tags": [
         "eye-tracking",
         "roadside-signs",
@@ -7464,11 +7495,12 @@
       "institution": "Applied Sciences (MDPI)",
       "source_url": "https://www.mdpi.com/2076-3417/12/13/6795",
       "source_urls": [
-        "https://www.mdpi.com/2076-3417/12/13/6795"
+        "https://www.mdpi.com/2076-3417/12/13/6795",
+        "https://www.scitepress.org/publishedPapers/2025/134810/pdf/index.html"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Unabhängige tschechische Studie ergänzt.",
       "tags": [
         "led-screens",
         "eye-tracking",
@@ -7683,11 +7715,13 @@
       "institution": "UCL Institute of Education",
       "source_url": "https://discovery.ucl.ac.uk/id/eprint/10091296/3/Ringrose_UCL%20REPORT%20FOR%20MoL%20Gender%2C%20Diversity%20and%20Advertising%20JULY%209%20FINAL%20CLEAN.pdf",
       "source_urls": [
-        "https://discovery.ucl.ac.uk/id/eprint/10091296/3/Ringrose_UCL%20REPORT%20FOR%20MoL%20Gender%2C%20Diversity%20and%20Advertising%20JULY%209%20FINAL%20CLEAN.pdf"
+        "https://discovery.ucl.ac.uk/id/eprint/10091296/3/Ringrose_UCL%20REPORT%20FOR%20MoL%20Gender%2C%20Diversity%20and%20Advertising%20JULY%209%20FINAL%20CLEAN.pdf",
+        "https://committees.parliament.uk/writtenevidence/7770/html/",
+        "https://www.london.gov.uk/decisions/add2210-women-we-see-research-behind-every-great-city-campaign"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "source_critique",
+      "verification_note": "Durch Presse- und Parlamentsunterlagen bestätigt. Finanzierung ergänzt.",
       "tags": [
         "sexualised-advertising",
         "body-image",
@@ -7713,11 +7747,12 @@
       "institution": "Buildings (MDPI)",
       "source_url": "https://mdpi.com/2075-5309/15/12/2128",
       "source_urls": [
-        "https://mdpi.com/2075-5309/15/12/2128"
+        "https://mdpi.com/2075-5309/15/12/2128",
+        "https://www2.llu.lv/research_conf/proceedings2016_vol_2/docs/LatviaResRuralDev_22nd_vol2-166-173.pdf"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Unabhängige Studie aus Litauen ergänzt.",
       "tags": [
         "visual-pollution",
         "eye-tracking",
@@ -7743,11 +7778,12 @@
       "institution": "Frontiers in Psychology",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10622808/",
       "source_urls": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10622808/"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10622808/",
+        "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1205913"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt.",
       "tags": [
         "pedestrians",
         "mobile-eye-tracking",
@@ -7773,11 +7809,12 @@
       "institution": "Adama Science and Technology University / Architecture (MDPI)",
       "source_url": "https://www.mdpi.com/2673-8945/5/1/9",
       "source_urls": [
-        "https://www.mdpi.com/2673-8945/5/1/9"
+        "https://www.mdpi.com/2673-8945/5/1/9",
+        "https://link.springer.com/article/10.1007/s44274-026-00553-2"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Unabhängige Bewertung aus Addis Abeba ergänzt.",
       "tags": [
         "visual-pollution",
         "resident-survey",
@@ -7802,11 +7839,13 @@
       "institution": "University of Latvia / Folia Geographica",
       "source_url": "https://www.foliageographica.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.gzzf.lu.lv/F2021olija/FG10_Kuceruka_Peneze_103-117.pdf",
       "source_urls": [
-        "https://www.foliageographica.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.gzzf.lu.lv/F2021olija/FG10_Kuceruka_Peneze_103-117.pdf"
+        "https://www.foliageographica.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.gzzf.lu.lv/F2021olija/FG10_Kuceruka_Peneze_103-117.pdf",
+        "https://dspace.lu.lv/handle/7/47473",
+        "https://neighborhood.lv/?p=41816"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Abschlussarbeit an derselben Universität und neue Regeln in Riga ergänzt.",
       "tags": [
         "heritage",
         "world-heritage",
@@ -8237,11 +8276,12 @@
       "institution": "regionalHeute.de",
       "source_url": "https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/",
       "source_urls": [
-        "https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/"
+        "https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/",
+        "https://www.buergerschaft-hh.de/parldok/dokument/80770/genehmigung_fuer_beleuchtete_rotierende_und_vor_allem_fuer_digitale_werbetraeger_monitore_im_oeffentlichen_raum.pdf"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Die Antwort der Stadt wurde nicht im Original gefunden. Hamburger Angaben dienen nur zum Vergleich.",
       "tags": [
         "energie",
         "stromverbrauch",

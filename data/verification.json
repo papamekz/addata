@@ -229,8 +229,8 @@
     "res-008": {
       "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": "https://arxiv.org/html/2509.06453v2",
-      "note": "According to the page reading, the paper contains no 40% figure, no APA reference, nothing on multitasking and nothing on glucose. It proposes a tax on attention capture aimed mainly at digital platforms. It is a preprint, so 'peer-reviewed' is not supported."
+      "source_checked": "No Such Thing as Free Brain Time (conference version); What is a digital ad tax? (search text)",
+      "note": "Berichtigt: Die Autoren forschen an Sciences Po, Inria und CNRS und sind nicht als Ökonomen ausgewiesen. Inzwischen als Tagungsbeitrag erschienen."
     },
     "econ-008": {
       "status": "corrected",
@@ -251,10 +251,10 @@
       "note": "Kurzfassung gefunden. Aussagen zu Marken und Plakaten bleiben gestrichen."
     },
     "culture-002": {
-      "status": "corrected",
+      "status": "source_critique",
       "checked": "2026-12-22",
-      "source_checked": "https://www.grin.com/document/75671",
-      "note": "The source is a 12-page essay by one author (University of Leicester, 2005) published on GRIN. The visible part asks whether culture is homogenising; it shows no data, does not cover outdoor advertising as such and does not mention beauty ideals. The remaining pages were not visible."
+      "source_checked": "Fairy tales of global consumer culture in a polarizing world (search text)",
+      "note": "Schwache Quelle: Essay ohne eigene Daten. Fachliche Gegenposition ergänzt."
     },
     "pol-004": {
       "status": "verified",
@@ -893,10 +893,10 @@
       "note": "Verbot und Zahl der entfernten Tafeln bestätigt. Quellenart berichtigt: Radio, nicht Behörde."
     },
     "reg-009": {
-      "status": "source_critique",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Kampagnenaussage als solche gekennzeichnet, Vorwürfe ohne Beleg gestrichen."
+      "source_checked": "Display of advertisement – Deemed consent (High Court); Council wins High Court appeal over grant by inspector of pe (search text)",
+      "note": "Titel berichtigt: „oft“ war nicht belegt. Rechtslage in England ergänzt."
     },
     "alt-004": {
       "status": "corrected",
@@ -1015,8 +1015,8 @@
     "urban-011": {
       "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": "University of Manchester (search text)",
-      "note": "Arbeit bestätigt. Theoretischer Beitrag, keine Wirkungsmessung."
+      "source_checked": "Outdoor Advertising in Urban Context (repository copy); Advertising and the metabolism of the city: urban space and  (search text)",
+      "note": "Der erste Link gehört zur selben Arbeit. Eine ähnliche Analyse aus Lancaster kommt dazu."
     },
     "urban-012": {
       "status": "verified",
@@ -1107,6 +1107,156 @@
       "checked": "2026-12-22",
       "source_checked": "AUB ScholarWorks, UCL (search text)",
       "note": "psych-007 (gleiche Studie) wurde hier eingegliedert. Die zweite Quelle betrifft nur Fußgänger, für die Messwerte gibt es nur diese eine Studie."
+    },
+    "equity-007": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Bristol Evaluation of Advertising Restrictions (BEAR): basel; Change in advertising exposure of unhealthy commodities afte (search text)",
+      "note": "Durch die Projektseite bestätigt. Nachfolgestudie ergänzt."
+    },
+    "equity-008": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Mapping Advertising Assets Project (publisher version) (search text)",
+      "note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt."
+    },
+    "equity-010": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Comparing the number of outdoor sugar-sweetened beverage and (search text)",
+      "note": "Durch eine unabhängige Quelle gestützt."
+    },
+    "health-024": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Is Youth Smoking Related to the Density and Proximity of Out (search text)",
+      "note": "Unabhängige Studie aus Semarang ergänzt."
+    },
+    "health-025": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Where are the alcohol advertising hotspots near schools? (fu; Unhealthy bus shelter advertisements near schools in Perth (search text)",
+      "note": "Volltext derselben Studie und eine frühere Zählung aus Perth ergänzt."
+    },
+    "health-026": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Alcohol marketing exposure and problem drinking among youth  (search text)",
+      "note": "Weitere Studie derselben Forschungsgruppe ergänzt, mit eigenen Daten."
+    },
+    "health-027": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Food and beverage advertising around schools in Hong Kong (search text)",
+      "note": "Für Chengdu gibt es nur diese Studie. Hongkong dient als Vergleich."
+    },
+    "health-028": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Light trespass in urban residential areas of Taiwan (search text)",
+      "note": "Unabhängige Messung aus Taiwan ergänzt."
+    },
+    "safety-011": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "VG Bayreuth, 29.06.2026 – B 2 K 25.1242; Verweigerte Ausnahmegenehmigung für eine Werbeanlage in Nähe (search text)",
+      "note": "Urteil durch die Rechtsprechungsdatenbank bestätigt. Älterer Beschluss mit gleicher Linie ergänzt."
+    },
+    "safety-012": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Entscheidungssammlung Straßen- und Wegerecht; Zur bauordnungsrechtlichen Zulässigkeit von beleuchteten Wer (search text)",
+      "note": "Beschluss durch das Verzeichnis des Gerichts bestätigt. Abweichender Maßstab im Baurecht ergänzt."
+    },
+    "urban-014": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "South Planning Applications Committee, 18 February 2026 (search text)",
+      "note": "Durch die Unterlagen des Ausschusses bestätigt."
+    },
+    "urban-015": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Planning appeals in Stockton-on-Tees; Planning inspector turns down proposal for digital advertisi (search text)",
+      "note": "Durch Verzeichnis bestätigt. Vergleichsfall Brighton ergänzt."
+    },
+    "reg-051": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Dom i mål P 2036-13 (Sollentuna) (search text)",
+      "note": "Älteres Urteil desselben Gerichts zu einem Schild im Freien ergänzt."
+    },
+    "env-020": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Ursachen der zunehmenden Lichtverschmutzung; Direct measurement of the contribution of street lighting to (search text)",
+      "note": "Modell nur durch diese Studie belegt. Messungen anderer Gruppen ergänzt."
+    },
+    "env-022": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Global Approaches to Reduce Light Pollution from Media Archi (search text)",
+      "note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt."
+    },
+    "env-024": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Digital billboards and road safety (search text)",
+      "note": "Frühere Messung aus Posen von anderen Autoren ergänzt."
+    },
+    "reg-065": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Monitoring of Luminous Street Furniture in Porto: 2024–2025  (search text)",
+      "note": "Der zweite Link stammt von denselben Autoren. Der ausführliche Prüfbericht ist noch gesperrt."
+    },
+    "safety-017": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Driver's visual attention to different categories of roadsid (search text)",
+      "note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt."
+    },
+    "safety-018": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Road Signs Perception: Eye Tracking Case Study in Real Road  (search text)",
+      "note": "Unabhängige tschechische Studie ergänzt."
+    },
+    "psych-012": {
+      "status": "source_critique",
+      "checked": "2026-12-22",
+      "source_checked": "Written evidence by Professor Jessica Ringrose and Kaitlyn R; ADD2210 The Women We See research (search text)",
+      "note": "Durch Presse- und Parlamentsunterlagen bestätigt. Finanzierung ergänzt."
+    },
+    "psych-013": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Eye-tracking study of internal factors in outdoor advertisin (search text)",
+      "note": "Unabhängige Studie aus Litauen ergänzt."
+    },
+    "psych-014": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Reading in the city (publisher version) (search text)",
+      "note": "Der zweite Link gehört zur selben Arbeit. Eine unabhängige zweite Quelle fehlt."
+    },
+    "urban-017": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Visual pollution generated by outdoor advertisements in Addi (search text)",
+      "note": "Unabhängige Bewertung aus Addis Abeba ergänzt."
+    },
+    "culture-010": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Vizuālais piesārņojums un tā ietekme Vecrīgā; Riga tightens advertising rules: what will be banned on faca (search text)",
+      "note": "Abschlussarbeit an derselben Universität und neue Regeln in Riga ergänzt."
+    },
+    "res-018": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Drucksache 22/9057: Digitale Werbeträger im öffentlichen Rau (search text)",
+      "note": "Die Antwort der Stadt wurde nicht im Original gefunden. Hamburger Angaben dienen nur zum Vergleich."
     }
   },
   "retired": {

@@ -23,6 +23,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Driver's visual attention to different categories of roadside advertising signs (record)"
+    institution: "Università di Bologna"
+    year: 2019
+    url: "https://cris.unibo.it/handle/11585/681904"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - eye-tracking

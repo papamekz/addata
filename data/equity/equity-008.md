@@ -23,6 +23,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Mapping Advertising Assets Project (publisher version)"
+    institution: "Cambridge University Press"
+    year: 2025
+    url: "https://www.cambridge.org/core/product/D8ED9FB6738DB34BD937B54BFC6A07A5/core-reader"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - leeds

@@ -16,6 +16,21 @@ source:
   type: court_ruling
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Entscheidungssammlung Straßen- und Wegerecht"
+    institution: "Sächsisches Oberverwaltungsgericht"
+    year: 2025
+    url: "https://www.justiz.sachsen.de/ovgentschweb/folder.phtml?id=24"
+    type: court_ruling
+    open_access: true
+    independent: true
+  - title: "Zur bauordnungsrechtlichen Zulässigkeit von beleuchteten Werbetafeln"
+    institution: "Anwaltskanzlei Ferner"
+    year: 2022
+    url: "https://www.ferner-alsdorf.de/werberecht-zur-bauordnungsrechtlichen-zulaessigkeit-von-werbeanlagen-in-form-von-beleuchteten-werbeplakat-tafeln/"
+    type: grey-literature
+    open_access: true
+    independent: true
 verified: true
 tags:
   - germany
@@ -42,4 +57,4 @@ Die Ablehnung einer Ausnahme nach dem sächsischen Straßengesetz bleibt damit b
 
 ## Relevanz für Außenwerbung
 
-In der Anbauverbotszone muss die Behörde demnach keine konkreten Unfälle durch eine Werbeanlage nachweisen, um eine Ausnahme abzulehnen. Es ging um analoge Fahnenmasten, nicht um digitale Bildschirme. Auf andere Standorte lässt sich das nur begrenzt übertragen, weil der Unfallschwerpunkt eine Rolle spielte.
+In der Anbauverbotszone muss die Behörde demnach keine konkreten Unfälle durch eine Werbeanlage nachweisen, um eine Ausnahme abzulehnen. Es ging um analoge Fahnenmasten, nicht um digitale Bildschirme. Auf andere Standorte lässt sich das nur begrenzt übertragen, weil der Unfallschwerpunkt eine Rolle spielte. Im Straßenrecht genügt hier die allgemeine Gefahr, dass Werbung ablenkt. Im Baurecht verlangen Gerichte dagegen teils eine konkrete Gefahr an genau dieser Stelle. Städte sollten deshalb klären, auf welches Gesetz sie eine Ablehnung stützen.

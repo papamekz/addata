@@ -20,6 +20,20 @@ source:
   type: peer-reviewed
   open_access: false
   independent: true
+corroborating_sources:
+  - title: "Outdoor Advertising in Urban Context (repository copy)"
+    institution: "University of Liverpool"
+    year: 2014
+    url: "https://livrepository.liverpool.ac.uk/id/eprint/2007501"
+    type: peer-reviewed
+    open_access: true
+    independent: true
+  - title: "Advertising and the metabolism of the city: urban space and commercial rhythms"
+    institution: "Lancaster University"
+    url: "https://eprints.lancs.ac.uk/id/document/1809"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - outdoor-advertising

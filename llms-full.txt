@@ -9,7 +9,7 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 - Quote/context records: 25
 - Languages: en, de
 - License: CC-BY-4.0
-- Version: 1.5.1
+- Version: 1.5.2
 
 ## Primary Agent Files
 
@@ -113,9 +113,9 @@ should not be used as the only source for commercial forecasting.
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`
   ("Selection Criteria and Known Bias"); the citation rules are in `SOURCES_POLICY.md`.
-- 29 claims still have only one source URL. This is not a structural error, but
-  high-impact claims should receive corroborating official or academic links
-  first.
+- Every claim has at least two source URLs, but these are not always independent.
+  Some second links are another copy or part of the same work. The note in
+  `data/verification.json` says so for the entries checked since 1.5.1.
 - Some claims are jurisdiction-specific. Agents should not generalize a local
   court ruling, city policy, or national advertising rule to all markets unless a
   claim explicitly supports that scope.
@@ -593,7 +593,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2005
 - Source type: grey-literature
 - File: data/culture/culture-002.md
-- Sources: https://www.grin.com/document/75671
+- Sources: https://www.grin.com/document/75671 ; https://mariekedemooij.com/articles/documents/demooij_2019_int_marketing_review.pdf
 - Summary: The twelve-page essay asks whether global brands and advertising make cultures more alike. It relies on existing literature.
 - Finding: It starts from city centres filled with the same chains, such as Starbucks and McDonald's. The visible part contains no original data and no statement on beauty ideals. Its conclusion is not accessible there.
 
@@ -806,15 +806,15 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: A peer-reviewed study assessing the external costs of outdoor advertising in Warsaw (Poland) by measuring residents' willingness to pay for a reduction in advertising.
 - Finding: Economists at the University of Warsaw asked residents what less advertising would be worth to them. Extrapolated, this gave 1.7 to 4.1 million euros a year for fewer free-standing billboards and 5.5 to 9.3 million for less advertising on buildings. These are answers in a survey, not actual payments. Such methods sometimes overestimate willingness.
 
-### res-008: 2025 preprint: authors propose a tax on capturing people's attention
+### res-008: Paper 2025: researchers propose a tax on capturing attention
 
 - Category: resources
 - Impact score: 4
 - Year: 2025
 - Source type: grey-literature
 - File: data/resources/res-008.md
-- Sources: https://arxiv.org/html/2509.06453v2
-- Summary: The preprint treats captured attention as a cost borne by others. It proposes a Pigouvian tax for it, similar to taxes on environmental damage.
+- Sources: https://arxiv.org/html/2509.06453v2 ; https://ojs.aaai.org/index.php/AIES/article/view/36555 ; https://www.brookings.edu/articles/what-is-a-digital-ad-tax
+- Summary: The paper treats captured attention as a cost borne by others. It proposes a Pigouvian tax for this, similar to environmental damage.
 - Finding: The tax would mainly target digital platforms. Variants include levies on usage time or notifications above a threshold and a tax on very large platforms. It is a theoretical proposal and gives no percentage for lost working time.
 
 ### res-010: Digital billboards require lifecycle assessment: manufacturing, operation, disposal, and e-waste all count
@@ -949,16 +949,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Since November 2018 Edinburgh has banned advertising boards and other temporary advertising on pavements.
 - Finding: After one year the city and organisations for blind and disabled people called the ban a success. The City of London writes that boards narrow pavements and can obstruct. Edinburgh requires at least 1.5 metres of clear pavement.
 
-### reg-009: Campaign: converting illuminated posters into screens often lacks a new assessment
+### reg-009: Campaign sees gaps in checks when posters become screens; under English law the old consent can lapse
 
 - Category: regulation
 - Impact score: 5
-- Year: 2025
+- Year: 2024
 - Source type: ngo
 - File: data/regulation/reg-009.md
-- Sources: https://adfreecities.org.uk/wp-content/uploads/2024/11/Limiting-harmful-ads-briefing-Adfree-Cities-Nov-2024-UPDATE-online-version.0.pdf
+- Sources: https://adfreecities.org.uk/wp-content/uploads/2024/11/Limiting-harmful-ads-briefing-Adfree-Cities-Nov-2024-UPDATE-online-version.0.pdf ; https://www.estatesgazette.co.uk/?p=696530 ; https://www.localgovernmentlawyer.co.uk/planning/401-planning-news/46593-council-wins-high-court-appeal-over-grant-by-inspector-of-permission-for-large-digital-advert
 - Summary: The organisation Adfree Cities criticises that illuminated poster units are being replaced by screens. Its guidance relates to the UK.
-- Finding: How often such conversions happen without a new procedure is open. There is no evidence here that companies deliberately bypass assessments.
+- Finding: How many posters are converted without a new procedure is unknown. According to a High Court ruling, the old deemed consent is lost in England if the new display no longer falls under it. In practice companies do submit applications, for example Clear Channel in Elland in 2019. That they deliberately avoid checks is not proven.
 
 ### alt-001: Grenoble: 326 advertising panels removed, advertising remains at bus and tram stops
 
@@ -2001,7 +2001,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2014
 - Source type: peer-reviewed
 - File: data/urban/urban-011.md
-- Sources: https://research.manchester.ac.uk/en/publications/outdoor-advertising-in-urban-context-spatiality-temporality-and-i/
+- Sources: https://research.manchester.ac.uk/en/publications/outdoor-advertising-in-urban-context-spatiality-temporality-and-i/ ; https://livrepository.liverpool.ac.uk/id/eprint/2007501 ; https://eprints.lancs.ac.uk/id/document/1809
 - Summary: The study describes outdoor advertising not merely as a two-dimensional poster, but as a development towards spatial, temporal, multimodal and interactive formats. Product marketing uses buildings, movement, mapping, mobile media and location-based interaction as components of the communication strategy.
 - Finding: Koeck and Warnaby argue that this development changes the relationship between advertising, the city and people. Outdoor advertising thereby becomes more strongly an urban experience: it can appear as spectacle, portal or fluid spatial format and thus not only advertise products but also help organize the perception of place.
 
@@ -2210,7 +2210,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2023
 - Source type: peer-reviewed
 - File: data/equity/equity-007.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10242802
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10242802 ; https://www.bristol.ac.uk/population-health-sciences/centres/cph/research-areas/bristol-evaluation-of-advertising-restrictions-bear/ ; https://research-information.bris.ac.uk/en/publications/change-in-advertising-exposure-of-unhealthy-commodities-after-the/
 - Summary: Before Bristol's ad policy was fully in place, residents of both areas were asked what advertising they had seen in the previous week. Younger people and those in more deprived areas mentioned unhealthy products more often. Seven stakeholder interviews were added.
 - Finding: Cross-sectional survey, 2,543 questionnaires analysed. 58.2% had seen advertising for unhealthy commodities, 28.5% for gambling and 16.5% for alcohol. In the most deprived areas (deciles 1–2) the figure was 64.2%, in the least deprived (9–10) 52.0%; for unhealthy food it was 50% versus 29%. Answers are self-reported and the response rate is unknown.
 
@@ -2221,7 +2221,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/equity/equity-008.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC12516639/
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC12516639/ ; https://www.cambridge.org/core/product/D8ED9FB6738DB34BD937B54BFC6A07A5/core-reader
 - Summary: Researchers walked 30 neighbourhoods in Leeds, six from each of five deprivation levels, and photographed outdoor advertising. The share of food ads differed between levels without rising or falling steadily from one to the next.
 - Finding: Cross-sectional, May to June 2023: 295 advertising assets with 437 ads, 72 of them (16.5%) for food and drink. The spread across the five levels was uneven (p = 0.006): level 2 was above expectation, levels 4 and 5 below. 48 ads for food and non-alcoholic drinks (about 67%) would have breached a London-style policy. Numbers were too small to test unhealthy ads against deprivation.
 
@@ -2243,7 +2243,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2024
 - Source type: peer-reviewed
 - File: data/health/health-024.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC11580535/
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC11580535/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC7967388
 - Summary: Cigarette advertising and retailers around schools were mapped in four Indonesian districts, and students were surveyed. The closer to the school, the denser the advertising and retailers.
 - Finding: Descriptive cross-sectional study, September 2022 to April 2023: 6,715 respondents from 506 schools, 13,660 outdoor cigarette ad points. Depending on district, 75.2–85.7% said they had seen such outdoor ads, compared with 18.6–66.0% for the internet and 20.6–38.3% for television. Banners made up 62.1% of ads near schools. Smoking behaviour was not analysed.
 
@@ -2254,7 +2254,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2018
 - Source type: peer-reviewed
 - File: data/equity/equity-010.md
-- Sources: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889561/
+- Sources: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889561/ ; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11115223/
 - Summary: In Cuernavaca and Guadalajara, food and drink advertising was counted close to 60 primary schools. Public schools, used in the paper as a proxy for lower social status, had more of it.
 - Finding: Cross-sectional on-site observation, 2012–2013: 278 ads, on average 6.5 per public and 2.4 per private school. The modelled ratio was 2.49 (95% CI 1.19–5.19). Soft drinks and juices made up 50.7%. 69.8% of ads were outside shops and 30.2% inside; almost all were printed posters.
 
@@ -2265,7 +2265,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/health/health-025.md
-- Sources: https://pubmed.ncbi.nlm.nih.gov/38932466/
+- Sources: https://pubmed.ncbi.nlm.nih.gov/38932466/ ; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11729215/ ; https://www.pubmed.gov/29577507/
 - Summary: Outdoor alcohol advertising was counted within 500 m of randomly selected schools in metropolitan Perth. It clustered where a liquor store was nearby.
 - Finding: Audit of 64 schools: 36 surroundings (56%) had at least one alcohol ad, with a mean of 5.9 per zone (standard deviation 10.2). 97.9% of ads were in the 38 zones with a liquor store (mean 9.7); without a store the mean was 0.3. Presence was measured, not drinking.
 
@@ -2276,7 +2276,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2022
 - Source type: peer-reviewed
 - File: data/health/health-026.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC9082884
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC9082884 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9546093
 - Summary: Teams walked main roads around five youth centres in Kampala and logged visible alcohol advertising with GPS. The main aim was to test the method.
 - Finding: Pilot audit from 2014: 235 ads for 32 brands at 105 points. Spirits made up 50.6% and beer 30.6%. 85.8% were flyers or posters, 55.6% were on shop fronts or doors, and 73.9% carried a warning. Sites were chosen for convenience and drinking was not recorded.
 
@@ -2287,7 +2287,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/health/health-027.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC12802002/
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC12802002/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10200667
 - Summary: The study recorded advertising along typical routes of schoolchildren in Chengdu: near schools, in lifts of residential towers, and across the bus and metro network. The share of unhealthy products was highest around schools.
 - Finding: Cross-sectional, July to September 2023. Around 25 schools, 439 of 998 ads (44.0%) were for food, of which 308 (70.2%) were for unhealthy items, mainly sugary drinks (37.3%). On public transport only 232 of 3,385 (6.9%) were food ads, 49.1% of them unhealthy. Effects on diet or weight were not measured.
 
@@ -2386,7 +2386,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2026
 - Source type: court_ruling
 - File: data/safety/safety-011.md
-- Sources: https://www.gesetze-bayern.de/Content/Pdf/Y-300-Z-BECKRS-B-2026-N-21193?all=False
+- Sources: https://www.gesetze-bayern.de/Content/Pdf/Y-300-Z-BECKRS-B-2026-N-21193?all=False ; https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=VG+Bayreuth&Datum=29.06.2026&Aktenzeichen=B+2+K+25.1242 ; https://www.lexika.de/verwaltungsrecht/verweigerte-ausnahmegenehmigung-fuer-eine-werbeanlage-in-naehe-zur-bundesautobahn/
 - Summary: An outdoor advertising company wanted to build a 35-metre advertising tower near a motorway interchange at Bayreuth. Two LED screens of 180 m² each were to change content every ten seconds. The Bayreuth administrative court dismissed its claim for a building permit on 29 June 2026.
 - Finding: The claim failed because the project needs an exemption under road traffic law instead of a building permit. The Federal Trunk Road Authority is responsible for that. According to the court, an abstract danger is enough for the distraction ban to apply. A distance of around 155 metres from the motorway does not rule out a hazard either.
 
@@ -2397,7 +2397,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: court_ruling
 - File: data/safety/safety-012.md
-- Sources: https://www.justiz.sachsen.de/ovgentschweb/documents/25A531.pdf
+- Sources: https://www.justiz.sachsen.de/ovgentschweb/documents/25A531.pdf ; https://www.justiz.sachsen.de/ovgentschweb/folder.phtml?id=24 ; https://www.ferner-alsdorf.de/werberecht-zur-bauordnungsrechtlichen-zulaessigkeit-von-werbeanlagen-in-form-von-beleuchteten-werbeplakat-tafeln/
 - Summary: A business in Saxony put up five 7.5-metre advertising flag masts beside a state road without a permit. They stood less than 20 metres from the carriageway, inside the statutory no-build zone. On 10 December 2025 the higher administrative court refused leave to appeal.
 - Finding: The refusal of an exemption under Saxony's road act therefore stands. Because advertising is designed to attract attention, the court held that the abstract risk of distraction at this junction was sufficient. The junction was a known accident blackspot where the speed limit had already been cut to 50 km/h. The decision cannot be appealed.
 
@@ -2419,7 +2419,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2026
 - Source type: government
 - File: data/urban/urban-014.md
-- Sources: https://www.highland.gov.uk/download/meetings/id/86418/4.1%2520Decision%2520Notice%2520-%2520ADA-270-2003_20260202_163735_2
+- Sources: https://www.highland.gov.uk/download/meetings/id/86418/4.1%2520Decision%2520Notice%2520-%2520ADA-270-2003_20260202_163735_2 ; https://www.highland.gov.uk/meetings/meeting/5303/south-planning-applications-committee
 - Summary: In September 2025 Highland Council refused a digital advertising hoarding on Longman Road in Inverness. The applicant appealed. The appeal was dismissed on 2 February 2026.
 - Finding: The proposal was a single-sided screen of 6 by 3 metres, 4.5 metres high overall, in a commercial and industrial area. The decision found no harm to public safety provided conditions on distraction and dazzle applied. Consent was refused because of a significant adverse effect on amenity, including the screen's closeness to a restaurant conservatory. Conditions on brightness or timing would not have resolved this.
 
@@ -2430,7 +2430,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: government
 - File: data/urban/urban-015.md
-- Sources: https://moderngov.stockton.gov.uk/documents/s18645/3365748%20Appeal%20Decision.pdf
+- Sources: https://moderngov.stockton.gov.uk/documents/s18645/3365748%20Appeal%20Decision.pdf ; https://plota.co.uk/planning-appeals/stockton-on-tees/ ; https://www.brightonandhovenews.org/2025/06/12/planning-inspector-turns-down-proposal-for-digital-advertising-hoarding-in-conservation-area/
 - Summary: In Stockton-on-Tees an unlit paper poster panel was to be replaced by a wall-mounted digital screen. The site lies in the town centre conservation area near several listed buildings. The Planning Inspectorate dismissed the appeal on 4 July 2025.
 - Finding: The screen would have measured 6 by 3 metres and been internally lit. Its size, brightness and sharpness were found to disrupt visual amenity and to affect flats opposite through light and glare. Harm to the conservation area and listed buildings was legally classed as 'less than substantial' but was not outweighed by public benefits. Public safety was not in dispute.
 
@@ -2441,7 +2441,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2024
 - Source type: court_ruling
 - File: data/regulation/reg-051.md
-- Sources: https://domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2024/svea-hr-p-3682-23-dom-2024-05-17.pdf
+- Sources: https://domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2024/svea-hr-p-3682-23-dom-2024-05-17.pdf ; https://www.domstol.se/globalassets/filer/domstol/markochmiljooverdomstolen/avgoranden/2013/p-2036-13.pdf
 - Summary: In Malmö two digital advertising screens hung in shop windows at a busy junction. The city ordered their removal and charged a fee. Sweden's Land and Environment Court of Appeal set both aside on 17 May 2024.
 - Finding: The screens measured about 1.9 by 1.9 metres each and showed rotating images. The court classed them as signs rather than light installations because their main purpose is advertising. Indoor signs do not require a building permit. It left open whether the screens significantly affect their surroundings, since the city had not based its order on that. The judgment cannot be appealed.
 
@@ -2672,7 +2672,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: grey-literature
 - File: data/environment/env-020.md
-- Sources: https://files.cie.co.at/x051_2025/P0796_ID298TomasNovak_OA_with_cover.pdf
+- Sources: https://files.cie.co.at/x051_2025/P0796_ID298TomasNovak_OA_with_cover.pdf ; https://www.gfz.de/en/press/news/details/ursachen-der-zunehmenden-lichtverschmutzung ; https://www.pnnl.gov/publications/direct-measurement-contribution-street-lighting-satellite-observations-nighttime-light
 - Summary: Lighting engineers rebuilt a residential district of Ostrava as a computer model. They calculated how much light streetlights, advertisements, windows and cars send upwards.
 - Finding: The model used 1,613 m² of advertising area with an average luminance of 50 cd/m². Advertisements emit 94.8 of 228.7 kilolumens directly upwards (about 41%, our calculation), streetlights only 12.5. Once light reflected from the ground is included, road lighting leads with 382.3 of 624.7 kilolumens and advertising accounts for about 17%. It is a worst-case model without shading by trees.
 
@@ -2694,7 +2694,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2019
 - Source type: peer-reviewed
 - File: data/environment/env-022.md
-- Sources: https://pub.pg.edu.pl/en/download/149047-global-approaches-to-reduce-light-pollution-from-media-architecture-and-non-static-self-luminous-led
+- Sources: https://pub.pg.edu.pl/en/download/149047-global-approaches-to-reduce-light-pollution-from-media-architecture-and-non-static-self-luminous-led ; https://mdpi.com/2071-1050/11/12/3446
 - Summary: The authors measured the brightness of moving LED displays in shop windows on Zurich's Bahnhofstrasse on one evening. They also compared rules from several countries.
 - Finding: Of 28 displays, 24 were working. The mean was about 384 cd/m², ranging from 30 to 2,151 cd/m². The study compares this with the 25 cd/m² guideline for facades in city centres and arrives at 12 to 18 times that value. The same standards, however, allow a much higher 1,000 cd/m² for signs; measurements were taken on one evening with a video app that is itself only a screening tool.
 
@@ -2727,7 +2727,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2022
 - Source type: peer-reviewed
 - File: data/environment/env-024.md
-- Sources: https://informahealthcare.com/doi/abs/10.1080/15502724.2020.1803752
+- Sources: https://informahealthcare.com/doi/abs/10.1080/15502724.2020.1803752 ; https://www.witpress.com/elibrary/wit-transactions-on-the-built-environment/121/22060
 - Summary: A Polish team developed a uniform procedure for measuring the brightness of roadside advertising. It was tested at three locations.
 - Finding: They measured 227 advertisements along with background, contrast and size. According to the abstract, permissible levels were exceeded many times over in the group using LED technology. The abstract gives neither exact values nor the share of installations affected. The title describes the results as preliminary.
 
@@ -2738,7 +2738,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: grey-literature
 - File: data/regulation/reg-065.md
-- Sources: https://recipp.ipp.pt/bitstreams/1fdbbe83-942b-4541-9cd2-cabb3be9f353/download
+- Sources: https://recipp.ipp.pt/bitstreams/1fdbbe83-942b-4541-9cd2-cabb3be9f353/download ; https://iastro.pt/research/communicationDetails.html?ID=2778
 - Summary: In 2021 Porto wrote night-time light limits into its tender for advertising installations: no more than 100 cd/m² and a warm light colour of up to 2,200 kelvin. Researchers checked compliance in three measurement campaigns.
 - Finding: For one operator's shelters, compliance rose from 60% (May 2024) to 100% (July 2025); for another's it rose from 0 to 75% on mean and 50% on peak luminance. For LED panels it fell from 85.7 to 50% on mean and from 42.9 to 0% on peak luminance. Light colour mostly remained above the requirement. This is a sample; the text we read gives no unit numbers.
 
@@ -2749,7 +2749,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/health/health-028.md
-- Sources: https://www.mdpi.com/2075-5309/15/6/946
+- Sources: https://www.mdpi.com/2075-5309/15/6/946 ; https://www.irbnet.de/daten/iconda/CIB_DC23139.pdf
 - Summary: A team in Dalian (China) measured how much light from LED advertising screens reaches nearby homes and surveyed residents. It then tested night-time LED light in a laboratory and in dormitories.
 - Finding: Eight screens reached up to 2,456 cd/m², with about 2 to 12 lux at windows. Of 74 respondents, more than half reported being disturbed. In two experiments with only six and eight young students, night-time light suppressed the sleep hormone melatonin even at 5 lux; colour had a stronger effect than brightness. Long-term effects and people with sleep disorders were not studied.
 
@@ -2892,7 +2892,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2019
 - Source type: peer-reviewed
 - File: data/safety/safety-017.md
-- Sources: https://cris.unibo.it/bitstream/11585/681904/4/Costa11585-681904.pdf
+- Sources: https://cris.unibo.it/bitstream/11585/681904/4/Costa11585-681904.pdf ; https://cris.unibo.it/handle/11585/681904
 - Summary: A University of Bologna field study examined which advertising signs along a two-lane road are actually looked at. Drivers wore an eye-tracking device.
 - Finding: Fifteen people drove a 30-kilometre round trip past 154 signs. About 24% of signs were fixated, with billboards highest at 31%. Median fixation duration was 297 milliseconds: 363 in rural and 264 in urban sections. Around 10% of signs averaged more than one second and about 1% more than two seconds.
 
@@ -2903,7 +2903,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2022
 - Source type: peer-reviewed
 - File: data/safety/safety-018.md
-- Sources: https://www.mdpi.com/2076-3417/12/13/6795
+- Sources: https://www.mdpi.com/2076-3417/12/13/6795 ; https://www.scitepress.org/publishedPapers/2025/134810/pdf/index.html
 - Summary: Researchers in Prague studied how long drivers look at different advertising devices. Real drives by day and night were supplemented by simulator drives.
 - Finding: Forty people drove a route of about 22 kilometres twice. LED devices were fixated for 0.76 seconds on average and conventional ones for 0.59; the number of glances did not differ significantly. In the simulator, with 27 people analysed, large dynamic LED devices reached 1.39 seconds and large static ones 0.57. Driving errors did not differ significantly between sections with and without LED advertising.
 
@@ -2980,7 +2980,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2018
 - Source type: grey-literature
 - File: data/psychology/psych-012.md
-- Sources: https://discovery.ucl.ac.uk/id/eprint/10091296/3/Ringrose_UCL%20REPORT%20FOR%20MoL%20Gender%2C%20Diversity%20and%20Advertising%20JULY%209%20FINAL%20CLEAN.pdf
+- Sources: https://discovery.ucl.ac.uk/id/eprint/10091296/3/Ringrose_UCL%20REPORT%20FOR%20MoL%20Gender%2C%20Diversity%20and%20Advertising%20JULY%209%20FINAL%20CLEAN.pdf ; https://committees.parliament.uk/writtenevidence/7770/html/ ; https://www.london.gov.uk/decisions/add2210-women-we-see-research-behind-every-great-city-campaign
 - Summary: Researchers at University College London studied how people in London experience gender and diversity in advertising. They combined a survey with interviews and focus groups.
 - Finding: The survey covered 2,012 adults, quota-sampled and weighted to London's population. 68% said women are often shown in revealing clothing when it has no relevance to the product; 51% of women did not see their body shape represented. At the same time only 7% rated transport advertising as problematic and 8% advertising in other public places, against 35% for online advertising. The qualitative part, with 16 women and 22 girls, is not representative.
 
@@ -2991,7 +2991,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/psychology/psych-013.md
-- Sources: https://mdpi.com/2075-5309/15/12/2128
+- Sources: https://mdpi.com/2075-5309/15/12/2128 ; https://www2.llu.lv/research_conf/proceedings2016_vol_2/docs/LatviaResRuralDev_22nd_vol2-166-173.pdf
 - Summary: A laboratory study tested how people view outdoor advertising with different degrees of visual clutter. It used photographs from commercial districts in the Chinese city of Chongqing.
 - Finding: Eighty-one people viewed 30 images that three experts had sorted into three pollution levels. Highly cluttered advertising was viewed for about 4.9 seconds longer and with about 15.6 more fixations than low-clutter advertising. Time to first fixation did not differ (p = 0.82). The team interprets scattered gaze as higher cognitive load but did not measure load directly.
 
@@ -3002,7 +3002,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2023
 - Source type: peer-reviewed
 - File: data/psychology/psych-014.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10622808/
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC10622808/ ; https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1205913
 - Summary: Two field studies used eye-tracking glasses to record where people look while walking along streets in Vienna. The main topic was text and shop signs; advertising was a separate category.
 - Finding: On Mariahilfer Straße 11% of fixations went to advertising (25 people analysed); on Siebensterngasse the per-person mean was 3.8% (21 people). The two values are calculated differently; as a per-person mean the first study gives 17.2%. Shop signs reached 26% on both streets. The samples were small and mostly young.
 
@@ -3013,7 +3013,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/urban/urban-017.md
-- Sources: https://www.mdpi.com/2673-8945/5/1/9
+- Sources: https://www.mdpi.com/2673-8945/5/1/9 ; https://link.springer.com/article/10.1007/s44274-026-00553-2
 - Summary: A study in Addis Ababa examined how people experience outdoor advertising in their city. It combines a survey with field observation and expert interviews. Most respondents rate the advertising negatively and name lack of regulation as the main cause.
 - Finding: The survey covered 400 long-term residents in four sub-cities, plus 15 key informants. 82% saw a negative effect on the city's appearance, 72% a significant source of visual clutter, 62% felt overwhelmed by the volume and 50% reported lower quality of life. 79% named lack of regulation as a cause. Sampling was purposive, not random; the study measured perceptions, not effects.
 
@@ -3024,7 +3024,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2021
 - Source type: peer-reviewed
 - File: data/culture/culture-010.md
-- Sources: https://www.foliageographica.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.gzzf.lu.lv/F2021olija/FG10_Kuceruka_Peneze_103-117.pdf
+- Sources: https://www.foliageographica.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.gzzf.lu.lv/F2021olija/FG10_Kuceruka_Peneze_103-117.pdf ; https://dspace.lu.lv/handle/7/47473 ; https://neighborhood.lv/?p=41816
 - Summary: Researchers at the University of Latvia studied how shop signs and adverts affect the old town of Riga. The area is on the UNESCO World Heritage List. They surveyed passers-by and showed them photomontages of facades with more restrained signage.
 - Finding: 135 people took part in the 2018–2019 street survey, 20% of them from abroad. 79% said signs and adverts harm the look of the historic buildings; 99% wanted size and placement regulated; almost 90% preferred the more harmonious facade. At the same time only 45.2% found the signs annoying, 54.8% did not, and most rated the streets as attractive. The sample is small and not representative.
 
@@ -3178,7 +3178,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2023
 - Source type: investigative_journalism
 - File: data/resources/res-018.md
-- Sources: https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/
+- Sources: https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/ ; https://www.buergerschaft-hh.de/parldok/dokument/80770/genehmigung_fuer_beleuchtete_rotierende_und_vor_allem_fuer_digitale_werbetraeger_monitore_im_oeffentlichen_raum.pdf
 - Summary: In reply to a council question the city of Braunschweig stated the electricity use of all digital advertising units in the city. The figure came from Ströer/DSM and was reported by regionalHeute.de.
 - Finding: For 2021 the city assumed 418,874 kWh for 25 digital units. That is about 16,755 kWh per unit on average (own calculation). The text read does not give size, number of sides or operating hours. The administration's original answer was not available.
 

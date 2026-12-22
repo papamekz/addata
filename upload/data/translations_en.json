@@ -27,7 +27,7 @@
   "culture-002": {
     "zusammenfassung": "The twelve-page essay asks whether global brands and advertising make cultures more alike. It relies on existing literature.",
     "kernbefund": "It starts from city centres filled with the same chains, such as Starbucks and McDonald's. The visible part contains no original data and no statement on beauty ideals. Its conclusion is not accessible there.",
-    "relevanz": "The visible part does not deal with outdoor advertising specifically. The text can prompt discussion but is not evidence."
+    "relevanz": "Outdoor advertising is not treated separately in the accessible part. The culture researcher Marieke de Mooij disputes the basic idea: people remain attached to their own culture, and large companies adapt their advertising. The essay is food for thought, not evidence."
   },
   "culture-004": {
     "zusammenfassung": "The old town of Jaipur (India) has been a World Heritage Site since 2019. UNESCO has expressed concern about its condition.",
@@ -366,7 +366,7 @@
   },
   "reg-009": {
     "zusammenfassung": "The organisation Adfree Cities criticises that illuminated poster units are being replaced by screens. Its guidance relates to the UK.",
-    "kernbefund": "How often such conversions happen without a new procedure is open. There is no evidence here that companies deliberately bypass assessments.",
+    "kernbefund": "How many posters are converted without a new procedure is unknown. According to a High Court ruling, the old deemed consent is lost in England if the new display no longer falls under it. In practice companies do submit applications, for example Clear Channel in Elland in 2019. That they deliberately avoid checks is not proven.",
     "relevanz": "In Germany the answer depends on the state building code and the contract. Cities can lay down in the advertising contract that every conversion to digital needs separate consent."
   },
   "reg-010": {
@@ -465,9 +465,9 @@
     "relevanz": "The study shows that many people experience advertising as a burden that has a value. The amounts cannot simply be applied to German cities."
   },
   "res-008": {
-    "zusammenfassung": "The preprint treats captured attention as a cost borne by others. It proposes a Pigouvian tax for it, similar to taxes on environmental damage.",
+    "zusammenfassung": "The paper treats captured attention as a cost borne by others. It proposes a Pigouvian tax for this, similar to environmental damage.",
     "kernbefund": "The tax would mainly target digital platforms. Variants include levies on usage time or notifications above a threshold and a tax on very large platforms. It is a theoretical proposal and gives no percentage for lost working time.",
-    "relevanz": "The paper names outdoor advertising and visual pollution as a possible further application. Nothing was measured in that field."
+    "relevanz": "The paper names outdoor advertising and visual pollution as a possible further application. Nothing was measured in that field. Nobel laureates in economics have made similar proposals. Paul Romer wants to tax high revenue from online advertising progressively. Daron Acemoglu and Simon Johnson propose 50 per cent above 500 million dollars a year."
   },
   "res-010": {
     "zusammenfassung": "The earlier 3.5x manufacturing comparison for digital billboards could not be reliably re-verified. What is supportable is that DOOH must be assessed as a lifecycle system covering manufacturing, materials, operation, maintenance, disposal, and e-waste.",
@@ -858,7 +858,7 @@
   "equity-007": {
     "zusammenfassung": "Before Bristol's ad policy was fully in place, residents of both areas were asked what advertising they had seen in the previous week. Younger people and those in more deprived areas mentioned unhealthy products more often. Seven stakeholder interviews were added.",
     "kernbefund": "Cross-sectional survey, 2,543 questionnaires analysed. 58.2% had seen advertising for unhealthy commodities, 28.5% for gambling and 16.5% for alcohol. In the most deprived areas (deciles 1–2) the figure was 64.2%, in the least deprived (9–10) 52.0%; for unhealthy food it was 50% versus 29%. Answers are self-reported and the response rate is unknown.",
-    "relevanz": "The study describes an uneven distribution of perceived advertising. It measures neither the actual number of sites nor health outcomes."
+    "relevanz": "The study describes an uneven distribution of perceived advertising. It measures neither the actual number of sites nor health outcomes. A follow-up study counted advertising at bus shelters: in Bristol the share of unhealthy advertising fell from 11.3 to 0.8 per cent. In the neighbouring area without a rule it rose from 0.9 to 18.1 per cent (see reg-044). This does not show whether diet or health changed."
   },
   "equity-008": {
     "zusammenfassung": "Researchers walked 30 neighbourhoods in Leeds, six from each of five deprivation levels, and photographed outdoor advertising. The share of food ads differed between levels without rising or falling steadily from one to the next.",
@@ -873,7 +873,7 @@
   "health-024": {
     "zusammenfassung": "Cigarette advertising and retailers around schools were mapped in four Indonesian districts, and students were surveyed. The closer to the school, the denser the advertising and retailers.",
     "kernbefund": "Descriptive cross-sectional study, September 2022 to April 2023: 6,715 respondents from 506 schools, 13,660 outdoor cigarette ad points. Depending on district, 75.2–85.7% said they had seen such outdoor ads, compared with 18.6–66.0% for the internet and 20.6–38.3% for television. Banners made up 62.1% of ads near schools. Smoking behaviour was not analysed.",
-    "relevanz": "In these districts, outdoor tobacco advertising was more visible to young people than television or internet advertising. The four districts do not represent all of Indonesia, and answers rely on recall."
+    "relevanz": "In these districts, outdoor tobacco advertising was more visible to young people than television or internet advertising. The four districts do not represent all of Indonesia, and answers rely on recall. Another study of 400 students in Semarang found more smokers at schools with a lot of tobacco advertising nearby (odds up to 2.16 times higher). Both are snapshots and do not prove a cause."
   },
   "equity-010": {
     "zusammenfassung": "In Cuernavaca and Guadalajara, food and drink advertising was counted close to 60 primary schools. Public schools, used in the paper as a proxy for lower social status, had more of it.",
@@ -893,7 +893,7 @@
   "health-027": {
     "zusammenfassung": "The study recorded advertising along typical routes of schoolchildren in Chengdu: near schools, in lifts of residential towers, and across the bus and metro network. The share of unhealthy products was highest around schools.",
     "kernbefund": "Cross-sectional, July to September 2023. Around 25 schools, 439 of 998 ads (44.0%) were for food, of which 308 (70.2%) were for unhealthy items, mainly sugary drinks (37.3%). On public transport only 232 of 3,385 (6.9%) were food ads, 49.1% of them unhealthy. Effects on diet or weight were not measured.",
-    "relevanz": "Exposure depends strongly on place: high near schools, low on public transport. Lift advertising is outdoor advertising only in a broad sense. According to the article, UNICEF China and the Chengdu CDC commissioned the study."
+    "relevanz": "Exposure depends strongly on place: high near schools, low on public transport. Lift advertising is outdoor advertising only in a broad sense. According to the article, UNICEF China and the Chengdu CDC commissioned the study. A study from Hong Kong concluded that a ban on advertising around schools alone would probably achieve little there."
   },
   "equity-011": {
     "zusammenfassung": "Children in the Wellington region wore a camera for four days that took a photo every few seconds. This made it possible to count how often they met alcohol marketing. Māori and Pacific children were far more exposed than children of European origin.",
@@ -943,7 +943,7 @@
   "safety-012": {
     "zusammenfassung": "A business in Saxony put up five 7.5-metre advertising flag masts beside a state road without a permit. They stood less than 20 metres from the carriageway, inside the statutory no-build zone. On 10 December 2025 the higher administrative court refused leave to appeal.",
     "kernbefund": "The refusal of an exemption under Saxony's road act therefore stands. Because advertising is designed to attract attention, the court held that the abstract risk of distraction at this junction was sufficient. The junction was a known accident blackspot where the speed limit had already been cut to 50 km/h. The decision cannot be appealed.",
-    "relevanz": "Within the no-build zone, the authority therefore need not prove actual accidents caused by an advertising structure to refuse an exemption. The case concerned analogue flag masts, not digital screens. It transfers only partly to other sites because the accident blackspot played a role."
+    "relevanz": "Within the no-build zone, the authority therefore need not prove actual accidents caused by an advertising structure to refuse an exemption. The case concerned analogue flag masts, not digital screens. It transfers only partly to other sites because the accident blackspot played a role. Under road law the general danger that advertising distracts is sufficient here. Under building law, by contrast, courts sometimes require a specific danger at that exact place. Cities should therefore clarify which law they base a refusal on."
   },
   "urban-013": {
     "zusammenfassung": "The city of Munich refused a digital advertising screen beside a railway bridge, partly on grounds of disfigurement. On 20 October 2025 the administrative court sided with the outdoor advertising company. The city must grant the permit.",
@@ -963,7 +963,7 @@
   "reg-051": {
     "zusammenfassung": "In Malmö two digital advertising screens hung in shop windows at a busy junction. The city ordered their removal and charged a fee. Sweden's Land and Environment Court of Appeal set both aside on 17 May 2024.",
     "kernbefund": "The screens measured about 1.9 by 1.9 metres each and showed rotating images. The court classed them as signs rather than light installations because their main purpose is advertising. Indoor signs do not require a building permit. It left open whether the screens significantly affect their surroundings, since the city had not based its order on that. The judgment cannot be appealed.",
-    "relevanz": "The ruling points to a regulatory gap: permit rules do not reach screens behind glass even when they face the street. In Lyon, by contrast, a size cap on such advertising held up in court. The ruling does not say that shop-window screens are harmless."
+    "relevanz": "The ruling points to a regulatory gap: permit rules do not reach screens behind glass even when they face the street. In Lyon, by contrast, a size cap on such advertising held up in court. The ruling does not say that shop-window screens are harmless. For a sign with changing light advertising in Sollentuna, by contrast, the same court confirmed in 2013 that a permit was needed. Cities should mention shop windows explicitly in their rules."
   },
   "reg-052": {
     "zusammenfassung": "In Lancy, canton of Geneva, residents voted on 24 November 2024 on a ban on commercial advertising. The municipal council had adopted the rules in April 2024, and two parties triggered a referendum against them. The vote went in favour of the ban.",
@@ -1068,7 +1068,7 @@
   "env-020": {
     "zusammenfassung": "Lighting engineers rebuilt a residential district of Ostrava as a computer model. They calculated how much light streetlights, advertisements, windows and cars send upwards.",
     "kernbefund": "The model used 1,613 m² of advertising area with an average luminance of 50 cd/m². Advertisements emit 94.8 of 228.7 kilolumens directly upwards (about 41%, our calculation), streetlights only 12.5. Once light reflected from the ground is included, road lighting leads with 382.3 of 624.7 kilolumens and advertising accounts for about 17%. It is a worst-case model without shading by trees.",
-    "relevanz": "Advertising faces stand upright and so also radiate into the sky, unlike shielded streetlights. The authors note that advertisements often run all night even when nobody is around. The result covers one district and is a conference paper."
+    "relevanz": "Advertising faces stand upright and so also radiate into the sky, unlike shielded streetlights. The authors note that advertisements often run all night even when nobody is around. The result covers one district and is a conference paper. Other studies also show that street lamps account for only part of the light. In Tucson they made up 13 per cent after midnight. In German municipalities, almost twice as many illuminated advertising signs and shop windows as street lamps were counted in urban areas. Neither measures the share of advertising alone."
   },
   "env-021": {
     "zusammenfassung": "During Earth Hour many Hong Kong buildings voluntarily switch off decorative lighting for an hour. Researchers used this as a natural experiment and measured sky brightness over many years.",
@@ -1103,7 +1103,7 @@
   "health-028": {
     "zusammenfassung": "A team in Dalian (China) measured how much light from LED advertising screens reaches nearby homes and surveyed residents. It then tested night-time LED light in a laboratory and in dormitories.",
     "kernbefund": "Eight screens reached up to 2,456 cd/m², with about 2 to 12 lux at windows. Of 74 respondents, more than half reported being disturbed. In two experiments with only six and eight young students, night-time light suppressed the sleep hormone melatonin even at 5 lux; colour had a stronger effect than brightness. Long-term effects and people with sleep disorders were not studied.",
-    "relevanz": "The study links real measurements of advertising screens to effects on the body. The experiments, however, used simulated LED light rather than the screens themselves, and the groups are very small. It is therefore an indication, not proof, of harm to health."
+    "relevanz": "The study links real measurements of advertising screens to effects on the body. The experiments, however, used simulated LED light rather than the screens themselves, and the groups are very small. It is therefore an indication, not proof, of harm to health. A study from Taiwan measured an average of 17 lux more at the window per advertising sign, even more than here. Limits should therefore be measured at the home window and not only at the screen."
   },
   "res-014": {
     "zusammenfassung": "The French environment agency ADEME produced a life cycle assessment for a 2 m² LCD advertising screen. It covers raw materials, operation and disposal.",
@@ -1208,7 +1208,7 @@
   "psych-012": {
     "zusammenfassung": "Researchers at University College London studied how people in London experience gender and diversity in advertising. They combined a survey with interviews and focus groups.",
     "kernbefund": "The survey covered 2,012 adults, quota-sampled and weighted to London's population. 68% said women are often shown in revealing clothing when it has no relevance to the product; 51% of women did not see their body shape represented. At the same time only 7% rated transport advertising as problematic and 8% advertising in other public places, against 35% for online advertising. The qualitative part, with 16 women and 22 girls, is not representative.",
-    "relevanz": "Criticism of how women are portrayed is widespread but is not aimed mainly at outdoor advertising. The report stresses that advertising in public space cannot be switched off. Opinions were measured, not psychological effects."
+    "relevanz": "Criticism of how women are portrayed is widespread but is not aimed mainly at outdoor advertising. The report stresses that advertising in public space cannot be switched off. Opinions were measured, not psychological effects. Important context: according to the city decision, the advertising companies Exterion and JCDecaux were to co-finance the study. Both operate advertising space on London transport."
   },
   "psych-013": {
     "zusammenfassung": "A laboratory study tested how people view outdoor advertising with different degrees of visual clutter. It used photographs from commercial districts in the Chinese city of Chongqing.",
@@ -1223,12 +1223,12 @@
   "urban-017": {
     "zusammenfassung": "A study in Addis Ababa examined how people experience outdoor advertising in their city. It combines a survey with field observation and expert interviews. Most respondents rate the advertising negatively and name lack of regulation as the main cause.",
     "kernbefund": "The survey covered 400 long-term residents in four sub-cities, plus 15 key informants. 82% saw a negative effect on the city's appearance, 72% a significant source of visual clutter, 62% felt overwhelmed by the volume and 50% reported lower quality of life. 79% named lack of regulation as a cause. Sampling was purposive, not random; the study measured perceptions, not effects.",
-    "relevanz": "The study adds an African metropolis to a largely European body of research. It shows that criticism of advertising in the streetscape is not only a European concern. It is not sufficient evidence of causal harm."
+    "relevanz": "The study adds an African metropolis to a largely European body of research. It shows that criticism of advertising in the streetscape is not only a European concern. It is not sufficient evidence of causal harm. A second study from 2026 rated the cityscape with a scoring method: visual pollution was 68.91 per cent and outdoor advertising contributed 13.02 per cent. It is therefore a clear part of the problem, but not all of it."
   },
   "culture-010": {
     "zusammenfassung": "Researchers at the University of Latvia studied how shop signs and adverts affect the old town of Riga. The area is on the UNESCO World Heritage List. They surveyed passers-by and showed them photomontages of facades with more restrained signage.",
     "kernbefund": "135 people took part in the 2018–2019 street survey, 20% of them from abroad. 79% said signs and adverts harm the look of the historic buildings; 99% wanted size and placement regulated; almost 90% preferred the more harmonious facade. At the same time only 45.2% found the signs annoying, 54.8% did not, and most rated the streets as attractive. The sample is small and not representative.",
-    "relevanz": "Respondents do not reject advertising as such, but almost all want rules. This supports design codes for historic centres. The study mainly covers shop signs and window adverts, not large billboards or digital panels, so transfer to third-party outdoor advertising is limited."
+    "relevanz": "Respondents do not reject advertising as such, but almost all want rules. This supports design codes for historic centres. The study mainly covers shop signs and window adverts, not large billboards or digital panels, so transfer to third-party outdoor advertising is limited. Riga has tightened its rules: according to one report, digital screens and advertising on background panels are banned on facades in the Old Town."
   },
   "eco-011": {
     "zusammenfassung": "LinkNYC was meant to bring free Wi-Fi to New York, paid for by advertising screens on kiosks. In 2021 the state's auditor found large payment arrears, too few kiosks and uneven distribution. A 2023 follow-up shows only partial improvement.",
@@ -1298,7 +1298,7 @@
   "res-018": {
     "zusammenfassung": "In reply to a council question the city of Braunschweig stated the electricity use of all digital advertising units in the city. The figure came from Ströer/DSM and was reported by regionalHeute.de.",
     "kernbefund": "For 2021 the city assumed 418,874 kWh for 25 digital units. That is about 16,755 kWh per unit on average (own calculation). The text read does not give size, number of sides or operating hours. The administration's original answer was not available.",
-    "relevanz": "This is a concrete total for an entire city, not just a range per device. The average lies in the upper part of the Hamburg range for large screens (res-013)."
+    "relevanz": "For comparison: in Hamburg, according to the operator, small digital units use 2,300 to 9,000 kWh a year and large ones of 9 square metres 8,000 to 20,000 kWh (see res-013). The average in Braunschweig therefore fits large units better. Which sizes stand there is not documented. Cities should require size and consumption to be disclosed for each unit."
   },
   "res-019": {
     "zusammenfassung": "In 2019 the city of Mainz answered a question from the ÖDP party on digital advertising columns. It stated the power draw of the so-called roadside screens and their switch-off time.",

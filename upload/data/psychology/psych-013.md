@@ -21,6 +21,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Eye-tracking study of internal factors in outdoor advertising effectiveness"
+    institution: "Research for Rural Development, Latvia"
+    year: 2016
+    url: "https://www2.llu.lv/research_conf/proceedings2016_vol_2/docs/LatviaResRuralDev_22nd_vol2-166-173.pdf"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - visual-pollution

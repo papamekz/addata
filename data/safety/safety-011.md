@@ -16,6 +16,21 @@ source:
   type: court_ruling
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "VG Bayreuth, 29.06.2026 – B 2 K 25.1242"
+    institution: "dejure.org"
+    year: 2026
+    url: "https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=VG+Bayreuth&Datum=29.06.2026&Aktenzeichen=B+2+K+25.1242"
+    type: court_ruling
+    open_access: true
+    independent: true
+  - title: "Verweigerte Ausnahmegenehmigung für eine Werbeanlage in Nähe zur Bundesautobahn (VGH Bayern, 1 ZB 20.3135)"
+    institution: "lexika.de"
+    year: 2021
+    url: "https://www.lexika.de/verwaltungsrecht/verweigerte-ausnahmegenehmigung-fuer-eine-werbeanlage-in-naehe-zur-bundesautobahn/"
+    type: court_ruling
+    open_access: true
+    independent: true
 verified: true
 tags:
   - germany

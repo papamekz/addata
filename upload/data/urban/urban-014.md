@@ -17,6 +17,14 @@ source:
   type: government
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "South Planning Applications Committee, 18 February 2026"
+    institution: "The Highland Council"
+    year: 2026
+    url: "https://www.highland.gov.uk/meetings/meeting/5303/south-planning-applications-committee"
+    type: government
+    open_access: true
+    independent: true
 verified: true
 tags:
   - united-kingdom

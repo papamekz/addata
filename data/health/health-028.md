@@ -25,6 +25,13 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Light trespass in urban residential areas of Taiwan"
+    institution: "CIB"
+    url: "https://www.irbnet.de/daten/iconda/CIB_DC23139.pdf"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - led-screens
@@ -51,4 +58,4 @@ An acht Schirmen wurden bis zu 2.456 cd/m² gemessen, an den Fenstern etwa 2 bis
 
 ## Relevanz für Außenwerbung
 
-Die Studie verbindet echte Messungen an Werbeschirmen mit Wirkungen auf den Körper. Die Versuche nutzten aber nachgestelltes LED-Licht, nicht die Werbeschirme selbst, und die Gruppen sind sehr klein. Sie ist daher ein Hinweis, kein Beweis für Gesundheitsschäden.
+Die Studie verbindet echte Messungen an Werbeschirmen mit Wirkungen auf den Körper. Die Versuche nutzten aber nachgestelltes LED-Licht, nicht die Werbeschirme selbst, und die Gruppen sind sehr klein. Sie ist daher ein Hinweis, kein Beweis für Gesundheitsschäden. Eine Untersuchung aus Taiwan maß im Schnitt 17 Lux zusätzlich am Fenster je Leuchtreklame, also noch mehr als hier. Grenzwerte sollten deshalb am Wohnungsfenster gemessen werden und nicht nur am Bildschirm.

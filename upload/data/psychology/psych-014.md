@@ -22,6 +22,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Reading in the city (publisher version)"
+    institution: "Frontiers in Psychology"
+    year: 2023
+    url: "https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1205913"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - pedestrians

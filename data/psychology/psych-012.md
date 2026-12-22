@@ -19,6 +19,20 @@ source:
   type: grey-literature
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Written evidence by Professor Jessica Ringrose and Kaitlyn Regehr"
+    institution: "UK Parliament"
+    url: "https://committees.parliament.uk/writtenevidence/7770/html/"
+    type: government
+    open_access: true
+    independent: true
+  - title: "ADD2210 The Women We See research"
+    institution: "Mayor of London"
+    year: 2018
+    url: "https://www.london.gov.uk/decisions/add2210-women-we-see-research-behind-every-great-city-campaign"
+    type: government
+    open_access: true
+    independent: true
 verified: true
 tags:
   - sexualised-advertising
@@ -45,4 +59,4 @@ Befragt wurden 2.012 Erwachsene, quotiert und auf die Londoner Bevölkerung gewi
 
 ## Relevanz für Außenwerbung
 
-Die Kritik an Frauenbildern ist verbreitet, richtet sich aber nicht vorrangig gegen Außenwerbung. Der Bericht hebt hervor, dass man Werbung im öffentlichen Raum nicht abschalten kann. Gemessen wurden Meinungen, keine psychischen Folgen.
+Die Kritik an Frauenbildern ist verbreitet, richtet sich aber nicht vorrangig gegen Außenwerbung. Der Bericht hebt hervor, dass man Werbung im öffentlichen Raum nicht abschalten kann. Gemessen wurden Meinungen, keine psychischen Folgen. Wichtig für die Einordnung: Laut dem Beschluss der Stadt sollten die Werbefirmen Exterion und JCDecaux die Studie mitfinanzieren. Beide betreiben Werbeflächen im Londoner Nahverkehr.

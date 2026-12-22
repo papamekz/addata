@@ -26,6 +26,13 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Food and beverage advertising around schools in Hong Kong"
+    institution: "PubMed Central"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10200667"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - china
@@ -52,4 +59,4 @@ Querschnitt, Juli bis September 2023. An 25 Schulen waren 439 von 998 Werbungen 
 
 ## Relevanz für Außenwerbung
 
-Die Belastung hängt stark vom Ort ab: hoch an Schulen, gering im Nahverkehr. Aufzugwerbung zählt nur im weiteren Sinn zur Außenwerbung. Laut Artikel gaben UNICEF China und die Gesundheitsbehörde CDC Chengdu die Studie in Auftrag.
+Die Belastung hängt stark vom Ort ab: hoch an Schulen, gering im Nahverkehr. Aufzugwerbung zählt nur im weiteren Sinn zur Außenwerbung. Laut Artikel gaben UNICEF China und die Gesundheitsbehörde CDC Chengdu die Studie in Auftrag. Eine Studie aus Hongkong kam zum Schluss, dass ein Werbeverbot rund um Schulen allein dort wohl wenig bringen würde.
