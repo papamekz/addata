@@ -156,7 +156,6 @@
         "type": "object",
         "required": [
           "title",
-          "year",
           "url",
           "type",
           "independent"
@@ -177,7 +176,8 @@
           "year": {
             "type": "integer",
             "minimum": 1900,
-            "maximum": 2030
+            "maximum": 2030,
+            "description": "Leave out if the page shows no date. Do not guess."
           },
           "url": {
             "type": "string",

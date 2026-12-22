@@ -16,6 +16,7 @@ Removed because no supporting source was found (IDs are not reused): `econ-003`,
 - `safety-002`, `urban-007`: both sides of two disputed US studies.
 - `psych-007`: driving simulator study on moving versus still advertising.
 - `urban-006`, `reg-010`, `pol-005`: documented cases from Edinburgh, London and Bristol.
+- Schema: `year` is optional for additional sources; undated pages get no guessed year.
 - `health-011`, `culture-001`, `pol-010`, `pol-013`: sources found, limits added.
 
 ## 1.4.5 - 2026-12-22
