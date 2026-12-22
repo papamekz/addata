@@ -1,8 +1,8 @@
 ---
 id: equity-003
-title: "Außenwerbung steht überproportional oft in einkommensschwachen Vierteln ('Unavoidable Impact')"
+title: "England und Wales: 82 % der erfassten Werbestandorte an Straßen liegen in der ärmeren Hälfte des Landes"
 category: equity
-impact_score: 9
+impact_score: 8
 impact_type:
   - social
 source:
@@ -13,6 +13,20 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "OOH ads concentrated in lower-income areas, Adfree Cities research finds"
+    institution: "The Media Leader"
+    year: 2024
+    url: "https://the-media-leader.com/?p=289489"
+    type: investigative_journalism
+    open_access: true
+    independent: true
+  - title: "Four in five billboard ads in England and Wales in poorer areas"
+    institution: "The Guardian (via Yahoo)"
+    year: 2024
+    url: "https://uk.news.yahoo.com/four-five-billboard-ads-england-060022993.html"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "Unavoidable Impact: How outdoor advertising placement relates to health and wealth inequalities"
     institution: "World Without Fossil Ads"
     year: 2024
@@ -41,10 +55,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Eine umfassende Untersuchung in Großbritannien zeigt, dass kommerzielle Außenwerbung in einkommensschwachen Gebieten bis zu sechsmal häufiger vorkommt als in wohlhabenden Stadtteilen.
+
+Die Kampagne Adfree Cities wertete im Bericht „Unavoidable Impact“ (2024) 83.672 Werbestandorte aus Branchendaten von 2023 aus und verglich sie mit dem amtlichen Armutsindex.
 
 ## Kernbefund
-Der Report "Unavoidable Impact" belegt, dass Menschen in ärmeren Vierteln nicht nur häufiger Werbung für Junk-Food, Alkohol und Glücksspiel ausgesetzt sind, sondern auch unter der visuellen Verschmutzung und Lichtverschmutzung (DOOH) stärker leiden. Wohlhabende Wohngebiete wehren Werbetafeln oft erfolgreich ab.
+
+82 Prozent der Standorte lagen in der ärmeren Hälfte von England und Wales. In den ärmsten Gebieten Englands standen 12.687 Anlagen, in den wohlhabendsten 2.000, also mehr als sechsmal so viele. Der Bericht misst Standorte, nicht die beworbenen Produkte. Als mögliche Gründe nennt der Autor billigere Grundstücke, die Nähe zu Hauptstraßen und mehr Widerspruch gegen Bauanträge in wohlhabenden Gegenden.
 
 ## Relevanz für Außenwerbung
-Außenwerbung verschärft soziale und gesundheitliche Ungleichheiten (Environmental Justice), indem vulnerable Bevölkerungsgruppen systematisch ins Visier genommen werden.
+
+Die Ungleichheit ist gut belegt, eine gezielte Auswahl ärmerer Menschen dagegen nicht. Für deutsche Städte lässt sich die Auswertung mit Standortdaten und Sozialatlas nachbauen.

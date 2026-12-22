@@ -1,9 +1,9 @@
 {
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "license": "CC-BY-4.0",
-  "claim_count": 288,
+  "claim_count": 289,
   "languages": ["en", "de"],
   "recommended_for": [
     "RAG retrieval",
@@ -61,7 +61,7 @@
     "urban": 16,
     "economy": 15,
     "safety": 19,
-    "privacy": 14,
+    "privacy": 15,
     "equity": 12,
     "culture": 10,
     "alternatives": 8

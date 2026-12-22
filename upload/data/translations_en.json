@@ -160,19 +160,19 @@
     "relevanz": "The Energy Saving Ordinance is a direct regulatory signal: DOOH and illuminated OOH installations can be addressed as dispensable electricity consumption during crises. The industry figure of 113,000 MWh/year is relevant but not independent. For agents, the distinction matters: the switch-off duty is government-backed; the consumption figure is an industry self-report and should be labelled accordingly."
   },
   "equity-001": {
-    "zusammenfassung": "Study on the distribution of harmful product marketing (alcohol, unhealthy food, gambling) in public outdoor spaces in the Wellington region of New Zealand/Aotearoa. It uses wearable cameras and GPS data from children and models the effectiveness of different bans.",
-    "kernbefund": "Children were exposed to harmful product marketing in public outdoor spaces; alcohol, unhealthy food, and gambling marketing clustered spatially. The modelled effectiveness of bans varied by product type and deprivation, pointing to important equity and policy questions.",
-    "relevanz": "Children can hardly control their exposure in public spaces. For OOH/DOOH due diligence, the key issue is whether alcohol, gambling, and unhealthy-food advertising is permitted near children's routes, schools, parks, and disadvantaged neighbourhoods."
+    "zusammenfassung": "In 2014/15, 122 children aged 11 to 13 in the Wellington region wore cameras and GPS devices for four days. This showed where they encountered marketing for alcohol, gambling and unhealthy food outdoors.",
+    "kernbefund": "Children from poorer households had a higher ratio of such exposures. The marketing clustered in city centres and around alcohol and gambling outlets, less near schools and in residential areas. A second analysis with 168 children (2024) estimates that a ban in public spaces would cut exposure to food marketing by 22.2 per cent. In that analysis the authors found no difference by social position.",
+    "relevanz": "According to these data, protection zones around schools alone fall short, because children mostly meet the marketing in centres. Shop signs were recorded too, not only posters and screens."
   },
   "equity-002": {
-    "zusammenfassung": "Environmental justice (the fair distribution of environmental benefits and burdens) study in Los Angeles on the spatial inequality of harmful outdoor advertising (alcohol, tobacco, junk food). Reveals structural racism and class inequality in the placement of outdoor advertising.",
-    "kernbefund": "Low-income neighborhoods and neighborhoods with a high proportion of people of color bear a disproportionately high burden of harmful outdoor advertising. The distribution is not random but follows patterns that correlate with existing social inequalities — outdoor advertising reinforces and perpetuates these inequalities.",
-    "relevanz": "Outdoor advertising is not a neutral medium — it is strategically placed so that vulnerable groups are disproportionately exposed. This is a form of structural discrimination by commercial interests in public space."
+    "zusammenfassung": "In 2012 researchers photographed the outdoor advertising in seven Los Angeles communities with the same zoning but different populations.",
+    "kernbefund": "Harmful content was more common in at-risk communities and communities of color. The share was highest in a majority Asian American neighbourhood at 44 per cent. In all communities it was at least 24 per cent of advertising space. Harmful content included alcohol, tobacco, unhealthy food and depictions of violence. A study in San Francisco and Oakland (2022) reached a similar result for branded advertising of unhealthy products.",
+    "relevanz": "The study shows a pattern in seven communities of one US city. It does not prove intent by the advertising companies and cannot be applied directly to Germany."
   },
   "equity-003": {
-    "zusammenfassung": "A comprehensive study in the United Kingdom shows that commercial outdoor advertising appears up to six times more frequently in low-income areas than in affluent neighborhoods.",
-    "kernbefund": "The report \"Unavoidable Impact\" documents that people in poorer neighborhoods are not only more frequently exposed to advertising for junk food, alcohol, and gambling, but also suffer more severely from visual pollution and light pollution (DOOH). Affluent residential areas often successfully repel advertising billboards.",
-    "relevanz": "Outdoor advertising intensifies social and health inequalities (environmental justice) by systematically targeting vulnerable population groups."
+    "zusammenfassung": "In its report \"Unavoidable Impact\" (2024), the campaign Adfree Cities analysed 83,672 advertising sites from 2023 industry data and compared them with the official deprivation index.",
+    "kernbefund": "82 per cent of the sites were in the poorer half of England and Wales. The most deprived areas of England had 12,687 units and the least deprived 2,000, more than six times as many. The report measures sites, not the products advertised. As possible reasons the author names cheaper land, closeness to main roads and more objections to planning applications in wealthier areas.",
+    "relevanz": "The inequality is well documented, deliberate targeting of poorer people is not. For German cities the analysis can be reproduced with site data and social statistics."
   },
   "equity-004": {
     "zusammenfassung": "The modernization of advertising infrastructure in the Global North leads to the export of ecologically harmful and inefficient hardware to developing countries.",
@@ -191,8 +191,8 @@
   },
   "health-003": {
     "zusammenfassung": "Cross-sectional study quantifying the relationship between the density of food advertising in a neighborhood and the residents' risk of overweight. Published in BMC Public Health.",
-    "kernbefund": "A higher proportion of food advertising in neighborhoods is associated with increased rates of overweight and obesity. For every 10% increase in the share of food advertising, the risk of overweight rises by a factor of 1.05. The effect is measurable at the neighborhood level and is statistically significant.",
-    "relevanz": "This study directly quantifies the health damage from outdoor food advertising at the population level. It shows that the placement of advertising in public space has measurable public health consequences."
+    "kernbefund": "The study linked telephone surveys of almost 2,600 adults in 220 census tracts in Los Angeles and Louisiana with counted outdoor advertising. For every 10 per cent more food advertising, the odds of overweight were higher by a factor of 1.05 (95% confidence interval 1.003 to 1.093). The effect is small and only just statistically significant. Respondents reported height and weight themselves, and the advertising was recorded in 2004 and 2005.",
+    "relevanz": "The study shows an association, not a cause. Studies before and after a ban provide stronger evidence, such as health-009 (London). The evaluation from Bristol (health-023) belongs to the overall picture."
   },
   "health-004": {
     "zusammenfassung": "WHO guideline and ELENA (e-Library of Evidence for Nutrition Actions) intervention on food marketing to children. The WHO recommends binding legislative measures to protect children from marketing for foods high in saturated fats, trans fats, free sugars, and salt.",
@@ -206,8 +206,8 @@
   },
   "health-006": {
     "zusammenfassung": "Study by the University of Hamburg, commissioned by the Deutsche Allianz Nichtübertragbare Krankheiten (DANK — German Alliance for Non-Communicable Diseases) and the AOK-Bundesverband (national health insurer federation). Systematically analyzes food advertising directed at children in Germany.",
-    "kernbefund": "A child between 3 and 13 years of age in Germany sees an average of 15 food advertisements for unhealthy products per day (5 online, 10 on television). 92% of all food advertisements directed at children concern unhealthy products (89% on TV, 98% online).",
-    "relevanz": "Outdoor advertising is part of the same advertising ecosystem that generates this systematic exposure of children to unhealthy food. On the school route, at bus stops, and in shopping zones, children are exposed to the same brand messages — without parental supervision and without the ability to switch off."
+    "kernbefund": "According to the study, a media-using child aged 3 to 13 sees an average of 15.48 advertisements for unhealthy food a day. 92 per cent of the food advertising seen is for unhealthy products (TV 89, internet 98 per cent). The data are from 2019 and 2020. In 2023 a report commissioned by the German food industry association criticised the method of the study.",
+    "relevanz": "The study only examined television and the internet. It did not cover posters or digital outdoor screens, so the 92 per cent must not be applied to outdoor advertising. The child advertising law planned in 2023 also included poster bans within 100 metres of schools and nurseries."
   },
   "health-007": {
     "zusammenfassung": "DFG (Deutsche Forschungsgemeinschaft — German Research Foundation)-funded FAIR project (Fraunhofer ISI, Darmstadt University of Applied Sciences, University of Mannheim) examining the impact of influencer marketing on adolescents in Germany. Survey of more than 1,000 adolescents.",
@@ -215,9 +215,9 @@
     "relevanz": "Influencer marketing and outdoor advertising are part of the same advertising system. Both exploit similar psychological mechanisms (parasocial relationships, attention capture, status appeals). The vulnerability of adolescents to advertising messages in public space is analogous to their susceptibility to influencer marketing."
   },
   "health-008": {
-    "zusammenfassung": "The omnipresence of sports betting and gambling advertising at bus stops and on billboards is identified by public health experts as a major driver of addictive behavior.",
-    "kernbefund": "Outdoor advertising for gambling normalizes risky behavior, triggers relapse in recovered problem gamblers, and introduces adolescents to sports betting at an early age. Unlike TV advertising, vulnerable individuals cannot avoid advertising in public space — for example, on the way to school or work.",
-    "relevanz": "Outdoor advertising acts as a direct multiplier of health and financial crises for vulnerable groups through the aggressive promotion of addictive products (alongside alcohol, also gambling)."
+    "zusammenfassung": "Reviews link gambling advertising to more positive attitudes, greater intention to gamble and more gambling (see health-013). There are few data specifically on outdoor advertising.",
+    "kernbefund": "A UK evidence summary (NIHR ARC) describes the link as consistently documented. According to it, the real-world effect of bans in public space is still unclear. Modelling suggests fewer exposures for children. In Scotland, gambling made up only 0.4 per cent of advertising at bus stops, compared with about 33 per cent for unhealthy food.",
+    "relevanz": "Precaution argues for restrictions, because posters also reach children and people with gambling problems. Statements that posters trigger relapses are not supported by the sources of this entry and were removed."
   },
   "health-009": {
     "zusammenfassung": "Since 2019, products high in fat, salt or sugar may no longer be advertised on London's public transport. One study examined purchases afterwards, and a second projected the consequences for health.",
@@ -327,7 +327,7 @@
   "priv-002": {
     "zusammenfassung": "The linking of physical advertising locations with digital identity markers enables seamless tracking of citizens in public space.",
     "kernbefund": "Modern DOOH kiosks (Digital-Out-of-Home) frequently use Wi-Fi and Bluetooth sensors to passively capture the unique MAC addresses or mobile advertising IDs of passers-by. This data is cross-referenced with location data from apps and third-party providers to measure the so-called \"path-to-purchase\": tracking whether a person who passed a poster later enters the advertised store or searches for the product online. NGOs such as Big Brother Watch criticize that this cross-referencing occurs without the informed consent of citizens and transforms public space into a private surveillance network.",
-    "relevanz": "DOOH is no longer merely an advertisement, but an active sensor in surveillance capitalism. Anonymity in urban space is being systematically abolished through the technological upgrading of advertising infrastructure."
+    "relevanz": "It is documented that phone data can be used to plan and measure outdoor advertising. The data mostly come from apps, not from the billboard itself. Anyone awarding sites should have the data sources disclosed."
   },
   "priv-003": {
     "zusammenfassung": "The European Data Protection Board (EDPB) has clarified that capturing personal characteristics (age, gender, emotions) through camera systems in public advertising installations without valid consent is unlawful. The programmatic DOOH business model, which is based on audience measurement, is therefore structurally incompatible with the GDPR (General Data Protection Regulation, known in German as DSGVO — Datenschutz-Grundverordnung).",
@@ -375,14 +375,14 @@
     "relevanz": "Digital advertising billboards are psychologically far more aggressive than traditional OOH (out-of-home) posters. They represent a permanent cognitive stressor in public space, as they keep the brain in a constant state of alertness."
   },
   "psych-008": {
-    "zusammenfassung": "Modern advertising screens are equipped with sensors that scan the audience in real time in order to psychologically optimize advertising messages.",
-    "kernbefund": "An increasing number of DOOH installations integrate camera systems that capture the faces of passers-by using \"Anonymized Video Analytics\" (AVA). The technology analyzes in fractions of a second the age, gender, dwell time, and in some cases even the emotional reaction (mood) to the displayed advertising. Although the industry claims not to store images, the analysis occurs without the knowledge or consent of passers-by. This \"eye tracking\" in public space is used to perfect the effectiveness of manipulation techniques and to systematically undermine the cognitive defenses of citizens.",
-    "relevanz": "Public space is becoming a laboratory for the advertising industry. Passers-by are involuntarily turned into test subjects in a mass-psychological experiment in which every reaction is biometrically recorded and commercially exploited."
+    "zusammenfassung": "Some digital advertising displays have cameras whose software detects faces and estimates characteristics. The industry calls this anonymous video analytics.",
+    "kernbefund": "Data protection authorities in the \"Berlin Group\" dealt with this technology in 2015. According to them it can record gender, estimated age and viewing time, among other things. Providers say they identify nobody and store no images. In Germany, Real and Deutsche Post tested such a system in stores in 2016/17 (priv-015). How widespread such cameras are in outdoor advertising is not known.",
+    "relevanz": "Cities can stipulate in contracts that advertising units contain no cameras or sensors for analysing passers-by."
   },
   "psych-009": {
-    "zusammenfassung": "Peer-reviewed advertising research links advertising exposure to stronger materialistic attitudes among children, especially when advertising ties products to happiness, status, or identity.",
-    "kernbefund": "The source supports an association between advertising and materialism in children. It does not prove that OOH alone causes long-term psychological harm, but it provides a relevant mechanism for why unavoidable public advertising can matter for child protection.",
-    "relevanz": "OOH and DOOH make commercial status and consumption messages visible in everyday public space, including to children. Agents should treat materialism effects as psychological background evidence, not as a standalone causal estimate for individual billboard exposure."
+    "zusammenfassung": "Researchers surveyed 466 Dutch children aged 8 to 11 twice, one year apart, about television advertising and materialism.",
+    "kernbefund": "More advertising contacts went along with stronger materialism later. This was fully explained by a greater desire for the advertised products. In a further analysis by the same research group, materialism did not make the children less satisfied. Conversely, dissatisfied children became more materialistic if they saw a lot of advertising.",
+    "relevanz": "Only television advertising was studied. The study does not show whether posters and screens in the city have a similar effect."
   },
   "reg-001": {
     "zusammenfassung": "The 'Hamburg Werbefrei' initiative sought to reduce outdoor advertising. According to the city's official overview, its petition for a referendum, held from 23 April to 13 May 2025, did not succeed. The procedure is closed and no referendum took place.",
@@ -1456,5 +1456,10 @@
     "zusammenfassung": "Hamburg re-awarded its public-space advertising rights on 11 August 2026. One lot went to Wall (JCDecaux), four to the Ströer subsidiary DSM. The contracts run until the end of 2041.",
     "kernbefund": "New digital units are only allowed if analogue ones are removed at a ratio of 1 to 1.5. According to media reports, about 170 units will disappear this way. Digital units switch off at night and shine less brightly. The limits include at most 110 large digital screens and 175 large digital columns. The city expects about €30 million a year in rent. When announced, approval by the state parliament was still pending; whether it was given has not been checked here.",
     "relevanz": "The case shows that a city can write removal, night-time switch-off and upper limits into a contract and still earn millions. At the same time the digital share grows and the commitment lasts 15 years."
+  },
+  "priv-015": {
+    "zusammenfassung": "The supermarket chain Real had advertising screens with cameras tested at the checkout in 40 of 285 stores. Branches of Deutsche Post also used the system made by the company Echion.",
+    "kernbefund": "According to Real, the software recorded gender, age and duration of eye contact. Media reported that there was only a general notice about video surveillance, not about the face analysis. The association Digitalcourage filed complaints against both companies in 2017. The outcome of the proceedings has not been checked here.",
+    "relevanz": "The case concerns indoor spaces, not the street. But it shows that the technology has already been used on advertising screens in Germany."
   }
 }

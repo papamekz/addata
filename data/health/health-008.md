@@ -1,8 +1,8 @@
 ---
 id: health-008
-title: "Glücksspiel- und Sportwetten-Werbung im öffentlichen Raum normalisiert Suchtverhalten"
+title: "Glücksspielwerbung hängt mit mehr Spielabsicht zusammen; wie stark Plakate dazu beitragen, ist wenig erforscht"
 category: health
-impact_score: 9
+impact_score: 6
 impact_type:
   - health
   - psychological
@@ -15,6 +15,20 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "Implementing policies that restrict the use of outdoor spaces for advertising harmful commodities"
+    institution: "NIHR ARC Greater Manchester"
+    year: 2022
+    url: "https://arc-gm.nihr.ac.uk/media/Resources/ARC/Evaluation/RES/Implementing%20policies%20that%20restrict%20the%20use%20of%20outdoor%20spaces%20for%20advertising%20harmful%20commodities/ARC-GM%20RES%20outdoor%20advertising%20harmful%20commodities%20revised.pdf"
+    type: government
+    open_access: true
+    independent: true
+  - title: "Advertisement of unhealthy commodities in Bristol and South Gloucestershire"
+    institution: "BMC Public Health"
+    year: 2023
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10242802"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Gambling-related harms evidence review: summary"
     institution: "Office for Health Improvement and Disparities / UK Government"
     year: 2023
@@ -36,10 +50,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Die Allgegenwärtigkeit von Sportwetten- und Glücksspielwerbung an Bushaltestellen und auf Plakatwänden wird von Public Health Experten als massiver Treiber für Suchtverhalten identifiziert.
+
+Übersichtsarbeiten verbinden Glücksspielwerbung mit positiverer Einstellung, mehr Spielabsicht und mehr Spielen (siehe health-013). Speziell zu Außenwerbung gibt es nur wenige Daten.
 
 ## Kernbefund
-Außenwerbung für Glücksspiel normalisiert riskantes Verhalten, triggert trockene Spielsüchtige (Relapse) und führt Jugendliche frühzeitig an Sportwetten heran. Anders als bei TV-Werbung können vulnerable Personen der Werbung im öffentlichen Raum, etwa auf dem Weg zur Schule oder Arbeit, nicht ausweichen.
+
+Eine britische Auswertung für den Gesundheitsdienst (NIHR ARC) nennt den Zusammenhang durchgängig belegt. Ob Verbote im öffentlichen Raum die Wirkung senken, ist danach in der Praxis noch unklar. Modellrechnungen deuten auf weniger Kontakte bei Kindern hin. In Schottland machte Glücksspiel nur 0,4 Prozent der Werbung an Haltestellen aus, ungesundes Essen dagegen etwa 33 Prozent.
 
 ## Relevanz für Außenwerbung
-Außenwerbung fungiert als direkter Multiplikator für gesundheitliche und finanzielle Krisen vulnerabler Gruppen durch die aggressive Bewerbung von Suchtmitteln (neben Alkohol auch Glücksspiel).
+
+Vorsorge spricht für Beschränkungen, weil Plakate auch Kinder und Spielsüchtige erreichen. Aussagen, dass Plakate Rückfälle auslösen, sind mit den Quellen dieses Eintrags nicht belegt und wurden entfernt.

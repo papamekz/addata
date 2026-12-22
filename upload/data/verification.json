@@ -586,6 +586,74 @@
       "checked": "2026-12-22",
       "source_checked": "Adfree Cities 2019, Guardian/inkl (search text)",
       "note": "„Gemessen“ war falsch: Die Werte beruhen auf Auskünften, Bauanträgen und Rechnung. Wertende Schlusssätze gestrichen."
+    },
+    "priv-001": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Same source and finding as priv-006. Big Brother Watch report 2022. Use priv-006. Kept so that the ID keeps resolving.",
+      "duplicate_of": "priv-006"
+    },
+    "equity-005": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Same source and finding as equity-003. Adfree Cities report \"Unavoidable Impact\". Use equity-003. Kept so that the ID keeps resolving.",
+      "duplicate_of": "equity-003"
+    },
+    "equity-003": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "The Media Leader, Guardian/Yahoo (search text)",
+      "note": "Zahlen ergänzt. Aussagen zu Produkten und zu gezielter Ausrichtung gestrichen, weil der Bericht sie nicht misst."
+    },
+    "equity-002": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "PMC4025710, ISHN, PMC9152783 (search text)",
+      "note": "Unbelegte Aussage einer strategischen Platzierung gestrichen; Umfang und Zahlen ergänzt; zweite Studie als Beleg."
+    },
+    "equity-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "University of Otago, Cambridge (search text)",
+      "note": "Stichprobe, Orte und Folgestudie ergänzt, auch das Ergebnis ohne sozialen Unterschied."
+    },
+    "health-003": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "BMC Public Health, UCLA (search text)",
+      "note": "Studie bestätigt; „Risiko“ zu „Chance (Odds)“ berichtigt, Unsicherheit und Stichprobe ergänzt."
+    },
+    "health-006": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "idw, DDG, Öko-Test (search text)",
+      "note": "Klargestellt, dass die Studie keine Außenwerbung erfasst; Gegengutachten der Industrie ergänzt."
+    },
+    "health-008": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "NIHR ARC-GM, PMC10242802 (search text)",
+      "note": "Unbelegte Aussagen zu Rückfällen und „massivem Treiber“ entfernt; Anteil an Haltestellen und Forschungslücke ergänzt."
+    },
+    "psych-009": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Erasmus University, UvA (search text)",
+      "note": "Befund bestätigt; Medium (Fernsehen), Stichprobe und Gegenbefund zur Zufriedenheit ergänzt."
+    },
+    "psych-008": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Datenschutz-berlin.de (search text)",
+      "note": "Wertende Aussagen („kognitive Wehrhaftigkeit unterwandern“, „massenpsychologisches Experiment“) ohne Beleg gestrichen."
+    },
+    "priv-002": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Big Brother Watch, VICE (search text)",
+      "note": "Kernbefund bestätigt; Aussage, Anonymität werde „systematisch abgeschafft“, gestrichen."
     }
   }
 }

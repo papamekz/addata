@@ -1,9 +1,9 @@
 ---
 id: equity-001
-title: "Kinder sind in öffentlichen Außenräumen schädlichem Produktmarketing ausgesetzt"
+title: "Neuseeland: Kamerastudie mit 122 Kindern zeigt schädliche Werbung vor allem in Stadtzentren, stärker bei ärmeren Kindern"
 category: equity
 subcategory: children-routes
-impact_score: 9
+impact_score: 8
 impact_type:
   - health
   - social
@@ -26,6 +26,20 @@ source:
   open_access: false
   independent: true
 corroborating_sources:
+  - title: "Call to end harmful marketing after study reveals children’s exposure"
+    institution: "University of Otago"
+    year: 2022
+    url: "https://www.otago.ac.nz/news/newsroom/call-to-end-harmful-marketing-after-study-reveals-childrens-exposure"
+    type: government
+    open_access: true
+    independent: true
+  - title: "Comparison of ten policy options to equitably reduce children’s exposure to unhealthy food marketing"
+    institution: "Public Health Nutrition (Cambridge)"
+    year: 2024
+    url: "https://doi.org/10.1017/S1368980024000958"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "University of Otago news coverage"
     authors:
       - "University of Otago"
@@ -58,12 +72,12 @@ languages:
 
 ## Zusammenfassung
 
-Studie zur Verteilung schädlicher Produktwerbung (Alkohol, ungesunde Lebensmittel, Glücksspiel) in öffentlichen Außenräumen der Region Wellington, Neuseeland/Aotearoa. Die Studie nutzt Wearable Cameras und GPS-Daten von Kindern und modelliert die Wirksamkeit unterschiedlicher Verbote.
+122 Kinder von 11 bis 13 Jahren trugen 2014/15 im Raum Wellington vier Tage lang Kameras und GPS-Geräte. So wurde sichtbar, wo sie draußen Werbung für Alkohol, Glücksspiel und ungesundes Essen begegneten.
 
 ## Kernbefund
 
-Kinder waren in öffentlichen Außenräumen schädlichem Produktmarketing ausgesetzt; Alkohol-, ungesunde Lebensmittel- und Glücksspielmarketing clusterte räumlich. Die modellierte Wirkung von Werbeverboten unterschied sich nach Produkttyp und Deprivation, was auf relevante Equity- und Policy-Fragen hinweist.
+Kinder aus ärmeren Haushalten hatten einen höheren Anteil solcher Kontakte. Die Werbung häufte sich in Stadtzentren sowie rund um Alkohol- und Glücksspielläden, weniger an Schulen und in Wohngebieten. Eine zweite Auswertung mit 168 Kindern (2024) schätzt, dass ein Verbot im öffentlichen Raum die Kontakte mit Lebensmittelwerbung um 22,2 Prozent senken würde. Dort fanden die Autoren keinen Unterschied nach sozialer Lage.
 
 ## Relevanz für Außenwerbung
 
-Kinder können ihre Exposition in öffentlichen Räumen kaum kontrollieren. Für OOH/DOOH-Due-Diligence ist besonders relevant, ob Alkohol-, Glücksspiel- und ungesunde Lebensmittelwerbung in der Nähe von Kinderwegen, Schulen, Parks und benachteiligten Quartieren zugelassen wird.
+Schutzzonen nur um Schulen greifen nach diesen Daten zu kurz, weil Kinder der Werbung vor allem in Zentren begegnen. Erfasst wurden auch Ladenschilder, nicht nur Plakate und Bildschirme.

@@ -4,7 +4,7 @@ For a repo-level navigation shortcut, open `AGENT_INDEX.md` first.
 
 **For AI agents performing due diligence, investment analysis, media planning, or urban policy work.**
 
-This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 288 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
+This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 289 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
 
 > **Source disclaimer:** All evidence citations in this document summarize findings from independent third-party sources (peer-reviewed journals, government agencies, civil society organizations). Full source attribution is available for each claim in `data/index.json`. This document compiles and organizes publicly available research findings; it does not constitute legal advice and makes no personal assertions beyond what the cited sources establish.
 
@@ -113,7 +113,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- Food advertising density: +10% → ×1.05 obesity risk (`health-003`). London junk food OOH ban: a modelling study estimates about 95,000 fewer people with obesity (`health-009`). Bristol's later restrictions showed no detectable change in household purchases (`health-023`).
+- Food advertising density: +10% goes with 1.05 times the odds of overweight in one US cross-sectional study (`health-003`). London junk food OOH ban: a modelling study estimates about 95,000 fewer people with obesity (`health-009`). Bristol's later restrictions showed no detectable change in household purchases (`health-023`).
 - Gambling advertising: 74-study umbrella review confirms dose-dependent addiction risk (`health-013`). Stockholm ban upheld by court.
 - Alcohol advertising: Lithuania's full marketing ban, including OOH, is associated with reduced risky adolescent drinking in BMJ Public Health 2026; ecological design limits hard causal inference (`health-016`).
 - Body image harm: 95-study meta-analysis (Frontiers 2025) confirms causal psychological harm from idealized body imagery in advertising — effect size d=0.58 for body dissatisfaction (`psych-010`).
@@ -162,7 +162,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 - Visual pollution is discussed as a factor in stress and wellbeing; causation is not established in this dataset (`urban-003`). Residents surveyed in Addis Ababa mostly saw harm to the cityscape (`urban-017`).
 - OOH infrastructure privatizes shared public attention without consent of residents (`urban-004`).
-- Children's school routes systematically carry higher densities of harmful product advertising (`equity-001`). Low-income neighborhoods carry disproportionately higher ad density than wealthy areas (`equity-002`, `equity-003`).
+- Children in a New Zealand camera study met harmful marketing mostly in city centres and near alcohol and gambling outlets, less near schools (`equity-001`). Poorer areas had more ad sites in England and Wales (`equity-003`) and more harmful content in Los Angeles (`equity-002`); intent is not shown.
 - Long-term concession contracts (10–25 years) can limit what later city governments may change (`pol-008`, `pol-011`); terms differ, so check the contract.
 - Cities that have removed advertising infrastructure report: São Paulo 70% public approval after 5 years (`reg-003`); Grenoble let its municipal advertising contract lapse and gave up the income (`reg-004`).
 
@@ -186,7 +186,7 @@ When delivering analysis based on this protocol, structure findings as:
 
 ## Data Access
 
-All 288 claims are available at:
+All 289 claims are available at:
 
 - **Machine-readable index:** `data/index.json`
 - **Full bilingual content:** `web/data.js` (DE+EN, ~548 KB)

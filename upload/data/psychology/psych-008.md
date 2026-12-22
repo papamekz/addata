@@ -1,8 +1,8 @@
 ---
 id: psych-008
-title: "Screens, die zurückschauen: Echtzeit-Analyse von Passanten durch Anonymized Video Analytics (AVA)"
+title: "Werbebildschirme mit Kameras können Alter, Geschlecht und Blickdauer schätzen; Aufsichtsbehörden sehen Risiken"
 category: psychology
-impact_score: 9
+impact_score: 6
 impact_type:
   - social
   - psychological
@@ -14,6 +14,13 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "Arbeitspapier zu intelligenter Videoanalyse"
+    institution: "Internationale Arbeitsgruppe für Datenschutz (Berlin Group)"
+    year: 2015
+    url: "https://Datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/berlin-group/2015/14102015_de_2.pdf"
+    type: government
+    open_access: true
+    independent: true
   - title: "The use of live facial recognition technology in public places"
     institution: "Information Commissioner's Office"
     year: 2021
@@ -37,10 +44,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Moderne Werbebildschirme sind mit Sensoren ausgestattet, die das Publikum in Echtzeit scannen, um Werbebotschaften psychologisch zu optimieren.
+
+Manche digitalen Werbeflächen haben Kameras, deren Software Gesichter erkennt und Merkmale schätzt. Die Branche nennt das anonyme Videoanalyse.
 
 ## Kernbefund
-Immer mehr DOOH-Anlagen integrieren Kamerasysteme, die mittels "Anonymized Video Analytics" (AVA) die Gesichter von Passanten erfassen. Die Technologie analysiert in Sekundenbruchteilen Alter, Geschlecht, Blickdauer und teilweise sogar die emotionale Reaktion (Stimmung) auf die angezeigte Werbung. Obwohl die Industrie behauptet, keine Bilder zu speichern, erfolgt die Analyse ohne Wissen oder Einwilligung der Passanten. Dieses "Eye-Tracking" im öffentlichen Raum wird genutzt, um die Wirksamkeit von Manipulationstechniken zu perfektionieren und die kognitive Wehrhaftigkeit der Bürger gezielt zu unterwandern.
+
+Datenschutzbehörden der „Berlin Group“ befassten sich 2015 mit dieser Technik. Danach kann sie unter anderem Geschlecht, geschätztes Alter und Betrachtungsdauer erfassen. Anbieter sagen, sie identifizierten niemanden und speicherten keine Bilder. In Deutschland testeten Real und die Deutsche Post 2016/17 ein solches System in Filialen (priv-015). Wie verbreitet solche Kameras in Außenwerbung sind, ist nicht bekannt.
 
 ## Relevanz für Außenwerbung
-Der öffentliche Raum wird zum Labor der Werbeindustrie. Passanten werden unfreiwillig zu Probanden in einem massenpsychologischen Experiment, bei dem jede Regung biometrisch erfasst und kommerziell verwertet wird.
+
+Städte können vertraglich festlegen, dass Werbeanlagen keine Kameras oder Sensoren zur Auswertung von Passanten enthalten.

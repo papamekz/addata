@@ -33,7 +33,7 @@ context, not empirical evidence.
 | `psychology` | 14 | attention capture, materialism, body image |
 | `economy` | 15 | advertised emissions, stranded assets, municipal dependency |
 | `safety` | 19 | driver distraction, crashes, illegal billboard structures |
-| `privacy` | 14 | GDPR, EU AI Act, biometrics, mobile tracking |
+| `privacy` | 15 | GDPR, EU AI Act, biometrics, mobile tracking |
 | `culture` | 10 | heritage, gentrification, language, cultural homogenization |
 | `equity` | 12 | unequal exposure, children, low-income neighborhoods |
 | `alternatives` | 8 | ad-free city and revenue models |
@@ -46,11 +46,11 @@ context, not empirical evidence.
 | Greenwashing / ESG claims | `reg-026`, `reg-031`, `reg-037`, `reg-038`, `reg-040`, `env-015` | `node scripts/query.js --keyword greenwashing --min-impact 8` |
 | Operator governance and corruption | `pol-024`, `pol-021`, `pol-018`, `pol-009`, `reg-023`, `pol-034` | `node scripts/query.js --category politics --min-impact 9` |
 | Child and public health | `health-014`, `health-009`, `health-016`, `health-005`, `health-013`, `equity-001` | `node scripts/query.js --category health --min-impact 9` |
-| Biometric / privacy risk | `priv-006`, `priv-009`, `priv-008`, `priv-003`, `priv-001` | `node scripts/query.js --category privacy --min-impact 9` |
+| Biometric / privacy risk | `priv-006`, `priv-009`, `priv-008`, `priv-003`, `priv-015` | `node scripts/query.js --category privacy --min-impact 9` |
 | Traffic and structural safety | `safety-010`, `safety-008`, `safety-001`, `safety-007`, `safety-009` | `node scripts/query.js --category safety --min-impact 8` |
 | Energy and material footprint | `res-013`, `res-018`, `res-020`, `res-001`, `res-011`, `env-016`, `env-017`, `res-014` | `node scripts/query.js --keyword energy --format text` |
 | Culture and public-space effects | `culture-004`, `culture-008`, `culture-006`, `culture-005`, `culture-007` | `node scripts/export-agent-context.js --category culture --top 8` |
-| Inequality / exposure mapping | `equity-005`, `equity-001`, `equity-003`, `equity-002`, `equity-006` | `node scripts/query.js --category equity` |
+| Inequality / exposure mapping | `equity-003`, `equity-001`, `equity-002`, `equity-006` | `node scripts/query.js --category equity` |
 | Ad-free alternatives | `alt-001`, `alt-002`, `alt-003`, `alt-004` | `node scripts/query.js --category alternatives` |
 
 ## Agent Workflow

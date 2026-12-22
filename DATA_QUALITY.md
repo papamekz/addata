@@ -7,9 +7,9 @@ should not be used as the only source for commercial forecasting.
 
 ## Current Quality Snapshot
 
-- Empirical claims: 288
+- Empirical claims: 289
 - Cultural quote context records: 25
-- Retrieval chunks: 313
+- Retrieval chunks: 314
 - Languages: bilingual — every claim has a German source summary and an English
   translation (`data/translations_en.json`, `data/titles_en.json`); quote records are
   English-language source material
@@ -31,10 +31,10 @@ should not be used as the only source for commercial forecasting.
 ## Known Limitations
 
 - **Open audit items (December 2026).** Of the 189 older entries (from before 1.4.0),
-  92 have been checked against their sources since May 2026: 45 were corrected,
+  103 have been checked against their sources since May 2026: 54 were corrected,
   14 confirmed, 6 kept with a warning about the source, 19 lack a sufficient primary
-  source (`needs_primary_source`), and 8 are duplicates kept only so that IDs keep
-  resolving. 97 older claims have not been checked yet.
+  source (`needs_primary_source`), and 10 are duplicates kept only so that IDs keep
+  resolving. 86 older entries have not been checked yet.
 - `study_design`, `country` and `finding_direction` exist only on records added or
   replaced since 1.4.0. A missing value means "not yet classified".
 

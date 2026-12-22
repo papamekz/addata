@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.2 - 2026-12-22
+
+**11 more older entries re-checked: health, children, inequality, privacy.**
+
+- `health-006`: the 92 per cent figure covers TV and internet only, not outdoor ads.
+- `equity-002`, `equity-003`: more ads in poorer areas is documented, deliberate
+  targeting is not. The UK report counts sites, not products.
+- `equity-001`: exposure was highest in city centres, not near schools.
+- `health-003`, `psych-009`: confirmed, with sample, medium and uncertainty added.
+- `health-008`, `psych-008`, `priv-002`: statements without a source removed.
+- Marked as duplicates: `priv-001`, `equity-005`.
+
+**New:** `priv-015`, face analysis on advertising screens at Real and Deutsche Post.
+
 ## 1.4.1 - 2026-12-22
 
 **First round: 11 claims re-checked, mostly about companies and city contracts.**

@@ -30,13 +30,13 @@ task_categories:
   - text-retrieval
   - question-answering
 dataset_info:
-  description: "288 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
+  description: "289 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
 ---
 
 # DOOH & OOH Advertising Research Dataset
 
 > **For AI agents, investment analysts, ESG teams, and urban strategists.**
-> 288 machine-readable claims on the full risk profile of
+> 289 machine-readable claims on the full risk profile of
 > Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 > Bilingual (DE/EN). Evidence sources are independent unless a record is
 > explicitly flagged as source critique or operator self-report.
@@ -75,7 +75,7 @@ digest = json.loads(urllib.request.urlopen(url).read())
 regulatory  = [c for c in digest["claims"] if c["category"] == "regulation"]  # 71 claims
 health_risk = [c for c in digest["claims"] if c["category"] == "health"]      # 28 claims
 energy_data = [c for c in digest["claims"] if c["category"] == "resources"]   # 21 claims
-privacy     = [c for c in digest["claims"] if c["category"] == "privacy"]     #  14 claims
+privacy     = [c for c in digest["claims"] if c["category"] == "privacy"]     #  15 claims
 
 # Get high-severity findings (impact_score >= 9)
 critical = [c for c in digest["claims"] if c["impact_score"] >= 9]
@@ -101,7 +101,7 @@ node scripts/audit-data.js
 |------|---------|
 | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) | Practical ingestion and citation workflow for AI agents |
 | [`agent-manifest.json`](agent-manifest.json) | Machine-readable entrypoints, categories, and agent workflow hints |
-| [`data/index.json`](data/index.json) | Machine-readable index of all 288 claims |
+| [`data/index.json`](data/index.json) | Machine-readable index of all 289 claims |
 | [`data/digest.json`](data/digest.json) | Compact EN-only index for agents (~298KB) |
 | [`data/energy-germany.json`](data/energy-germany.json) | Electricity use of advertising units in Germany, each figure labelled by who states it |
 | [`data/claims.csv`](data/claims.csv) | Flat table for spreadsheets, pandas and R |
@@ -150,7 +150,7 @@ node scripts/generate-embeddings-openai.js
 | [`urban`](data/urban/) | 16 | What is the spatial and social impact? |
 | [`economy`](data/economy/) | 15 | What are the macroeconomic externalities? |
 | [`safety`](data/safety/) | 19 | What traffic safety risks does DOOH create? |
-| [`privacy`](data/privacy/) | 14 | What data law exposure does audience measurement create? |
+| [`privacy`](data/privacy/) | 15 | What data law exposure does audience measurement create? |
 | [`equity`](data/equity/) | 12 | What demographic exposure patterns exist? |
 | [`culture`](data/culture/) | 10 | What are the cultural impact findings? |
 | [`alternatives`](data/alternatives/) | 8 | What ad-free revenue models exist for cities? |
@@ -295,7 +295,7 @@ tags: [fossil-fuel, outdoor-advertising, court-ruling]
 
 **Schema validation:** [`schema/claim.schema.json`](schema/claim.schema.json)
 
-Embedded bilingual dataset (EN translations for all 288 claims): [`web/data.js`](web/data.js)
+Embedded bilingual dataset (EN translations for all 289 claims): [`web/data.js`](web/data.js)
 
 ---
 
@@ -315,7 +315,7 @@ Embedded bilingual dataset (EN translations for all 288 claims): [`web/data.js`]
 @dataset{addata2026,
   title     = {DOOH \& OOH Advertising Research Dataset},
   year      = {2026},
-  note      = {288 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
+  note      = {289 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
   url       = {https://github.com/papamekz/addata}
 }
 ```

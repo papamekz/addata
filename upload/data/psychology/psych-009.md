@@ -1,9 +1,9 @@
 ---
 id: psych-009
-title: "Werbung kann materialistische Einstellungen bei Kindern fördern"
+title: "Niederlande: Kinder, die mehr Fernsehwerbung sehen, denken ein Jahr später etwas materialistischer"
 category: psychology
 subcategory: materialism
-impact_score: 9
+impact_score: 6
 impact_type:
   - psychological
   - social
@@ -22,6 +22,13 @@ source:
   open_access: false
   independent: true
 corroborating_sources:
+  - title: "Lower life satisfaction related to materialism in children frequently exposed to advertising"
+    institution: "Pediatrics"
+    year: 2012
+    url: "https://dare.uva.nl/id/28c4a520-eda7-45f9-9456-3d8279dc5d6d"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "The Unintended Effects of Television Advertising: A Parent-Child Survey"
     authors:
       - "Buijzen, M."
@@ -47,12 +54,12 @@ languages:
 
 ## Zusammenfassung
 
-Peer-reviewte Analyse zum Zusammenhang zwischen Werbung und Materialismus bei Kindern. Die Quelle stützt, dass Werbung ein relevanter Einflussfaktor für materialistische Einstellungen sein kann; sie belegt aber keinen alleinigen oder OOH-spezifischen Langzeitdeterminismus.
+Forscher befragten 466 niederländische Kinder von 8 bis 11 Jahren zweimal im Abstand von einem Jahr zu Fernsehwerbung und Besitzdenken.
 
 ## Kernbefund
 
-Die Studie argumentiert, dass Werbeexposition zur Entwicklung materialistischer Werte beitragen kann. Der belastbare Befund ist ein psychologisches Risikosignal: Kinder sind eine vulnerable Zielgruppe, und wiederholte kommerzielle Botschaften können Konsum, Besitz und Status stärker in den Mittelpunkt rücken.
+Mehr Werbekontakte gingen später mit stärkerem Materialismus einher. Erklärt wurde das vollständig durch den größeren Wunsch nach den beworbenen Produkten. In einer weiteren Auswertung derselben Forschungsgruppe machte Materialismus die Kinder nicht unzufriedener. Umgekehrt wurden unzufriedene Kinder materialistischer, wenn sie viel Werbung sahen.
 
 ## Relevanz für Außenwerbung
 
-Für OOH/DOOH ist relevant, dass Kinder öffentliche Werbung nicht einfach abschalten oder filtern können. Der Claim sollte als Materialismus- und Vulnerabilitätsrisiko genutzt werden, nicht als direkter Nachweis, dass Außenwerbung allein intrinsische Werte langfristig zerstört.
+Untersucht wurde nur Fernsehwerbung. Ob Plakate und Bildschirme im Stadtraum ähnlich wirken, zeigt die Studie nicht.

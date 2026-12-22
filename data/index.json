@@ -6,7 +6,7 @@
   "repository": "https://github.com/papamekz/addata",
   "schema": "schema/claim.schema.json",
   "sources_policy": "SOURCES_POLICY.md",
-  "total_claims": 288,
+  "total_claims": 289,
   "references": {
     "organizations": "data/references/organizations.md"
   },
@@ -80,7 +80,7 @@
     "privacy": {
       "label": "Privacy & Data Surveillance",
       "description": "Programmatic audience tracking, facial detection, and Wi-Fi sniffing in public spaces.",
-      "count": 14,
+      "count": 15,
       "path": "data/privacy/"
     },
     "alternatives": {
@@ -324,9 +324,9 @@
     },
     {
       "id": "health-003",
-      "title": "10 % mehr Lebensmittelwerbung im Stadtviertel korreliert mit 1,05-fach höherem Übergewichtsrisiko (Querschnittsstudie)",
+      "title": "USA 2013: Mehr Essenswerbung im Viertel geht mit etwas höherer Wahrscheinlichkeit für Übergewicht einher",
       "category": "health",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2013,
       "source_type": "peer-reviewed",
       "institution": "BMC Public Health, Springer Nature",
@@ -390,9 +390,9 @@
     },
     {
       "id": "equity-001",
-      "title": "Kinder sind in öffentlichen Außenräumen schädlichem Produktmarketing ausgesetzt",
+      "title": "Neuseeland: Kamerastudie mit 122 Kindern zeigt schädliche Werbung vor allem in Stadtzentren, stärker bei ärmeren Kindern",
       "category": "equity",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2022,
       "source_type": "peer-reviewed",
       "institution": "Health & Place",
@@ -401,9 +401,9 @@
     },
     {
       "id": "equity-002",
-      "title": "Einkommensschwache Stadtteile und Communities of Color sind unverhältnismäßig stark schädlicher Außenwerbung ausgesetzt",
+      "title": "Los Angeles: Gesundheitsschädliche Außenwerbung kommt in benachteiligten Vierteln und Communities of Color häufiger vor",
       "category": "equity",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2014,
       "source_type": "peer-reviewed",
       "institution": "PubMed / American Journal of Public Health",
@@ -412,9 +412,9 @@
     },
     {
       "id": "health-006",
-      "title": "92 % der Lebensmittelwerbung an Kinder in Deutschland bewirbt ungesunde Produkte",
+      "title": "Deutschland: 92 % der Lebensmittelwerbung, die Kinder in TV und Internet sehen, gilt ungesunden Produkten",
       "category": "health",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2021,
       "source_type": "government",
       "institution": "Universität Hamburg / AOK / DANK",
@@ -709,9 +709,9 @@
     },
     {
       "id": "equity-003",
-      "title": "Außenwerbung steht überproportional oft in einkommensschwachen Vierteln ('Unavoidable Impact')",
+      "title": "England und Wales: 82 % der erfassten Werbestandorte an Straßen liegen in der ärmeren Hälfte des Landes",
       "category": "equity",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2022,
       "source_type": "ngo",
       "institution": "Adfree Cities",
@@ -775,9 +775,9 @@
     },
     {
       "id": "health-008",
-      "title": "Glücksspiel- und Sportwetten-Werbung im öffentlichen Raum normalisiert Suchtverhalten",
+      "title": "Glücksspielwerbung hängt mit mehr Spielabsicht zusammen; wie stark Plakate dazu beitragen, ist wenig erforscht",
       "category": "health",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2024,
       "source_type": "ngo",
       "institution": "Adfree Cities / Gambling With Lives / Coalition Against Gambling Ads",
@@ -997,7 +997,7 @@
       "id": "priv-002",
       "title": "Der 'Path-to-Purchase'-Abgleich: DOOH kann Mobile-IDs und Standortdaten verknüpfen",
       "category": "privacy",
-      "impact_score": 9,
+      "impact_score": 7,
       "year": 2022,
       "source_type": "ngo",
       "institution": "Big Brother Watch",
@@ -1039,9 +1039,9 @@
     },
     {
       "id": "psych-008",
-      "title": "Screens, die zurückschauen: Echtzeit-Analyse von Passanten durch Anonymized Video Analytics (AVA)",
+      "title": "Werbebildschirme mit Kameras können Alter, Geschlecht und Blickdauer schätzen; Aufsichtsbehörden sehen Risiken",
       "category": "psychology",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2021,
       "source_type": "ngo",
       "institution": "Privacy International",
@@ -1182,9 +1182,9 @@
     },
     {
       "id": "psych-009",
-      "title": "Werbung kann materialistische Einstellungen bei Kindern fördern",
+      "title": "Niederlande: Kinder, die mehr Fernsehwerbung sehen, denken ein Jahr später etwas materialistischer",
       "category": "psychology",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2014,
       "source_type": "peer-reviewed",
       "institution": "Communication Research / SAGE",
@@ -3229,6 +3229,17 @@
       "institution": "Behörde für Verkehr und Mobilitätswende Hamburg",
       "open_access": true,
       "file": "data/politics/pol-035.md"
+    },
+    {
+      "id": "priv-015",
+      "title": "Real und Deutsche Post testeten 2016/17 Werbebildschirme, die Alter, Geschlecht und Blickdauer der Kunden erfassten",
+      "category": "privacy",
+      "impact_score": 7,
+      "year": 2017,
+      "source_type": "investigative_journalism",
+      "institution": "netzpolitik.org",
+      "open_access": true,
+      "file": "data/privacy/priv-015.md"
     }
   ]
 }

@@ -1,9 +1,9 @@
 ---
 id: health-006
-title: "92 % der Lebensmittelwerbung an Kinder in Deutschland bewirbt ungesunde Produkte"
+title: "Deutschland: 92 % der Lebensmittelwerbung, die Kinder in TV und Internet sehen, gilt ungesunden Produkten"
 category: health
 subcategory: children-food-marketing
-impact_score: 9
+impact_score: 6
 impact_type:
   - health
   - psychological
@@ -18,6 +18,27 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Kinder sehen pro Tag 15 Werbungen für ungesundes Essen"
+    institution: "idw – Informationsdienst Wissenschaft"
+    year: 2021
+    url: "https://idw-online.de/de/news764764"
+    type: ngo
+    open_access: true
+    independent: true
+  - title: "Gutachten zu Studien über Lebensmittelwerbung an Kinder (im Auftrag des Lebensmittelverbands)"
+    institution: "STAT-UP / Walter Krämer"
+    year: 2023
+    url: "https://statistik.tu-dortmund.de/storages/statistik/r/Bilder/Personen/Kraemer/2023-06-09-Gutachten_final.pdf"
+    type: commercial-research
+    open_access: true
+    independent: false
+  - title: "Ungesunde Kinder-Lebensmittel: Özdemir will Werbung einschränken"
+    institution: "ÖKO-TEST / dpa"
+    year: 2023
+    url: "https://www.oekotest.de/kinder-familie/ungesunde-kinder-lebensmittel-ozdemir-will-werbung-einschranken_13600_1.html"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "Studie: Kinder sehen pro Tag 15 Werbungen für ungesundes Essen"
     institution: "Deutsche Allianz Nichtübertragbare Krankheiten (DANK)"
     year: 2021
@@ -55,9 +76,8 @@ Studie der Universität Hamburg, beauftragt von der Deutschen Allianz Nichtüber
 
 ## Kernbefund
 
-Ein Kind zwischen 3 und 13 Jahren sieht in Deutschland durchschnittlich 15 Lebensmittelwerbungen für ungesunde Produkte pro Tag (5 im Internet, 10 im Fernsehen). 92 % aller an Kinder gerichteten Lebensmittelwerbungen betreffen ungesunde Produkte (89 % im TV, 98 % im Internet).
+Ein mediennutzendes Kind von 3 bis 13 Jahren sieht nach der Studie im Schnitt 15,48 Werbungen für ungesunde Lebensmittel am Tag. 92 Prozent der gesehenen Lebensmittelwerbung gilt ungesunden Produkten (TV 89, Internet 98 Prozent). Die Daten stammen aus den Jahren 2019 und 2020. Ein Gutachten im Auftrag des Lebensmittelverbands kritisierte 2023 die Methode der Studie.
 
 ## Relevanz für Außenwerbung
 
-Außenwerbung ist Teil desselben Werbeökosystems, das diese systematische Exposition von Kindern gegenüber ungesunden Lebensmitteln erzeugt. Auf dem Schulweg, an Bushaltestellen und in Einkaufszonen sind Kinder denselben Markenbotschaften ausgesetzt — ohne elterliche Aufsicht und ohne Möglichkeit zur Abschaltung.
-
+Die Studie untersuchte nur Fernsehen und Internet. Plakate und digitale Werbeflächen hat sie nicht erfasst, die 92 Prozent dürfen also nicht auf Außenwerbung übertragen werden. Das geplante Kinderwerbegesetz von 2023 sah auch Plakatverbote im Umkreis von 100 Metern um Schulen und Kitas vor.

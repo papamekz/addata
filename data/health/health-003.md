@@ -1,9 +1,9 @@
 ---
 id: health-003
-title: "10 % mehr Lebensmittelwerbung im Stadtviertel korreliert mit 1,05-fach höherem Übergewichtsrisiko (Querschnittsstudie)"
+title: "USA 2013: Mehr Essenswerbung im Viertel geht mit etwas höherer Wahrscheinlichkeit für Übergewicht einher"
 category: health
 subcategory: obesity
-impact_score: 9
+impact_score: 6
 impact_type:
   - health
   - physical
@@ -19,6 +19,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Outdoor fast food ads could promote obesity, study finds"
+    institution: "UCLA Health"
+    year: 2013
+    url: "https://www.uclahealth.org/news/release/outdoor-fast-food-ads-could-promote-obesity"
+    type: government
+    open_access: true
+    independent: true
   - title: "Outdoor advertising, obesity, and soda consumption: a cross-sectional study"
     institution: "PubMed / National Library of Medicine"
     year: 2013
@@ -49,8 +56,8 @@ Querschnittsstudie, die den Zusammenhang zwischen der Dichte von Lebensmittelwer
 
 ## Kernbefund
 
-Ein höherer Anteil von Lebensmittelwerbung in Stadtvierteln ist mit erhöhter Übergewichts- und Adipositasrate verbunden. Für jede 10 % Erhöhung des Anteils von Lebensmittelwerbung steigt das Übergewichtsrisiko um den Faktor 1,05. Der Effekt ist auf Stadtviertel-Ebene messbar und statistisch signifikant.
+Die Studie verband Telefonbefragungen von fast 2.600 Erwachsenen in 220 Zählbezirken in Los Angeles und Louisiana mit gezählter Außenwerbung. Je 10 Prozent mehr Essenswerbung lag die Chance (Odds) für Übergewicht um den Faktor 1,05 höher (95-%-Konfidenzintervall 1,003 bis 1,093). Der Effekt ist klein und nur knapp statistisch gesichert. Größe und Gewicht gaben die Befragten selbst an, die Werbung wurde 2004 und 2005 erfasst.
 
 ## Relevanz für Außenwerbung
 
-Diese Querschnittsstudie quantifiziert die Assoziation zwischen der Dichte von Lebensmittelwerbung im öffentlichen Raum und Übergewichtsraten auf Bevölkerungsebene. Als Querschnittsdesign kann sie Kausalität nicht abschließend belegen — Confounding (z.B. Armut als gemeinsamer Faktor) kann nicht ausgeschlossen werden. Stärkere Policy-Evidenz: health-009 (London-Quasi-Experiment) und health-016 (Litauen-Vollverbot für Alkoholmarketing, wiederholte Querschnittsanalyse).
+Die Studie zeigt einen Zusammenhang, keine Ursache. Stärkere Belege liefern Untersuchungen vor und nach einem Verbot, etwa health-009 (London). Die Auswertung aus Bristol (health-023) gehört zum Gesamtbild dazu.
