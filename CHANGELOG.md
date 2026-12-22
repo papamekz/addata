@@ -2,7 +2,7 @@
 
 ## 1.4.1 - 2026-12-22
 
-**11 more claims re-checked, mostly about companies and city contracts.**
+**First round: 11 claims re-checked, mostly about companies and city contracts.**
 
 - `pol-011`: the text reversed the flow of money. Hamburg receives the 508 million euros.
   `SKILL.md` also wrongly said there were no public tender documents.
@@ -12,6 +12,16 @@
 - `pol-008`, `pol-012`, `pol-015`, `priv-006`: conclusions the sources do not support removed.
 - `reg-020`: a quote could not be found and was removed. `pol-010` rests on one blog.
 - `reg-022`: confirmed; a duplicate source link was removed.
+
+**Second round, highest-rated claims.**
+
+- `reg-021`, `reg-032`, `pol-026`: The Hague plans to repeal its fossil ad ban; still in
+  force in November 2026.
+- `health-005`: the figure of over one million deaths covers the products, not advertising.
+- `health-014`: the WHO recommendation is "conditional", which was not stated.
+- `res-001`: the UK figures were calculated, not measured.
+- `reg-024`: confirmed with the official court reference BGE 151 I 3.
+- Marked as duplicates: `reg-012`, `safety-003`, `res-011`, `health-004`.
 
 **New:** `pol-035`, Hamburg's 2026 advertising contracts (mixed finding).
 

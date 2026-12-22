@@ -68,26 +68,27 @@
     "reg-021": {
       "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame",
-      "note": "Source changed from secondary trade press to Rechtspraak summary. Wording tightened to APV-based local outdoor-ad ban effective 1 January 2025 and verified category scope. Status update: the coalition agreement of July 2026 plans to repeal the ban; it was still in force when reported on 23 July 2026 and no repeal decision was found by December 2026 (see pol-026)."
+      "source_checked": "Gemeenteblad, Binnenlands Bestuur, Ratsantrag (search text)",
+      "note": "Aktueller Stand ergänzt: Abschaffung vereinbart, im November 2026 noch nicht vorgelegt."
     },
     "reg-032": {
-      "status": "corrected",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame",
-      "note": "Previous wording overstated the April 2025 interim ruling as an EU-wide precedent. Revised to a preliminary Dutch court decision with persuasive value for municipal regulation. Status update: the coalition agreement of July 2026 plans to repeal the ban; it was still in force when reported on 23 July 2026 and no repeal decision was found by December 2026 (see pol-026)."
+      "source_checked": "IE-Forum, CMS Law, rechtspraak.nl (search text)",
+      "note": "Urteil mit Aktenzeichen durch zwei weitere Quellen bestätigt; Hinweis auf geplante Abschaffung ergänzt."
     },
     "reg-012": {
-      "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
-      "note": "Previous wording overstated the Vernier ruling as a Europe-wide precedent. Revised to a strong Swiss reference case with comparative value outside Switzerland."
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Same source and finding as reg-024. Vernier ruling of the Swiss Federal Supreme Court. Use reg-024. Kept so that the ID keeps resolving.",
+      "duplicate_of": "reg-024"
     },
     "reg-024": {
-      "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
-      "note": "Source changed from secondary NGO/press coverage to Vernier/Federal Supreme Court summary. Removed overbroad claims that the precedent automatically applies to all Swiss municipalities or that Zurich/Bern had already followed."
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "BGE 151 I 3, Ville de Vernier (search text)",
+      "note": "Urteil mit Datum und amtlicher Fundstelle bestätigt; Einnahmen der Stadt ergänzt."
     },
     "reg-022": {
       "status": "verified",
@@ -132,10 +133,10 @@
       "note": "Source supports 1,564 affected genes in Chironomus riparius larvae, delayed development, oxidative stress and reduced reproductive capacity. Year corrected to 2025."
     },
     "health-005": {
-      "status": "verified",
-      "checked": "2026-05-02",
-      "source_checked": "https://link.springer.com/article/10.1007/s11121-024-01763-x",
-      "note": "Prevention Science article is open access and supports the 'well over one million' annual US deaths framing for harmful marketing across reviewed industries. Source year corrected to 2025 publication."
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "PMC11811470, FPG UNC (search text)",
+      "note": "Titel legte nahe, die Todesfälle gingen auf Marketing zurück. Berichtigt: Die Zahl gilt für die Produkte insgesamt."
     },
     "health-016": {
       "status": "corrected",
@@ -150,10 +151,11 @@
       "note": "Previous wording named the wrong rapporteur and was too OOH-specific. Revised to Elisa Morgera's A/HRC/59/42 recommendations to ban fossil advertising/promotion/sponsorship and criminalize fossil-fuel disinformation/greenwashing."
     },
     "safety-003": {
-      "status": "corrected",
-      "checked": "2026-05-03",
-      "source_checked": "https://pubmed.ncbi.nlm.nih.gov/23682577/",
-      "note": "Previous wording overstated the Swedish evidence as a rural-road ban/removal order. Revised to the peer-reviewed finding: electronic billboards attracted longer and more frequent driver glances; the publication does not conclusively establish traffic-safety hazard."
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Same source and finding as safety-006. Swedish eye-tracking study. Use safety-006. Kept so that the ID keeps resolving.",
+      "duplicate_of": "safety-006"
     },
     "safety-006": {
       "status": "corrected",
@@ -552,6 +554,38 @@
       "checked": "2026-12-22",
       "source_checked": "Big Brother Watch, VICE, Computing (search text)",
       "note": "Konkrete Befunde und Gegenpositionen der Firmen ergänzt; Wichtigkeit von 10 auf 7 gesenkt."
+    },
+    "res-011": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Same source and finding as res-001. Adfree Cities electricity figures. Use res-001. Kept so that the ID keeps resolving.",
+      "duplicate_of": "res-001"
+    },
+    "health-004": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Same source and finding as health-014. WHO guideline 2023 on food marketing. Use health-014. Kept so that the ID keeps resolving.",
+      "duplicate_of": "health-014"
+    },
+    "pol-026": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "denhaag.notubiz.nl (search text)",
+      "note": "Ratsantrag vom 11.11.2026 bestätigt: Abschaffung im Koalitionsvertrag, aber noch kein Vorschlag im Rat."
+    },
+    "health-014": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "WHO, Georgetown, PLOS Medicine (search text)",
+      "note": "Stärke der Empfehlung („bedingt“) ergänzt; Aussage, die Anforderungen gälten direkt für die Branche, gestrichen."
+    },
+    "res-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Adfree Cities 2019, Guardian/inkl (search text)",
+      "note": "„Gemessen“ war falsch: Die Werte beruhen auf Auskünften, Bauanträgen und Rechnung. Wertende Schlusssätze gestrichen."
     }
   }
 }

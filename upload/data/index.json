@@ -346,9 +346,9 @@
     },
     {
       "id": "health-005",
-      "title": "Ein Review schätzt: Schädliches Marketing trägt in den USA zu weit über 1 Million vorzeitigen Todesfällen pro Jahr bei",
+      "title": "Review 2025: Marketing für Tabak, Alkohol, Fertignahrung und weitere Produkte trägt ursächlich zu Krankheit und frühem Tod bei",
       "category": "health",
-      "impact_score": 10,
+      "impact_score": 7,
       "year": 2025,
       "source_type": "peer-reviewed",
       "institution": "Prevention Science, Springer Nature",
@@ -544,9 +544,9 @@
     },
     {
       "id": "res-001",
-      "title": "Ein großes digitales Werbedisplay verbraucht so viel Strom wie 11 britische Haushalte pro Jahr",
+      "title": "Großbritannien: Ein großes digitales Werbedisplay braucht laut Adfree Cities etwa 41.600 kWh im Jahr, ein kleines etwa 11.500 kWh",
       "category": "resources",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2022,
       "source_type": "ngo",
       "institution": "Adfree Cities UK",
@@ -1341,9 +1341,9 @@
     },
     {
       "id": "reg-021",
-      "title": "Den Haag: APV-basiertes Verbot fossiler OOH-Werbung im öffentlichen Raum ab 2025",
+      "title": "Den Haag: Verbot fossiler Außenwerbung gilt seit 2025, die neue Stadtregierung will es aber wieder abschaffen",
       "category": "regulation",
-      "impact_score": 10,
+      "impact_score": 8,
       "year": 2025,
       "source_type": "court_ruling",
       "file": "data/regulation/reg-021.md"
@@ -1388,9 +1388,9 @@
     },
     {
       "id": "reg-024",
-      "title": "Schweiz: Bundesgericht bestätigt Werbeverbot für kommerzielle Plakatwerbung in Vernier — 172 Werbetafeln entfernt",
+      "title": "Schweiz 2024: Bundesgericht bestätigt das Verbot kommerzieller Plakate in Vernier",
       "category": "regulation",
-      "impact_score": 10,
+      "impact_score": 9,
       "year": 2024,
       "source_type": "court_ruling",
       "file": "data/regulation/reg-024.md"
@@ -1472,9 +1472,9 @@
     },
     {
       "id": "health-014",
-      "title": "WHO-Leitlinie 2023: Verpflichtende gesetzliche Beschränkungen für Kindermarketing — auch im öffentlichen Raum",
+      "title": "WHO-Leitlinie 2023: Staaten sollen Werbung für ungesunde Lebensmittel, der Kinder ausgesetzt sind, verpflichtend beschränken",
       "category": "health",
-      "impact_score": 10,
+      "impact_score": 8,
       "year": 2023,
       "source_type": "who-report",
       "institution": "World Health Organization (WHO)",
@@ -1560,9 +1560,9 @@
     },
     {
       "id": "reg-032",
-      "title": "Den Haag: Fossil-Fuel-OOH-Werbeverbot übersteht Eilverfahren — Gericht lässt Verbot April 2025 bestehen",
+      "title": "Den Haag 2025: Gericht lässt Verbot fossiler Außenwerbung im Eilverfahren bestehen",
       "category": "regulation",
-      "impact_score": 10,
+      "impact_score": 8,
       "year": 2025,
       "source_type": "court_ruling",
       "institution": "Rechtbank Den Haag / Rechtspraak",

@@ -1,9 +1,9 @@
 ---
 id: health-005
-title: "Ein Review schätzt: Schädliches Marketing trägt in den USA zu weit über 1 Million vorzeitigen Todesfällen pro Jahr bei"
+title: "Review 2025: Marketing für Tabak, Alkohol, Fertignahrung und weitere Produkte trägt ursächlich zu Krankheit und frühem Tod bei"
 category: health
 subcategory: harmful-marketing
-impact_score: 10
+impact_score: 7
 impact_type:
   - health
   - physical
@@ -20,6 +20,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Corporate Profits and the Health of Americans"
+    institution: "Healthcare (MDPI) / UNC FPG"
+    year: 2026
+    url: "https://fpg.unc.edu/publications/corporate-profits-and-health-americans"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Harmful Marketing: An Overlooked Social Determinant of Health"
     institution: "Crossref"
     year: 2025
@@ -52,8 +59,8 @@ Peer-reviewed Review in Prevention Science (Springer), das schädliches Marketin
 
 ## Kernbefund
 
-Die Autorinnen und Autoren argumentieren, dass Marketing in sechs Industrien kausal zu Krankheit, Verletzung und vorzeitigem Tod beiträgt. Für die USA wird ein jährlicher Verlust von deutlich über einer Million Menschen beschrieben. Der Review rahmt schädliches Marketing damit als strukturellen öffentlichen Gesundheitsdeterminanten - vergleichbar mit anderen großen sozialen Risikofaktoren.
+Die Autoren untersuchten sechs Branchen: Tabak, Alkohol, Arzneimittel/Opioide, verarbeitete Lebensmittel, Schusswaffen und fossile Brennstoffe. Sie werten Marketing in allen sechs als eine Ursache von Krankheit und vorzeitigem Tod. Die oft genannte Zahl von über einer Million Toten im Jahr in den USA bezieht sich auf die Produkte insgesamt. Wie viele davon allein auf Werbung zurückgehen, beziffert dieser Eintrag nicht.
 
 ## Relevanz für Außenwerbung
 
-Außenwerbung ist ein sichtbarer und universell zugänglicher Kanal für genau diese schädlichen Produkte, etwa Alkohol, Tabak und ungesunde Lebensmittel. Im öffentlichen Raum ist Exposition schwer vermeidbar, besonders für vulnerable Gruppen wie Kinder oder Menschen mit Suchterkrankungen.
+Außenwerbung ist einer von vielen Werbekanälen dieser Branchen. Der Review misst ihren eigenen Anteil nicht. Für Aussagen zu Plakaten sind Studien mit direktem Bezug besser geeignet.

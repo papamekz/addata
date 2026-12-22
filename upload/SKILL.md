@@ -49,9 +49,9 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- Fossil fuel/high-emission advertising bans are accelerating across EU cities. Den Haag's ban survived an interim legal challenge (April 2025), giving municipalities a strong persuasive signal that local OOH category restrictions can be defensible when grounded in health, climate, and environmental goals (`reg-032`, `reg-035`).
+- Fossil fuel/high-emission advertising bans have been adopted in several EU cities. Den Haag's ban survived an interim legal challenge (April 2025), but the new city coalition plans to repeal it (`reg-021`). The ruling is a persuasive signal for municipalities that local OOH category restrictions can be defensible when grounded in health, climate, and environmental goals (`reg-032`, `reg-035`).
 - Amsterdam, Edinburgh, Stockholm Region, Florence, Genoa: active bans or restrictions in force; Belgium is a narrower RTBF/legislative-momentum signal, not a national OOH ban (`reg-035`, `reg-027`, `reg-028`, `reg-029`, `reg-019`).
-- HFSS food advertising: UK TV/online restrictions are in force since January 2026 while OOH remains a regulatory gap (`health-015`). WHO mandatory restrictions recommended globally, including public-space marketing (`health-014`).
+- HFSS food advertising: UK TV/online restrictions are in force since January 2026 while OOH remains a regulatory gap (`health-015`). WHO recommends mandatory restrictions on food marketing children are exposed to (conditional recommendation) (`health-014`).
 - The trend is not one-directional: petitions in Hamburg (2025) and Berlin (2026) missed their quorums (`reg-001`, `pol-006`), The Hague's new coalition plans to repeal its ban (`pol-026`), Lyon's blanket digital ban was annulled (`reg-046`), while France's Conseil d'État backed stricter local rules for digital ads in principle (`reg-045`).
 - Greenwashing: EU Directive 2024/825 criminalizes generic CO₂-neutral claims from 2026 (`reg-026`). UK CMA can fine up to 10% global turnover (`reg-031`).
 - Gambling: Stockholm ban upheld by court; UK regulatory pressure intensifying (`reg-028`, `health-013`).
@@ -81,7 +81,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- One large DOOH display: 41,627 kWh/year = annual consumption of 11 households (`res-001`).
+- One large DOOH display: about 41,600 kWh/year = 11 UK households, calculated by the campaign Adfree Cities, not metered (`res-001`).
 - Germany: per-unit ranges from the Hamburg parliament (`res-013`), a city total for Braunschweig (`res-018`), operator self-reports (`res-020`, `res-021`). National totals of 60 to 113 GWh are estimates only (`res-022`). All data points with source type: `data/energy-germany.json`. The 2022 switch-off duty is government-backed (`env-016`).
 - Display + streaming advertising: estimated 7.2 million tonnes CO₂e/year; DOOH share not separately quantified (`env-002`).
 - DOOH hardware manufacturing: 3.5× higher CO₂ footprint than static billboard (`res-010`).

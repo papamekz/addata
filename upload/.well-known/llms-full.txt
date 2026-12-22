@@ -96,10 +96,11 @@ should not be used as the only source for commercial forecasting.
 
 ## Known Limitations
 
-- **Open audit items (December 2026).** 59 older claims were re-checked: 30 were
-  corrected, 6 confirmed, 19 lack a sufficient primary source
-  (`needs_primary_source`), and 4 are duplicates kept only so that IDs keep resolving.
-  130 older claims have not been re-checked yet.
+- **Open audit items (December 2026).** Of the 189 claims that existed before 1.4.0,
+  92 have been checked against their sources since May 2026: 45 were corrected,
+  14 confirmed, 6 kept with a warning about the source, 19 lack a sufficient primary
+  source (`needs_primary_source`), and 8 are duplicates kept only so that IDs keep
+  resolving. 97 older claims have not been checked yet.
 - `study_design`, `country` and `finding_direction` exist only on records added or
   replaced since 1.4.0. A missing value means "not yet classified".
 
@@ -110,7 +111,7 @@ should not be used as the only source for commercial forecasting.
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`
   ("Selection Criteria and Known Bias"); the citation rules are in `SOURCES_POLICY.md`.
-- 66 claims still have only one source URL. This is not a structural error, but
+- 65 claims still have only one source URL. This is not a structural error, but
   high-impact claims should receive corroborating official or academic links
   first.
 - Some claims are jurisdiction-specific. Agents should not generalize a local
@@ -605,16 +606,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: WHO guideline and ELENA (e-Library of Evidence for Nutrition Actions) intervention on food marketing to children. The WHO recommends binding legislative measures to protect children from marketing for foods high in saturated fats, trans fats, free sugars, and salt.
 - Finding: Voluntary self-regulatory commitments by the advertising industry are demonstrably ineffective. The WHO calls for binding, state-enforced restrictions — including for outdoor advertising — because otherwise children are left defenseless against aggressive marketing.
 
-### health-005: A review estimates harmful marketing contributes to well over 1 million premature deaths per year in the US
+### health-005: Review 2025: marketing of tobacco, alcohol, processed food and other products is a causal contributor to disease and early death
 
 - Category: health
-- Impact score: 10
+- Impact score: 7
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/health/health-005.md
-- Sources: https://link.springer.com/article/10.1007/s11121-024-01763-x ; https://pubmed.ncbi.nlm.nih.gov/39789304/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11811470/
+- Sources: https://link.springer.com/article/10.1007/s11121-024-01763-x ; https://fpg.unc.edu/publications/corporate-profits-and-health-americans ; https://pubmed.ncbi.nlm.nih.gov/39789304/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11811470/
 - Summary: Peer-reviewed study in Prevention Science (Springer) analyzing harmful marketing as an overlooked social determinant of health. Examines 6 industries: tobacco, alcohol, pharmaceuticals, processed foods, firearms, and fossil fuels.
-- Finding: Marketing across 6 industries is causally responsible for disease and death. More than 1 million Americans die annually from the consequences of products promoted through marketing. The study frames harmful marketing as a structural public health determinant — comparable to poverty or lack of education.
+- Finding: The authors examined six industries: tobacco, alcohol, pharmaceuticals/opioids, processed food, firearms and fossil fuels. They consider marketing in all six to be one cause of disease and premature death. The often quoted figure of more than one million deaths a year in the United States refers to the products as a whole. This entry does not quantify how many are due to advertising alone.
 
 ### culture-001: 2003 article: advertising and cultural homogenisation in the ASEAN countries
 
@@ -803,16 +804,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: In 2021, §41a was inserted into the Bundesnaturschutzgesetz (BNatSchG — Federal Nature Conservation Act), providing for protection against light emissions. The provision is not yet in force — it requires an implementing ordinance (Durchführungsverordnung) announced for 2027 as part of the national biodiversity strategy.
 - Finding: The German legislature has officially recognised light pollution as a nature conservation problem and incorporated it into the Federal Nature Conservation Act. Illuminated advertising panels and digital DOOH screens in Germany are in urban areas almost twice as numerous as street lamps, and contribute substantially to light pollution.
 
-### res-001: One large digital advertising display consumes as much electricity as 11 households per year (41,627 kWh)
+### res-001: UK: a large digital advertising display uses about 41,600 kWh a year according to Adfree Cities, a small one about 11,500 kWh
 
 - Category: resources
-- Impact score: 9
+- Impact score: 8
 - Year: 2022
 - Source type: ngo
 - File: data/resources/res-001.md
-- Sources: https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/ ; https://adfreecities.org.uk/2019/11/the-electricity-cost-of-digital-adverts/ ; https://adfreecities.org.uk/resources-old-version/environmental-impacts-consumerism-advertising/ ; https://adfreecities.org.uk/open-letter-to-switch-off-billboards-at-night-to-save-energy/
-- Summary: Adfree Cities UK measured the electricity consumption of various types of digital out-of-home advertising displays and compared them with household electricity usage.
-- Finding: A large digital advertising display (6.4 m × 3.1 m) consumes **41,627 kWh per year** — equivalent to the annual electricity consumption of 11 British households. A medium-sized display (1.2 m × 1.8 m, "Six Sheet") consumes 11,501 kWh/year (3 households). A double-sided unit in a city center consumes as much as 4 households. At night (10 pm–6 am), one large display consumes as much as 8.5 households during the same period.
+- Sources: https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/ ; https://www.inkl.com/news/manchester-electronic-ad-boards-use-energy-of-three-households-each ; https://adfreecities.org.uk/2019/11/the-electricity-cost-of-digital-adverts/ ; https://adfreecities.org.uk/resources-old-version/environmental-impacts-consumerism-advertising/ ; https://adfreecities.org.uk/open-letter-to-switch-off-billboards-at-night-to-save-energy/
+- Summary: The UK campaign Adfree Cities calculated the electricity use of digital advertising units and compared it with households. These are calculations, not measurements at the units.
+- Finding: A large display (6.4 × 3.1 m) accordingly uses 41,627 kWh a year, about as much as 11 UK households. For small displays in Manchester, a freedom of information request showed 11,501 kWh per unit, about 3 households. A double-sided unit in Bristol would use 16,819 kWh at maximum power (1,920 watts according to the planning application). Adfree Cities itself points out that many applications contain no consumption data.
 
 ### res-002: Advertising screens in Leeds consume 4.1 GWh/year — equivalent to 3,300 residents
 
@@ -1606,16 +1607,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The Otto Brenner Stiftung (Otto Brenner Foundation) and the University of Leipzig analyzed 9,779 advertising spots from German TV channels and YouTube. Result: **30.3% of all advertising spots** promote climate-damaging products and services — and in the assessment of the researchers, thereby violate the Medienstaatsvertrag (Interstate Media Treaty), which prohibits advertising for highly environmentally harmful behavior.
 - Finding: 9,779 spots were manually coded (approx. 52 hours of video material). **Every third spot** advertises climate killers — primarily automobiles, aviation, and food. Particularly absurd according to the study: advertising for climate-damaging products frequently conveys the message that one is doing something good for the environment (greenwashing). The study authors call for strict regulation or a complete advertising ban for climate-damaging product categories. Although the study examines TV and YouTube, the product categories (cars, flights, fossil energy) apply equally to OOH/DOOH advertising.
 
-### reg-021: The Hague: APV-based ban on fossil fuel OOH advertising in public space from 2025
+### reg-021: The Hague: the ban on fossil outdoor advertising has applied since 2025, but the new city government wants to repeal it
 
 - Category: regulation
-- Impact score: 10
+- Impact score: 8
 - Year: 2025
 - Source type: court_ruling
 - File: data/regulation/reg-021.md
-- Sources: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand ; https://www.rechtspraak.nl/binaries/_rts_1768392709813/content/assets/lbvr/ne/2025/lbvr-ne-2025-nieuwsbrief-rechtspraak-europa-6.pdf
-- Summary: The Hague (Den Haag, Netherlands, population roughly 500,000) has had an APV-based ban on fossil outdoor advertising in public space since 1 January 2025. The ban covers advertising for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines.
-- Finding: The Den Haag ban is **a direct OOH/DOOH prohibition** for advertising in public space. Rechtbank Den Haag describes the scope as advertising in public space for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines. ANVR, TUI, D-Reizen, and Prijsvrij challenged the ban in interim proceedings; their claims were rejected in April 2025. Further cities discussing or enacting similar bans include Amsterdam, Edinburgh, Sydney, Zwolle, Tilburg, and Graz. Belgium enacted a national fossil-fuel advertising restriction in selected media in 2023.
+- Sources: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand ; https://zoek.officielebekendmakingen.nl/gmb-2024-515873.html ; https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame ; https://denhaag.notubiz.nl/document/17787632/1/FVD_3+motie+Legaliseer+fossiele+reclames?connection_type=17&connection_id=14162227 ; https://www.rechtspraak.nl/binaries/_rts_1768392709813/content/assets/lbvr/ne/2025/lbvr-ne-2025-nieuwsbrief-rechtspraak-europa-6.pdf
+- Summary: The Hague was the first city in the world to ban fossil outdoor advertising by local law (APV). The ban has applied since 1 January 2025. In July 2026 a new coalition agreed to repeal it.
+- Finding: The ban covers advertising for fossil fuels, flights, cruises, gas and grey electricity contracts, and cars with combustion or hybrid engines. A court let the ban stand in summary proceedings in April 2025 (reg-032). The coalition of Hart voor Den Haag, VVD, CDA and DENK wants to remove it. According to a council motion of 11 November 2026, no proposal had been put to the council by then. The ban was therefore still in force at that time.
 
 ### reg-022: Hamburg Regional Court: Shell advertising claiming CO2-neutral driving for 1.1 cents/litre is misleading — fossil climate-neutrality claims legally vulnerable
 
@@ -1661,16 +1662,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The transparency group FragDenStaat asked for the advertising contracts of the transport company BVG. By its own account it failed in 2019 before the Berlin Administrative Court to obtain the financial terms. BVG does not disclose the terms to the state parliament either.
 - Finding: In its answer to a parliamentary question (document 19/26135), BVG says it shares in advertising income only indirectly. The terms are protected as a trade secret of BVG and Wall. The shelter contracts from 2019 were put out to tender in 2018, EU-wide according to JCDecaux. The €103 million of 2006 was the purchase price for the BVG advertising subsidiary VVR-Berek, not a bid for an advertising contract.
 
-### reg-024: Switzerland: Federal Supreme Court confirms advertising ban for commercial posters in Vernier — 172 billboards removed
+### reg-024: Switzerland 2024: Federal Supreme Court upholds the ban on commercial posters in Vernier
 
 - Category: regulation
-- Impact score: 10
+- Impact score: 9
 - Year: 2024
 - Source type: court_ruling
 - File: data/regulation/reg-024.md
-- Sources: https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours ; https://www.vernier.ch/sites/default/files/2026-06/Compte-rendu-d%27activite-n5.pdf ; https://www.vernier.ch/sites/default/files/2025-05/2024_CRAF_web.pdf
-- Summary: The Swiss Federal Supreme Court confirmed in 2024 that the municipality of Vernier (Canton of Geneva) may ban commercial poster advertising visible from public space, including advertising located on private land. The ban serves landscape quality, living environment, reduction of visual pollution, and protection from unwanted commercial exposure. Of 172 previous advertising locations, the city says almost all were removed; 26 locations remain for cultural and sports notices.
-- Finding: The Federal Supreme Court did not classify the ban as an impermissible economic-policy measure, but as legitimate municipal regulation with environmental and social goals. Vernier points to visual pollution, overconsumption, over-indebtedness, and freeing public space. The ruling creates a robust Swiss reference case; whether other municipalities can adopt comparable rules depends on their legal basis, political process, and policy design.
+- Sources: https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours ; https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_151_I_3 ; https://vernier.ch/sites/default/files/2024-07/CP%20Interdiction%20affichage%20commercial.pdf ; https://www.radiolac.ch/actualite/geneve/vernier-interdit-laffichage-commercial-dans-la-commune/ ; https://www.vernier.ch/sites/default/files/2026-06/Compte-rendu-d%27activite-n5.pdf ; https://www.vernier.ch/sites/default/files/2025-05/2024_CRAF_web.pdf
+- Summary: On 5 June 2024 the Swiss Federal Supreme Court dismissed the appeals against the poster ban of the city of Vernier near Geneva (2C_36/2023, 2C_38/2023, published as BGE 151 I 3). The ban covers commercial posters visible from public space, including those on private land.
+- Finding: According to the ruling, the rule pursues legitimate environmental and social aims and does not violate fundamental rights. The city says almost all of 172 panels were removed; 26 sites remained for culture and sport. The financial cut was small: the panels brought the city about 138,000 francs a year.
 
 ### reg-025: Amsterdam: ban on meat and fossil advertising in force since 1 May 2026, fines only from 2027
 
@@ -1760,16 +1761,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: EU Directive 2024/825 has applied since 27 September 2026. Germany transposed it in February 2026, among other things by amending its Unfair Competition Act (UWG).
 - Finding: General claims such as 'green' or 'eco' are not allowed unless they are specified and justified. Products may not be advertised as climate neutral if this rests on offsetting outside their own value chain. According to the German Environment Agency, this rule does not cover claims about a whole company. Labels need a public body or independent certification.
 
-### health-014: WHO Guideline 2023: Mandatory Statutory Restrictions on Child-Directed Marketing — Including in Public Spaces
+### health-014: WHO guideline 2023: states should restrict the marketing of unhealthy food to which children are exposed by mandatory rules
 
 - Category: health
-- Impact score: 10
+- Impact score: 8
 - Year: 2023
 - Source type: who-report
 - File: data/health/health-014.md
-- Sources: https://www.who.int/publications/i/item/9789240075412 ; https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/adolescent-and-young-adult-health/resource-bank-for-adolescent-health/who-guidelines ; https://www.who.int/news/item/07-07-2023-who-and-unicef-release-toolkit-to-help-countries-protect-children-from-harmful-food-marketing ; https://www.who.int/news/item/03-07-2023-who-recommends-stronger-policies-to-protect-children-from-the-harmful-impact-of-food-marketing
-- Summary: In July 2023, the WHO published its first normative guidance on food marketing to children. For the first time, the WHO explicitly recommends mandatory statutory measures — not voluntary self-regulation — and expressly includes outdoor advertising in public spaces as a regulatory target.
-- Finding: The WHO finds that industry self-regulation has failed and that "effective mandatory measures by member states" are required. The guideline covers all marketing channels including OOH advertising and calls for clear nutrient profiling to define HFSS products (high in fat, sugar, salt) that must not be marketed to children.
+- Sources: https://www.who.int/publications/i/item/9789240075412 ; https://globalfoodlaws.georgetown.edu/?p=1800 ; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10575484/ ; https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/adolescent-and-young-adult-health/resource-bank-for-adolescent-health/who-guidelines ; https://www.who.int/news/item/07-07-2023-who-and-unicef-release-toolkit-to-help-countries-protect-children-from-harmful-food-marketing ; https://www.who.int/news/item/03-07-2023-who-recommends-stronger-policies-to-protect-children-from-the-harmful-impact-of-food-marketing
+- Summary: Since July 2023 the WHO has recommended mandatory rules against the marketing of foods high in fat, sugar or salt to which children of all ages are exposed.
+- Finding: The rules should be binding, use a government nutrient profile model and be comprehensive enough that marketing does not shift to other media or places. In the view of the WHO, calls for responsible marketing have achieved little. The WHO classifies this as a "conditional" recommendation. That is weaker than a "strong" one and means that states should weigh up implementation for their own country.
 
 ### health-015: United Kingdom: HFSS advertising restrictions in force for TV and online since January 2026 — OOH remains a regulatory gap
 
@@ -1848,14 +1849,14 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: With the entry into force of the Digital Markets, Competition and Consumers Act, the UK competition authority CMA received from April 2025 the power to impose direct fines of up to 10% of global annual turnover on companies making misleading environmental claims in advertising campaigns — including OOH advertising. Previously, the CMA could only bring court proceedings.
 - Finding: The CMA's Green Claims Code prohibits vague statements such as "sustainable", "eco-friendly", or "carbon-neutral" without scientifically verifiable evidence. The new enforcement powers allow direct sanctions without litigation. For large OOH operators and their advertising clients, this means that any greenwashing campaign can now directly lead to billion-pound fines.
 
-### reg-032: The Hague: Fossil-Fuel OOH Advertising Ban Survives Interim Legal Challenge — Court Lets Ban Stand, April 2025
+### reg-032: The Hague 2025: court lets the ban on fossil outdoor advertising stand in summary proceedings
 
 - Category: regulation
-- Impact score: 10
+- Impact score: 8
 - Year: 2025
 - Source type: court_ruling
 - File: data/regulation/reg-032.md
-- Sources: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand ; https://www.denhaag.nl/pers/gemeente-den-haag-tevreden-met-uitspraak-rechter-over-fossiel-reclameverbod/ ; https://www.denhaag.nl/pers/persberichten/page/19/
+- Sources: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand ; https://www.ie-forum.nl/artikelen/reclameverbod-op-fossiele-reizen-den-haag-blijft-overeind-rechter-wijst-bezwaren-anvr-en-tui-af ; https://cms.law/en/nld/legal-updates/hague-court-rules-municipalities-can-ban-fossil-fuel-advertising ; https://www.denhaag.nl/pers/gemeente-den-haag-tevreden-met-uitspraak-rechter-over-fossiel-reclameverbod/ ; https://www.denhaag.nl/pers/persberichten/page/19/
 - Summary: The Hague introduced the world's first APV-based ban on fossil outdoor advertising. Since 1 January 2025, the ban applies to advertising in public space for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines. In April 2025, Rechtbank Den Haag rejected interim claims by ANVR, TUI, D-Reizen, and Prijsvrij and let the ban stand.
 - Finding: The court held that the municipality had sufficiently substantiated that the advertising ban can contribute to protecting health and reducing negative climate impacts. It also held that, in these interim proceedings, the ban was not evidently unlawful or incompatible with Dutch constitutional or EU rules. Important caveat: this is a preliminary interim ruling, not a binding EU-wide precedent.
 
@@ -2603,7 +2604,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2026
 - Source type: investigative_journalism
 - File: data/politics/pol-026.md
-- Sources: https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame
+- Sources: https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame ; https://denhaag.notubiz.nl/document/17787632/1/FVD_3+motie+Legaliseer+fossiele+reclames?connection_type=17&connection_id=14162227
 - Summary: According to Binnenlands Bestuur, The Hague was the first city in the world to ban advertising for fossil products through local law, in force since 1 January 2025. The coalition agreement of 10 July 2026 announces its repeal. The parties are Hart voor Den Haag, VVD, CDA and DENK.
 - Finding: This is a political intention; the ban was still in force when reported on 23 July 2026. A search up to December 2026 found no council decision to repeal, which does not rule one out. The ban covers advertising for flights and cruises, combustion and hybrid cars, and fossil energy contracts. The article gives no reasons from the coalition.
 

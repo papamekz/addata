@@ -163,7 +163,7 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 
 | ID | Finding | Score | Year |
 |----|---------|-------|------|
-| [reg-032](data/regulation/reg-032.md) | **Den Haag court**: fossil fuel OOH ban survives interim legal challenge — strong municipal signal, not EU-wide binding precedent | 10/10 | 2025 |
+| [reg-032](data/regulation/reg-032.md) | **Den Haag court**: fossil fuel OOH ban survives summary proceedings; repeal planned since July 2026 | 8/10 | 2025 |
 | [reg-034](data/regulation/reg-034.md) | **UN Special Rapporteur**: criminalize greenwashing OOH advertising as human rights violation | 10/10 | 2025 |
 | [health-015](data/health/health-015.md) | **UK HFSS restrictions**: TV/online restrictions live since January 2026; OOH remains regulatory gap | 8/10 | 2026 |
 | [health-016](data/health/health-016.md) | **BMJ Public Health Lithuania study**: full alcohol marketing ban associated with less risky adolescent drinking | 10/10 | 2026 |
@@ -175,7 +175,7 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 | [health-023](data/health/health-023.md) | **Bristol**: no detectable change in purchases after junk food ad restrictions (null result) | 5/10 | 2026 |
 | [safety-013](data/safety/safety-013.md) | **Texas**: 220 digital billboards, longer glances but no significant crash effect | 6/10 | 2025 |
 | [psych-010](data/psychology/psych-010.md) | **Frontiers 2025 systematic review** of 95 studies: advertising is associated with body-image and self-perception harm (not a meta-analysis; no OOH-specific causal evidence) | 8/10 | 2025 |
-| [health-014](data/health/health-014.md) | **WHO guideline**: mandatory statutory OOH restrictions for child food marketing | 10/10 | 2023 |
+| [health-014](data/health/health-014.md) | **WHO guideline**: mandatory limits on food marketing to children (conditional recommendation) | 8/10 | 2023 |
 | [reg-031](data/regulation/reg-031.md) | **UK CMA**: fines up to 10% global turnover for greenwashing in OOH from April 2025 | 9/10 | 2025 |
 | [reg-033](data/regulation/reg-033.md) | **CNMC blocks** JCDecaux acquisition of Clear Channel Spain — monopoly concern | 8/10 | 2024 |
 | [pol-016](data/politics/pol-016.md) | Ströer exceeds **€2B revenue** (FY2024); invidis *estimates* ~80% of German DOOH revenue — trade estimate, not an audited figure | 8/10 | 2025 |
@@ -195,7 +195,7 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 | [health-005](data/health/health-005.md) | Harmful marketing causally linked to **>1M deaths/year** (USA) | 10/10 | Prevention Science |
 | [health-009](data/health/health-009.md) | London junk food ad ban: modelling study estimates **about 95,000 fewer people with obesity** | 9/10 | IJBNPA |
 | [reg-023](data/regulation/reg-023.md) | EU Commission: JCDecaux Brussels received **illegal state aid** via phantom billboards | 10/10 | EU Commission |
-| [reg-024](data/regulation/reg-024.md) | Swiss Federal Court upholds total OOH ban — **172 billboards removed** | 10/10 | Swiss Bundesgericht |
+| [reg-024](data/regulation/reg-024.md) | Swiss Federal Court upholds total OOH ban — **most of 172 billboards removed** | 9/10 | Swiss Bundesgericht |
 | [safety-007](data/safety/safety-007.md) | US DOT study: digital billboards correlated with higher crash rates across 18 sites | 8/10 | government |
 
 ---
@@ -206,7 +206,7 @@ Key active risks for DOOH/OOH investment portfolios:
 
 **Fossil fuel & high-emission advertising bans (accelerating 2024–2026):**
 
-- **Den Haag** — ban since 2024, survived interim challenge April 2025 ([reg-032](data/regulation/reg-032.md)); new coalition plans repeal ([pol-026](data/politics/pol-026.md))
+- **Den Haag** — ban since January 2025, survived interim challenge April 2025 ([reg-032](data/regulation/reg-032.md)); new coalition plans repeal ([pol-026](data/politics/pol-026.md))
 - **Amsterdam** — fossil fuel + meat ban since May 2026, fines from 2027 ([reg-035](data/regulation/reg-035.md))
 - **Edinburgh** — fossil fuel + arms ban since 2024 ([reg-027](data/regulation/reg-027.md))
 - **Stockholm Region** — fossil fuel + gambling, upheld by court 2024 ([reg-028](data/regulation/reg-028.md))
@@ -225,7 +225,7 @@ Key active risks for DOOH/OOH investment portfolios:
 **Health product advertising bans:**
 
 - **UK** — HFSS TV/online restrictions in force from Jan 2026; OOH remains an exposed regulatory gap ([health-015](data/health/health-015.md))
-- **WHO** — mandatory (not voluntary) statutory restrictions recommended for all OOH ([health-014](data/health/health-014.md))
+- **WHO** — mandatory rather than voluntary limits on food marketing children are exposed to ([health-014](data/health/health-014.md))
 - **Germany KLWG-E** — OOH excluded after lobbying, but re-regulation likely ([health-017](data/health/health-017.md))
 
 **Privacy & data law:**
@@ -248,7 +248,7 @@ For sustainability reporting and ESG due diligence:
 |--------|-----------|--------|
 | Digital ad emissions context | **7.2M tons CO₂e/year** for display + streaming ads; DOOH share not separately quantified | env-002 |
 | Manufacturing footprint | **3.5× higher** than static billboard | res-010 |
-| Energy per unit (large format) | **41,627 kWh/year** | res-001 |
+| Energy per unit (large format) | **~41,600 kWh/year** (UK, calculated) | res-001 |
 | Germany, national total | **60 to 113 GWh/year, both estimates** (RWI for WDR: 113 GWh for digital displays; trade association: 60 GWh for all OOH); no official figure | res-022 |
 | Small digital screen, Hamburg | **2,300–9,000 kWh/year** (operator data published by the Senate) | res-013 |
 | Large 9 m² digital screen, Hamburg | **8,000–20,000 kWh/year** (operator data published by the Senate) | res-013 |
@@ -270,9 +270,9 @@ Every claim is a bilingual Markdown file with YAML frontmatter for RAG and progr
 ```markdown
 ---
 id: reg-032
-title: "Den Haag: Fossil-Fuel-OOH-Werbeverbot übersteht Klage — Gericht bestätigt Verbot April 2025"
+title: "Den Haag 2025: Gericht lässt Verbot fossiler Außenwerbung im Eilverfahren bestehen"
 category: regulation
-impact_score: 10
+impact_score: 8
 source:
   institution: "District Court of The Hague / Gemeente Den Haag"
   year: 2025
@@ -280,7 +280,7 @@ source:
   type: government
   independent: true
 verified: true
-tags: [fossil-fuel, outdoor-advertising, court-ruling, eu-precedent]
+tags: [fossil-fuel, outdoor-advertising, court-ruling]
 ---
 
 ## Zusammenfassung

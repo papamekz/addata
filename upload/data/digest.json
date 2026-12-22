@@ -786,8 +786,8 @@
         "https://www.who.int/news/item/07-07-2023-who-and-unicef-release-toolkit-to-help-countries-protect-children-from-harmful-food-marketing"
       ],
       "source_count": 4,
-      "verification_status": null,
-      "verification_note": null,
+      "verification_status": "duplicate",
+      "verification_note": "Same source and finding as health-014. WHO guideline 2023 on food marketing. Use health-014. Kept so that the ID keeps resolving.",
       "tags": [
         "children",
         "food-marketing",
@@ -805,21 +805,22 @@
     },
     {
       "id": "health-005",
-      "title": "A review estimates harmful marketing contributes to well over 1 million premature deaths per year in the US",
+      "title": "Review 2025: marketing of tobacco, alcohol, processed food and other products is a causal contributor to disease and early death",
       "category": "health",
-      "impact_score": 10,
+      "impact_score": 7,
       "year": 2025,
       "source_type": "peer-reviewed",
       "institution": "Prevention Science, Springer Nature",
       "source_url": "https://link.springer.com/article/10.1007/s11121-024-01763-x",
       "source_urls": [
         "https://link.springer.com/article/10.1007/s11121-024-01763-x",
+        "https://fpg.unc.edu/publications/corporate-profits-and-health-americans",
         "https://pubmed.ncbi.nlm.nih.gov/39789304/",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC11811470/"
       ],
-      "source_count": 3,
-      "verification_status": "verified",
-      "verification_note": "Prevention Science article is open access and supports the 'well over one million' annual US deaths framing for harmful marketing across reviewed industries. Source year corrected to 2025 publication.",
+      "source_count": 4,
+      "verification_status": "corrected",
+      "verification_note": "Titel legte nahe, die Todesfälle gingen auf Marketing zurück. Berichtigt: Die Zahl gilt für die Produkte insgesamt.",
       "tags": [
         "harmful-marketing",
         "public-health",
@@ -834,7 +835,7 @@
       "country": null,
       "finding_direction": null,
       "summary": "Peer-reviewed study in Prevention Science (Springer) analyzing harmful marketing as an overlooked social determinant of health. Examines 6 industries: tobacco, alcohol, pharmaceuticals, processed foods, firearms, and fossil fuels.",
-      "finding": "Marketing across 6 industries is causally responsible for disease and death. More than 1 million Americans die annually from the consequences of products promoted through marketing. The study frames harmful marketing as a structural public health determinant — comparable to poverty or lack of education.",
+      "finding": "The authors examined six industries: tobacco, alcohol, pharmaceuticals/opioids, processed food, firearms and fossil fuels. They consider marketing in all six to be one cause of disease and premature death. The often quoted figure of more than one million deaths a year in the United States refers to the products as a whole. This entry does not quantify how many are due to advertising alone.",
       "file": "data/health/health-005.md"
     },
     {
@@ -1391,22 +1392,23 @@
     },
     {
       "id": "res-001",
-      "title": "One large digital advertising display consumes as much electricity as 11 households per year (41,627 kWh)",
+      "title": "UK: a large digital advertising display uses about 41,600 kWh a year according to Adfree Cities, a small one about 11,500 kWh",
       "category": "resources",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2022,
       "source_type": "ngo",
       "institution": "Adfree Cities UK",
       "source_url": "https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/",
       "source_urls": [
         "https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/",
+        "https://www.inkl.com/news/manchester-electronic-ad-boards-use-energy-of-three-households-each",
         "https://adfreecities.org.uk/2019/11/the-electricity-cost-of-digital-adverts/",
         "https://adfreecities.org.uk/resources-old-version/environmental-impacts-consumerism-advertising/",
         "https://adfreecities.org.uk/open-letter-to-switch-off-billboards-at-night-to-save-energy/"
       ],
-      "source_count": 4,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 5,
+      "verification_status": "corrected",
+      "verification_note": "„Gemessen“ war falsch: Die Werte beruhen auf Auskünften, Bauanträgen und Rechnung. Wertende Schlusssätze gestrichen.",
       "tags": [
         "energy",
         "electricity",
@@ -1418,8 +1420,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "Adfree Cities UK measured the electricity consumption of various types of digital out-of-home advertising displays and compared them with household electricity usage.",
-      "finding": "A large digital advertising display (6.4 m × 3.1 m) consumes **41,627 kWh per year** — equivalent to the annual electricity consumption of 11 British households. A medium-sized display (1.2 m × 1.8 m, \"Six Sheet\") consumes 11,501 kWh/year (3 households). A double-sided unit in a city center consumes as much as 4 households. At night (10 pm–6 am), one large display consumes as much as 8.5 households during the same period.",
+      "summary": "The UK campaign Adfree Cities calculated the electricity use of digital advertising units and compared it with households. These are calculations, not measurements at the units.",
+      "finding": "A large display (6.4 × 3.1 m) accordingly uses 41,627 kWh a year, about as much as 11 UK households. For small displays in Manchester, a freedom of information request showed 11,501 kWh per unit, about 3 households. A double-sided unit in Bristol would use 16,819 kWh at maximum power (1,920 watts according to the planning application). Adfree Cities itself points out that many applications contain no consumption data.",
       "file": "data/resources/res-001.md"
     },
     {
@@ -1967,8 +1969,8 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4411179/"
       ],
       "source_count": 2,
-      "verification_status": "corrected",
-      "verification_note": "Previous wording overstated the Swedish evidence as a rural-road ban/removal order. Revised to the peer-reviewed finding: electronic billboards attracted longer and more frequent driver glances; the publication does not conclusively establish traffic-safety hazard.",
+      "verification_status": "duplicate",
+      "verification_note": "Same source and finding as safety-006. Swedish eye-tracking study. Use safety-006. Kept so that the ID keeps resolving.",
       "tags": [],
       "study_design": null,
       "country": null,
@@ -2018,8 +2020,8 @@
         "https://adfreecities.org.uk/open-letter-to-switch-off-billboards-at-night-to-save-energy/"
       ],
       "source_count": 4,
-      "verification_status": null,
-      "verification_note": null,
+      "verification_status": "duplicate",
+      "verification_note": "Same source and finding as res-001. Adfree Cities electricity figures. Use res-001. Kept so that the ID keeps resolving.",
       "tags": [],
       "study_design": null,
       "country": null,
@@ -2256,8 +2258,8 @@
         "https://www.vernier.ch/sites/default/files/council-object/2023-02/DA_182_Projet_et_annexe.pdf"
       ],
       "source_count": 3,
-      "verification_status": "corrected",
-      "verification_note": "Previous wording overstated the Vernier ruling as a Europe-wide precedent. Revised to a strong Swiss reference case with comparative value outside Switzerland.",
+      "verification_status": "duplicate",
+      "verification_note": "Same source and finding as reg-024. Vernier ruling of the Swiss Federal Supreme Court. Use reg-024. Kept so that the ID keeps resolving.",
       "tags": [],
       "study_design": null,
       "country": null,
@@ -3397,20 +3399,23 @@
     },
     {
       "id": "reg-021",
-      "title": "The Hague: APV-based ban on fossil fuel OOH advertising in public space from 2025",
+      "title": "The Hague: the ban on fossil outdoor advertising has applied since 2025, but the new city government wants to repeal it",
       "category": "regulation",
-      "impact_score": 10,
+      "impact_score": 8,
       "year": 2025,
       "source_type": "court_ruling",
       "institution": "Rechtbank Den Haag / Rechtspraak",
       "source_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand",
       "source_urls": [
         "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand",
+        "https://zoek.officielebekendmakingen.nl/gmb-2024-515873.html",
+        "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame",
+        "https://denhaag.notubiz.nl/document/17787632/1/FVD_3+motie+Legaliseer+fossiele+reclames?connection_type=17&connection_id=14162227",
         "https://www.rechtspraak.nl/binaries/_rts_1768392709813/content/assets/lbvr/ne/2025/lbvr-ne-2025-nieuwsbrief-rechtspraak-europa-6.pdf"
       ],
-      "source_count": 2,
+      "source_count": 5,
       "verification_status": "corrected",
-      "verification_note": "Source changed from secondary trade press to Rechtspraak summary. Wording tightened to APV-based local outdoor-ad ban effective 1 January 2025 and verified category scope. Status update: the coalition agreement of July 2026 plans to repeal the ban; it was still in force when reported on 23 July 2026 and no repeal decision was found by December 2026 (see pol-026).",
+      "verification_note": "Aktueller Stand ergänzt: Abschaffung vereinbart, im November 2026 noch nicht vorgelegt.",
       "tags": [
         "den-haag",
         "niederlande",
@@ -3428,8 +3433,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "The Hague (Den Haag, Netherlands, population roughly 500,000) has had an APV-based ban on fossil outdoor advertising in public space since 1 January 2025. The ban covers advertising for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines.",
-      "finding": "The Den Haag ban is **a direct OOH/DOOH prohibition** for advertising in public space. Rechtbank Den Haag describes the scope as advertising in public space for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines. ANVR, TUI, D-Reizen, and Prijsvrij challenged the ban in interim proceedings; their claims were rejected in April 2025. Further cities discussing or enacting similar bans include Amsterdam, Edinburgh, Sydney, Zwolle, Tilburg, and Graz. Belgium enacted a national fossil-fuel advertising restriction in selected media in 2023.",
+      "summary": "The Hague was the first city in the world to ban fossil outdoor advertising by local law (APV). The ban has applied since 1 January 2025. In July 2026 a new coalition agreed to repeal it.",
+      "finding": "The ban covers advertising for fossil fuels, flights, cruises, gas and grey electricity contracts, and cars with combustion or hybrid engines. A court let the ban stand in summary proceedings in April 2025 (reg-032). The coalition of Hart voor Den Haag, VVD, CDA and DENK wants to remove it. According to a council motion of 11 November 2026, no proposal had been put to the council by then. The ban was therefore still in force at that time.",
       "file": "data/regulation/reg-021.md"
     },
     {
@@ -3579,21 +3584,24 @@
     },
     {
       "id": "reg-024",
-      "title": "Switzerland: Federal Supreme Court confirms advertising ban for commercial posters in Vernier — 172 billboards removed",
+      "title": "Switzerland 2024: Federal Supreme Court upholds the ban on commercial posters in Vernier",
       "category": "regulation",
-      "impact_score": 10,
+      "impact_score": 9,
       "year": 2024,
       "source_type": "court_ruling",
       "institution": "Ville de Vernier / Tribunal fédéral",
       "source_url": "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
       "source_urls": [
         "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
+        "https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_151_I_3",
+        "https://vernier.ch/sites/default/files/2024-07/CP%20Interdiction%20affichage%20commercial.pdf",
+        "https://www.radiolac.ch/actualite/geneve/vernier-interdit-laffichage-commercial-dans-la-commune/",
         "https://www.vernier.ch/sites/default/files/2026-06/Compte-rendu-d%27activite-n5.pdf",
         "https://www.vernier.ch/sites/default/files/2025-05/2024_CRAF_web.pdf"
       ],
-      "source_count": 3,
-      "verification_status": "corrected",
-      "verification_note": "Source changed from secondary NGO/press coverage to Vernier/Federal Supreme Court summary. Removed overbroad claims that the precedent automatically applies to all Swiss municipalities or that Zurich/Bern had already followed.",
+      "source_count": 6,
+      "verification_status": "verified",
+      "verification_note": "Urteil mit Datum und amtlicher Fundstelle bestätigt; Einnahmen der Stadt ergänzt.",
       "tags": [
         "schweiz",
         "vernier",
@@ -3608,8 +3616,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "The Swiss Federal Supreme Court confirmed in 2024 that the municipality of Vernier (Canton of Geneva) may ban commercial poster advertising visible from public space, including advertising located on private land. The ban serves landscape quality, living environment, reduction of visual pollution, and protection from unwanted commercial exposure. Of 172 previous advertising locations, the city says almost all were removed; 26 locations remain for cultural and sports notices.",
-      "finding": "The Federal Supreme Court did not classify the ban as an impermissible economic-policy measure, but as legitimate municipal regulation with environmental and social goals. Vernier points to visual pollution, overconsumption, over-indebtedness, and freeing public space. The ruling creates a robust Swiss reference case; whether other municipalities can adopt comparable rules depends on their legal basis, political process, and policy design.",
+      "summary": "On 5 June 2024 the Swiss Federal Supreme Court dismissed the appeals against the poster ban of the city of Vernier near Geneva (2C_36/2023, 2C_38/2023, published as BGE 151 I 3). The ban covers commercial posters visible from public space, including those on private land.",
+      "finding": "According to the ruling, the rule pursues legitimate environmental and social aims and does not violate fundamental rights. The city says almost all of 172 panels were removed; 26 sites remained for culture and sport. The financial cut was small: the panels brought the city about 138,000 francs a year.",
       "file": "data/regulation/reg-024.md"
     },
     {
@@ -3898,22 +3906,24 @@
     },
     {
       "id": "health-014",
-      "title": "WHO Guideline 2023: Mandatory Statutory Restrictions on Child-Directed Marketing — Including in Public Spaces",
+      "title": "WHO guideline 2023: states should restrict the marketing of unhealthy food to which children are exposed by mandatory rules",
       "category": "health",
-      "impact_score": 10,
+      "impact_score": 8,
       "year": 2023,
       "source_type": "who-report",
       "institution": "World Health Organization (WHO)",
       "source_url": "https://www.who.int/publications/i/item/9789240075412",
       "source_urls": [
         "https://www.who.int/publications/i/item/9789240075412",
+        "https://globalfoodlaws.georgetown.edu/?p=1800",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10575484/",
         "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/adolescent-and-young-adult-health/resource-bank-for-adolescent-health/who-guidelines",
         "https://www.who.int/news/item/07-07-2023-who-and-unicef-release-toolkit-to-help-countries-protect-children-from-harmful-food-marketing",
         "https://www.who.int/news/item/03-07-2023-who-recommends-stronger-policies-to-protect-children-from-the-harmful-impact-of-food-marketing"
       ],
-      "source_count": 4,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 6,
+      "verification_status": "corrected",
+      "verification_note": "Stärke der Empfehlung („bedingt“) ergänzt; Aussage, die Anforderungen gälten direkt für die Branche, gestrichen.",
       "tags": [
         "children",
         "food-marketing",
@@ -3925,8 +3935,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "In July 2023, the WHO published its first normative guidance on food marketing to children. For the first time, the WHO explicitly recommends mandatory statutory measures — not voluntary self-regulation — and expressly includes outdoor advertising in public spaces as a regulatory target.",
-      "finding": "The WHO finds that industry self-regulation has failed and that \"effective mandatory measures by member states\" are required. The guideline covers all marketing channels including OOH advertising and calls for clear nutrient profiling to define HFSS products (high in fat, sugar, salt) that must not be marketed to children.",
+      "summary": "Since July 2023 the WHO has recommended mandatory rules against the marketing of foods high in fat, sugar or salt to which children of all ages are exposed.",
+      "finding": "The rules should be binding, use a government nutrient profile model and be comprehensive enough that marketing does not shift to other media or places. In the view of the WHO, calls for responsible marketing have achieved little. The WHO classifies this as a \"conditional\" recommendation. That is weaker than a \"strong\" one and means that states should weigh up implementation for their own country.",
       "file": "data/health/health-014.md"
     },
     {
@@ -4158,21 +4168,23 @@
     },
     {
       "id": "reg-032",
-      "title": "The Hague: Fossil-Fuel OOH Advertising Ban Survives Interim Legal Challenge — Court Lets Ban Stand, April 2025",
+      "title": "The Hague 2025: court lets the ban on fossil outdoor advertising stand in summary proceedings",
       "category": "regulation",
-      "impact_score": 10,
+      "impact_score": 8,
       "year": 2025,
       "source_type": "court_ruling",
       "institution": "Rechtbank Den Haag / Rechtspraak",
       "source_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand",
       "source_urls": [
         "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand",
+        "https://www.ie-forum.nl/artikelen/reclameverbod-op-fossiele-reizen-den-haag-blijft-overeind-rechter-wijst-bezwaren-anvr-en-tui-af",
+        "https://cms.law/en/nld/legal-updates/hague-court-rules-municipalities-can-ban-fossil-fuel-advertising",
         "https://www.denhaag.nl/pers/gemeente-den-haag-tevreden-met-uitspraak-rechter-over-fossiel-reclameverbod/",
         "https://www.denhaag.nl/pers/persberichten/page/19/"
       ],
-      "source_count": 3,
-      "verification_status": "corrected",
-      "verification_note": "Previous wording overstated the April 2025 interim ruling as an EU-wide precedent. Revised to a preliminary Dutch court decision with persuasive value for municipal regulation. Status update: the coalition agreement of July 2026 plans to repeal the ban; it was still in force when reported on 23 July 2026 and no repeal decision was found by December 2026 (see pol-026).",
+      "source_count": 5,
+      "verification_status": "verified",
+      "verification_note": "Urteil mit Aktenzeichen durch zwei weitere Quellen bestätigt; Hinweis auf geplante Abschaffung ergänzt.",
       "tags": [
         "fossil-fuel",
         "outdoor-advertising",
@@ -6356,11 +6368,12 @@
       "institution": "Binnenlands Bestuur",
       "source_url": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame",
       "source_urls": [
-        "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame"
+        "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame",
+        "https://denhaag.notubiz.nl/document/17787632/1/FVD_3+motie+Legaliseer+fossiele+reclames?connection_type=17&connection_id=14162227"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Ratsantrag vom 11.11.2026 bestätigt: Abschaffung im Koalitionsvertrag, aber noch kein Vorschlag im Rat.",
       "tags": [
         "netherlands",
         "the-hague",

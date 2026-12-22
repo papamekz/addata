@@ -39,7 +39,7 @@ with `finding_direction`; read them alongside the adverse ones.
 | Metric | Value | Source |
 |--------|-------|--------|
 | CO₂/year from display + streaming ads | **7.2M tons CO₂e** (commercial estimate; DOOH share not separately quantified) | env-002 |
-| Energy per large DOOH display | **41,627 kWh/year** = 11 households | res-001 |
+| Energy per large DOOH display (UK, campaign calculation) | **~41,600 kWh/year** = 11 UK households | res-001 |
 | Germany, national total | **60 to 113 GWh/year, both estimates** (RWI for WDR: 113 GWh for digital displays; trade association: 60 GWh for all OOH); no official figure | res-022 |
 | Small digital screen, Hamburg | **2,300–9,000 kWh/year** (operator data published by the Senate) | res-013 |
 | Large 9 m² digital screen, Hamburg | **8,000–20,000 kWh/year** (operator data published by the Senate) | res-013 |
@@ -69,7 +69,7 @@ with `finding_direction`; read them alongside the adverse ones.
 |---------------|----------|
 | "We fund public infrastructure" | Contracts do pay cities (pol-008, pol-011) but bind them for 10–15 years; the LA contract brought 52% of expected revenue, partly because the city issued permits slowly (reg-039) |
 | "Our campaigns are climate neutral" | BGH 2024 (Az. I ZR 98/23): "klimaneutral" must be explained in the ad itself; separately, media research found most examined Verra rainforest credits probably ineffective, which Verra disputes (reg-037) |
-| "OOH has lowest carbon per impression" | Industry-funded KPMG/Outsmart study; metric conceals 11,501–41,627 kWh/year absolute consumption (reg-038) |
+| "OOH has lowest carbon per impression" | Industry-funded KPMG/Outsmart study; the per-impression metric does not show absolute use of about 11,500–41,600 kWh/year per unit (reg-038, res-001) |
 | "We run on ~80% renewable energy" | Herkunftsnachweise = tradeable certificates with no physical connection to renewable generation; UBA: "no contribution to energy transition" (reg-040) |
 | "Digital is more sustainable than print" | Manufacturing footprint ×3.5 higher (res-010); e-waste crisis (env-013, env-017) |
 | "We support self-regulation" | 85% of child-targeted products fail WHO criteria under self-regulation (reg-005) |
@@ -92,12 +92,12 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 **Active bans and restrictions (2022–2026):**
 
 - **Amsterdam** (May 2026): First capital city to ban OOH for fossil fuels, meat, flights, petrol cars — applies to existing JCDecaux/Clear Channel contracts, in force since 1 May 2026, fines only from 2027 → `reg-035`
-- **Den Haag** (effective 2025, interim ruling April 2025): Fossil fuel OOH ban survives legal challenge — strong municipal signal, not EU-wide binding precedent → `reg-021`, `reg-032`
+- **Den Haag** (effective 2025, interim ruling April 2025): Fossil fuel OOH ban survives summary proceedings; the coalition of July 2026 plans to repeal it, still in force in November 2026 → `reg-021`, `reg-032`
 - **Edinburgh** (2024): Bans OOH for fossil fuels AND arms — unique EU combination → `reg-027`
 - **Stockholm Region** (2024): Fossil fuel + gambling ban upheld by Administrative Court → `reg-028`
 - **Florence + Genoa** (2025–2026): First Italian cities ban fossil fuel OOH → `reg-029`
 - **Belgium** (2023): RTBF public-broadcaster contract bans fossil ads; national fossil-ad ban remained a bill → `reg-019`
-- **Switzerland — Vernier** (2024): Federal Supreme Court upholds total commercial billboard ban; Zurich & Bern following → `reg-024`
+- **Switzerland — Vernier** (2024): Federal Supreme Court upholds total commercial billboard ban → `reg-024`
 - **France Loi Climat** (2022): National fossil fuel advertising ban → `reg-015`
 - **UK HFSS** (Jan 2026): TV/online restrictions in force; OOH remains regulatory gap → `health-015`
 - **Germany** (2022): Energiesparverordnung forces DOOH night shutdown → `env-016`
