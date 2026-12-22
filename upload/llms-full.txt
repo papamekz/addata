@@ -96,7 +96,7 @@ should not be used as the only source for commercial forecasting.
 
 ## Known Limitations
 
-- **Open audit items (December 2026).** Of the 189 claims that existed before 1.4.0,
+- **Open audit items (December 2026).** Of the 189 older entries (from before 1.4.0),
   92 have been checked against their sources since May 2026: 45 were corrected,
   14 confirmed, 6 kept with a warning about the source, 19 lack a sufficient primary
   source (`needs_primary_source`), and 8 are duplicates kept only so that IDs keep
