@@ -3,7 +3,7 @@ id: health-013
 title: "Umbrella-Review: Glücksspielwerbung ist mit Einstellungen, Spielabsicht und Spielaktivität verbunden"
 category: health
 subcategory: gambling
-impact_score: 9
+impact_score: 7
 impact_type:
   - psychological
   - health
@@ -26,6 +26,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Implementing policies that restrict the use of outdoor spaces for advertising harmful commodities"
+    institution: "NIHR ARC Greater Manchester"
+    year: 2022
+    url: "https://arc-gm.nihr.ac.uk/media/Resources/ARC/Evaluation/RES/Implementing%20policies%20that%20restrict%20the%20use%20of%20outdoor%20spaces%20for%20advertising%20harmful%20commodities/ARC-GM%20RES%20outdoor%20advertising%20harmful%20commodities%20revised.pdf"
+    type: government
+    open_access: true
+    independent: true
   - title: "What is the evidence that advertising policies could have an impact on gambling-related harms?"
     institution: "Drugs and Alcohol Ireland bibliographic record"
     year: 2023

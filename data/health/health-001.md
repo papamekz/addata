@@ -1,9 +1,9 @@
 ---
 id: health-001
-title: "Außenwerbung für Lebensmittel beeinflusst Jugendliche ebenso stark wie TV-Werbung"
+title: "Übersicht 2022: Außenwerbung für ungesundes Essen ist verbreitet, zur Wirkung auf Verhalten und Gesundheit gibt es wenig Belege"
 category: health
 subcategory: food-marketing
-impact_score: 8
+impact_score: 7
 impact_type:
   - health
   - psychological
@@ -19,6 +19,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "A scoping review of outdoor food marketing (full text)"
+    institution: "BMC Public Health"
+    year: 2022
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9330687"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Policies to protect children from the harmful impact of food marketing: WHO guideline"
     institution: "World Health Organization"
     year: 2023
@@ -45,12 +52,12 @@ languages:
 
 ## Zusammenfassung
 
-Systematische Übersichtsstudie zu Außenwerbung für Lebensmittel: Reichweite, Wirkungsmacht und Auswirkungen auf Ernährungsverhalten und Gesundheit. Veröffentlicht in BMC Public Health, Springer Nature.
+Forscher um Amy Finlay (Universität Liverpool) werteten 53 Studien aus 21 Ländern zu Außenwerbung für Lebensmittel aus.
 
 ## Kernbefund
 
-Die Scoping Review zeigt, dass Außenwerbung für Lebensmittel ein relevanter Expositionskanal mit eigener Wirkungsmacht ist und in der Schutzlogik nicht schwächer behandelt werden sollte als TV- oder Digitalwerbung. Skeptizismus bei Jugendlichen schützt nicht zuverlässig vor den Effekten. Sowohl Kleinkinder als auch ältere Jugendliche sind anfällig. Belege zeigen, dass Werbung Ernährungspräferenzen und Konsummuster beeinflusst.
+Alle Studien maßen, wie viel Werbung es gibt. Nur drei untersuchten die Wirkung auf Verhalten oder Gesundheit. Die Autoren schreiben deshalb, dass es für diesen Zusammenhang nur begrenzte Belege gibt. Für Fernsehen und Internet ist die Wirkung besser belegt. Ethnische Minderheiten sind wahrscheinlich häufiger betroffen.
 
 ## Relevanz für Außenwerbung
 
-Im Gegensatz zu TV oder Online kann Außenwerbung für ungesunde Lebensmittel nicht abgeschaltet, weggeklickt oder gefiltert werden. Kinder sind ihr auf dem gesamten Schulweg ausgesetzt — in einem Kontext, in dem keine Aufsicht oder Einordnung durch Eltern möglich ist.
+Der Eintrag zeigt eine Forschungslücke. Verbote lassen sich mit Vorsorge begründen, aber nicht mit der Aussage, Plakate wirkten so stark wie Fernsehwerbung.

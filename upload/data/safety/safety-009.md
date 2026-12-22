@@ -3,7 +3,7 @@ id: safety-009
 title: "Tschechien: Tausende illegale Straßen-Billboards bleiben trotz Sicherheitsverboten ein Vollzugsproblem"
 category: safety
 subcategory: illegal-roadside-billboards
-impact_score: 8
+impact_score: 7
 impact_type:
   - safety
   - regulation
@@ -16,10 +16,24 @@ source:
   institution: "Radio Prague International / Czech Radio"
   year: 2023
   url: "https://english.radio.cz/illegal-billboard-owners-still-playing-cat-and-mouse-game-authorities-8793476"
-  type: government
+  type: investigative_journalism
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Under the new law, billboards will disappear from motorways"
+    institution: "Ministerstvo dopravy (Tschechien)"
+    year: 2017
+    url: "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Z-dalnic-maji-podle-zakona-mizet-billboardy,-RSD-z?lang=en-GB"
+    type: government
+    open_access: true
+    independent: true
+  - title: "One year later most illegal billboards still await removal"
+    institution: "Radio Prague International"
+    year: 2018
+    url: "https://english.radio.cz/node/8152257"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "Billboard u Pražského okruhu zřejmě napájela kradená elektřina, jeřáb ho sundal"
     institution: "iDNES.cz / ČTK"
     year: 2025

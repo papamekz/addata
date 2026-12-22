@@ -1,9 +1,9 @@
 ---
 id: health-012
-title: "Alkohol-Außenwerbung nahe Schulen ist mit späteren Trinkabsichten Jugendlicher verbunden"
+title: "Chicago: Mehr Alkoholwerbung im Umfeld der Schule geht mit höherer Trinkabsicht zwei Jahre später einher"
 category: health
 subcategory: alcohol-marketing
-impact_score: 9
+impact_score: 8
 impact_type:
   - health
   - psychological
@@ -23,6 +23,13 @@ source:
   open_access: false
   independent: true
 corroborating_sources:
+  - title: "Outdoor alcohol ads boost kids' urge to drink"
+    institution: "University of Florida"
+    year: 2007
+    url: "https://archive.news.ufl.edu/articles/2007/06/outdoor-alcohol-ads-boost-kids-urge-to-drink.html"
+    type: government
+    open_access: true
+    independent: true
   - title: "Outdoor alcohol advertising near schools: what does it advertise and how is it related to intentions and use of alcohol among young adolescents?"
     institution: "PubMed"
     year: 2007
@@ -52,4 +59,4 @@ Die Studie dokumentierte 931 Alkoholwerbungen im Umkreis von 1.500 Fuß um 63 Sc
 
 ## Relevanz für Außenwerbung
 
-Alkohol-Außenwerbung ist in Deutschland weitgehend legal und unreguliert. Die Studie stützt Beschränkungen in Schulnähe, weil OOH-Exposition im Alltag schwer vermeidbar ist und gerade Kinder auf Schulwegen erreicht.
+Die meisten der 931 Werbungen waren Bierschilder an Geschäften, dazu kamen Plakate und Haltestellen. Bei 22 der 63 Schulen gab es gar keine Werbung. Die Studie stammt aus den USA und zeigt Absichten, keinen Beweis für mehr Alkoholkonsum. Sie stützt Schutzabstände zu Schulen.

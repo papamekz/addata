@@ -19,6 +19,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Towards Managing Visual Pollution: 3D Isovist and Voxel Approach (abstract)"
+    institution: "AGRIS / FAO"
+    year: 2021
+    url: "https://agris.fao.org/search/ru/records/65df2dd863b8185d9cab5c58"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - visual-pollution
@@ -38,7 +46,7 @@ Die Studie entwickelt eine 3D-Isovist- und Voxel-Methode, um den visuellen Einfl
 
 ## Kernbefund
 
-Billboards beeinflussen nicht nur Aufmerksamkeit und Ästhetik, sondern auch das wahrgenommene visuelle Volumen eines Ortes. Die Methode zeigt, dass OOH-Infrastruktur als messbarer Eingriff in Sichtbarkeit, Offenheit und visuelle Landschaftsqualität modelliert werden kann.
+Der Autor maß an 26 Punkten in Lublin, wie viel sichtbaren Raum Werbetafeln verdecken. Es waren mindestens 4 Prozent, im stärksten Fall bis zu 35 Prozent.
 
 ## Relevanz für Außenwerbung
 

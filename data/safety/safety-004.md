@@ -1,8 +1,8 @@
 ---
 id: safety-004
-title: "Billboards können Fahrer von Verkehrsschildern ablenken und die Reaktionszeit erhöhen"
+title: "Studien: Werbetafeln können Fahrer ablenken und von Verkehrszeichen abhalten"
 category: safety
-impact_score: 9
+impact_score: 7
 impact_type:
   - physical
 source:
@@ -14,6 +14,20 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Fact sheet: Roadside advertising and information (archived)"
+    institution: "SWOV"
+    year: 2012
+    url: "https://www.swov.nl/system/files/publication-downloads/fs_advertising_archived.pdf"
+    type: government
+    open_access: true
+    independent: true
+  - title: "Assess Driver Distraction in an Era of Rapid Technological Change for Digital Advertising Billboards (0-7138)"
+    institution: "Texas Department of Transportation / CTR"
+    year: 2025
+    url: "https://rosap.ntl.bts.gov/view/dot/86936/dot_86936_DS1.pdf"
+    type: government
+    open_access: true
+    independent: true
   - title: "The use of commercial advertising on large scale electronic billboards for highways and their relation to driver safety and driver distraction, literature review"
     institution: "Oregon Dept. of Transportation Research Unit / ROSA P"
     year: 2008
@@ -44,10 +58,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Starke Lichtquellen und visuelles Clutter können die Wahrnehmung von Verkehrsschildern und anderen wichtigen Straßeninformationen erschweren.
+
+Mehrere Übersichten und Versuche zeigen, dass Werbetafeln Blicke anziehen. Digitale Tafeln werden öfter und länger angesehen.
 
 ## Kernbefund
-In der optischen Wahrnehmungspsychologie ist bekannt, dass stärkere Lichtreize schwächere Reize maskieren können. Forschungsberichte zu roadside advertising zeigen, dass visuelle Unruhe, billboard traffic und digitale Werbeflächen die Aufmerksamkeit von Fahrern abziehen, die Erkennung von Verkehrsschildern erschweren und Reaktionszeiten verlängern können. Der belastbare Teil des Claims ist deshalb nicht eine generelle "Signalmaskierung", sondern ein erhöhtes Risiko für schlechtere Erkennbarkeit kritischer Straßeninformation.
+
+In einer vom niederländischen Institut SWOV zitierten Studie erinnerten sich Fahrer häufiger an die letzte Werbetafel als an das letzte Verkehrszeichen. In Fahrsimulatoren wichen sie bei Werbung öfter von der Spur ab. Ein Forschungsprojekt für Texas (2025) fand, dass digitale Tafeln öfter und länger angesehen werden, besonders wenn sie nah an der Straße stehen. Aus Blicken allein lässt sich keine Zahl zusätzlicher Unfälle ableiten.
 
 ## Relevanz für Außenwerbung
-Außenwerbung ist ein Sicherheitsrisiko, wenn sie mit der offiziellen Sicherheitsinfrastruktur um die visuelle Aufmerksamkeit konkurriert.
+
+Behörden sollten Abstand zu Verkehrszeichen, Ampeln und Kreuzungen verlangen. Zur Unfallfrage siehe safety-008.

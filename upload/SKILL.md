@@ -53,7 +53,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - Amsterdam, Edinburgh, Stockholm Region: restrictions adopted (Edinburgh on council-owned sites only, with an older JCDecaux contract still running); Florence and Genoa passed motions in 2026, implementation pending; Belgium is a narrower RTBF/legislative-momentum signal, not a national OOH ban (`reg-035`, `reg-027`, `reg-028`, `reg-029`, `reg-019`).
 - HFSS food advertising: UK TV/online restrictions are in force since January 2026 while OOH remains a regulatory gap (`health-015`). WHO recommends mandatory restrictions on food marketing children are exposed to (conditional recommendation) (`health-014`).
 - The trend is not one-directional: petitions in Hamburg (2025) and Berlin (2026) missed their quorums (`reg-001`, `pol-006`), The Hague's new coalition plans to repeal its ban (`pol-026`), Lyon's blanket digital ban was annulled (`reg-046`), while France's Conseil d'État backed stricter local rules for digital ads in principle (`reg-045`).
-- Greenwashing: EU Directive 2024/825 criminalizes generic CO₂-neutral claims from 2026 (`reg-026`). UK CMA can fine up to 10% global turnover (`reg-031`).
+- Greenwashing: EU Directive 2024/825 prohibits generic CO₂-neutral claims from 2026 (`reg-026`). UK CMA can fine up to 10% global turnover (`reg-031`).
 - Gambling: ban in Stockholm public transport in force since January 2026, challenge dismissed in 2024 (`reg-028`, `health-013`).
 
 **Assessment question:** Which booked or planned categories are already banned in this jurisdiction, and which face active legislative risk within the concession term?
@@ -85,9 +85,9 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - Germany: per-unit ranges from the Hamburg parliament (`res-013`), a city total for Braunschweig (`res-018`), operator self-reports (`res-020`, `res-021`). National totals of 60 to 113 GWh are estimates only (`res-022`). All data points with source type: `data/energy-germany.json`. The 2022 switch-off duty is government-backed (`env-016`).
 - Display + streaming advertising: estimated 7.2 million tonnes CO₂e/year; DOOH share not separately quantified (`env-002`).
 - DOOH hardware manufacturing: 3.5× higher CO₂ footprint than static billboard (`res-010`).
-- Light emissions are a plausible driver of insect decline and can disrupt circadian rhythms in wildlife and humans (`env-005`, `env-004`).
-- PVC billboard waste: 600,000 tons/year (USA alone), decomposition time >1,000 years in landfill (`res-004`, `res-005`).
-- E-waste: typical DOOH screen lifespan 5–7 years; hardware often exported to Global South (`env-013`, `equity-004`).
+- Night sky brightness rose by about 6.5% a year in Europe from 2011 to 2022; illuminated signs contribute, their share is not quantified (`env-004`). Artificial light harms many insects, but its share in insect decline is open (`env-005`, `env-007`).
+- Poster waste: an EU project estimates over 6 million m² of poster paper discarded every two weeks in Europe; rough, dated estimate (`res-004`). PVC figures in `res-005` lack a sufficient primary source.
+- E-waste: 62 million tonnes worldwide in 2022, 22.3% documented as properly recycled; no separate figure for advertising screens (`env-017`). Export claims in `equity-004` lack a primary source.
 
 **Assessment question:** Can the entity make credible ESG claims? Which specific metrics create reporting liability?
 
@@ -114,9 +114,9 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - Food advertising density: +10% goes with 1.05 times the odds of overweight in one US cross-sectional study (`health-003`). London junk food OOH ban: a modelling study estimates about 95,000 fewer people with obesity (`health-009`). Bristol's later restrictions showed no detectable change in household purchases (`health-023`).
-- Gambling advertising: 74-study umbrella review confirms dose-dependent addiction risk (`health-013`). Stockholm ban upheld by court.
+- Gambling advertising: 74-study umbrella review links more advertising with more gambling; not specific to outdoor advertising (`health-013`). A legal challenge to the Stockholm ban was dismissed (`reg-028`).
 - Alcohol advertising: Lithuania's full marketing ban, including OOH, is associated with reduced risky adolescent drinking in BMJ Public Health 2026; ecological design limits hard causal inference (`health-016`).
-- Body image harm: 95-study meta-analysis (Frontiers 2025) confirms causal psychological harm from idealized body imagery in advertising — effect size d=0.58 for body dissatisfaction (`psych-010`).
+- Body image: a systematic review of 95 studies (Frontiers 2025) links idealised advertising images with body dissatisfaction. It is not a meta-analysis and gives no causal proof for outdoor advertising (`psych-010`).
 - Harmful marketing causally linked to >1 million deaths/year (USA) (`health-005`).
 
 **Assessment question:** Which booked product categories are documented health risks, and what regulatory trajectory do they face?
@@ -131,7 +131,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 - US DOT study: digital billboards correlated with higher crash rates in influence zones across 18 Alabama/Florida sites (`safety-007`).
 - Swedish Trafikverket eye-tracking study: electronic billboards attracted longer and more frequent driver glances; safety hazard not conclusively proven by that study alone (`safety-006`).
-- EU Commission 2023 report: roadside advertising identified as significant source of driver distraction (`safety-008`).
+- Road safety: long glances away from the road raise crash risk; digital billboards attract more and longer glances (`safety-004`). Evidence for more crashes near billboards is mixed (`safety-008`).
 - Counter-evidence: a 2025 Texas study of 220 digital billboards found longer glances but no significant crash effect (`safety-013`); a 2018 CEDR review of 50 studies calls the crash evidence inconclusive (`safety-015`).
 - Courts can refuse roadside screens on an abstract distraction risk alone (`safety-011`, `safety-012`).
 
@@ -161,7 +161,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - Visual pollution is discussed as a factor in stress and wellbeing; causation is not established in this dataset (`urban-003`). Residents surveyed in Addis Ababa mostly saw harm to the cityscape (`urban-017`).
-- OOH infrastructure privatizes shared public attention without consent of residents (`urban-004`).
+- Critical urban research argues that outdoor advertising decides who can speak visibly in public space; this is an interpretation, not a legal finding (`urban-004`).
 - Children in a New Zealand camera study met harmful marketing mostly in city centres and near alcohol and gambling outlets, less near schools (`equity-001`). Poorer areas had more ad sites in England and Wales (`equity-003`) and more harmful content in Los Angeles (`equity-002`); intent is not shown.
 - Long-term concession contracts (10–25 years) can limit what later city governments may change (`pol-008`, `pol-011`); terms differ, so check the contract.
 - Cities that have removed advertising infrastructure report: São Paulo has kept its ban since 2007, with an exception for four LED panels approved in 2026 (`reg-003`); Grenoble let its municipal advertising contract lapse and gave up the income (`reg-004`).

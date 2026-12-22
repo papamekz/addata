@@ -174,9 +174,9 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 | [pol-006](data/politics/pol-006.md) | **Berlin Werbefrei**: petition fails with 46,333 of 173,961 signatures | 7/10 | 2026 |
 | [health-023](data/health/health-023.md) | **Bristol**: no detectable change in purchases after junk food ad restrictions (null result) | 5/10 | 2026 |
 | [safety-013](data/safety/safety-013.md) | **Texas**: 220 digital billboards, longer glances but no significant crash effect | 6/10 | 2025 |
-| [psych-010](data/psychology/psych-010.md) | **Frontiers 2025 systematic review** of 95 studies: advertising is associated with body-image and self-perception harm (not a meta-analysis; no OOH-specific causal evidence) | 8/10 | 2025 |
+| [psych-010](data/psychology/psych-010.md) | **Frontiers 2025 systematic review** of 95 studies: advertising is associated with body-image and self-perception harm (not a meta-analysis; no OOH-specific causal evidence) | 7/10 | 2025 |
 | [health-014](data/health/health-014.md) | **WHO guideline**: mandatory limits on food marketing to children (conditional recommendation) | 8/10 | 2023 |
-| [reg-031](data/regulation/reg-031.md) | **UK CMA**: fines up to 10% global turnover for greenwashing in OOH from April 2025 | 9/10 | 2025 |
+| [reg-031](data/regulation/reg-031.md) | **UK CMA**: fines up to 10% global turnover for breaches of consumer law, including misleading green claims, from April 2025 | 8/10 | 2025 |
 | [reg-033](data/regulation/reg-033.md) | JCDecaux **withdraws** Clear Channel Spain takeover after CNMC concerns; Atresmedia allowed to buy in 2026 | 7/10 | 2024 |
 | [pol-016](data/politics/pol-016.md) | Ströer exceeds **€2B revenue** (FY2024); invidis *estimates* ~80% of German DOOH revenue — trade estimate, not an audited figure | 8/10 | 2025 |
 | [reg-027](data/regulation/reg-027.md) | **Edinburgh**: excludes ads for fossil fuels, flights, SUVs and arms on council-owned sites | 8/10 | 2024 |
@@ -226,7 +226,7 @@ Key active risks for DOOH/OOH investment portfolios:
 
 - **UK** — HFSS TV/online restrictions in force from Jan 2026; OOH remains an exposed regulatory gap ([health-015](data/health/health-015.md))
 - **WHO** — mandatory rather than voluntary limits on food marketing children are exposed to ([health-014](data/health/health-014.md))
-- **Germany KLWG-E** — OOH excluded after lobbying, but re-regulation likely ([health-017](data/health/health-017.md))
+- **Germany KLWG-E** — planned law failed in 2024; current coalition agreement provides for no further advertising bans ([health-017](data/health/health-017.md))
 
 **Privacy & data law:**
 
@@ -255,11 +255,11 @@ For sustainability reporting and ESG due diligence:
 | 25 digital units, Braunschweig | **418,874 kWh/year** in total | res-018 |
 | Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
 | Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
-| PVC waste cycle | Replaced every **4 weeks** per campaign | res-004 |
+| Poster paper waste in Europe | Over **6 million m²** every two weeks (rough estimate by an EU project) | res-004 |
 | PVC decomposition time | **1,000+ years** in landfill | res-005 |
-| Printing chemicals | Toluene, Lead, Cadmium, BPA | res-006 |
+| Printing chemicals | Solvents and heavy metals possible; no figures specific to posters | res-006 |
 | Light pollution | Plausible driver of **insect decline**; mechanism and spatial overlap documented | env-005 |
-| Advertised Scope 3 emissions | High-emission sectors dominate OOH bookings | eco-006 |
+| Advertised emissions (UK, all advertising) | Campaign estimate of 32% per resident; method disputed | eco-006 |
 
 ---
 

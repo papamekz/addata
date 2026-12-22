@@ -26,6 +26,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Children's views on outdoor advertising of unhealthy food and beverages near schools (abstract)"
+    institution: "Edith Cowan University"
+    year: 2025
+    url: "https://ro.ecu.edu.au/ecuworks2022-2026/5643"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Children's views on outdoor advertising of unhealthy food and beverages near schools"
     institution: "University of Western Australia Research Repository"
     year: 2025
@@ -60,7 +67,7 @@ Eine 2025 in *Appetite* veröffentlichte Studie untersuchte die Sicht von Kinder
 
 ## Kernbefund
 
-Die Studie ist qualitative und wahrnehmungsbezogene Evidenz, kein EMA-Kausalexperiment. Belastbar ist: Kinder erkennen ungesunde Außenwerbung in ihrem Schulumfeld, bewerten sie häufig als problematisch und unterstützen Einschränkungen, etwa für Werbung im Schulumfeld oder auf öffentlichen Verkehrsmitteln.
+In sieben Gruppengesprächen äußerten sich 47 Kinder zwischen 10 und 16 Jahren in Perth (Australien). Ihre Schulen lagen in Gegenden mit viel ungesunder Werbung. Viele sagten, die Werbung beeinflusse, was sie essen möchten. Viele fanden sie in Schulnähe falsch. Das sind Aussagen der Kinder, kein Messwert für die Wirkung.
 
 ## Relevanz für Außenwerbung
 

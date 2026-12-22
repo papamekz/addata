@@ -1,8 +1,8 @@
 ---
 id: psych-011
-title: "University of Warwick: Werbeausgaben korrelieren negativ mit der Lebenszufriedenheit in 27 europäischen Ländern"
+title: "Studie mit 27 Ländern Europas: Steigen die Werbeausgaben, sinkt einige Jahre später die Lebenszufriedenheit"
 category: psychology
-impact_score: 8
+impact_score: 7
 impact_type:
   - psychological
   - social
@@ -14,6 +14,20 @@ source:
   type: peer-reviewed
   independent: true
 corroborating_sources:
+  - title: "Advertising as a major source of human dissatisfaction: Cross-national evidence on one million Europeans"
+    institution: "CEPR VoxEU"
+    year: 2019
+    url: "https://cepr.org/voxeu/columns/advertising-major-source-human-dissatisfaction-cross-national-evidence-one-million"
+    type: grey-literature
+    open_access: true
+    independent: true
+  - title: "Advertising as a major source of human dissatisfaction (CAGE Briefing 98)"
+    institution: "University of Warwick"
+    year: 2019
+    url: "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/98_michel.pdf"
+    type: government
+    open_access: true
+    independent: true
   - title: "Advertising as a Major Source of Human Dissatisfaction"
     institution: "University of Warwick / Mannheim"
     year: 2019
@@ -37,10 +51,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Eine großangelegte Studie der University of Warwick zeigt einen signifikanten Zusammenhang zwischen hohen Werbeausgaben und einer sinkenden Lebenszufriedenheit in der Bevölkerung.
+
+Ökonomen werteten Befragungen von gut 900.000 Menschen aus den Jahren 1980 bis 2011 aus und verglichen sie mit den Werbeausgaben der Länder.
 
 ## Kernbefund
-Die Analyse von Daten aus 27 europäischen Ländern über mehrere Jahrzehnte belegt, dass ein Anstieg der Werbeinvestitionen zeitversetzt mit einem Rückgang des durchschnittlichen Wohlbefindens korreliert. Die Forscher führen dies auf die Erzeugung künstlicher Bedürfnisse und den ständigen sozialen Vergleich (Statusangst) zurück, den Werbung befeuert. Außenwerbung spielt hierbei eine besondere Rolle, da sie im öffentlichen Raum unvermeidbar ist und somit einen permanenten psychologischen Druck auf alle Bevölkerungsschichten ausübt.
+
+Stiegen die Ausgaben, ging die Zufriedenheit einige Jahre später zurück. Konjunktur und persönliche Merkmale erklären das nach Angaben der Autoren nicht. Es bleibt ein statistischer Zusammenhang. Die Autoren schreiben selbst, dass der ursächliche Weg noch geklärt werden muss.
 
 ## Relevanz für Außenwerbung
-Die allgegenwärtige visuelle Präsenz von unerreichbaren Lebensstilen in der Stadt wirkt als systematischer Störfaktor für die psychische Gesundheit der Stadtgesellschaft.
+
+Gemessen wurden die gesamten Werbeausgaben, nicht Außenwerbung. Eine besondere Rolle von Plakaten hat die Studie nicht untersucht.

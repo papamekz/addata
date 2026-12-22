@@ -9,7 +9,7 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 - Quote/context records: 25
 - Languages: en, de
 - License: CC-BY-4.0
-- Version: 1.4.3
+- Version: 1.4.4
 
 ## Primary Agent Files
 
@@ -97,10 +97,13 @@ should not be used as the only source for commercial forecasting.
 ## Known Limitations
 
 - **Open audit items (December 2026).** Of the 189 older entries (from before 1.4.0),
-  122 have been checked against their sources since May 2026: 64 were corrected,
-  22 confirmed, 6 kept with a warning about the source, 20 lack a sufficient primary
-  source (`needs_primary_source`), and 10 are duplicates kept only so that IDs keep
-  resolving. 67 older entries have not been checked yet.
+  all have been read. 167 were checked against search results or their sources:
+  86 were corrected, 38 confirmed, 9 kept with a warning about the source,
+  22 lack a sufficient primary source (`needs_primary_source`), and 12 are duplicates
+  kept only so that IDs keep resolving. For the other 22 (`unconfirmed`), the wording
+  was read but the source was not opened or confirmed by a second source.
+  Checks mostly used extracts from search results, not full documents. Links were
+  not tested automatically.
 - `study_design`, `country` and `finding_direction` exist only on records added or
   replaced since 1.4.0. A missing value means "not yet classified".
 
@@ -111,7 +114,7 @@ should not be used as the only source for commercial forecasting.
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`
   ("Selection Criteria and Known Bias"); the citation rules are in `SOURCES_POLICY.md`.
-- 63 claims still have only one source URL. This is not a structural error, but
+- 56 claims still have only one source URL. This is not a structural error, but
   high-impact claims should receive corroborating official or academic links
   first.
 - Some claims are jurisdiction-specific. Agents should not generalize a local
@@ -444,46 +447,46 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### env-003: Online advertising causes measurable energy and CO₂ costs
 
 - Category: environment
-- Impact score: 8
+- Impact score: 4
 - Year: 2018
 - Source type: peer-reviewed
 - File: data/environment/env-003.md
-- Sources: https://e-archivo.uc3m.es/entities/publication/f2febe8a-b1da-4f8a-8040-210b0434d82f ; https://research.aalto.fi/en/publications/environmental-impact-assessment-of-online-advertising ; https://www.osti.gov/biblio/22791414
+- Sources: https://e-archivo.uc3m.es/entities/publication/f2febe8a-b1da-4f8a-8040-210b0434d82f ; https://e-archivo.uc3m.es/bitstream/10016/33900/1/Environmental_EIAR_2018.pdf ; https://research.aalto.fi/en/publications/environmental-impact-assessment-of-online-advertising ; https://www.osti.gov/biblio/22791414
 - Summary: Peer-reviewed environmental impact assessment of online advertising. The study develops a modular framework for calculating the energy use and CO₂e emissions of internet-based services and applies it to online advertising.
 - Finding: The study estimates that online advertising in 2016 consumed roughly 20 to 282 TWh of energy and caused 11.5 to 159.9 million tonnes CO₂e; invalid or fraudulent ad traffic added an estimated 2.65 to 36.78 million tonnes CO₂e. The uncertainty range is large, but the energy and emissions contribution is measurable rather than zero.
 
-### env-004: Light pollution from outdoor advertising harms wildlife and disrupts human sleep
+### env-004: The night sky gets brighter every year; illuminated advertising contributes, but its share has not been quantified
 
 - Category: environment
-- Impact score: 8
+- Impact score: 7
 - Year: 2023
 - Source type: ngo
 - File: data/environment/env-004.md
-- Sources: https://darksky.org/what-we-do/advancing-responsible-outdoor-lighting/research/ ; https://darksky.org/resources/what-is-light-pollution/light-pollution-solutions/lighting/ ; https://www.scenic.org/wp-content/uploads/2022/05/19-05-13-Environmental-Impacts-Flyer-RV-04-2019-FINAL.pdf
-- Summary: Light from digital billboards and illuminated outdoor advertising affects the behavior of nocturnal animals and disrupts biological rhythms in both humans and animals. Global light pollution is increasing by 6% annually.
-- Finding: Artificial light from billboards disrupts the reproduction, foraging, and orientation of nocturnal animals: birds, bats, frogs, and insects become disoriented or are directly harmed. For humans: excessive artificial light at night leads to sleep disorders, endocrine disruptions, and increased cancer risk (melatonin suppression).
+- Sources: https://darksky.org/what-we-do/advancing-responsible-outdoor-lighting/research/ ; https://www.eurekalert.org/news-releases/977025 ; https://www.eurekalert.org/news-releases/976947 ; https://darksky.org/resources/what-is-light-pollution/light-pollution-solutions/lighting/ ; https://www.scenic.org/wp-content/uploads/2022/05/19-05-13-Environmental-Impacts-Flyer-RV-04-2019-FINAL.pdf
+- Summary: A study in Science (2023) analysed 51,351 observations by citizens. It found that the night sky became brighter by an average of 9.6 per cent a year from 2011 to 2022, and by 6.5 per cent in Europe.
+- Finding: Satellites measure a smaller increase of about 2 per cent. One reason is that they do not record horizontal light well, for example from illuminated signs and windows. According to the researchers, however, such sources contribute significantly to skyglow. Artificial light disturbs nocturnal animals and can affect human sleep.
 
-### urban-001: Visual pollution from advertising lowers quality of life in cities
+### urban-001: Book by Adriana Portella: disordered shop signs and advertising worsen how people perceive city centres
 
 - Category: urban
-- Impact score: 8
+- Impact score: 5
 - Year: 2014
 - Source type: book
 - File: data/urban/urban-001.md
 - Sources: https://www.routledge.com/Visual-Pollution-Advertising-Signage-and-Environmental-Quality/Portella/p/book/9781138273764 ; https://pubmed.ncbi.nlm.nih.gov/14709704/ ; https://pubmed.ncbi.nlm.nih.gov/32244358/
 - Summary: An empirical comparative study (UK and Brazil) on the negative effects of commercial signage and advertising on the visual quality of urban spaces and the quality of life of residents. Examined from architectural, planning, and psychological perspectives.
-- Finding: Commercial signage and outdoor advertising have demonstrably negative consequences for the visual quality of urban spaces and the well-being of residents. The study establishes that visual overload from advertising acts as an environmental stressor.
+- Finding: Portella compared historic city centres in England and Brazil and surveyed users. The focus is on shop signs and their regulation. The study examined perception, not health.
 
-### urban-002: Outdoor advertising is a measurable source of visual pollution — cities lack a regulatory methodology
+### urban-002: Lublin 2016: visual pollution from advertising can be measured by counting visible billboards and surveying people
 
 - Category: urban
 - Impact score: 7
 - Year: 2016
 - Source type: peer-reviewed
 - File: data/urban/urban-002.md
-- Sources: https://openurl.ebsco.com/contentitem/doi%3A10.1080/13658816.2015.1104316?id=ebsco%3Adoi%3A10.1080%2F13658816.2015.1104316&sid=ebsco%3Aplink%3Acrawler ; https://api.crossref.org/works/10.1080/13658816.2015.1104316
-- Summary: Development of a methodology for measuring visual pollution caused by outdoor advertising on urban streets, combining intervisibility analysis with public surveys. Demonstrates that over-stimulating advertising is a quantifiable source of visual pollution.
-- Finding: Outdoor advertising is a measurable source of visual pollution on urban streets. Cities lack standardized measurement methods, which makes effective regulation impossible. The study provides, for the first time, a scientific tool for quantifying the problem.
+- Sources: https://openurl.ebsco.com/contentitem/doi%3A10.1080/13658816.2015.1104316?id=ebsco%3Adoi%3A10.1080%2F13658816.2015.1104316&sid=ebsco%3Aplink%3Acrawler ; https://www.aminer.org/pub/573695596e3b12023e482271/measuring-visual-pollution-by-outdoor-advertisements-in-an-urban-street-using-intervisibilty ; https://api.crossref.org/works/10.1080/13658816.2015.1104316
+- Summary: In Lublin (Poland), researchers combined a visibility analysis of a busy street with a survey.
+- Finding: They counted how many billboards can be seen from one point and compared this with the opinion of respondents. This makes it possible to show the number at which a street is considered polluted. The authors call it a preliminary experiment on one street. They write that cities have so far lacked a standard way of measuring.
 
 ### urban-003: Visual pollution and mental health: a link is discussed, causation not established
 
@@ -507,16 +510,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Critical urban analysis of subvertising and outdoor advertising. The study describes the "advertising city" as a regime that orders the communicative use of urban surfaces and makes alternatives to commercial use of public sightlines visible.
 - Finding: Based on 24 months of ethnography with subvertising actors, Dekeyser argues that outdoor advertising stabilizes a hegemonic spatial order of urban communication. This order separates urban expression surfaces from common use and shows that access to urban communication is unevenly distributed.
 
-### urban-005: Systematic review: visual pollution as a growing environmental problem
+### urban-005: Review 2024: 52 studies on visual pollution, but no uniform definition
 
 - Category: urban
-- Impact score: 7
+- Impact score: 5
 - Year: 2024
 - Source type: peer-reviewed
 - File: data/urban/urban-005.md
-- Sources: https://ideas.repec.org/a/gam/jlands/v13y2024i7p994-d1429349.html ; https://ideas.repec.org/a/gam/jlands/v13y2024i7p994-d1429349.html ; https://api.crossref.org/works/10.3390/land13070994
-- Summary: A systematic literature review on visual pollution as an environmental problem. Identifies research gaps and methodological approaches to measurement and regulation. Published in 2024 in MDPI Land.
-- Finding: Visual pollution is a recognized and growing environmental problem. Research shows consistent negative impacts on well-being and urban quality. Outdoor advertising is one of the primary drivers, yet it is barely captured by urban environmental regulations.
+- Sources: https://ideas.repec.org/a/gam/jlands/v13y2024i7p994-d1429349.html ; https://www.mdpi.com/2073-445x/13/7/994 ; https://ideas.repec.org/a/gam/jlands/v13y2024i7p994-d1429349.html ; https://api.crossref.org/works/10.3390/land13070994
+- Summary: A systematic review analysed 52 papers from the years 2008 to 2023.
+- Finding: Outdoor advertising is a frequent cause, especially in dense commercial centres. But the authors also count cables, buildings and litter as visual pollution. So far there is no uniform definition or method.
 
 ### econ-001: Status consumption and status anxiety are associated with debt and unsustainable consumption
 
@@ -540,38 +543,38 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The study asks whether growing income gaps raise household debt. The authors conclude that they do and explain it by conspicuous consumption.
 - Finding: Household debt rose from 60% of disposable income in 1980 to 104% at the end of 2003. The influence of inequality was strongest for instalment loans for durable goods. On this reading, households with smaller income gains borrow to keep up.
 
-### econ-003: Long-term correlation: growing inequality and consumption-driven indebtedness since the 1960s
+### econ-003: Inequality and status consumption: the entry does not prove a role for advertising
 
 - Category: economy
-- Impact score: 7
+- Impact score: 2
 - Year: 2017
 - Source type: grey-literature
 - File: data/economy/econ-003.md
 - Sources: https://www.nber.org/system/files/working_papers/w23655/w23655.pdf ; https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/98_michel.pdf ; https://www.vwl.uni-mannheim.de/media/Lehrstuehle/vwl/Sovinsky/Advertising_Michel_et_al_2018_Easterlin_Volume.pdf
 - Summary: NBER (National Bureau of Economic Research) working paper documenting the long-term correlation between growing income inequality and consumption patterns in the USA since the 1960s. Analyses how marketing and advertising accelerate status-driven consumption.
-- Finding: Decades of data confirm the relationship between rising inequality and non-sustainable consumption patterns. Advertising and marketing play a central role in accelerating status-driven consumption that perpetuates inequalities.
+- Finding: The source deals with income and consumption in the USA. It is not confirmed that advertising plays an important role in it.
 
-### econ-004: Higher inequality leads to more status consumption — advertising deliberately exploits this mechanism
+### econ-004: Experiments: more equality reduces envy but can even increase visible status consumption among poorer people
 
 - Category: economy
-- Impact score: 7
+- Impact score: 3
 - Year: 2020
 - Source type: peer-reviewed
 - File: data/economy/econ-004.md
-- Sources: https://marketing.wharton.upenn.edu/wp-content/uploads/2020/07/Leapfrogging-over-the-Joneses-Effects-of-Inequality-on-Conspicuous-and-Inconspicuous-Consumption.pdf ; https://eprints.whiterose.ac.uk/id/eprint/192880/ ; https://www.cambridge.org/core/services/aop-cambridge-core/content/view/90CD9FBDA70008B206E49CA1EEBCCD21/S2059599900001394a.pdf/debt_for_status_consumer_credit_ordinary_consumption_and_the_sense_of_place.pdf
-- Summary: Wharton School of Business research study on the effect of income inequality on conspicuous and inconspicuous consumption. Shows that higher inequality leads to more ostentatious (visible) status consumption — precisely what outdoor advertising for high-priced goods incentivises.
-- Finding: Higher inequality increases status-signalling consumption (conspicuous consumption). Advertising for luxury goods and status products in public space deliberately exploits and amplifies this mechanism — it targets all income groups and generates social comparison processes that lead to irrational purchasing decisions.
+- Sources: https://marketing.wharton.upenn.edu/wp-content/uploads/2020/07/Leapfrogging-over-the-Joneses-Effects-of-Inequality-on-Conspicuous-and-Inconspicuous-Consumption.pdf ; https://repub.eur.nl/pub/22483 ; https://eprints.whiterose.ac.uk/id/eprint/192880/ ; https://www.cambridge.org/core/services/aop-cambridge-core/content/view/90CD9FBDA70008B206E49CA1EEBCCD21/S2059599900001394a.pdf/debt_for_status_consumer_credit_ordinary_consumption_and_the_sense_of_place.pdf
+- Summary: In five experiments, Nailya Ordabayeva and Pierre Chandon examined how inequality affects buying behaviour at the lower end.
+- Finding: More equality makes people at the bottom more satisfied. But where their own rank is concerned, they buy more visible status products when there is more equality, because it is easier to overtake others. The paper is not about advertising.
 
-### health-001: Outdoor food advertising influences adolescents as strongly as TV advertising
+### health-001: Review 2022: outdoor advertising for unhealthy food is widespread, there is little evidence on effects on behaviour and health
 
 - Category: health
-- Impact score: 8
+- Impact score: 7
 - Year: 2022
 - Source type: peer-reviewed
 - File: data/health/health-001.md
-- Sources: https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-022-13784-8 ; https://www.who.int/publications/i/item/9789240075412 ; https://www.who.int/publications/i/item/9789240047518
-- Summary: Systematic review study on outdoor food advertising: reach, effectiveness, and impacts on eating behavior and health. Published in BMC Public Health, Springer Nature.
-- Finding: Outdoor food advertising is as extensive and effective as digital or TV advertising. Skepticism among adolescents does not protect against its effects. Both young children and older adolescents are susceptible. Evidence shows that advertising influences dietary preferences and consumption patterns.
+- Sources: https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-022-13784-8 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9330687 ; https://www.who.int/publications/i/item/9789240075412 ; https://www.who.int/publications/i/item/9789240047518
+- Summary: Researchers led by Amy Finlay (University of Liverpool) reviewed 53 studies from 21 countries on outdoor food advertising.
+- Finding: All studies measured how much advertising there is. Only three examined the effect on behaviour or health. The authors therefore write that there is only limited evidence for this link. For television and the internet the effect is better documented. Ethnic minorities are probably exposed more often.
 
 ### health-002: Outdoor food advertising is only weakly correlated with adolescent purchasing behavior
 
@@ -580,7 +583,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/health/health-002.md
-- Sources: https://api.crossref.org/works/10.1093/heapro/daaf016 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9330687/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12182458/
+- Sources: https://api.crossref.org/works/10.1093/heapro/daaf016 ; https://pure.athabascau.ca/en/publications/does-outdoor-advertising-correlate-with-retail-food-purchases-mad/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC9330687/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC12182458/
 - Summary: Canadian cross-sectional study of outdoor food advertising and self-reported food purchases by 545 adolescents. The source finds only weak or marginal associations; consumption attitudes, ethnicity, and gender explain purchasing behaviour more strongly.
 - Finding: The availability of outdoor food advertising around home and school environments is only weakly correlated with purchases at fast-food, restaurant, grocery, and convenience outlets. The authors stress that consumption attitudes and sociodemographic factors show larger effect sizes.
 
@@ -683,16 +686,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Study by the University of Hamburg, commissioned by the Deutsche Allianz Nichtübertragbare Krankheiten (DANK — German Alliance for Non-Communicable Diseases) and the AOK-Bundesverband (national health insurer federation). Systematically analyzes food advertising directed at children in Germany.
 - Finding: According to the study, a media-using child aged 3 to 13 sees an average of 15.48 advertisements for unhealthy food a day. 92 per cent of the food advertising seen is for unhealthy products (TV 89, internet 98 per cent). The data are from 2019 and 2020. In 2023 a report commissioned by the German food industry association criticised the method of the study.
 
-### health-007: 50% of adolescents in Germany purchased products due to influencer advertising
+### health-007: Germany 2023: about half of the young people surveyed have bought products advertised by influencers
 
 - Category: health
-- Impact score: 7
+- Impact score: 3
 - Year: 2025
 - Source type: government
 - File: data/health/health-007.md
-- Sources: https://www.isi.fraunhofer.de/de/presse/2024/presseinfo-03-social-media-influencer-marketing-jugendliche-kritischer-konsum-schutz-noetig.html ; https://www.tagesspiegel.de/gesellschaft/unwiderstehlicher-kaufdrang-influencer-verleiten-jugendliche-erfolgreich-zum-kauf-11101498.html
+- Sources: https://www.isi.fraunhofer.de/de/presse/2024/presseinfo-03-social-media-influencer-marketing-jugendliche-kritischer-konsum-schutz-noetig.html ; https://lebensmittelpraxis.de/handel-aktuell/social-media/39432-influencer-marketing-druck-ohne-kontrolle.html ; https://www.tagesspiegel.de/gesellschaft/unwiderstehlicher-kaufdrang-influencer-verleiten-jugendliche-erfolgreich-zum-kauf-11101498.html
 - Summary: DFG (Deutsche Forschungsgemeinschaft — German Research Foundation)-funded FAIR project (Fraunhofer ISI, Darmstadt University of Applied Sciences, University of Mannheim) examining the impact of influencer marketing on adolescents in Germany. Survey of more than 1,000 adolescents.
-- Finding: Approximately 50% of surveyed adolescents had purchased products advertised by influencers. More than half had spent over 50 euros on influencer-promoted products within 6 months. Adolescents are particularly vulnerable due to intensive social media use and less developed advertising literacy.
+- Finding: Fraunhofer ISI, Darmstadt University of Applied Sciences and the University of Mannheim surveyed 1,007 young people. About half had bought an advertised product at some point. More than half spent up to 50 euros on this in six months.
 
 ### env-005: IGB: artificial light at night is a plausible driver of insect decline
 
@@ -716,16 +719,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Senckenberg and partner researchers report molecular effects of artificial light at night on non-biting midge larvae, showing broad gene-expression changes and developmental consequences.
 - Finding: Artificial light at night altered 1,564 genes in Chironomus riparius larvae. Reported effects include delayed development, oxidative stress signals, and reduced reproductive output, with relevance for aquatic and terrestrial food webs that depend on insect emergence.
 
-### env-007: Light pollution as a cause of insect decline — Bavarian state authority confirms the link
+### env-007: Bavaria 2019: nature conservation academy sees light pollution as one factor in insect decline, the size of the effect is open
 
 - Category: environment
-- Impact score: 8
+- Impact score: 6
 - Year: 2019
 - Source type: government
 - File: data/environment/env-007.md
-- Sources: https://www.anl.bayern.de/publikationen/anliegen/doc/an41122voith_et_al_2019_lichtverschmutzung.pdf ; https://sites.warnercnr.colostate.edu/soundandlightecologyteam/wp-content/uploads/sites/146/2020/11/biologicalconservation2020.pdf ; https://www.buglife.org.uk/campaigns/light-pollution/
-- Summary: A comprehensive analysis by the Bayerische Akademie für Naturschutz und Landschaftspflege (ANL Bayern) (Bavarian Academy for Nature Conservation and Landscape Management) on light pollution as a factor in insect decline. This state Bavarian authority officially documents the connection.
-- Finding: Light pollution is a significant factor in insect decline. The study analyzes all relevant types of lighting in urban and rural spaces. Billboards are explicitly identified as a relevant light source.
+- Sources: https://www.anl.bayern.de/publikationen/anliegen/doc/an41122voith_et_al_2019_lichtverschmutzung.pdf ; https://orf.at/stories/3145167/ ; https://idw-online.de/de/pdfnews765828 ; https://sites.warnercnr.colostate.edu/soundandlightecologyteam/wp-content/uploads/sites/146/2020/11/biologicalconservation2020.pdf ; https://www.buglife.org.uk/campaigns/light-pollution/
+- Summary: In 2019 the Bavarian Academy for Nature Conservation summarised the state of research on artificial light and insects.
+- Finding: Artificial light harms many insect species and changes food webs. But the authors write that its influence on the decline can only be quantified to a limited extent because other causes act at the same time. A review of more than 150 studies in Biological Conservation calls light an important and little noticed accelerator of insect loss.
 
 ### reg-001: Hamburg 2025: 'Hamburg Werbefrei' petition fails – no referendum held
 
@@ -815,38 +818,38 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The UK campaign Adfree Cities calculated the electricity use of digital advertising units and compared it with households. These are calculations, not measurements at the units.
 - Finding: A large display (6.4 × 3.1 m) accordingly uses 41,627 kWh a year, about as much as 11 UK households. For small displays in Manchester, a freedom of information request showed 11,501 kWh per unit, about 3 households. A double-sided unit in Bristol would use 16,819 kWh at maximum power (1,920 watts according to the planning application). Adfree Cities itself points out that many applications contain no consumption data.
 
-### res-002: Advertising screens in Leeds consume 4.1 GWh/year — equivalent to 3,300 residents
+### res-002: UK 2020: campaign estimates electricity for outdoor advertising nationwide at 84 to 451 GWh a year
 
 - Category: resources
-- Impact score: 8
+- Impact score: 5
 - Year: 2021
 - Source type: ngo
 - File: data/resources/res-002.md
 - Sources: https://adfreecities.org.uk/2021/01/the-ads-in-leeds-consume-as-much-electricity-as-3300-people/ ; https://weall.org/the-environmental-impacts-of-corporate-advertising/ ; https://adfreecities.org.uk/wp-content/uploads/2022/11/Advertising-and-Light-Pollution-Adfree-Cities-Briefing-update.pdf
-- Summary: A city-wide measurement of the electricity consumption of digital advertising screens in Leeds (UK) by Adfree Cities. Compared with the electricity consumption of the city's population.
-- Finding: The digital advertising screens in Leeds consume a total of **4.1 GWh per year** — enough to power 3,300 residents. This is the measured electricity consumption solely for commercial out-of-home advertising in a medium-sized British city.
+- Summary: Members of the group AdBlock Leeds extrapolated the electricity use of outdoor advertising. These are estimates, not measurements.
+- Finding: For the whole UK they give 84 to 451 GWh a year. For London the figure is 24 to 84 GWh. The ranges are wide because operator data are missing. For Greater Manchester they give 4.1 to 20 GWh, as much as 3,300 to 16,000 residents use at home.
 
-### res-003: Germany switched off digital advertising screens at night in 2022 — due to the energy crisis
+### res-003: Energy crisis 2022: Germany required illuminated advertising to be switched off at night
 
 - Category: resources
-- Impact score: 8
+- Impact score: 6
 - Year: 2022
 - Source type: ngo
 - File: data/resources/res-003.md
 - Sources: https://www.avinteractive.com/territories-news/europe/germany-switches-digital-signs-off-at-night-to-save-energy-22-08-2022/ ; https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/09/20220928-cabinet-adopts-changes-to-energy-saving-ordinance.html
 - Summary: During the energy crisis of 2022 (triggered by Russia's halt of gas supplies), Germany, together with Austria, Spain and France, mandated that digital advertising screens be switched off between 10 pm and 6 am. Berlin's Kurfürstendamm (a major commercial boulevard) and other high-visibility advertising sites went dark at night.
-- Finding: During the 2022 energy crisis, digital advertising displays in several EU countries were classified as non-essential energy consumers and shut down at night. This constitutes an explicit government acknowledgement that outdoor advertising ranks below essential energy consumers.
+- Finding: From September 2022 the ordinance EnSikuMaV banned the operation of illuminated advertising at night. Lighting needed for road safety was exempt. The rule was temporary. Details and consumption figures are in env-016.
 
-### res-004: ECOBOARD project: paper-based billboards generate paper, ink, and glue waste
+### res-004: EU project ECOBOARD: over 6 million m² of poster paper is thrown away in Europe every two weeks (estimate)
 
 - Category: resources
-- Impact score: 8
+- Impact score: 6
 - Year: 2021
 - Source type: grey-literature
 - File: data/resources/res-004.md
 - Sources: https://www.itsnicethat.com/news/empire-of-signs-point-of-reference-graphic-design-101121 ; https://cordis.europa.eu/article/id/92567-reducing-billboard-advertising-waste
-- Summary: Secondary reporting describes the material problem of paper-based billboard advertising while citing European Commission/ECOBOARD figures. The previously used hard US PVC-waste figure is not supported by this source and is therefore no longer used as the core finding.
-- Finding: The ECOBOARD project describes paper-based billboards as a waste problem because poster paper, inks, and adhesives are combined and therefore hard to separate or recycle. The source supports the narrower claim: conventional poster advertising creates recurring material and composite waste that must be included in OOH environmental assessments.
+- Summary: The EU-funded project ECOBOARD looked for a replacement for paper posters. In its justification it gives figures on waste.
+- Finding: According to it, there are 2 to 8 million billboards in Europe. More than 6 million square metres of paper are thrown away every two weeks. The paper is mostly not recycled because ink and glue get in the way. The figures are rough and come from companies that wanted to sell an alternative. The project ended around 2011.
 
 ### res-005: PVC advertising banners: a material with known environmental and health issues – banner-specific evidence is missing
 
@@ -859,27 +862,27 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Greenpeace analysis of the toxicity of PVC (polyvinyl chloride) across its entire lifecycle. PVC is the material used in the vast majority of all outdoor advertising banners and poster backings.
 - Finding: PVC causes environmental and health damage at every stage: **Production** (PVC consumes 30–40% of all industrially produced chlorine; generates dioxins), **Use** (plasticizers/phthalates leach out and damage the hormonal system, reproduction, and respiratory tract), and **Disposal** (release of dioxins during incineration; 1,000+ years decomposition time in landfills). Phthalates from PVC are detected in waterways, air, and human tissue.
 
-### res-006: Inks for outdoor advertising: toluene, heavy metals (Cd, Pb), BPA — massive VOC emissions
+### res-006: Printing inks can contain solvents and heavy metals; figures specifically for posters are missing
 
 - Category: resources
-- Impact score: 8
+- Impact score: 4
 - Year: 2016
 - Source type: peer-reviewed
 - File: data/resources/res-006.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC4886190/ ; https://www.epa.gov/sites/default/files/2015-01/documents/printing.pdf
-- Summary: Scientific analysis of the chemical ingredients in printing inks used for large-format printing (as used for outdoor advertising and billboards). Printing inks are an often-overlooked component of the environmental costs of outdoor advertising.
-- Finding: Printing inks used for advertising contain as their primary solvents **toluene (approx. 70% of all emitted chemicals)**, as well as methyl ethyl ketone, xylene, and 1,1,1-trichloroethane — all volatile organic compounds (VOCs) and hazardous air pollutants (HAPs). Additionally: **cadmium, lead** (heavy metals), **bisphenol A (BPA)** (an endocrine disruptor), and synthetic antioxidants.
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC4886190/ ; https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/8200846 ; https://www.epa.gov/sites/default/files/2015-01/documents/printing.pdf
+- Summary: Printers work with inks, varnishes and cleaners from which solvents evaporate. This applies to the whole printing industry.
+- Finding: According to a review from 2021, solvent-based inks in gravure, flexographic and screen printing in particular contain many volatile organic compounds. About 3 to 4 per cent of the solvents remain in the products. Separate measurements for posters are missing.
 
-### res-007: Warsaw residents would pay up to €9.3 million/year to reduce outdoor advertising
+### res-007: Warsaw: respondents would pay for less outdoor advertising, extrapolated to millions of euros a year
 
 - Category: resources
-- Impact score: 8
+- Impact score: 7
 - Year: 2022
 - Source type: peer-reviewed
 - File: data/resources/res-007.md
 - Sources: https://ideas.repec.org/a/eee/juecon/v130y2022ics0094119022000298.html ; https://econpapers.repec.org/article/eeejuecon/v_3a130_3ay_3a2022_3ai_3ac_3as0094119022000298.htm ; https://ideas.repec.org/p/war/wpaper/2020-01.html
 - Summary: A peer-reviewed study assessing the external costs of outdoor advertising in Warsaw (Poland) by measuring residents' willingness to pay for a reduction in advertising.
-- Finding: Warsaw residents were willing to pay: - **€1.7–4.1 million/year** for a reduction in freestanding advertising structures - **€5.5–9.3 million/year** for a reduction in building-mounted advertising - An average of **€15–23 per person per year** for advertising reduction These figures quantify the external costs of outdoor advertising that are currently borne entirely by the public and not compensated by the advertising industry.
+- Finding: Economists at the University of Warsaw asked residents what less advertising would be worth to them. Extrapolated, this gave 1.7 to 4.1 million euros a year for fewer free-standing billboards and 5.5 to 9.3 million for less advertising on buildings. These are answers in a survey, not actual payments. Such methods sometimes overestimate willingness.
 
 ### res-008: 2025 preprint: authors propose a tax on capturing people's attention
 
@@ -958,16 +961,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The advertising industry frequently cites studies (such as the 2013 FHWA study) to claim that digital billboards are traffic-safe. Independent reviews, however, reveal serious methodological flaws in these industry-supported investigations.
 - Finding: Independent traffic safety experts (such as Jerry Wachtel) demonstrate that exculpatory studies often suffer from excessively small sample sizes, inadequate measuring instruments, and flawed experimental designs. Independent data consistently shows an elevated risk of cognitive and visual distraction.
 
-### env-008: Advertising for SUVs and fossil fuel products blocks climate targets ('Upselling Smoke')
+### env-008: UK 2020: Badvertising campaign calls for a ban on SUV advertising; their share of new cars rose to over 40%
 
 - Category: environment
-- Impact score: 9
+- Impact score: 5
 - Year: 2020
 - Source type: ngo
 - File: data/environment/env-008.md
-- Sources: https://static1.squarespace.com/static/5ebd0080238e863d04911b51/t/5f21659998148a15d80ba9be/1596024223673/Upselling+Smoke+FINAL+23+07+20.pdf ; https://www.newweather.org/2020/08/03/badvertising-stop-adverts-fuelling-the-climate-emergency/ ; https://www.badverts.org/reports-and-toolkits ; https://www.theguardian.com/environment/2020/aug/03/ban-suv-adverts-to-meet-uk-climate-goals-report-urges
+- Sources: https://static1.squarespace.com/static/5ebd0080238e863d04911b51/t/5f21659998148a15d80ba9be/1596024223673/Upselling+Smoke+FINAL+23+07+20.pdf ; https://sg.news.yahoo.com/ban-suv-adverts-meet-uk-050033727.html ; https://news.yahoo.com/climate-crisis-ban-ads-polluting-090917726.html ; https://www.newweather.org/2020/08/03/badvertising-stop-adverts-fuelling-the-climate-emergency/ ; https://www.badverts.org/reports-and-toolkits ; https://www.theguardian.com/environment/2020/aug/03/ban-suv-adverts-to-meet-uk-climate-goals-report-urges
 - Summary: The 'Badvertising' campaign documents that advertising for high-emission products (such as SUVs and short-haul flights) directly benefits sales figures and thus CO₂ emissions, drawing parallels to tobacco advertising.
-- Finding: Despite massive efforts toward climate protection, outdoor advertising actively drives the sale of particularly climate-damaging SUVs. The report argues that a transport transition (shift away from car dependency) is impossible as long as public space is used to promote the most harmful modes of transport.
+- Finding: The report "Upselling Smoke" comes from the New Weather Institute and the organisation Possible, which themselves call for the ban. According to it, SUVs made up more than four in ten new cars in 2019, compared with less than 20 per cent ten years earlier. The car industry spent £1.2 billion on advertising in the UK in 2019. The report does not prove how many purchases are due to advertising. The car industry association SMMT criticised that SUVs were being singled out although vehicles had become more efficient.
 
 ### equity-003: England and Wales: 82% of recorded roadside advertising sites are in the poorer half of the country
 
@@ -980,16 +983,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: In its report "Unavoidable Impact" (2024), the campaign Adfree Cities analysed 83,672 advertising sites from 2023 industry data and compared them with the official deprivation index.
 - Finding: 82 per cent of the sites were in the poorer half of England and Wales. The most deprived areas of England had 12,687 units and the least deprived 2,000, more than six times as many. The report measures sites, not the products advertised. As possible reasons the author names cheaper land, closeness to main roads and more objections to planning applications in wealthier areas.
 
-### env-009: LANUV NRW Technical Report 113: commercial outdoor lighting drives regional light pollution
+### env-009: North Rhine-Westphalia 2021: first stocktaking of light pollution by the state environment agency
 
 - Category: environment
-- Impact score: 8
+- Impact score: 6
 - Year: 2021
 - Source type: government
 - File: data/environment/env-009.md
-- Sources: https://www.lanuk.nrw.de/fileadmin/lanuvpubl/3_fachberichte/30113.pdf ; https://www.gov.uk/guidance/light-pollution ; https://www.london.gov.uk/sites/default/files/2023-05/Environment%20Committee%20-%20Light%20Pollution%20Report.pdf
-- Summary: The Landesamt für Natur, Umwelt und Verbraucherschutz NRW (LANUV) (State Office for Nature, Environment and Consumer Protection of North Rhine-Westphalia) conducted a state-wide survey of sky glow in NRW. Commercial outdoor lighting and illuminated advertising are identified as significant emission factors.
-- Finding: The technical report and the associated guidelines (the 'Licht-Erlass' NRW, i.e., the NRW Light Ordinance) show that artificial outdoor lighting — including intensely luminous DOOH installations — contributes to massive disruptions of human biorhythms and to insect decline. The authority recommends strict limits on luminance levels and nighttime switch-offs to reduce emissions.
+- Sources: https://www.lanuk.nrw.de/fileadmin/lanuvpubl/3_fachberichte/30113.pdf ; https://epflicht.ulb.uni-muenster.de/download/pdf/797232 ; https://lanuk.nrw.de/fileadmin/lanuvpubl/1_infoblaetter/LANUV_Info42_Lichtverschmutzung_2017_WEB-gesichert.pdf ; https://www.gov.uk/guidance/light-pollution ; https://www.london.gov.uk/sites/default/files/2023-05/Environment%20Committee%20-%20Light%20Pollution%20Report.pdf
+- Summary: In August 2021 the state agency LANUV published technical report 113, "Light pollution in North Rhine-Westphalia – a first stocktaking".
+- Finding: The report analyses measurement data on night-time brightness across the state. A brochure by the agency gives businesses and municipalities tips on making outdoor lighting less disturbing. This entry gives no separate share of advertising units in light pollution because none appeared in the texts read.
 
 ### pol-004: Ströer in Germany's lobby register: the group declared €90,001–100,000 for federal lobbying in 2025
 
@@ -1057,16 +1060,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Despite the shift to LED technology, the absolute energy consumption of digital billboards (DOOH) remains immensely high, as they illuminate continuously around the clock, require cooling, and emit extremely high brightness.
 - Finding: Research confirms that a typical double-sided digital advertising screen at a bus stop consumes approximately 11,000 to 14,000 kWh of electricity per year. This is equivalent to the electricity consumption of three to four average households. This massive consumption of resources takes place in the midst of a global energy and climate crisis.
 
-### eco-005: High-emissions sectors (airlines, SUVs, fast food) dominate advertising budgets for digital out-of-home
+### eco-005: UK: entertainment and food spend the most on outdoor advertising, McDonald’s leads with £86 million
 
 - Category: economy
-- Impact score: 8
-- Year: 2021
-- Source type: ngo
+- Impact score: 7
+- Year: 2025
+- Source type: investigative_journalism
 - File: data/economy/eco-005.md
-- Sources: https://www.badverts.org/latest/new-report-advertising-climate-chaos-measuring-the-co2-emissions-associated-with-adverts-for-cars-amp-airlines
-- Summary: An analysis of advertisers using outdoor advertising shows that public space surfaces are booked disproportionately often by climate-damaging industries seeking to drive non-sustainable consumption.
-- Finding: The most profitable clients for outdoor advertising companies are automobile manufacturers (particularly SUVs), low-cost airlines, fast-food chains, and the fashion industry (Fast Fashion). The constant visual presence of these products in public space cements an extremely resource-intensive lifestyle as a social norm (induced consumption).
+- Sources: https://www.marketingweek.com/food-brands-ooh-hfss-rules/ ; https://outsmart.org.uk/site/userfiles/File/20250211102829_Out_Of_Home_Advertising_Spend_Analysis_2021-24.pdf
+- Summary: The industry association Outsmart publishes Nielsen data on who pays for outdoor advertising in the UK.
+- Finding: In 2023 entertainment and leisure accounted for 28.6 per cent and food for 11.6 per cent. In 2024 the share of food rose to 12.2 per cent. McDonald’s was the biggest customer with £86.32 million, 71 per cent more than in 2021. Almost half of the 20 biggest customers were food brands. Cars and flights do not lead the list.
 
 ### psych-007: Moving images can trigger involuntary attention – effect of outdoor screens not evidenced here
 
@@ -1101,38 +1104,38 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: DarkSky International warns that electronic billboards and electronic message centres can be far brighter at night than traditional billboards and can worsen glare, skyglow, and ecological light pollution if not tightly regulated.
 - Finding: DarkSky states that electronic billboards may be up to ten times brighter than static billboards at night. The robust claim is therefore a luminance and light-pollution risk from changing, high-brightness outdoor displays, especially where curfews, dimming, shielding, and maximum brightness limits are absent.
 
-### reg-009: The gradual conversion of illuminated advertising surfaces to digital screens circumvents regulatory processes
+### reg-009: Campaign: converting illuminated posters into screens often lacks a new assessment
 
 - Category: regulation
-- Impact score: 8
+- Impact score: 5
 - Year: 2025
 - Source type: ngo
 - File: data/regulation/reg-009.md
 - Sources: https://adfreecities.org.uk/wp-content/uploads/2024/11/Limiting-harmful-ads-briefing-Adfree-Cities-Nov-2024-UPDATE-online-version.0.pdf
-- Summary: Advertising corporations exploit gaps in municipal building and planning regulations to digitalise public spaces without renewed public participation.
-- Finding: In many municipalities, contracts or permits exist for existing "illuminated advertising installations" (e.g. analogue City Light Posters). Outdoor advertisers are increasingly using these existing permits to physically replace the paper poster with a bright DOOH LED screen ("digital upgrade"). Because the physical dimensions of the casing often remain the same, planning authorities frequently — and incorrectly — do not classify this as a new construction, thereby bypassing environmental assessments and objections from local residents.
+- Summary: The organisation Adfree Cities criticises that illuminated poster units are being replaced by screens. Its guidance relates to the UK.
+- Finding: How often such conversions happen without a new procedure is open. There is no evidence here that companies deliberately bypass assessments.
 
-### alt-001: Ad-free cities reinvest advertising spaces into cultural funding and local art
-
-- Category: alternatives
-- Impact score: 8
-- Year: 2014
-- Source type: government
-- File: data/alternatives/alt-001.md
-- Sources: https://www.theguardian.com/cities/2015/aug/11/can-cities-kick-ads-ban-urban-billboards
-- Summary: The French city of Grenoble has proven that commercial outdoor advertising is not without alternatives. Instead of renewing advertising contracts, commercial surfaces were dismantled or replaced with citizen information and art.
-- Finding: In 2014, the mayor of Grenoble decided to remove 326 commercial advertising billboards from public space. Instead of the expected commercial vacuum, 50 new surfaces were created for local cultural and social announcements. The city planted trees at the former advertising sites. The loss in advertising revenue (approx. 600,000 euros) was offset by cuts to the mayor's representation budget and by the positive effects of the improved quality of life.
-
-### alt-002: Financing public transit infrastructure through levies rather than advertising corporations
+### alt-001: Grenoble: 326 advertising panels removed, advertising remains at bus and tram stops
 
 - Category: alternatives
 - Impact score: 7
-- Year: 2023
-- Source type: ngo
+- Year: 2014
+- Source type: government
+- File: data/alternatives/alt-001.md
+- Sources: https://www.theguardian.com/cities/2015/aug/11/can-cities-kick-ads-ban-urban-billboards ; https://fondation-terresolidaire.org/actualites/ville-sans-publicite-grenoble/ ; https://www.graphiline.com/article/19192/Grenoble-supprime-tous-les-panneaux-publicitaires-de-la-ville ; https://ibicity.fr/au-fil-des-trottoirs-de-grenoble/
+- Summary: At the end of 2014 Grenoble did not renew its contract with JCDecaux. In 2015, 326 panels with about 2,000 square metres of advertising were removed.
+- Finding: The old contract brought in up to 600,000 euros a year. According to the city, a new one would have brought only 100,000 to 150,000 euros. The city put up free notice boards instead. Advertising remained at stops because the transport association is responsible there. Its contract with JCDecaux was extended to 2031, with less space.
+
+### alt-002: São Paulo: even after the advertising ban, bus shelters and clocks are financed by advertising
+
+- Category: alternatives
+- Impact score: 6
+- Year: 2022
+- Source type: government
 - File: data/alternatives/alt-002.md
-- Sources: https://adfreecities.org.uk/wp-content/uploads/2024/11/Limiting-harmful-ads-briefing-Adfree-Cities-Nov-2024-UPDATE-online-version.0.pdf
-- Summary: The argument that outdoor advertising is necessary to fund bus and tram stops is structurally flawed. There are more sustainable, advertising-free financing models.
-- Finding: Cities frequently exchange the provision of bus shelters for extensive advertising rights (Public-Private Partnerships). However, analyses show that the indirect costs — electricity consumption of the displays, traffic distraction, induced CO2 emissions — often outweigh the apparent financial benefit. Alternatively, cities like São Paulo (following the advertising ban "Cidade Limpa") finance their infrastructure through redistributed levies, taxes on vacant properties, or municipal self-financing, thereby retaining full control over the design and energy consumption of their street furniture.
+- Sources: https://prefeitura.sp.gov.br/web/obras/w/sp_obras/noticias/311724 ; https://jcdecaux.com/node/1803
+- Summary: São Paulo has banned almost all outdoor advertising since 2007 but allows it on bus shelters and clocks.
+- Finding: In 2012 the city awarded two concessions of 25 years each. Otima builds and maintains about 6,500 shelters, and a consortium including JCDecaux runs 1,000 clocks. In return both may show advertising. The city says this return of advertising was provided for in the Cidade Limpa law from the start.
 
 ### reg-010: UK campaign reports describe repeated breaches of planning rules and brightness limits in outdoor advertising
 
@@ -1200,16 +1203,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Visual pollution from outdoor advertising does not merely harm aesthetics, but has directly measurable negative economic impacts on residents.
 - Finding: Analyses of the US real estate market show that close proximity to commercial billboards (so-called "billboard blight") significantly reduces the value of adjacent residential properties. The contributing factors include light pollution from illumination or digital LEDs, the destruction of sightlines, and the psychological association of billboards with neglect and pure commercialization. This is particularly problematic because billboards have historically been concentrated disproportionately in already low-income neighborhoods (a pattern linked to "redlining" — the discriminatory practice of denying services to residents in minority neighborhoods).
 
-### alt-003: Metropolises temporarily replace commercial billboards with city-wide art exhibitions
+### alt-003: Tehran 2015: for ten days about 1,500 billboards showed art instead of advertising
 
 - Category: alternatives
-- Impact score: 8
+- Impact score: 4
 - Year: 2015
 - Source type: government
 - File: data/alternatives/alt-003.md
-- Sources: https://www.theguardian.com/world/2015/may/07/tehran-swaps-death-to-america-billboards-picasso-matisse-hockney-iran
-- Summary: The infrastructure of outdoor advertising can be repurposed subversively. A project in Tehran demonstrated the enormous social and psychological healing effect of art in place of consumer pressure.
-- Finding: In May 2015, the mayor of Tehran (Iran) ordered that all approximately 1,500 commercial advertising billboards in the metropolis be pasted over for ten days as part of the project "A Gallery as Big as a Town." Instead of advertisements for smartphones and detergents, the billboards suddenly displayed works by Picasso, Matisse, Munch, and traditional Persian art. The experiment demonstrated impressively that the logistical infrastructure of the advertising industry can be used to transform a city into a giant open-air gallery and provide citizens with genuine cultural added value.
+- Sources: https://www.theguardian.com/world/2015/may/07/tehran-swaps-death-to-america-billboards-picasso-matisse-hockney-iran ; https://jordantimes.com/node/264660 ; https://www.irishtimes.com/news/world/middle-east/fine-art-replaces-advertising-on-tehran-s-billboards-1.2205382
+- Summary: From 6 to 16 May 2015 the city of Tehran had copies of artworks shown on about 1,500 billboards. The project was called "A Gallery as Big as a Town".
+- Finding: About 700 works were shown, some 500 of them by Iranian artists. It was paid for through a clause in the advertising contracts: 10 to 15 per cent of the fees are set aside for culture. The works were checked by officials beforehand.
 
 ### pol-005: Citizens' groups object to new advertising installations
 
@@ -1332,16 +1335,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Long-term advertising contracts bind municipalities to private corporations and curtail democratic authority over the design of public space.
 - Finding: Cities frequently enter into contracts lasting 15 to 20 years with advertising companies, in which the provision of bus shelters or public toilets is exchanged for exclusive advertising rights. These Public-Private Partnerships (PPPs) often develop into debt traps: municipalities lose control over the cityscape and can often only enforce new ecological or social standards (e.g. bans on junk food advertising) by making massive compensation payments to the companies. Furthermore, the locations of the infrastructure often prioritise advertising visibility rather than the needs of citizens, leading to neglect of outlying districts.
 
-### safety-004: Signal masking: DOOH impairs visibility of emergency and traffic signals
+### safety-004: Studies: billboards can distract drivers and keep them from noticing traffic signs
 
 - Category: safety
-- Impact score: 9
+- Impact score: 7
 - Year: 2021
 - Source type: government
 - File: data/safety/safety-004.md
-- Sources: https://rosap.ntl.bts.gov/view/dot/36939/dot_36939_DS1.pdf ; https://rosap.ntl.bts.gov/view/dot/22716 ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf
-- Summary: The extreme luminance of digital billboards can impede the perception of critical traffic signals and emergency vehicles.
-- Finding: It is well established in the psychology of visual perception that stronger light stimuli can mask weaker ones. High-power LED screens positioned in the line of sight to traffic signals or road signs can drastically reduce their signal effectiveness, particularly at night or in poor weather conditions (rain, fog). Furthermore, the enormous brightness and color dynamics of DOOH installations can cause the flashing warning lights of approaching emergency vehicles (blue light) to be lost in the visual noise of the surroundings, or to be perceived too late — dangerously extending the reaction time of road users.
+- Sources: https://rosap.ntl.bts.gov/view/dot/36939/dot_36939_DS1.pdf ; https://www.swov.nl/system/files/publication-downloads/fs_advertising_archived.pdf ; https://rosap.ntl.bts.gov/view/dot/86936/dot_86936_DS1.pdf ; https://rosap.ntl.bts.gov/view/dot/22716 ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf
+- Summary: Several reviews and experiments show that billboards attract glances. Digital billboards are looked at more often and for longer.
+- Finding: In a study cited by the Dutch institute SWOV, drivers more often remembered the last billboard than the last traffic sign. In driving simulators they left their lane more often when there was advertising. A research project for Texas (2025) found that digital billboards are looked at more often and for longer, especially when they are close to the road. Glances alone do not give a number of additional crashes.
 
 ### pol-007: Competition for walls: advertising and art in public space (discussion paper without figures)
 
@@ -1401,24 +1404,24 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### health-010: Strict statutory advertising bans near schools to protect minors from consumer pressure
 
 - Category: health
-- Impact score: 9
+- Impact score: 8
 - Year: 2023
 - Source type: government
 - File: data/health/health-010.md
-- Sources: https://recht.nrw.de/lrgv/gesetz/01082005-schulgesetz-fuer-das-land-nordrhein-westfalen-schulgesetz-nrw-schulg ; https://recht.nrw.de/taxonomy/term/28930 ; https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument?Id=MMV16%2F3426
+- Sources: https://recht.nrw.de/lrgv/gesetz/01082005-schulgesetz-fuer-das-land-nordrhein-westfalen-schulgesetz-nrw-schulg ; https://www.duesseldorf.de/schulen/uebersicht-nach-themen-von-a-z/spenden-und-sponsoring ; https://recht.nrw.de/taxonomy/term/28930 ; https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument?Id=MMV16%2F3426
 - Summary: In Germany, the school is legally enshrined as an advertising-free protected space in order to preserve pedagogical integrity and pupils' independence.
 - Finding: As a representative example, § 99 of the Schulgesetz NRW (School Act for the State of North Rhine-Westphalia) stipulates that advertising that does not serve educational purposes is generally prohibited on school premises. This encompasses both the distribution of materials and the posting of posters on school grounds. The aim is to protect minors during a sensitive phase of development from the influence of commercial actors and to ensure that school remains a place of critical reflection rather than unfiltered consumption. Sponsoring is only permitted under the strictest conditions, with the advertising effect required to "clearly take a back seat to the educational benefit."
 
-### eco-006: The concept of 'Advertised Emissions': outdoor advertising as a driver of Scope 3 emissions
+### eco-006: "Advertised emissions": campaign attributes 32% of the UK carbon footprint to advertising, the method is disputed
 
 - Category: economy
-- Impact score: 9
+- Impact score: 6
 - Year: 2022
 - Source type: ngo
 - File: data/economy/eco-006.md
-- Sources: https://www.purposedisruptors.org/what-are-advertised-emissions ; https://www.purposedisruptors.org/s/Advertised_Emissions_Report_2022_v1G_pages.pdf ; https://www.purposedisruptors.org/measure-resources
-- Summary: The climate impact of the advertising industry extends far beyond the electricity consumption of screens — it lies in the induced additional consumption of CO2-intensive products.
-- Finding: Reports by Purpose Disruptors show that advertising massively increases greenhouse gas emissions from the population by artificially boosting the sale of climate-damaging products (such as SUVs, air travel, or fast food). These "Advertised Emissions" account for a significant share of the ecological footprint of an urban society. Estimates for the UK market show that the additional demand generated by advertising increases emissions by approximately 32%. Outdoor advertising acts here as a "Choice Architect" that normalises climate-damaging lifestyles in public space.
+- Sources: https://www.purposedisruptors.org/what-are-advertised-emissions ; https://www.thedrum.com/news/2022/11/07/advertising-adds-extra-32-annual-carbon-footprint-every-person-the-uk ; https://isba.org.uk/article/advertised-emissions-will-not-help-our-industry-reach-net-zero ; https://www.purposedisruptors.org/s/Advertised_Emissions_Report_2022_v1G_pages.pdf ; https://www.purposedisruptors.org/measure-resources
+- Summary: In 2022 the initiative Purpose Disruptors calculated how much CO₂ results from additional sales after advertising. It worked with the agency Magic Numbers.
+- Finding: It arrives at 208 million tonnes of CO₂e, which would be 32 per cent more per resident. This applies to all advertising together, not to posters. The advertising associations reject the method. They refer to a study by the University of Oxford that they commissioned. According to it, there is no agreed procedure so far.
 
 ### reg-018: Bristol: campaign reports 24 of 25 BT Street Hub applications refused; the Planning Inspectorate decides appeals one by one
 
@@ -1453,14 +1456,14 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Researchers surveyed 466 Dutch children aged 8 to 11 twice, one year apart, about television advertising and materialism.
 - Finding: More advertising contacts went along with stronger materialism later. This was fully explained by a greater desire for the advertised products. In a further analysis by the same research group, materialism did not make the children less satisfied. Conversely, dissatisfied children became more materialistic if they saw a lot of advertising.
 
-### health-012: Outdoor alcohol advertising near schools is associated with later alcohol-use intentions among adolescents
+### health-012: Chicago: more alcohol advertising around school goes along with greater intention to drink two years later
 
 - Category: health
-- Impact score: 9
+- Impact score: 8
 - Year: 2007
 - Source type: peer-reviewed
 - File: data/health/health-012.md
-- Sources: https://experts.umn.edu/en/publications/outdoor-alcohol-advertising-near-schools-what-does-it-advertise-a/ ; https://pubmed.ncbi.nlm.nih.gov/17568965/
+- Sources: https://experts.umn.edu/en/publications/outdoor-alcohol-advertising-near-schools-what-does-it-advertise-a/ ; https://archive.news.ufl.edu/articles/2007/06/outdoor-alcohol-ads-boost-kids-urge-to-drink.html ; https://pubmed.ncbi.nlm.nih.gov/17568965/
 - Summary: Peer-reviewed longitudinal study examining the relationship between outdoor alcohol advertising near schools and later alcohol-use intentions, norms, attitudes and use indicators among adolescents.
 - Finding: The study documented 931 alcohol advertisements within 1,500 feet of 63 Chicago school sites. Exposure to alcohol outdoor advertising in sixth grade predicted alcohol-use intentions at the end of eighth grade, including among adolescents who had not used alcohol in sixth grade. The robust finding is a longitudinal association with intentions, not standalone proof that OOH causally increases actual consumption.
 
@@ -1596,16 +1599,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Short seller Muddy Waters published a 60-page report on Ströer on 21 April 2016. It had bet on a falling share price and disclosed this. The share fell by almost a third at one point.
 - Finding: The report accused Ströer of overstating growth and cash generation and criticised its corporate governance. Ströer rejected this and involved the regulator BaFin. According to Börsen-Zeitung, Muddy Waters cut its position sharply on the day of publication and made an estimated €2.5 million. Prosecutors later examined the case for possible market manipulation. No outcome was found for this entry. Nor was any evidence found that the allegations against Ströer were confirmed.
 
-### env-015: Study: 30% of all German TV commercials are climate killers — violates the State Media Treaty (2024)
+### env-015: Study 2024: about 30% of the TV and YouTube spots examined advertise products with high CO₂ emissions
 
 - Category: environment
-- Impact score: 9
+- Impact score: 5
 - Year: 2024
 - Source type: ngo
 - File: data/environment/env-015.md
-- Sources: https://www.otto-brenner-stiftung.de/reklame-fuer-klimakiller/ ; https://www.deutschlandfunk.de/viele-spots-werben-fuer-klimaschaedliche-produkte-studie-sieht-verstoss-gegen-medienstaatsvertrag-102.html
+- Sources: https://www.otto-brenner-stiftung.de/reklame-fuer-klimakiller/ ; https://taz.de/Studie-klimaschaedliche-Werbung/!6006313/ ; https://idw-online.de/de/news833117 ; https://www.deutschlandfunk.de/viele-spots-werben-fuer-klimaschaedliche-produkte-studie-sieht-verstoss-gegen-medienstaatsvertrag-102.html
 - Summary: The Otto Brenner Stiftung (Otto Brenner Foundation) and the University of Leipzig analyzed 9,779 advertising spots from German TV channels and YouTube. Result: **30.3% of all advertising spots** promote climate-damaging products and services — and in the assessment of the researchers, thereby violate the Medienstaatsvertrag (Interstate Media Treaty), which prohibits advertising for highly environmentally harmful behavior.
-- Finding: 9,779 spots were manually coded (approx. 52 hours of video material). **Every third spot** advertises climate killers — primarily automobiles, aviation, and food. Particularly absurd according to the study: advertising for climate-damaging products frequently conveys the message that one is doing something good for the environment (greenwashing). The study authors call for strict regulation or a complete advertising ban for climate-damaging product categories. Although the study examines TV and YouTube, the product categories (cars, flights, fossil energy) apply equally to OOH/DOOH advertising.
+- Finding: Researchers at Leipzig University classified 9,779 spots by the CO₂ emissions of the products. 30.3 per cent were considered harmful to the climate, about a third on television and about a seventh on YouTube. This applied most often to sweets (86 per cent), then cars (78) and toiletries (72). Food counts from four kilograms of CO₂ per kilogram, so cream cheese is included too. The researchers see a breach of the State Media Treaty. No court has found this.
 
 ### reg-021: The Hague: the ban on fossil outdoor advertising has applied since 2025, but the new city government wants to repeal it
 
@@ -1742,11 +1745,11 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### health-013: Umbrella review: gambling advertising is associated with attitudes, gambling intention and gambling activity
 
 - Category: health
-- Impact score: 9
+- Impact score: 7
 - Year: 2023
 - Source type: peer-reviewed
 - File: data/health/health-013.md
-- Sources: https://doi.org/10.1016/j.puhe.2022.11.019 ; https://www.drugsandalcohol.ie/38012/ ; https://www.greo.ca/Modules/EvidenceCentre/Details/the-impact-of-gambling-related-advertising-an-umbrella-review ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11907332/
+- Sources: https://doi.org/10.1016/j.puhe.2022.11.019 ; https://arc-gm.nihr.ac.uk/media/Resources/ARC/Evaluation/RES/Implementing%20policies%20that%20restrict%20the%20use%20of%20outdoor%20spaces%20for%20advertising%20harmful%20commodities/ARC-GM%20RES%20outdoor%20advertising%20harmful%20commodities%20revised.pdf ; https://www.drugsandalcohol.ie/38012/ ; https://www.greo.ca/Modules/EvidenceCentre/Details/the-impact-of-gambling-related-advertising-an-umbrella-review ; https://pmc.ncbi.nlm.nih.gov/articles/PMC11907332/
 - Summary: A 2023 umbrella review in Public Health synthesised systematic reviews on gambling marketing and found evidence linking gambling advertising to attitudes, intentions, and gambling activity.
 - Finding: The review reports consistent evidence that gambling advertising can shape more positive attitudes toward gambling and increase intention or activity, while noting heterogeneity and limits in the underlying evidence. It is not OOH-specific proof, but it is strong public-health background evidence for restricting gambling marketing in unavoidable public spaces.
 
@@ -1841,11 +1844,11 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### reg-031: UK Competition and Markets Authority: Direct fines of up to 10% of annual turnover for breaches of consumer law from April 2025
 
 - Category: regulation
-- Impact score: 9
+- Impact score: 8
 - Year: 2025
 - Source type: government
 - File: data/regulation/reg-031.md
-- Sources: https://www.gov.uk/government/publications/direct-consumer-enforcement-guidance-cma200 ; https://www.gov.uk/government/news/cma-to-boost-consumer-and-business-confidence-as-new-consumer-protection-regime-comes-into-force ; https://www.legislation.gov.uk/ukpga/2024/13
+- Sources: https://www.gov.uk/government/publications/direct-consumer-enforcement-guidance-cma200 ; https://www.ashurstperkinscoie.com/en/insights/lessons-from-the-first-year-of-the-new-consumer-enforcement-regime/ ; https://kpmg.com/uk/en/insights/legal/new-consumer-enforcement-regime.html ; https://www.gov.uk/government/news/cma-to-boost-consumer-and-business-confidence-as-new-consumer-protection-regime-comes-into-force ; https://www.legislation.gov.uk/ukpga/2024/13
 - Summary: With the entry into force of the Digital Markets, Competition and Consumers Act, the UK competition authority CMA received from April 2025 the power to impose direct fines of up to 10% of global annual turnover on companies making misleading environmental claims in advertising campaigns — including OOH advertising. Previously, the CMA could only bring court proceedings.
 - Finding: The CMA's Green Claims Code prohibits vague statements such as "sustainable", "eco-friendly", or "carbon-neutral" without scientifically verifiable evidence. The new enforcement powers allow direct sanctions without litigation. For large OOH operators and their advertising clients, this means that any greenwashing campaign can now directly lead to billion-pound fines.
 
@@ -1896,7 +1899,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### psych-010: Frontiers Review 2025: 95 Studies Link Advertising to Negative Self-Perception and Body-Image Harm Among Women
 
 - Category: psychology
-- Impact score: 8
+- Impact score: 7
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/psychology/psych-010.md
@@ -1915,27 +1918,27 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Ströer SE & Co. KGaA reported consolidated revenue above €2 billion for the first time in the 2024 financial year. The company put DOOH's share of its core OOH revenue at around 41%; Invidis estimates that Ströer screens account for roughly 80% of German DOOH revenue.
 - Finding: Ströer describes DOOH and programmatic DOOH as key growth drivers: the core OOH business grew organically by 11.5% in 2024 and pDOOH by 34%. Ströer itself described the acquisition of RBL Media as a further contribution to consolidation in the German out-of-home market.
 
-### health-017: German Children's Food Advertising Act: Original BMEL Draft Covered Outdoor Advertising; OOH Industry Lobbied Against It
+### health-017: Germany: planned child food advertising law with poster bans failed in 2024; the new government plans no further advertising bans
 
 - Category: health
 - Impact score: 8
 - Year: 2024
 - Source type: peer-reviewed
 - File: data/health/health-017.md
-- Sources: https://link.springer.com/article/10.1007/s41025-024-00281-6 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0000463 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0002234 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0004643
+- Sources: https://link.springer.com/article/10.1007/s41025-024-00281-6 ; https://zaw.de/positionen/lebensmittel/ ; https://www.aok.de/pp/gg/update/werbeverbot-junkfood/ ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0000463 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0002234 ; https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0004643
 - Summary: The BMEL draft presented in 2023 for a Children's Food Advertising Act was intended to restrict advertising for foods high in sugar, fat, or salt to children under 14. Outdoor advertising was explicitly part of the original approach, including around schools, daycare centres, playgrounds, and leisure facilities.
 - Finding: The German Bundestag lobby register documents that both food-industry associations and Ströer addressed the regulatory proposal in 2024. Ströer explicitly described its interest in preserving the general right to advertise in public space and stated that the KLWG could conflict with that goal.
 
-### safety-008: EU Commission: Roadside Advertising Identified as a Significant Source of Driver Distraction (2023)
+### safety-008: EU road safety report 2023: roadside advertising can distract, evidence of a higher crash risk is mixed
 
 - Category: safety
-- Impact score: 9
+- Impact score: 8
 - Year: 2023
 - Source type: government
 - File: data/safety/safety-008.md
-- Sources: https://road-safety.transport.ec.europa.eu/document/download/3aa20fd9-b969-416a-9e43-094d445f6254_en?filename=ERSO-TR-Distraction_2023-12-19.pdf ; https://road-safety.transport.ec.europa.eu/european-road-safety-observatory/data-and-analysis/thematic-reports_en ; https://road-safety.transport.ec.europa.eu/news-events/news/new-report-european-road-safety-observatory-focus-distraction-2024-01-11_en
-- Summary: A thematic report by the European Commission on road safety classifies roadside advertising as a relevant external source of driver distraction.
-- Finding: The report establishes that visual stimuli outside the vehicle, particularly (digital) billboards, can significantly distract drivers' attention from the driving task. The increasing complexity and dynamics of Digital Out-of-Home (DOOH) displays amplify this effect, as they are designed to actively capture the gaze. Studies show that drivers exhibit longer glances away from the road when near such installations, which measurably increases the risk of accidents. The EU Commission therefore recommends stricter regulation of the location and design of roadside advertising.
+- Sources: https://road-safety.transport.ec.europa.eu/document/download/3aa20fd9-b969-416a-9e43-094d445f6254_en?filename=ERSO-TR-Distraction_2023-12-19.pdf ; https://www.cedr.eu/download/other_public_files/research_programme/call_2016/call_2016_safety/adverts_results/ADVERTS-D1.2-Executive-Summary.pdf ; https://www.swov.nl/en/node/17059 ; https://road-safety.transport.ec.europa.eu/european-road-safety-observatory/data-and-analysis/thematic-reports_en ; https://road-safety.transport.ec.europa.eu/news-events/news/new-report-european-road-safety-observatory-focus-distraction-2024-01-11_en
+- Summary: The European Road Safety Observatory published a report on driver distraction in 2023. Roadside advertising is one of several sources in it.
+- Finding: Long glances away from the road clearly increase crash risk. Whether billboards directly lead to more crashes is less clear. A review by the Dutch institute SWOV found only two studies of sufficient quality: one showed a higher risk near digital billboards, the other no effect. The European road authorities’ association CEDR warns that unclear crash data should not be taken to mean that billboards are safe. The report does not represent the official position of the European Commission.
 
 ### res-012: DarkSky: electronic billboards can be up to ten times brighter at night than traditional billboards
 
@@ -1981,16 +1984,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Article 5 of the EU AI Act prohibits certain AI practices, including biometric categorisation where it is used to infer sensitive attributes. For DOOH audience measurement, this means that systems must not derive protected sensitive categories from faces or other biometric data.
 - Finding: The boundary is not every anonymous count, but the kind of attribute inferred. Age or gender estimation is already regulatory-relevant and subject to transparency duties; inferring sensitive characteristics such as ethnic origin, political opinion, religious belief, sexual orientation or comparable protected categories falls into the prohibited zone. DOOH systems marketed with 'gender', 'ethnicity', 'emotion' or similar classifications therefore need to prove technically and legally that no sensitive characteristics are inferred.
 
-### psych-011: University of Warwick: Advertising Expenditure Correlates Negatively with Life Satisfaction in 27 European Countries
+### psych-011: Study of 27 European countries: when advertising spending rises, life satisfaction falls a few years later
 
 - Category: psychology
-- Impact score: 8
+- Impact score: 7
 - Year: 2022
 - Source type: peer-reviewed
 - File: data/psychology/psych-011.md
-- Sources: https://adfreecities.org.uk/what-we-do/advertising-mental-health/ ; https://www.vwl.uni-mannheim.de/media/Lehrstuehle/vwl/Sovinsky/Advertising_Michel_et_al_2018_Easterlin_Volume.pdf ; https://www.mqmentalhealth.org/adding-to-the-problem-advertising-and-mental-health/
-- Summary: A large-scale study by the University of Warwick shows a significant correlation between high advertising expenditure and declining life satisfaction in the population.
-- Finding: An analysis of data from 27 European countries over several decades proves that an increase in advertising investment correlates with a subsequent decline in average well-being. Researchers attribute this to the creation of artificial needs and the constant social comparison (status anxiety) fueled by advertising. Outdoor advertising plays a special role here, as it is unavoidable in public space and thus exerts permanent psychological pressure on all social strata.
+- Sources: https://adfreecities.org.uk/what-we-do/advertising-mental-health/ ; https://cepr.org/voxeu/columns/advertising-major-source-human-dissatisfaction-cross-national-evidence-one-million ; https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/98_michel.pdf ; https://www.vwl.uni-mannheim.de/media/Lehrstuehle/vwl/Sovinsky/Advertising_Michel_et_al_2018_Easterlin_Volume.pdf ; https://www.mqmentalhealth.org/adding-to-the-problem-advertising-and-mental-health/
+- Summary: Economists analysed surveys of over 900,000 people from 1980 to 2011 and compared them with the advertising spending of the countries.
+- Finding: When spending rose, satisfaction fell a few years later. According to the authors, the business cycle and personal characteristics do not explain this. It remains a statistical association. The authors themselves write that the causal mechanism still needs to be uncovered.
 
 ### equity-005: Adfree Cities Mapping: Disproportionate Concentration of Outdoor Advertising in Socially Disadvantaged Neighborhoods (2023)
 
@@ -2065,9 +2068,9 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2025
 - Source type: peer-reviewed
 - File: data/health/health-018.md
-- Sources: https://pubmed.ncbi.nlm.nih.gov/39778813/ ; https://research-repository.uwa.edu.au/en/publications/childrens-views-on-outdoor-advertising-of-unhealthy-food-and-beve/ ; https://www.semanticscholar.org/paper/Children%27s-views-on-outdoor-advertising-of-food-and-Francis-Ross/09320a76aa0b3def292f95377f5c6f7a7085b1b8
+- Sources: https://pubmed.ncbi.nlm.nih.gov/39778813/ ; https://ro.ecu.edu.au/ecuworks2022-2026/5643 ; https://research-repository.uwa.edu.au/en/publications/childrens-views-on-outdoor-advertising-of-unhealthy-food-and-beve/ ; https://www.semanticscholar.org/paper/Children%27s-views-on-outdoor-advertising-of-food-and-Francis-Ross/09320a76aa0b3def292f95377f5c6f7a7085b1b8
 - Summary: A 2025 Appetite study examined children's views on outdoor advertising for unhealthy food and beverages near schools. Participants were aware of such advertising and many reported that it affected food preferences and diet.
-- Finding: This is qualitative and perception-based evidence, not an EMA causal study. The robust finding is that children notice unhealthy outdoor food and beverage advertising around schools, regard it as ethically problematic, and support restrictions such as limiting ads near school precincts or on public transport.
+- Finding: In seven group discussions, 47 children aged 10 to 16 in Perth (Australia) gave their views. Their schools were in areas with a lot of unhealthy advertising. Many said the advertising influences what they want to eat. Many found it wrong near schools. These are statements by the children, not a measurement of the effect.
 
 ### health-019: UK HFSS rules contain brand-advertising exemption — product advertising is restricted while brand advertising remains an avoidance form
 
@@ -2113,16 +2116,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: In document 22/9057 of August 2022 the Hamburg Senate passed on consumption figures supplied by DSM/Ströer and Wall. They describe practical operation and are not measurements by the city.
 - Finding: Digital units with a screen of 2 to 3.25 m² use 2,300 to 9,000 kWh a year, those with 9 m² 8,000 to 20,000 kWh. For a City Light Board the answer gives 2,500 to 3,700 kWh. A small digital unit equals 1.2 to 4.7 one-person households according to the document. The campaigns Hamburg and Berlin Werbefrei calculate about 15,000 kWh for small two-sided units in continuous operation. The two figures can only be compared if the number of screens and operating hours are known.
 
-### env-017: WHO/UNITAR 2024: Global E-Waste Reaches 62 Million Tonnes — Only 22.3% Recycled, Uncontrolled Disposal Releases up to 1,000 Toxic Substances
+### env-017: UN report 2024: 62 million tonnes of e-waste worldwide, only 22.3% documented as properly collected and recycled
 
 - Category: environment
-- Impact score: 9
+- Impact score: 6
 - Year: 2024
 - Source type: un_report
 - File: data/environment/env-017.md
-- Sources: https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling ; https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)
-- Summary: The Global E-Waste Monitor 2024 (UNITAR/UNU) documents: globally, 62 million tonnes of e-waste were generated in 2022 — an increase of 82% since 2010, growing five times faster than documented recycling. Only 22.3% is formally and safely disposed of. According to WHO, improper disposal releases up to 1,000 different pollutants, including neurotoxins such as lead. DOOH displays — with a service life of 3–8 years — are a directly affected segment.
-- Finding: 62 million tonnes of e-waste globally (2022); forecast for 2030: 82 million tonnes. Only 22.3% formally collected and safely recycled (2022). Uncontrolled disposal releases up to 1,000 chemicals, including lead, mercury, cadmium, brominated flame retardants. Plastics in e-waste: decomposition time up to 1 million years. Metals: aluminum 50–500 years, rare earths practically non-degradable. Annual increase: 2.6 million tonnes per year.
+- Sources: https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling ; https://www.itu.int/en/mediacentre/pages/pr-2024-03-20-e-waste-recycling.aspx ; https://www.eurekalert.org/news-releases/1037300 ; https://www.who.int/news-room/fact-sheets/detail/electronic-waste-(e-waste)
+- Summary: The Global E-waste Monitor by the UN bodies UNITAR and ITU puts e-waste for 2022 at 62 million tonnes. That is 82 per cent more than in 2010.
+- Finding: For 22.3 per cent, proper collection and recycling is documented. The rest is not automatically disposed of without control: 16 million tonnes alone were collected and recycled outside formal systems in richer countries. The report expects 82 million tonnes by 2030 and a rate of only 20 per cent.
 
 ### reg-036: Greenwashing Risk: Green-Roofed Bus Shelters Have Small Direct CO₂ Uptake While Ad Displays and Poster Changes Add Material Environmental Loads
 
@@ -2182,35 +2185,35 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### culture-005: Commercial signage can culturally devalue historic streetscapes; user-based controls improve perception
 
 - Category: culture
-- Impact score: 8
+- Impact score: 6
 - Year: 2007
 - Source type: grey-literature
 - File: data/culture/culture-005.md
 - Sources: https://discovery.ucl.ac.uk/10817/ ; https://researchportal.hw.ac.uk/en/publications/visual-pollution-advertising-signage-and-environmental-quality-3/
 - Summary: The dissertation examines commercial signage in historic city centres and asks how advertising and signage controls influence the perception of environmental quality. The focus is not on general advertising effects, but on historic streetscapes as a cultural asset.
-- Finding: Commercial signs can visually obscure or fragment historic facades, proportions and street-space qualities. Portella's empirical work shows that signage rules are not merely aesthetic detail questions: they influence whether users perceive historic street spaces as coherent, high-quality and culturally legible.
+- Finding: Portella surveyed users in Oxford (England) and in Gramado and Pelotas (Brazil). The subject is shop signs and their regulation in historic centres. The work shows how people perceive and rate streets with and without clear rules.
 
-### culture-006: Commercial signage can turn minority culture into a backdrop: language commodification in a Chinatown study
+### culture-006: Chinatown in Washington: chain stores use Chinese writing as decoration
 
 - Category: culture
-- Impact score: 8
+- Impact score: 5
 - Year: 2009
 - Source type: peer-reviewed
 - File: data/culture/culture-006.md
-- Sources: https://cir.nii.ac.jp/crid/1360302870439621632 ; https://www.semanticscholar.org/paper/Commodified-language-in-Chinatown%3A-A-contextualized-Leeman-Modan/b6601d79885bcb5d6eb26d560428e6b4608b101e
+- Sources: https://cir.nii.ac.jp/crid/1360302870439621632 ; https://edisciplinas.usp.br/pluginfile.php/4373337/mod_resource/content/1/01%20Chinatown%20LL.pdf ; https://www.semanticscholar.org/paper/Commodified-language-in-Chinatown%3A-A-contextualized-Leeman-Modan/b6601d79885bcb5d6eb26d560428e6b4608b101e
 - Summary: Leeman and Modan analyse Washington D.C.'s gentrified Chinatown as a linguistic landscape. They show that newer commercial chains frequently use Chinese characters as a design feature, even though target audiences and operators are not necessarily Chinese-speaking or locally rooted.
-- Finding: Language in public space is not neutral. Commercial signage can make minority culture visible but at the same time use it as a marketable atmosphere. In Chinatown, Chinese is partly turned into an aesthetic backdrop for consumption and place marketing, while the actual Chinese population and local businesses are displaced.
+- Finding: Many new shops belong to chains without Chinese owners. They use Chinese signs as design, for people who cannot read them. The researchers describe how writing and buildings together create a marketable place.
 
-### culture-007: Outdoor advertising in old towns is measurable as visual pollution that can overlay historic sense of place
+### culture-007: Gniezno 2024: advertising worsens the impression of well-kept old town houses, with poor façades it makes no difference
 
 - Category: culture
-- Impact score: 7
+- Impact score: 6
 - Year: 2024
 - Source type: peer-reviewed
 - File: data/culture/culture-007.md
-- Sources: https://www.nature.com/articles/s41598-024-56403-9
-- Summary: The Scientific Reports study examines visual pollution from outdoor advertising in a European old-town/inner-city area. It combines more objective assessment approaches and user perception to make advertising density and visual burden in the street space comparable.
-- Finding: Outdoor advertising is a central factor of visual pollution in the historic urban space studied. The robust point is not that every single advertisement destroys cultural heritage, but that advertising installations in old-town areas can measurably contribute to overlaying historic perception of place.
+- Sources: https://www.nature.com/articles/s41598-024-56403-9 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10937664
+- Summary: Researchers examined how advertising on buildings is perceived in the old town of Gniezno (Poland). They compared an inspection by experts with a survey.
+- Finding: The condition of the buildings mattered most. Pictures with and without advertising were rated clearly differently only for buildings with a good façade. With poor buildings the impression was weak with and without advertising. Both methods came to similar results.
 
 ### urban-010: Billboard impact on urban space openness can be quantified with 3D isovist and voxel methods
 
@@ -2219,14 +2222,14 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Year: 2021
 - Source type: peer-reviewed
 - File: data/urban/urban-010.md
-- Sources: https://api.crossref.org/works/10.3390/ijgi10100656
+- Sources: https://api.crossref.org/works/10.3390/ijgi10100656 ; https://agris.fao.org/search/ru/records/65df2dd863b8185d9cab5c58
 - Summary: The study develops a 3D isovist and voxel method to measure the visual influence of billboard infrastructure on landscape and urban space openness. It shifts assessment from a mere matter of taste to spatially quantifiable planning.
-- Finding: Billboards influence not only attention and aesthetics, but also the perceived visual volume of a place. The method shows that OOH infrastructure can be modelled as a measurable intervention in visibility, openness and visual landscape quality.
+- Finding: The author measured at 26 points in Lublin how much visible space billboards block. It was at least 4 per cent and in the most severe case up to 35 per cent.
 
-### culture-008: Commercial signs reflect and shape gentrification: Prenzlauer Berg study shows contested public space
+### culture-008: Prenzlauer Berg: shop signs, graffiti and protest slogans show the dispute over public space
 
 - Category: culture
-- Impact score: 8
+- Impact score: 6
 - Year: 2012
 - Source type: peer-reviewed
 - File: data/culture/culture-008.md
@@ -2234,16 +2237,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The study examines the sign landscape of Prenzlauer Berg after reunification: new shop and restaurant signs, upscale consumer offerings, graffiti and protest slogans appear together in the visible urban space.
 - Finding: Papen shows that commercial signage not only depicts change but also helps shape social and cultural transformation. The visible dominance of "posh shops" and trendy bars is connected with gentrification; at the same time, public space remains contested through graffiti, slogans and protest signs.
 
-### culture-009: Street advertising endangers local identity when not strictly tied to cultural features of place
+### culture-009: Japan study: outdoor advertising adapted to the place can support local identity
 
 - Category: culture
-- Impact score: 7
+- Impact score: 5
 - Year: 2023
 - Source type: peer-reviewed
 - File: data/culture/culture-009.md
-- Sources: https://convergencias.ipcb.pt/index.php/convergences/article/view/36
-- Summary: The case study compares street advertising in Kyoto, Osaka and Tokyo and shows that outdoor advertising touches different cultural and aesthetic preferences depending on the local context. This is precisely what makes visible that standardized global brand formats can weaken local identity if they are not strictly tied to place features, townscape rules and cultural sensitivity.
-- Finding: The authors analysed 180 advertising objects per city and found differing cultural patterns. Kyoto in particular shows that advertising restrictions and restrained design are necessary to protect historic urban aesthetics and local identity from visual homogenization. Brand adaptation thus appears not as a positive end in itself, but as a minimum requirement for damage limitation.
+- Sources: https://convergencias.ipcb.pt/index.php/convergences/article/view/36 ; https://link.springer.com/10.1007/978-3-030-89735-2_50
+- Summary: The authors compared outdoor advertising in Kyoto, Osaka and Tokyo. They examined 180 advertising objects per city.
+- Finding: The three cities show different cultural preferences in advertising. The authors conclude that adapted advertising can benefit both local identity and brands. They see globally uniform advertising as a problem.
 
 ### urban-011: Outdoor advertising becomes part of the urban relationship through spatial, temporal and interactive formats
 
@@ -2278,16 +2281,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The study mapped stationary outdoor advertising for cigarettes in six Boston neighbourhoods and examined its proximity to public schools. This examined a concrete exposure environment for children and adolescents.
 - Finding: Adolescents were heavily exposed to stationary tobacco outdoor advertising, especially near schools. Exposure was more intense in neighbourhoods with more children, a higher proportion of Black and Hispanic/Latino residents and lower socio-economic status. The authors conclude that protection from exposure is practically achievable only through removal from the community.
 
-### equity-006: NYC study: street-level advertising for consumable products is ubiquitous and varies by area demographics
+### equity-006: New York: advertising for consumer products is dense everywhere, the overall link with poverty is not established, but it is clear for tobacco and alcohol
 
 - Category: equity
-- Impact score: 8
+- Impact score: 6
 - Year: 2019
 - Source type: peer-reviewed
 - File: data/equity/equity-006.md
-- Sources: https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-7821-y ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2078248/
+- Sources: https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-019-7821-y ; https://pmc.ncbi.nlm.nih.gov/articles/PMC6864992 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC2078248/
 - Summary: The BMC Public Health study photographed stationary street-level advertising for consumable products along 953 retail-dense street segments in New York. Beverages, food, tobacco/ENDS and alcohol were among the products recorded.
-- Finding: The researchers documented 16,305 advertisements with 50,673 product images. Almost half of the product images fell into clearly unhealthy categories such as sugary drinks, confectionery, tobacco/ENDS and alcohol. Density varied by neighbourhood characteristics: in areas with a higher proportion of Black residents, product-image prevalence was higher; tobacco/ENDS images were significantly more frequent in high-poverty areas than in low-poverty areas.
+- Finding: The researchers counted 16,305 advertisements with 50,673 product images. Overall, density in poor areas was not demonstrably higher than in better-off areas. After adjusting for other characteristics it was about twice as high for tobacco and e-cigarettes, and about one and a half times as high for alcohol. There was also slightly more advertising where fewer adults have a school-leaving qualification.
 
 ### pol-019: Brussels/Molenbeek: JCDecaux billboard reportedly ran for 18 years without a permit
 
@@ -2325,22 +2328,22 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### safety-009: Czechia: thousands of illegal roadside billboards remain an enforcement problem despite safety bans
 
 - Category: safety
-- Impact score: 8
+- Impact score: 7
 - Year: 2023
-- Source type: government
+- Source type: investigative_journalism
 - File: data/safety/safety-009.md
-- Sources: https://english.radio.cz/illegal-billboard-owners-still-playing-cat-and-mouse-game-authorities-8793476 ; https://www.idnes.cz/praha/zpravy/nelegalni-bilbord-reklama-odstraneni-silnice-dalnice-silnicari-rsd.A250512_150203_domaci_lysa ; https://www.tyden.cz/kolem-silnic-jsou-tisice-nelegalnich-billboardu-obcas-i-kradou-elektrinu
+- Sources: https://english.radio.cz/illegal-billboard-owners-still-playing-cat-and-mouse-game-authorities-8793476 ; https://md.gov.cz/Media/Media-a-tiskove-zpravy/Z-dalnic-maji-podle-zakona-mizet-billboardy,-RSD-z?lang=en-GB ; https://english.radio.cz/node/8152257 ; https://www.idnes.cz/praha/zpravy/nelegalni-bilbord-reklama-odstraneni-silnice-dalnice-silnicari-rsd.A250512_150203_domaci_lysa ; https://www.tyden.cz/kolem-silnic-jsou-tisice-nelegalnich-billboardu-obcas-i-kradou-elektrinu
 - Summary: Since 2017, Czechia has banned billboards in the protection zones of motorways and first-class roads. Nevertheless, Radio Prague International reported that operators of illegal billboards played a "cat-and-mouse game" with authorities for years by relocating sites, concealing owners or not responding to requests.
 - Finding: According to Radio Prague, almost 5,000 illegal billboards were removed since the rule came into force, while new installations or relocated installations continued to cause problems. In 2025, Czech media additionally reported a case on the Prague Ring Road in which an illegal billboard was dismantled under police supervision and a presumably illegal power supply was discovered.
 
 ### reg-043: Lufthansa poster with climate slogan banned by the ASA as misleading environmental advertising
 
 - Category: regulation
-- Impact score: 8
+- Impact score: 7
 - Year: 2023
 - Source type: government
 - File: data/regulation/reg-043.md
-- Sources: https://www.asa.org.uk/rulings/deutsche-lufthansa-ag-a22-1169419-deutsche-lufthansa-ag.html ; https://www.theguardian.com/business/2023/mar/01/airline-green-adverts-banned-uk-lufthansa-asa
+- Sources: https://www.asa.org.uk/rulings/deutsche-lufthansa-ag-a22-1169419-deutsche-lufthansa-ag.html ; https://www.climatecasechart.com/document/asa-ruling-on-lufthansa_d37e ; https://www.theguardian.com/business/2023/mar/01/airline-green-adverts-banned-uk-lufthansa-asa
 - Summary: In 2023, the British Advertising Standards Authority banned a Lufthansa poster with the claim "Connecting the world. Protecting its future. #MakeChangeFly". The ASA examined on its own initiative whether the poster created a misleading impression about the environmental impact of flying.
 - Finding: The ASA decided that consumers could understand the claim as an environmental promise that Lufthansa had already taken substantial measures to render the net environmental impact of the business harmless. The authority found that aviation causes high CO₂ and non-CO₂ emissions and that many of the initiatives named by Lufthansa were only intended to take effect years or decades later. The poster breached rules on misleading advertising and environmental claims.
 

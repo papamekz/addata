@@ -22,6 +22,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Does outdoor advertising correlate with retail food purchases made by adolescents? (abstract)"
+    institution: "Athabasca University"
+    year: 2025
+    url: "https://pure.athabascau.ca/en/publications/does-outdoor-advertising-correlate-with-retail-food-purchases-mad/"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "A scoping review of outdoor food marketing: exposure, power and impacts on eating behaviour and health"
     institution: "PubMed Central / peer-reviewed"
     year: 2022

@@ -511,7 +511,7 @@ document.addEventListener('DOMContentLoaded', () => {
       c.country && [t('country'), c.country],
       c.finding_direction && [t('finding_direction'), t(`direction_${c.finding_direction}`)],
     ].filter(Boolean).map(([k, v]) => `${k}: ${v}`).join(' · ');
-    const auditKey = { needs_primary_source: 'audit_needs_source', duplicate: 'audit_duplicate' }[c.verification_status];
+    const auditKey = { needs_primary_source: 'audit_needs_source', unconfirmed: 'audit_unconfirmed', duplicate: 'audit_duplicate' }[c.verification_status];
     const auditNote = auditKey
       ? `<div class="modal-section"><div class="modal-section-label">${t('audit_label')}</div><p>${t(auditKey)}</p></div>`
       : '';

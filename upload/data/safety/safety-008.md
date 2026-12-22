@@ -1,8 +1,8 @@
 ---
 id: safety-008
-title: "EU-Kommission: Roadside-Werbung als signifikante Quelle für Fahrerablenkung identifiziert (2023)"
+title: "EU-Verkehrssicherheitsbericht 2023: Außenwerbung kann ablenken, der Nachweis eines höheren Unfallrisikos ist uneinheitlich"
 category: safety
-impact_score: 9
+impact_score: 8
 impact_type:
   - safety
   - cognitive
@@ -14,6 +14,20 @@ source:
   type: government
   independent: true
 corroborating_sources:
+  - title: "ADVERTS: Executive Summary"
+    institution: "CEDR (Conference of European Directors of Roads)"
+    year: 2018
+    url: "https://www.cedr.eu/download/other_public_files/research_programme/call_2016/call_2016_safety/adverts_results/ADVERTS-D1.2-Executive-Summary.pdf"
+    type: government
+    open_access: true
+    independent: true
+  - title: "Roadside advertising and crash risk (fact sheet)"
+    institution: "SWOV"
+    year: 2023
+    url: "https://www.swov.nl/en/node/17059"
+    type: government
+    open_access: true
+    independent: true
   - title: "Thematic reports"
     institution: "European Road Safety Observatory / European Commission"
     year: 2024
@@ -37,10 +51,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Ein thematischer Bericht der Europäischen Kommission zur Straßenverkehrssicherheit stuft Außenwerbung an Straßen als eine der relevanten externen Quellen für Fahrerablenkung ein.
+
+Das Europäische Observatorium für Straßenverkehrssicherheit veröffentlichte 2023 einen Bericht über Ablenkung am Steuer. Werbung am Straßenrand ist darin eine von mehreren Quellen.
 
 ## Kernbefund
-Der Bericht stellt fest, dass visuelle Reize außerhalb des Fahrzeugs, insbesondere (digitale) Werbetafeln, die Aufmerksamkeit der Fahrer signifikant von der Fahraufgabe ablenken können. Die zunehmende Komplexität und Dynamik von digitalen Anzeigen (DOOH) verstärken diesen Effekt, da sie darauf ausgelegt sind, den Blick aktiv einzufangen. Studien zeigen, dass Fahrer in der Nähe solcher Anlagen längere Blickabwendungen von der Fahrbahn aufweisen, was das Unfallrisiko messbar erhöht. Die EU-Kommission empfiehlt daher eine strengere Regulierung der Standorte und der Gestaltung von Roadside-Werbung.
+
+Lange Blicke weg von der Straße erhöhen das Unfallrisiko deutlich. Ob Werbetafeln direkt zu mehr Unfällen führen, ist weniger klar. Eine Übersicht des niederländischen Instituts SWOV fand nur zwei ausreichend gute Studien: Eine zeigte ein höheres Risiko bei digitalen Tafeln, die andere keinen Effekt. Der europäische Straßenverband CEDR warnt, aus unklaren Unfalldaten dürfe man nicht schließen, dass die Tafeln sicher sind. Der Bericht gibt nicht die offizielle Haltung der EU-Kommission wieder.
 
 ## Relevanz für Außenwerbung
-Während die Industrie oft behauptet, ihre Anlagen seien sicher, bestätigt dieser offizielle EU-Bericht, dass die kommerzielle Nutzung des Sichtfeldes von Autofahrern ein systematisches Sicherheitsrisiko im Straßenverkehr darstellt.
+
+Für Genehmigungen zählt vor allem der Standort: nicht an Kreuzungen, nicht neben Verkehrszeichen, keine bewegten Bilder und kein schneller Wechsel.

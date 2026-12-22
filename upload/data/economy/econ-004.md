@@ -1,9 +1,9 @@
 ---
 id: econ-004
-title: "Höhere Ungleichheit führt zu mehr Status-Konsum — Werbung nutzt diesen Mechanismus gezielt aus"
+title: "Experimente: Mehr Gleichheit senkt Neid, kann aber sichtbaren Statuskonsum bei Ärmeren sogar erhöhen"
 category: economy
 subcategory: conspicuous-consumption
-impact_score: 7
+impact_score: 3
 impact_type:
   - economic
   - social
@@ -19,6 +19,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Getting Ahead of the Joneses: When Equality Increases Conspicuous Consumption among Bottom-Tier Consumers"
+    institution: "Journal of Consumer Research"
+    year: 2011
+    url: "https://repub.eur.nl/pub/22483"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Income inequality, status consumption and status anxiety: An exploratory review"
     institution: "ScienceDirect"
     year: 2022
@@ -46,12 +53,12 @@ languages:
 
 ## Zusammenfassung
 
-Wharton-Forschungsstudie zur Wirkung von Einkommensungleichheit auf sichtbaren und unsichtbaren Konsum. Zeigt, dass höhere Ungleichheit zu mehr ostentativer (sichtbarer) Statuskonsumption führt — genau das, was Außenwerbung für hochpreisige Güter anreizt.
+Nailya Ordabayeva und Pierre Chandon untersuchten in fünf Experimenten, wie Ungleichheit das Kaufverhalten am unteren Ende beeinflusst.
 
 ## Kernbefund
 
-Höhere Ungleichheit erhöht Statussignaling-Konsum (conspicuous consumption). Werbung für Luxusgüter und Statusprodukte im öffentlichen Raum nutzt und verstärkt diesen Mechanismus gezielt — sie richtet sich an alle Einkommensgruppen und erzeugt soziale Vergleichsprozesse, die zu irrationalen Kaufentscheidungen führen.
+Mehr Gleichheit macht Menschen unten zufriedener. Geht es um den eigenen Rang, kaufen sie bei mehr Gleichheit aber mehr sichtbare Statusprodukte, weil sie damit leichter andere überholen. Um Werbung geht es in der Arbeit nicht.
 
 ## Relevanz für Außenwerbung
 
-Außenwerbung für Premium- und Statusgüter ist im öffentlichen Raum besonders wirkungsvoll, da sie alle Bevölkerungsschichten erreicht und soziale Vergleiche in einem Kontext erzeugt, in dem Armut und Reichtum direkt aufeinandertreffen.
+Für Aussagen zu Außenwerbung ist der Eintrag nicht geeignet.

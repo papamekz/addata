@@ -3,7 +3,7 @@ id: psych-010
 title: "Frontiers-Review 2025: 95 Studien verknüpfen Werbung mit negativer Selbstwahrnehmung und Körperbildschäden bei Frauen"
 category: psychology
 subcategory: body-image
-impact_score: 8
+impact_score: 7
 impact_type:
   - psychological
   - health

@@ -7,7 +7,8 @@
     "corrected": "Claim was revised during audit because the previous wording was too broad or inaccurate.",
     "needs_primary_source": "Claim is plausible but should be strengthened with a primary official source.",
     "source_critique": "The cited source is not independent; the claim is retained only because it critiques or documents that source's own statement/allegation.",
-    "duplicate": "Same source and finding as the record named in duplicate_of. Kept so existing IDs keep resolving; do not count it separately."
+    "duplicate": "Same source and finding as the record named in duplicate_of. Kept so existing IDs keep resolving; do not count it separately.",
+    "unconfirmed": "Entry text was read and its wording is limited to what the listed source can support, but the source itself was not opened or confirmed by a second source in this audit."
   },
   "claims": {
     "health-015": {
@@ -768,6 +769,410 @@
       "checked": "2026-12-22",
       "source_checked": "Schumer, IAPP, AP (search text)",
       "note": "„Massenüberwachung“ gestrichen, Gegenposition des Unternehmens ergänzt, Ausgang als offen gekennzeichnet."
+    },
+    "env-003": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "OSTI, UC3M (search text)",
+      "note": "Zahlen bestätigt (Mittelwert 106 TWh und 60 Mio. t CO2e für 2016). Wichtigkeit gesenkt, weil es um Online-Werbung geht."
+    },
+    "env-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "EurekAlert, Scientific American (search text)",
+      "note": "Wert von 6 % durch die Science-Studie ersetzt. „Erheblicher Anteil“ der Werbung und Krebsrisiko waren hier nicht belegt."
+    },
+    "env-007": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "ANL Bayern, ORF, idw (search text)",
+      "note": "„Bestätigt“ und „maßgeblich“ waren zu stark: Die Quelle nennt offene Fragen und stellt die Ursache als Frage."
+    },
+    "env-008": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Guardian/Yahoo, Independent/Yahoo (search text)",
+      "note": "Kampagnenbericht als solcher gekennzeichnet, Gegenposition ergänzt, „aktiver Treiber der Klimakrise“ gestrichen."
+    },
+    "env-009": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "LANUV Fachbericht 113, LANUV-Info 42 (search text)",
+      "note": "Aussage, das Amt benenne DOOH und Werbung als Treiber, war nicht belegt und wurde entfernt."
+    },
+    "env-015": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Otto Brenner Stiftung, taz, idw (search text)",
+      "note": "Zahlen bestätigt, Maßstab erklärt. Klargestellt: Meinung der Forscher, kein Urteil, keine Außenwerbung."
+    },
+    "env-017": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "ITU, UNITAR, EurekAlert (search text)",
+      "note": "Zahlen bestätigt. Falscher Schluss „über 75 % unkontrolliert“ und widersprüchliche Lebensdauern der Bildschirme gestrichen."
+    },
+    "safety-008": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "SWOV, CEDR, ERSO (search text)",
+      "note": "Zwei falsche Aussagen entfernt: ein „messbar“ höheres Unfallrisiko und eine Empfehlung der EU-Kommission."
+    },
+    "safety-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "SWOV, TxDOT/CTR (search text)",
+      "note": "Allgemeine Aussage zur „Signalmaskierung“ durch konkrete Befunde ersetzt; Pauschalurteil gestrichen."
+    },
+    "health-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "PMC9330687, Open University, Liverpool Repository (search text)",
+      "note": "Titel behauptete das Gegenteil der Quelle („ebenso stark wie TV“). Berichtigt."
+    },
+    "health-007": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Lebensmittel Praxis, Hochschule Darmstadt (search text)",
+      "note": "Zahl berichtigt: bis zu 50 Euro, nicht mehr als 50 Euro. Wichtigkeit gesenkt, weil kein Bezug zu Außenwerbung besteht."
+    },
+    "health-012": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "University of Florida, EUCAM (search text)",
+      "note": "Befund bestätigt; ergänzt, dass vor allem Ladenschilder gezählt wurden."
+    },
+    "health-013": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "NIHR ARC-GM (search text)",
+      "note": "Durch eine zweite Auswertung bestätigt (NIHR ARC). Kein Nachweis speziell für Außenwerbung."
+    },
+    "health-017": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "ZAW, AOK (search text)",
+      "note": "Ausgang ergänzt: Das Gesetz ist gescheitert."
+    },
+    "res-002": {
+      "status": "source_critique",
+      "checked": "2026-12-22",
+      "source_checked": "WEAll, Leeds Now (search text)",
+      "note": "„Gemessen“ war falsch, die Zahlen für Leeds sind widersprüchlich."
+    },
+    "res-003": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": "env-016",
+      "note": "Gleicher Vorgang wie env-016. Bitte env-016 zitieren.",
+      "duplicate_of": "env-016"
+    },
+    "res-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "CORDIS (search text)",
+      "note": "Konkrete Zahlen aus der Projektseite ergänzt und als grobe Schätzung eingeordnet."
+    },
+    "res-006": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": "EPA HERO (search text)",
+      "note": "Übertragung allgemeiner Druckdaten auf Plakate war nicht belegt."
+    },
+    "res-007": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "EconPapers, IDEAS (search text)",
+      "note": "Studie bestätigt (Journal of Urban Economics). Klargestellt: Befragung, kein gemessener Schaden. Beträge nur aus der bisherigen Quelle."
+    },
+    "alt-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Fondation Terre Solidaire, Graphiline, ibicity (search text)",
+      "note": "Fehlte: Werbung an Haltestellen läuft weiter, Vertrag bis 2031."
+    },
+    "alt-002": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Prefeitura de São Paulo, JCDecaux (search text)",
+      "note": "Kernaussage war falsch und wurde umgekehrt. Vergleich indirekter Kosten ohne Beleg gestrichen."
+    },
+    "alt-003": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "AFP/Jordan Times, Irish Times, Gulf News (search text)",
+      "note": "Ablauf bestätigt, Finanzierung ergänzt, „massive Heilwirkung“ gestrichen."
+    },
+    "urban-001": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Gleiche Arbeit wie culture-005 (Dissertation und Buch). Aussagen zur Lebensqualität gingen zu weit.",
+      "duplicate_of": "culture-005"
+    },
+    "urban-002": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "AMiner (search text)",
+      "note": "Studie bestätigt. Vorwürfe gegen die Branche und „unmöglich“ gestrichen."
+    },
+    "urban-005": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "MDPI, DOAJ (search text)",
+      "note": "„Konsistente negative Auswirkungen“ und „Haupttreiber“ waren überzogen; fehlende Definition ergänzt."
+    },
+    "urban-010": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "AGRIS, MDPI (search text)",
+      "note": "Methode bestätigt, Zahlen ergänzt."
+    },
+    "econ-003": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Zentrale Aussage zur Werbung nicht belegt."
+    },
+    "econ-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Erasmus Repository, INSEAD, Wharton (search text)",
+      "note": "Befund war umgekehrt wiedergegeben. Berichtigt."
+    },
+    "eco-005": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Marketing Week, Outsmart/Nielsen, Statista (search text)",
+      "note": "Kernaussage war falsch: Autos und Airlines dominieren die Ausgaben nicht. Durch Branchendaten ersetzt."
+    },
+    "eco-006": {
+      "status": "source_critique",
+      "checked": "2026-12-22",
+      "source_checked": "The Drum, ISBA, Advertising Association (search text)",
+      "note": "Als Kampagnenrechnung gekennzeichnet, Kritik ergänzt, „systemisches Greenwashing“ gestrichen."
+    },
+    "psych-011": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Warwick, CEPR, WEF (search text)",
+      "note": "Befund bestätigt. Behauptete „besondere Rolle“ der Außenwerbung stand nicht in der Studie."
+    },
+    "psych-010": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Frontiers in Psychology (search text)",
+      "note": "Übersicht und Zahl von 95 Studien bestätigt. Kein Nachweis speziell für Außenwerbung."
+    },
+    "health-002": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "PMC11915500, Athabasca University (search text)",
+      "note": "Befund bestätigt: geringer Einfluss, Einstellungen und Herkunft zählen mehr."
+    },
+    "health-010": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Stadt Düsseldorf, Wolters Kluwer (search text)",
+      "note": "Rechtslage bestätigt (§ 99 SchulG NRW). Reichweite klargestellt: gilt in der Schule."
+    },
+    "health-018": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "ECU, UWA (search text)",
+      "note": "Studie bestätigt, Teilnehmerzahl ergänzt."
+    },
+    "culture-005": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "UCL Discovery, CORE (search text)",
+      "note": "Arbeit und Untersuchungsorte bestätigt."
+    },
+    "culture-006": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "USP, scite (search text)",
+      "note": "Befund bestätigt. Aussage zur Verdrängung abgeschwächt, Bezug zu Werbetafeln gestrichen."
+    },
+    "culture-007": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Scientific Reports, PubMed, DOAJ (search text)",
+      "note": "Eintrag nannte Werbung den „zentralen Faktor“. Die Studie nennt vor allem den Zustand der Häuser."
+    },
+    "culture-008": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Lancaster University, FU Berlin (search text)",
+      "note": "Studie bestätigt. Bezug auf Außenwerbung eingegrenzt."
+    },
+    "culture-009": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Springer, IPCB, DOAJ (search text)",
+      "note": "Aussage der Quelle war ins Gegenteil verkehrt. Berichtigt."
+    },
+    "reg-031": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Ashurst, KPMG, CMS (search text)",
+      "note": "Rechtslage bestätigt, erste Geldbuße ergänzt."
+    },
+    "reg-043": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "ASA, Climate Litigation Database (search text)",
+      "note": "Entscheidung vom 1. März 2023 bestätigt."
+    },
+    "equity-006": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "PMC6864992, BMC Tabelle 3 (search text)",
+      "note": "Fehlte: Der Hauptzusammenhang mit Armut war statistisch nicht gesichert."
+    },
+    "safety-009": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Radio Prague, tschechisches Verkehrsministerium (search text)",
+      "note": "Verbot und Zahl der entfernten Tafeln bestätigt. Quellenart berichtigt: Radio, nicht Behörde."
+    },
+    "reg-009": {
+      "status": "source_critique",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Kampagnenaussage als solche gekennzeichnet, Vorwürfe ohne Beleg gestrichen."
+    },
+    "alt-004": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "culture-003": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "culture-004": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "econ-001": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "env-011": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "env-012": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "env-013": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "health-022": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "pol-019": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Suche brachte keine zweite Bestätigung. Beruht auf zwei belgischen Medienberichten."
+    },
+    "pol-021": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Suche brachte keine zweite Bestätigung. Beruht auf einer Recherche von BIRN."
+    },
+    "psych-003": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "psych-006": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "reg-008": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "reg-013": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "reg-017": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "reg-036": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "reg-041": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Der Streit um die Tafeln und der Widerstand mehrerer Gemeinden sind bestätigt (Brussels Times). Die Streichung von 26 Bildschirmen fand sich nur in der angegebenen Quelle."
+    },
+    "safety-005": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "urban-004": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "urban-009": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "urban-011": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+    },
+    "urban-012": {
+      "status": "unconfirmed",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
     }
   }
 }

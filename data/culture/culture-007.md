@@ -1,9 +1,9 @@
 ---
 id: culture-007
-title: "Outdoor-Werbung in Altstadtbereichen ist als visuelle Verschmutzung messbar und kann historische Ortswahrnehmung überlagern"
+title: "Gniezno 2024: Werbung verschlechtert den Eindruck gepflegter Altstadthäuser, bei schlechten Fassaden macht sie keinen Unterschied"
 category: culture
 subcategory: old-town-visual-pollution
-impact_score: 7
+impact_score: 6
 impact_type:
   - cultural
   - environmental
@@ -22,6 +22,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Urban visual pollution: comparison of two ways of evaluation (full text)"
+    institution: "Scientific Reports"
+    year: 2024
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937664"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - old-town
@@ -36,12 +44,12 @@ languages:
 
 ## Zusammenfassung
 
-Die Scientific-Reports-Studie untersucht visuelle Verschmutzung durch Außenwerbung in einem europäischen Altstadt-/Innenstadtbereich. Sie kombiniert objektivere Bewertungsansätze und Nutzerwahrnehmung, um Werbedichte und visuelle Belastung im Straßenraum vergleichbar zu machen.
+Forscher prüften in der Altstadt von Gniezno (Polen), wie Werbung an Häusern wahrgenommen wird. Sie verglichen eine Begehung durch Fachleute mit einer Umfrage.
 
 ## Kernbefund
 
-Outdoor Advertising ist im untersuchten historischen Stadtraum ein zentraler Faktor visueller Verschmutzung. Der belastbare Punkt ist nicht, dass jede einzelne Anzeige Kulturerbe zerstört, sondern dass Werbeanlagen in Altstadtbereichen quantifizierbar zur Überlagerung historischer Ortswahrnehmung beitragen können.
+Am stärksten zählte der Zustand der Häuser. Bilder mit und ohne Werbung wurden nur bei Häusern mit guter Fassade deutlich unterschiedlich bewertet. Bei schlechten Gebäuden war der Eindruck mit und ohne Werbung schwach. Beide Verfahren kamen zu ähnlichen Ergebnissen.
 
 ## Relevanz für Außenwerbung
 
-Dieser Claim ergänzt den UNESCO-/Heritage-Claim um empirische Messbarkeit: Kultur- und Altstadtargumente müssen nicht nur normativ geführt werden. Werbeflächen können als konkrete visuelle Störquellen in historischen Sichtbeziehungen und Straßenräumen erfasst und reguliert werden.
+Regeln für Werbung lohnen sich vor allem an gut erhaltenen Fassaden. Eine Umfrage kann dafür eine teure Begehung ersetzen.

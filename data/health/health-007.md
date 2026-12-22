@@ -1,9 +1,9 @@
 ---
 id: health-007
-title: "50 % der Jugendlichen in Deutschland kauften Produkte aufgrund von Influencer-Werbung"
+title: "Deutschland 2023: Etwa die Hälfte der befragten Jugendlichen kaufte schon Produkte, für die Influencer warben"
 category: health
 subcategory: youth-marketing
-impact_score: 7
+impact_score: 3
 impact_type:
   - psychological
   - economic
@@ -19,6 +19,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Influencer-Marketing: Druck ohne Kontrolle"
+    institution: "Lebensmittel Praxis"
+    year: 2024
+    url: "https://lebensmittelpraxis.de/handel-aktuell/social-media/39432-influencer-marketing-druck-ohne-kontrolle.html"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "Influencer verleiten Jugendliche erfolgreich zum Kauf"
     institution: "Tagesspiegel"
     year: 2024
@@ -45,9 +52,8 @@ DFG-gefördertes FAIR-Projekt (Fraunhofer ISI, Hochschule Darmstadt, Universitä
 
 ## Kernbefund
 
-Etwa 50 % der befragten Jugendlichen hatten Produkte gekauft, die von Influencern beworben wurden. Über die Hälfte hatte innerhalb von 6 Monaten mehr als 50 Euro für von Influencern beworbene Produkte ausgegeben. Jugendliche sind besonders vulnerabel durch intensive Social-Media-Nutzung und weniger entwickelte Werberkenntniskompetenz.
+Fraunhofer ISI, Hochschule Darmstadt und Universität Mannheim befragten 1.007 Jugendliche. Rund die Hälfte hatte schon einmal ein beworbenes Produkt gekauft. Mehr als die Hälfte gab dafür in sechs Monaten bis zu 50 Euro aus.
 
 ## Relevanz für Außenwerbung
 
-Influencer-Marketing und Außenwerbung sind Teil desselben Werbesystems. Beide nutzen ähnliche psychologische Mechanismen (parasoziale Beziehungen, Aufmerksamkeitsfang, Statusappelle). Die Vulnerabilität Jugendlicher gegenüber Werbebotschaften im öffentlichen Raum ist analog zu ihrer Anfälligkeit für Influencer-Marketing.
-
+Die Befragung betrifft Influencer in sozialen Netzwerken. Zu Plakaten und Bildschirmen im Stadtraum sagt sie nichts aus.

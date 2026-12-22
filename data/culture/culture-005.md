@@ -3,7 +3,7 @@ id: culture-005
 title: "Kommerzielle Beschilderung kann historische Straßenbilder kulturell entwerten; nutzerbasierte Signage-Kontrollen verbessern die Wahrnehmung"
 category: culture
 subcategory: heritage-streetscape
-impact_score: 8
+impact_score: 6
 impact_type:
   - cultural
   - urban
@@ -44,8 +44,8 @@ Die Dissertation untersucht kommerzielle Beschilderung in historischen Stadtzent
 
 ## Kernbefund
 
-Kommerzielle Zeichen können historische Fassaden, Proportionen und Straßenraumqualitäten visuell überdecken oder fragmentieren. Portellas empirische Arbeit zeigt, dass Signage-Regeln nicht nur ästhetische Detailfragen sind: Sie beeinflussen, ob Nutzer historische Straßenräume als kohärent, hochwertig und kulturell lesbar wahrnehmen.
+Portella befragte Nutzer in Oxford (England) sowie Gramado und Pelotas (Brasilien). Es geht um Ladenschilder und ihre Regeln in historischen Zentren. Die Arbeit zeigt, wie Menschen Straßen mit und ohne klare Regeln wahrnehmen und bewerten.
 
 ## Relevanz für Außenwerbung
 
-Für OOH/DOOH in Altstädten und Denkmalbereichen ist das ein eigenständiger Kultur-Claim: Werbeflächen können den historischen Charakter eines Ortes schwächen, auch wenn sie technisch legal oder wirtschaftlich attraktiv sind. Kommunen sollten Signage-Kontrollen deshalb als Kultur- und Stadtbildschutz behandeln, nicht nur als Designgeschmack.
+Die Arbeit stützt einheitliche Gestaltungsregeln in Altstädten. Große Werbeanlagen waren nicht ihr Schwerpunkt.

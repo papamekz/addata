@@ -1,9 +1,9 @@
 ---
 id: culture-009
-title: "Straßenwerbung gefährdet lokale Identität, wenn sie nicht streng an kulturelle Ortsmerkmale gebunden wird"
+title: "Japan-Studie: Außenwerbung, die sich an den Ort anpasst, kann lokale Identität stützen"
 category: culture
 subcategory: local-identity
-impact_score: 7
+impact_score: 5
 impact_type:
   - cultural
   - urban
@@ -20,6 +20,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Outdoor advertising in Kyoto, Osaka and Tokyo (chapter abstract)"
+    institution: "Springer"
+    year: 2022
+    url: "https://link.springer.com/10.1007/978-3-030-89735-2_50"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - local-identity
@@ -36,12 +44,12 @@ languages:
 
 ## Zusammenfassung
 
-Die Fallstudie vergleicht Straßenwerbung in Kyoto, Osaka und Tokyo und zeigt, dass Außenwerbung je nach lokalem Kontext unterschiedliche kulturelle und ästhetische Präferenzen berührt. Gerade dadurch wird sichtbar, dass standardisierte globale Markenformate lokale Identität schwächen können, wenn sie nicht streng an Ortsmerkmale, Stadtbildregeln und kulturelle Sensibilität gebunden werden.
+Die Autoren verglichen Außenwerbung in Kyoto, Osaka und Tokio. Je Stadt untersuchten sie 180 Werbeobjekte.
 
 ## Kernbefund
 
-Die Autoren analysierten je Stadt 180 Werbeobjekte und fanden unterschiedliche kulturelle Muster. Besonders Kyoto zeigt, dass Werberestriktionen und gedämpfte Gestaltung nötig sind, um historische Stadtästhetik und lokale Identität vor visueller Vereinheitlichung zu schützen. Markenadaption erscheint damit nicht als positiver Selbstzweck, sondern als Mindestanforderung zur Schadensbegrenzung.
+Die drei Städte zeigen unterschiedliche kulturelle Vorlieben in der Werbung. Die Autoren schließen daraus, dass angepasste Werbung der lokalen Identität und den Marken nützen kann. Weltweit gleiche Werbung sehen sie als Problem.
 
 ## Relevanz für Außenwerbung
 
-Der Claim ergänzt die Homogenisierungs-Claims im Datensatz: Außenwerbung wird besonders problematisch, wenn globale Markenlogiken lokale Gestaltungsregeln verdrängen. Entscheidend ist, ob Werbeinfrastruktur begrenzt und kulturell kontrolliert wird; ohne solche Kontrolle macht sie Orte leichter austauschbar.
+Der Befund spricht für örtliche Gestaltungsregeln wie in Kyoto, nicht für ein Verbot.

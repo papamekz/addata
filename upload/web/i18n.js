@@ -17,6 +17,7 @@ const TRANSLATIONS = {
     direction_regulatory:'Rechtslage',
     audit_label:        'Prüfhinweis',
     audit_needs_source: 'Dieser Eintrag ist noch nicht an einer Primärquelle belegt. Nicht als Beleg zitieren.',
+    audit_unconfirmed:  'Text gelesen, Quelle aber noch nicht bestätigt. Vor dem Zitieren die Quelle öffnen.',
     audit_duplicate:    'Doppelter Eintrag: gleiche Quelle und gleicher Befund wie ein anderer Datensatz. Nicht mitzählen.',
     impact_label:       'Impact',
     severity_critical:  'KRITISCH',
@@ -54,7 +55,7 @@ const TRANSLATIONS = {
     info_use_3_title:   'Qualität prüfen',
     info_use_3_text:    'Bei rechtlichen, finanziellen oder politischen Aussagen DATA_QUALITY.md, SOURCES_POLICY.md und die URL-Quellen gegenprüfen.',
     info_status_head:   'Release-Status',
-    info_status_text:   'Stand Dezember 2026: 63 Einträge haben nur eine Quellen-URL, 20 warten auf eine Primärquelle, 10 sind als Dubletten markiert.',
+    info_status_text:   'Stand Dezember 2026: 56 Einträge haben nur eine Quellen-URL, 22 warten auf eine Primärquelle, bei 22 ist die Quelle noch nicht bestätigt, 12 sind als Dubletten markiert.',
     content_lang_note:  'Inhalt auf Deutsch',
 
     privacy_html: `
@@ -117,6 +118,7 @@ const TRANSLATIONS = {
     direction_regulatory:'legal status',
     audit_label:        'Audit note',
     audit_needs_source: 'This record is not yet backed by a primary source. Do not cite it as evidence.',
+    audit_unconfirmed:  'Text read, but the source is not yet confirmed. Open the source before citing.',
     audit_duplicate:    'Duplicate: same source and finding as another record. Do not count it separately.',
     impact_label:       'Impact',
     severity_critical:  'CRITICAL',
@@ -154,7 +156,7 @@ const TRANSLATIONS = {
     info_use_3_title:   'Check quality',
     info_use_3_text:    'For legal, financial, or policy use, check DATA_QUALITY.md, SOURCES_POLICY.md, and original source URLs.',
     info_status_head:   'Release Status',
-    info_status_text:   'As of December 2026: 63 records have only one source URL, 20 await a primary source, 10 are marked as duplicates.',
+    info_status_text:   'As of December 2026: 56 records have only one source URL, 22 await a primary source, for 22 the source is not yet confirmed, 12 are marked as duplicates.',
     content_lang_note:  'Content in German',
 
     privacy_html: `

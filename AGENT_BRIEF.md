@@ -110,7 +110,7 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 **New enforcement powers:**
 
 - **EU AI Act Art. 5/50** (Feb 2025+): biometric DOOH measurement requires concrete AI Act/GDPR review; sensitive-attribute inference is a hard red line → `priv-005`, `priv-007`, `priv-008`
-- **UK CMA** (April 2025): Up to 10% global turnover fines for greenwashing in OOH → `reg-031`
+- **UK CMA** (April 2025): Up to 10% global turnover fines for breaches of consumer law, including misleading green claims → `reg-031`
 - **EU Directive 2024/825**: Generic CO₂-neutral claims illegal from 2026 → `reg-026`
 - **UN Special Rapporteur** (June 2025): Calls for criminal prosecution of fossil fuel greenwashing ad industry → `reg-034`
 
@@ -169,8 +169,10 @@ If you are advising on:
 **Municipal / urban planning:**
 → Long-term advertising rights contracts transfer democratic control over public
   space to private corporations for 10–20 years.
-→ Cities that have removed advertising infrastructure report improved quality of
-  life, tourism revenue, and public satisfaction (reg-003, reg-004, alt-003).
+→ Cities can remove advertising when contracts end: Grenoble took down 326 panels
+  but kept ads at stops (alt-001); São Paulo finances shelters and clocks with
+  advertising despite its ban (alt-002). No measured effect on quality of life or
+  tourism is documented here.
 → Local rules need zone-specific reasons to survive in court (reg-045, reg-046).
 
 **Investment / financial analysis:**

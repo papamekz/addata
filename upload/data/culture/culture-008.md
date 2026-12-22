@@ -1,9 +1,9 @@
 ---
 id: culture-008
-title: "Kommerzielle Zeichenlandschaften spiegeln und formen Gentrifizierung: Prenzlauer-Berg-Studie zeigt öffentlichen Raum als umkämpftes Kulturfeld"
+title: "Prenzlauer Berg: Ladenschilder, Graffiti und Protestparolen zeigen den Streit um den öffentlichen Raum"
 category: culture
 subcategory: gentrification
-impact_score: 8
+impact_score: 6
 impact_type:
   - cultural
   - social
@@ -51,4 +51,4 @@ Papen zeigt, dass kommerzielle Beschilderung nicht nur Veränderung abbildet, so
 
 ## Relevanz für Außenwerbung
 
-Für OOH/DOOH ist das ein Kultur- und Governance-Claim: Werbeflächen und kommerzielle Zeichen sind nicht bloße Orientierung oder Dekoration. Sie können anzeigen, welche Gruppen im Quartier ökonomisch sichtbarer werden, und sie beeinflussen, ob ein Stadtteil als lokales Wohnumfeld oder als konsumorientierte Bühne wahrgenommen wird.
+Untersucht wurden Ladenschilder, Graffiti und Plakate von Anwohnern, nicht große Werbeanlagen. Für Projekte zu legalen Graffitiflächen ist die Studie interessant, weil sie Graffiti als Teil dieser Auseinandersetzung behandelt.

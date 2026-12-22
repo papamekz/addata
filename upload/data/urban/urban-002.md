@@ -1,6 +1,6 @@
 ---
 id: urban-002
-title: "Außenwerbung ist messbare Quelle visueller Verschmutzung — Städte haben keine Regulierungsmethodik"
+title: "Lublin 2016: Visuelle Verschmutzung durch Werbung lässt sich messen, indem man sichtbare Tafeln zählt und Menschen befragt"
 category: urban
 subcategory: visual-pollution
 impact_score: 7
@@ -23,6 +23,13 @@ source:
   open_access: false
   independent: true
 corroborating_sources:
+  - title: "Measuring visual pollution by outdoor advertisements in an urban street (abstract)"
+    institution: "AMiner / IJGIS"
+    year: 2016
+    url: "https://www.aminer.org/pub/573695596e3b12023e482271/measuring-visual-pollution-by-outdoor-advertisements-in-an-urban-street-using-intervisibilty"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Crossref DOI metadata"
     authors:
       - "Chmielewski, Szymon"
@@ -50,12 +57,12 @@ languages:
 
 ## Zusammenfassung
 
-Entwicklung einer Methodik zur Messung visueller Verschmutzung durch Außenwerbung in Stadtstraßen, kombiniert Intervisibilitätsanalyse mit Bürgerbefragungen. Zeigt, dass überstimulierende Werbung eine quantifizierbare Quelle visueller Verschmutzung ist.
+Forscher verbanden in Lublin (Polen) eine Sichtbarkeitsanalyse einer belebten Straße mit einer Befragung.
 
 ## Kernbefund
 
-Außenwerbung ist eine messbare Quelle visueller Verschmutzung in Stadtstraßen. Städten fehlen standardisierte Messmethoden, was effektive Regulierung unmöglich macht. Die Studie bietet erstmals ein wissenschaftliches Werkzeug zur Quantifizierung des Problems.
+Sie zählten, wie viele Werbetafeln von einem Punkt aus zu sehen sind, und verglichen das mit der Meinung der Befragten. So lässt sich zeigen, ab welcher Menge eine Straße als belastet gilt. Die Autoren nennen es einen ersten Versuch an einer Straße. Sie schreiben, dass Städten bisher ein einheitliches Messverfahren fehlt.
 
 ## Relevanz für Außenwerbung
 
-Das Fehlen von Messmethoden und Standards ermöglicht es der Werbeindustrie, den öffentlichen Raum beliebig visuell zu belasten, ohne dass Städte dies effektiv begrenzen können. Die Studie zeigt, dass das Problem real, messbar und regulierbar wäre.
+Das Verfahren ließe sich mit offenen Geodaten auch in deutschen Städten nutzen, um Obergrenzen je Straße zu begründen.

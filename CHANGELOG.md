@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4.4 - 2026-12-22
+
+**Last block of the older entries: all have now been read.**
+
+Wrong or reversed statements corrected:
+
+- `alt-002`: Sao Paulo does finance shelters and clocks with advertising.
+- `eco-005`: entertainment and food lead UK outdoor spending, not cars and airlines.
+- `econ-004`, `culture-009`, `health-001`: the entries said the opposite of their source.
+- `safety-008`: evidence on crashes is mixed; the EU Commission made no such recommendation.
+- `health-007`: up to 50 euros, not more than 50.
+- `equity-006`: no established overall link with poverty; clear for tobacco and alcohol.
+- `res-002`: estimates, not measurements, with conflicting figures for Leeds.
+- `alt-001`: advertising remains at stops in Grenoble.
+- `SKILL.md`: the "meta-analysis" with a causal effect size for body image was removed.
+
+New status `unconfirmed` for 22 entries: text read, source not confirmed.
+
 ## 1.4.3 - 2026-12-22
 
 **19 older entries re-checked: bans, law, companies.**

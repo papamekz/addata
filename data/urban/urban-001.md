@@ -1,9 +1,9 @@
 ---
 id: urban-001
-title: "Visuelle Verschmutzung durch Werbung senkt Lebensqualität in Städten"
+title: "Buch von Adriana Portella: Ungeordnete Ladenschilder und Werbung verschlechtern, wie Menschen Stadtzentren wahrnehmen"
 category: urban
 subcategory: visual-pollution
-impact_score: 8
+impact_score: 5
 impact_type:
   - psychological
   - social
@@ -51,8 +51,8 @@ Empirische Vergleichsstudie (UK und Brasilien) zur negativen Wirkung kommerziell
 
 ## Kernbefund
 
-Kommerzielle Beschilderung und Außenwerbung haben nachweislich negative Folgen für die visuelle Qualität urbaner Räume und das Wohlbefinden der Bewohner. Die Studie belegt, dass visuelle Überladung durch Werbung als Umweltstressor wirkt.
+Portella verglich historische Stadtzentren in England und Brasilien und befragte Nutzer. Im Mittelpunkt stehen Ladenschilder und ihre Regeln. Untersucht wurde die Wahrnehmung, nicht die Gesundheit.
 
 ## Relevanz für Außenwerbung
 
-Das Buch ist eine der umfassendsten wissenschaftlichen Analysen von Außenwerbung als Quelle visueller Verschmutzung. Es zeigt, dass Werbung im öffentlichen Raum den Charakter von Städten zerstört und die Lebensqualität messbar senkt — und zwar unabhängig davon, ob Bewohner Werbung bewusst wahrnehmen oder nicht.
+Die Arbeit stützt Gestaltungsregeln für Schilder und Werbung. Dass Werbung die Lebensqualität „messbar senkt“, belegt sie nicht. Eng verwandt ist culture-005.

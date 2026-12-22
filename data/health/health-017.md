@@ -1,6 +1,6 @@
 ---
 id: health-017
-title: "Deutsches Kinder-Lebensmittel-Werbegesetz: Ursprünglicher BMEL-Entwurf erfasste Außenwerbung; OOH-Branche lobbyierte dagegen"
+title: "Deutschland: Geplantes Kinder-Lebensmittel-Werbegesetz mit Plakatverboten scheiterte 2024; die neue Regierung plant keine weiteren Werbeverbote"
 category: health
 subcategory: food-marketing
 impact_score: 8
@@ -20,6 +20,20 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Lebensmittel: Positionen"
+    institution: "Zentralverband der deutschen Werbewirtschaft (ZAW)"
+    year: 2026
+    url: "https://zaw.de/positionen/lebensmittel/"
+    type: industry_report
+    open_access: true
+    independent: false
+  - title: "Verbände fordern deutsches Werbeverbot für Junkfood"
+    institution: "AOK Gesundheit und Gesellschaft"
+    year: 2025
+    url: "https://www.aok.de/pp/gg/update/werbeverbot-junkfood/"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "Kein Verbot von Außenwerbung im geplanten Kinder-Lebensmittel-Werbegesetz (KLWG)"
     institution: "Lobbyregister beim Deutschen Bundestag / Bundesverband Aussenmedien"
     year: 2024
@@ -62,4 +76,5 @@ Der 2023 vorgestellte BMEL-Entwurf für ein Kinder-Lebensmittel-Werbegesetz soll
 Das Bundestags-Lobbyregister dokumentiert, dass sowohl der Bundesverband Aussenmedien, Ströer als auch Lebensmittelverbände das Regelungsvorhaben 2024 adressierten. Der Außenmedienverband führte das Regelungsvorhaben unter dem Ziel "Kein Verbot von Außenwerbung im geplanten Kinder-Lebensmittel-Werbegesetz"; Ströer beschrieb zusätzlich das Interesse, das grundsätzliche Recht auf Werbung im öffentlichen Raum zu erhalten, und stellte fest, dass das KLWG diesem Anliegen entgegenstehen könne.
 
 ## Relevanz für Außenwerbung
-Der Claim ist vor allem für Policy- und Due-Diligence-Agenten nützlich: Er zeigt, dass OOH-Kindermarketing in Deutschland nicht nur gesundheitspolitisch relevant ist, sondern als eigenständiges Lobby- und Regulierungsfeld behandelt wird. Außenwerbeflächen rund um kinderrelevante Orte sind damit ein klar identifizierbarer Regulierungsrisiko-Bereich.
+
+Das Gesetz kam bis zum Ende der Ampelkoalition im Herbst 2024 nicht zustande. Im Koalitionsvertrag der jetzigen Regierung ist vereinbart, keine weiteren Werbeverbote einzuführen. Das bestätigen der Werbeverband ZAW und die AOK. Städte müssen Schutzabstände zu Schulen deshalb über eigene Verträge regeln.

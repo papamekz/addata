@@ -1,18 +1,18 @@
 {
   "alt-001": {
-    "zusammenfassung": "The French city of Grenoble has proven that commercial outdoor advertising is not without alternatives. Instead of renewing advertising contracts, commercial surfaces were dismantled or replaced with citizen information and art.",
-    "kernbefund": "In 2014, the mayor of Grenoble decided to remove 326 commercial advertising billboards from public space. Instead of the expected commercial vacuum, 50 new surfaces were created for local cultural and social announcements. The city planted trees at the former advertising sites. The loss in advertising revenue (approx. 600,000 euros) was offset by cuts to the mayor's representation budget and by the positive effects of the improved quality of life.",
-    "relevanz": "This example refutes the industry's argument that cities are financially dependent on outdoor advertising. Public space can be actively used for cultural promotion, art, and greening, rather than being privatized for advertising corporations."
+    "zusammenfassung": "At the end of 2014 Grenoble did not renew its contract with JCDecaux. In 2015, 326 panels with about 2,000 square metres of advertising were removed.",
+    "kernbefund": "The old contract brought in up to 600,000 euros a year. According to the city, a new one would have brought only 100,000 to 150,000 euros. The city put up free notice boards instead. Advertising remained at stops because the transport association is responsible there. Its contract with JCDecaux was extended to 2031, with less space.",
+    "relevanz": "A city can do without advertising when a contract ends and loses a limited amount of money. But Grenoble is not \"ad-free\"."
   },
   "alt-002": {
-    "zusammenfassung": "The argument that outdoor advertising is necessary to fund bus and tram stops is structurally flawed. There are more sustainable, advertising-free financing models.",
-    "kernbefund": "Cities frequently exchange the provision of bus shelters for extensive advertising rights (Public-Private Partnerships). However, analyses show that the indirect costs — electricity consumption of the displays, traffic distraction, induced CO2 emissions — often outweigh the apparent financial benefit. Alternatively, cities like São Paulo (following the advertising ban \"Cidade Limpa\") finance their infrastructure through redistributed levies, taxes on vacant properties, or municipal self-financing, thereby retaining full control over the design and energy consumption of their street furniture.",
-    "relevanz": "Infrastructure financing is often used as a tool of leverage by the AdTech industry. Decoupling street furniture from advertising exploitation is fiscally feasible and leads to better, advertising-free urban spaces."
+    "zusammenfassung": "São Paulo has banned almost all outdoor advertising since 2007 but allows it on bus shelters and clocks.",
+    "kernbefund": "In 2012 the city awarded two concessions of 25 years each. Otima builds and maintains about 6,500 shelters, and a consortium including JCDecaux runs 1,000 clocks. In return both may show advertising. The city says this return of advertising was provided for in the Cidade Limpa law from the start.",
+    "relevanz": "The example shows a middle way: a ban on private sites, limited advertising on street furniture. It does not prove a model for entirely ad-free shelters."
   },
   "alt-003": {
-    "zusammenfassung": "The infrastructure of outdoor advertising can be repurposed subversively. A project in Tehran demonstrated the enormous social and psychological healing effect of art in place of consumer pressure.",
-    "kernbefund": "In May 2015, the mayor of Tehran (Iran) ordered that all approximately 1,500 commercial advertising billboards in the metropolis be pasted over for ten days as part of the project \"A Gallery as Big as a Town.\" Instead of advertisements for smartphones and detergents, the billboards suddenly displayed works by Picasso, Matisse, Munch, and traditional Persian art. The experiment demonstrated impressively that the logistical infrastructure of the advertising industry can be used to transform a city into a giant open-air gallery and provide citizens with genuine cultural added value.",
-    "relevanz": "The project visualised the \"what if\": a world in which billboards do not belong to the highest bidder, but instead serve the public and cultural interests of urban society."
+    "zusammenfassung": "From 6 to 16 May 2015 the city of Tehran had copies of artworks shown on about 1,500 billboards. The project was called \"A Gallery as Big as a Town\".",
+    "kernbefund": "About 700 works were shown, some 500 of them by Iranian artists. It was paid for through a clause in the advertising contracts: 10 to 15 per cent of the fees are set aside for culture. The works were checked by officials beforehand.",
+    "relevanz": "The contract clause is the most useful part: cities can reserve a fixed share of sites or income for art and culture."
   },
   "alt-004": {
     "zusammenfassung": "The Nordic Smart City Roadmap frames smart-city development as a human-centred, inclusive, and collaborative process. Technology should support social values, quality of life, participation, privacy, and the common good, rather than becoming an end in itself or mainly commercial display infrastructure.",
@@ -40,14 +40,14 @@
     "relevanz": "Cities such as Paris, Prague, Vienna, and Florence have introduced OOH advertising restrictions in historic core zones, partly under pressure from UNESCO. In Germany, Nuremberg's old town and Berlin-Mitte are potentially affected as buffer zones of UNESCO sites. Advertising concessions in these areas are subject to increasing legal pressure."
   },
   "eco-005": {
-    "zusammenfassung": "An analysis of advertisers using outdoor advertising shows that public space surfaces are booked disproportionately often by climate-damaging industries seeking to drive non-sustainable consumption.",
-    "kernbefund": "The most profitable clients for outdoor advertising companies are automobile manufacturers (particularly SUVs), low-cost airlines, fast-food chains, and the fashion industry (Fast Fashion). The constant visual presence of these products in public space cements an extremely resource-intensive lifestyle as a social norm (induced consumption).",
-    "relevanz": "Outdoor advertising is harmful not only through the electricity consumption of the displays themselves (Scope 1/2), but above all through what are known as \"Advertised Emissions\" (Scope 3) — the greenhouse gases arising from the additional consumption of high-carbon products that are advertised."
+    "zusammenfassung": "The industry association Outsmart publishes Nielsen data on who pays for outdoor advertising in the UK.",
+    "kernbefund": "In 2023 entertainment and leisure accounted for 28.6 per cent and food for 11.6 per cent. In 2024 the share of food rose to 12.2 per cent. McDonald’s was the biggest customer with £86.32 million, 71 per cent more than in 2021. Almost half of the 20 biggest customers were food brands. Cars and flights do not lead the list.",
+    "relevanz": "For rules on outdoor advertising, unhealthy food is therefore more important than car and flight advertising. Comparable figures for Germany are missing here."
   },
   "eco-006": {
-    "zusammenfassung": "The climate impact of the advertising industry extends far beyond the electricity consumption of screens — it lies in the induced additional consumption of CO2-intensive products.",
-    "kernbefund": "Reports by Purpose Disruptors show that advertising massively increases greenhouse gas emissions from the population by artificially boosting the sale of climate-damaging products (such as SUVs, air travel, or fast food). These \"Advertised Emissions\" account for a significant share of the ecological footprint of an urban society. Estimates for the UK market show that the additional demand generated by advertising increases emissions by approximately 32%. Outdoor advertising acts here as a \"Choice Architect\" that normalises climate-damaging lifestyles in public space.",
-    "relevanz": "Advertising companies that describe themselves as \"climate-neutral\" (by offsetting only the electricity of their screens) ignore the massive Scope 3 effect of the advertised content. This is a form of systemic greenwashing."
+    "zusammenfassung": "In 2022 the initiative Purpose Disruptors calculated how much CO₂ results from additional sales after advertising. It worked with the agency Magic Numbers.",
+    "kernbefund": "It arrives at 208 million tonnes of CO₂e, which would be 32 per cent more per resident. This applies to all advertising together, not to posters. The advertising associations reject the method. They refer to a study by the University of Oxford that they commissioned. According to it, there is no agreed procedure so far.",
+    "relevanz": "The idea is important: advertised products usually cause more CO₂ than the advertising site. It is not suitable as a fixed figure for outdoor advertising."
   },
   "eco-007": {
     "zusammenfassung": "Long-term advertising contracts bind municipalities to private corporations and curtail democratic authority over the design of public space.",
@@ -66,13 +66,13 @@
   },
   "econ-003": {
     "zusammenfassung": "NBER (National Bureau of Economic Research) working paper documenting the long-term correlation between growing income inequality and consumption patterns in the USA since the 1960s. Analyses how marketing and advertising accelerate status-driven consumption.",
-    "kernbefund": "Decades of data confirm the relationship between rising inequality and non-sustainable consumption patterns. Advertising and marketing play a central role in accelerating status-driven consumption that perpetuates inequalities.",
-    "relevanz": "Outdoor advertising has been a driver of these consumption patterns for decades — it is the most visible and most pervasive form of commercial messaging in public space."
+    "kernbefund": "The source deals with income and consumption in the USA. It is not confirmed that advertising plays an important role in it.",
+    "relevanz": "The entry is not suitable for statements about outdoor advertising. On advertising and satisfaction see psych-011."
   },
   "econ-004": {
-    "zusammenfassung": "Wharton School of Business research study on the effect of income inequality on conspicuous and inconspicuous consumption. Shows that higher inequality leads to more ostentatious (visible) status consumption — precisely what outdoor advertising for high-priced goods incentivises.",
-    "kernbefund": "Higher inequality increases status-signalling consumption (conspicuous consumption). Advertising for luxury goods and status products in public space deliberately exploits and amplifies this mechanism — it targets all income groups and generates social comparison processes that lead to irrational purchasing decisions.",
-    "relevanz": "Outdoor advertising for premium and status goods is particularly effective in public space because it reaches all social strata and generates social comparisons in a context where poverty and wealth meet directly."
+    "zusammenfassung": "In five experiments, Nailya Ordabayeva and Pierre Chandon examined how inequality affects buying behaviour at the lower end.",
+    "kernbefund": "More equality makes people at the bottom more satisfied. But where their own rank is concerned, they buy more visible status products when there is more equality, because it is easier to overtake others. The paper is not about advertising.",
+    "relevanz": "The entry is not suitable for statements about outdoor advertising."
   },
   "econ-008": {
     "zusammenfassung": "The report quantifies global e-waste for 2019. The report's page does not show digital advertising displays separately.",
@@ -92,12 +92,12 @@
   "env-003": {
     "zusammenfassung": "Peer-reviewed environmental impact assessment of online advertising. The study develops a modular framework for calculating the energy use and CO₂e emissions of internet-based services and applies it to online advertising.",
     "kernbefund": "The study estimates that online advertising in 2016 consumed roughly 20 to 282 TWh of energy and caused 11.5 to 159.9 million tonnes CO₂e; invalid or fraudulent ad traffic added an estimated 2.65 to 36.78 million tonnes CO₂e. The uncertainty range is large, but the energy and emissions contribution is measurable rather than zero.",
-    "relevanz": "The claim primarily supports digital online advertising, not the electricity demand of individual DOOH screens. It is still relevant to DOOH because programmatic delivery, tracking, data centres, network requests, and fraud filtering add to the local screen-energy footprint. ESG reviews should therefore separate hardware energy from the digital ad-tech supply chain."
+    "relevanz": "The study examines online advertising on the internet, not screens in the city. There are separate entries for the electricity use of advertising units, such as res-013."
   },
   "env-004": {
-    "zusammenfassung": "Light from digital billboards and illuminated outdoor advertising affects the behavior of nocturnal animals and disrupts biological rhythms in both humans and animals. Global light pollution is increasing by 6% annually.",
-    "kernbefund": "Artificial light from billboards disrupts the reproduction, foraging, and orientation of nocturnal animals: birds, bats, frogs, and insects become disoriented or are directly harmed. For humans: excessive artificial light at night leads to sleep disorders, endocrine disruptions, and increased cancer risk (melatonin suppression).",
-    "relevanz": "Billboards are frequently positioned and illuminated to maximize visibility — not to minimize environmental impact. 88% of Europe already suffers from light pollution. Advertising is a substantial and avoidable share of this burden."
+    "zusammenfassung": "A study in Science (2023) analysed 51,351 observations by citizens. It found that the night sky became brighter by an average of 9.6 per cent a year from 2011 to 2022, and by 6.5 per cent in Europe.",
+    "kernbefund": "Satellites measure a smaller increase of about 2 per cent. One reason is that they do not record horizontal light well, for example from illuminated signs and windows. According to the researchers, however, such sources contribute significantly to skyglow. Artificial light disturbs nocturnal animals and can affect human sleep.",
+    "relevanz": "Illuminated advertising is one of several sources alongside streets, buildings and commerce. Switching off at night, lower brightness and shielding help immediately."
   },
   "env-005": {
     "zusammenfassung": "IGB research identifies artificial light at night as a plausible and underexamined driver of insect decline, especially where high light pollution overlaps with strong declines in flying insects.",
@@ -110,19 +110,19 @@
     "relevanz": "Billboards are one of the few light sources in public space that serve exclusively commercial purposes. Unlike street lights, they have no safety function. The ecological damage caused by advertising illumination is avoidable."
   },
   "env-007": {
-    "zusammenfassung": "A comprehensive analysis by the Bayerische Akademie für Naturschutz und Landschaftspflege (ANL Bayern) (Bavarian Academy for Nature Conservation and Landscape Management) on light pollution as a factor in insect decline. This state Bavarian authority officially documents the connection.",
-    "kernbefund": "Light pollution is a significant factor in insect decline. The study analyzes all relevant types of lighting in urban and rural spaces. Billboards are explicitly identified as a relevant light source.",
-    "relevanz": "This is an official report from a Bavarian state authority. It demonstrates that the legislature recognizes light pollution as an environmental problem — and implicitly that commercial lighting (billboards) is part of the problem."
+    "zusammenfassung": "In 2019 the Bavarian Academy for Nature Conservation summarised the state of research on artificial light and insects.",
+    "kernbefund": "Artificial light harms many insect species and changes food webs. But the authors write that its influence on the decline can only be quantified to a limited extent because other causes act at the same time. A review of more than 150 studies in Biological Conservation calls light an important and little noticed accelerator of insect loss.",
+    "relevanz": "This concerns all outdoor lighting. Illuminated advertising attracts flying insects too. For advertising units this argues for switching off at night and for warm, dim light."
   },
   "env-008": {
     "zusammenfassung": "The 'Badvertising' campaign documents that advertising for high-emission products (such as SUVs and short-haul flights) directly benefits sales figures and thus CO₂ emissions, drawing parallels to tobacco advertising.",
-    "kernbefund": "Despite massive efforts toward climate protection, outdoor advertising actively drives the sale of particularly climate-damaging SUVs. The report argues that a transport transition (shift away from car dependency) is impossible as long as public space is used to promote the most harmful modes of transport.",
-    "relevanz": "Outdoor advertising is not climate-neutral — it is an active driver of the climate crisis as long as high-carbon products are permitted to be advertised."
+    "kernbefund": "The report \"Upselling Smoke\" comes from the New Weather Institute and the organisation Possible, which themselves call for the ban. According to it, SUVs made up more than four in ten new cars in 2019, compared with less than 20 per cent ten years earlier. The car industry spent £1.2 billion on advertising in the UK in 2019. The report does not prove how many purchases are due to advertising. The car industry association SMMT criticised that SUVs were being singled out although vehicles had become more efficient.",
+    "relevanz": "The report concerns car advertising in general, not only posters. It is a contribution to the debate and not proof of a climate effect of outdoor advertising."
   },
   "env-009": {
-    "zusammenfassung": "The Landesamt für Natur, Umwelt und Verbraucherschutz NRW (LANUV) (State Office for Nature, Environment and Consumer Protection of North Rhine-Westphalia) conducted a state-wide survey of sky glow in NRW. Commercial outdoor lighting and illuminated advertising are identified as significant emission factors.",
-    "kernbefund": "The technical report and the associated guidelines (the 'Licht-Erlass' NRW, i.e., the NRW Light Ordinance) show that artificial outdoor lighting — including intensely luminous DOOH installations — contributes to massive disruptions of human biorhythms and to insect decline. The authority recommends strict limits on luminance levels and nighttime switch-offs to reduce emissions.",
-    "relevanz": "State environmental authorities in densely populated federal states such as NRW officially recognize outdoor advertising as a serious source of environmental and health-damaging emissions that requires stricter regulation."
+    "zusammenfassung": "In August 2021 the state agency LANUV published technical report 113, \"Light pollution in North Rhine-Westphalia – a first stocktaking\".",
+    "kernbefund": "The report analyses measurement data on night-time brightness across the state. A brochure by the agency gives businesses and municipalities tips on making outdoor lighting less disturbing. This entry gives no separate share of advertising units in light pollution because none appeared in the texts read.",
+    "relevanz": "For cities in North Rhine-Westphalia, including Münster, the report and brochure are an official basis for regulating brightness and switch-off times."
   },
   "env-010": {
     "zusammenfassung": "DarkSky International warns that electronic billboards and electronic message centres can be far brighter at night than traditional billboards and can worsen glare, skyglow, and ecological light pollution if not tightly regulated.",
@@ -151,8 +151,8 @@
   },
   "env-015": {
     "zusammenfassung": "The Otto Brenner Stiftung (Otto Brenner Foundation) and the University of Leipzig analyzed 9,779 advertising spots from German TV channels and YouTube. Result: **30.3% of all advertising spots** promote climate-damaging products and services — and in the assessment of the researchers, thereby violate the Medienstaatsvertrag (Interstate Media Treaty), which prohibits advertising for highly environmentally harmful behavior.",
-    "kernbefund": "9,779 spots were manually coded (approx. 52 hours of video material). **Every third spot** advertises climate killers — primarily automobiles, aviation, and food. Particularly absurd according to the study: advertising for climate-damaging products frequently conveys the message that one is doing something good for the environment (greenwashing). The study authors call for strict regulation or a complete advertising ban for climate-damaging product categories. Although the study examines TV and YouTube, the product categories (cars, flights, fossil energy) apply equally to OOH/DOOH advertising.",
-    "relevanz": "DOOH networks in Germany generate considerable revenue from the same product categories: automobiles, energy, food/fast food. The Medienstaatsvertrag (Interstate Media Treaty) applies to broadcasting — a corresponding regulation for outdoor advertising does not yet exist. However, the study provides the scientific basis for extending the prohibition to OOH/DOOH, as demanded by, among others, Badvertising (UK) and the Initiative Fossil Werbung Abschaffen (Abolish Fossil Advertising Initiative) (DE)."
+    "kernbefund": "Researchers at Leipzig University classified 9,779 spots by the CO₂ emissions of the products. 30.3 per cent were considered harmful to the climate, about a third on television and about a seventh on YouTube. This applied most often to sweets (86 per cent), then cars (78) and toiletries (72). Food counts from four kilograms of CO₂ per kilogram, so cream cheese is included too. The researchers see a breach of the State Media Treaty. No court has found this.",
+    "relevanz": "The study examines television and YouTube, not outdoor advertising. A similar count of posters in a German city would be possible and is missing from this dataset so far."
   },
   "env-016": {
     "zusammenfassung": "In September 2022, Germany's Short-Term Energy Supply Security Measures Ordinance (EnSikuMaV) came into force. Section 11 initially prohibited operation of illuminated or light-emitting advertising installations from 22:00 to 16:00; from October 2022 the duty was amended to 22:00 to 6:00. The figure **113,000 MWh/year** is not a government figure, but an industry figure for annual energy consumption by digital outdoor advertising in Germany.",
@@ -180,9 +180,9 @@
     "relevanz": "The industry's sustainability reports are often geographically selective. The global hardware footprint is obscured by externalizing the harmful part of the value chain (disposal/dumping)."
   },
   "health-001": {
-    "zusammenfassung": "Systematic review study on outdoor food advertising: reach, effectiveness, and impacts on eating behavior and health. Published in BMC Public Health, Springer Nature.",
-    "kernbefund": "Outdoor food advertising is as extensive and effective as digital or TV advertising. Skepticism among adolescents does not protect against its effects. Both young children and older adolescents are susceptible. Evidence shows that advertising influences dietary preferences and consumption patterns.",
-    "relevanz": "Unlike TV or online, outdoor advertising for unhealthy food cannot be switched off, clicked away, or filtered. Children are exposed to it along their entire school route — in a context where no parental supervision or guidance is possible."
+    "zusammenfassung": "Researchers led by Amy Finlay (University of Liverpool) reviewed 53 studies from 21 countries on outdoor food advertising.",
+    "kernbefund": "All studies measured how much advertising there is. Only three examined the effect on behaviour or health. The authors therefore write that there is only limited evidence for this link. For television and the internet the effect is better documented. Ethnic minorities are probably exposed more often.",
+    "relevanz": "The entry shows a research gap. Bans can be justified by precaution, but not by the statement that posters work as strongly as television advertising."
   },
   "health-002": {
     "zusammenfassung": "Canadian cross-sectional study of outdoor food advertising and self-reported food purchases by 545 adolescents. The source finds only weak or marginal associations; consumption attitudes, ethnicity, and gender explain purchasing behaviour more strongly.",
@@ -211,8 +211,8 @@
   },
   "health-007": {
     "zusammenfassung": "DFG (Deutsche Forschungsgemeinschaft — German Research Foundation)-funded FAIR project (Fraunhofer ISI, Darmstadt University of Applied Sciences, University of Mannheim) examining the impact of influencer marketing on adolescents in Germany. Survey of more than 1,000 adolescents.",
-    "kernbefund": "Approximately 50% of surveyed adolescents had purchased products advertised by influencers. More than half had spent over 50 euros on influencer-promoted products within 6 months. Adolescents are particularly vulnerable due to intensive social media use and less developed advertising literacy.",
-    "relevanz": "Influencer marketing and outdoor advertising are part of the same advertising system. Both exploit similar psychological mechanisms (parasocial relationships, attention capture, status appeals). The vulnerability of adolescents to advertising messages in public space is analogous to their susceptibility to influencer marketing."
+    "kernbefund": "Fraunhofer ISI, Darmstadt University of Applied Sciences and the University of Mannheim surveyed 1,007 young people. About half had bought an advertised product at some point. More than half spent up to 50 euros on this in six months.",
+    "relevanz": "The survey concerns influencers on social networks. It says nothing about posters and screens in the city."
   },
   "health-008": {
     "zusammenfassung": "Reviews link gambling advertising to more positive attitudes, greater intention to gamble and more gambling (see health-013). There are few data specifically on outdoor advertising.",
@@ -227,7 +227,7 @@
   "health-010": {
     "zusammenfassung": "In Germany, the school is legally enshrined as an advertising-free protected space in order to preserve pedagogical integrity and pupils' independence.",
     "kernbefund": "As a representative example, § 99 of the Schulgesetz NRW (School Act for the State of North Rhine-Westphalia) stipulates that advertising that does not serve educational purposes is generally prohibited on school premises. This encompasses both the distribution of materials and the posting of posters on school grounds. The aim is to protect minors during a sensitive phase of development from the influence of commercial actors and to ensure that school remains a place of critical reflection rather than unfiltered consumption. Sponsoring is only permitted under the strictest conditions, with the advertising effect required to \"clearly take a back seat to the educational benefit.\"",
-    "relevanz": "If the state protects schools as advertising-free zones, the ethical question arises as to why the same protection for children in the immediate vicinity of schools (at bus stops and on school routes) is systematically undermined by commercial OOH (out-of-home) installations."
+    "relevanz": "The ban applies in the school, not on the pavement outside. Advertising on the school fence or at bus stops has to be checked separately. Anyone who wants to protect children on the way to school too needs rules in advertising contracts or by-laws."
   },
   "health-011": {
     "zusammenfassung": "Peer-reviewed chronobiology literature shows that artificial light at night can disrupt circadian regulation and suppress melatonin, depending on timing, intensity, spectrum, and duration.",
@@ -237,7 +237,7 @@
   "health-012": {
     "zusammenfassung": "Peer-reviewed longitudinal study examining the relationship between outdoor alcohol advertising near schools and later alcohol-use intentions, norms, attitudes and use indicators among adolescents.",
     "kernbefund": "The study documented 931 alcohol advertisements within 1,500 feet of 63 Chicago school sites. Exposure to alcohol outdoor advertising in sixth grade predicted alcohol-use intentions at the end of eighth grade, including among adolescents who had not used alcohol in sixth grade. The robust finding is a longitudinal association with intentions, not standalone proof that OOH causally increases actual consumption.",
-    "relevanz": "Outdoor alcohol advertising is difficult to avoid in everyday school-route environments. The study supports restrictions near schools as a child-protection and public-health measure."
+    "relevanz": "Most of the 931 advertisements were beer signs on shops, plus billboards and bus stops. 22 of the 63 schools had no advertising at all. The study is from the USA and shows intentions, not proof of more drinking. It supports protection distances around schools."
   },
   "health-013": {
     "zusammenfassung": "A 2023 umbrella review in Public Health synthesised systematic reviews on gambling marketing and found evidence linking gambling advertising to attitudes, intentions, and gambling activity.",
@@ -425,9 +425,9 @@
     "relevanz": "The Cologne case is useful for agents because it shows a practical governance lever: cities can shape outdoor advertising through public-space contracts, siting rules, and protection of heritage-sensitive zones."
   },
   "reg-009": {
-    "zusammenfassung": "Advertising corporations exploit gaps in municipal building and planning regulations to digitalise public spaces without renewed public participation.",
-    "kernbefund": "In many municipalities, contracts or permits exist for existing \"illuminated advertising installations\" (e.g. analogue City Light Posters). Outdoor advertisers are increasingly using these existing permits to physically replace the paper poster with a bright DOOH LED screen (\"digital upgrade\"). Because the physical dimensions of the casing often remain the same, planning authorities frequently — and incorrectly — do not classify this as a new construction, thereby bypassing environmental assessments and objections from local residents.",
-    "relevanz": "The stark differences in light emission and psychological impact between an analogue poster and a digital screen are being ignored through legal technicalities. A rigorous update of building regulations is urgently needed."
+    "zusammenfassung": "The organisation Adfree Cities criticises that illuminated poster units are being replaced by screens. Its guidance relates to the UK.",
+    "kernbefund": "How often such conversions happen without a new procedure is open. There is no evidence here that companies deliberately bypass assessments.",
+    "relevanz": "In Germany the answer depends on the state building code and the contract. Cities can lay down in the advertising contract that every conversion to digital needs separate consent."
   },
   "reg-010": {
     "zusammenfassung": "Digital billboards need consent in Great Britain. Campaign groups report disputes and alleged breaches.",
@@ -520,19 +520,19 @@
     "relevanz": "The order of magnitude fits German operator data: 8,000 to 20,000 kWh for 9 m² and 2,300 to 9,000 kWh for small units (res-013). For Germany, the German values should be used. Size, brightness and operating hours should always be stated."
   },
   "res-002": {
-    "zusammenfassung": "A city-wide measurement of the electricity consumption of digital advertising screens in Leeds (UK) by Adfree Cities. Compared with the electricity consumption of the city's population.",
-    "kernbefund": "The digital advertising screens in Leeds consume a total of **4.1 GWh per year** — enough to power 3,300 residents. This is the measured electricity consumption solely for commercial out-of-home advertising in a medium-sized British city.",
-    "relevanz": "This figure makes the cumulative costs of outdoor advertising tangible at a city scale: the advertising in a single city consumes as much electricity as a medium-sized town. Scaled up across all cities in Germany or Europe, the result is a massive and avoidable energy consumption."
+    "zusammenfassung": "Members of the group AdBlock Leeds extrapolated the electricity use of outdoor advertising. These are estimates, not measurements.",
+    "kernbefund": "For the whole UK they give 84 to 451 GWh a year. For London the figure is 24 to 84 GWh. The ranges are wide because operator data are missing. For Greater Manchester they give 4.1 to 20 GWh, as much as 3,300 to 16,000 residents use at home.",
+    "relevanz": "The figures are too uncertain for comparisons. For Germany, res-013, res-018 and res-020 should be used."
   },
   "res-003": {
     "zusammenfassung": "During the energy crisis of 2022 (triggered by Russia's halt of gas supplies), Germany, together with Austria, Spain and France, mandated that digital advertising screens be switched off between 10 pm and 6 am. Berlin's Kurfürstendamm (a major commercial boulevard) and other high-visibility advertising sites went dark at night.",
-    "kernbefund": "During the 2022 energy crisis, digital advertising displays in several EU countries were classified as non-essential energy consumers and shut down at night. This constitutes an explicit government acknowledgement that outdoor advertising ranks below essential energy consumers.",
-    "relevanz": "When the state shuts down advertising screens first in a crisis, it implicitly confirms: outdoor advertising is not a public benefit, but a luxury consumption of resources that is immediately dispensable when supply is constrained."
+    "kernbefund": "From September 2022 the ordinance EnSikuMaV banned the operation of illuminated advertising at night. Lighting needed for road safety was exempt. The rule was temporary. Details and consumption figures are in env-016.",
+    "relevanz": "The case shows that a night-time switch-off can be ordered and implemented at short notice. There is no permanent nationwide obligation."
   },
   "res-004": {
-    "zusammenfassung": "Secondary reporting describes the material problem of paper-based billboard advertising while citing European Commission/ECOBOARD figures. The previously used hard US PVC-waste figure is not supported by this source and is therefore no longer used as the core finding.",
-    "kernbefund": "The ECOBOARD project describes paper-based billboards as a waste problem because poster paper, inks, and adhesives are combined and therefore hard to separate or recycle. The source supports the narrower claim: conventional poster advertising creates recurring material and composite waste that must be included in OOH environmental assessments.",
-    "relevanz": "For outdoor advertising, the robust point is high material turnover: short campaign cycles create recurring waste streams. Where PVC or vinyl formats are used, the plastic and additive risks documented in `res-005` become relevant; for paper formats, recyclability, glue, inks, and composite materials need to be assessed."
+    "zusammenfassung": "The EU-funded project ECOBOARD looked for a replacement for paper posters. In its justification it gives figures on waste.",
+    "kernbefund": "According to it, there are 2 to 8 million billboards in Europe. More than 6 million square metres of paper are thrown away every two weeks. The paper is mostly not recycled because ink and glue get in the way. The figures are rough and come from companies that wanted to sell an alternative. The project ended around 2011.",
+    "relevanz": "Paper posters create waste but need less electricity than screens. A fair comparison has to count both."
   },
   "res-005": {
     "zusammenfassung": "Greenpeace analysis of the toxicity of PVC (polyvinyl chloride) across its entire lifecycle. PVC is the material used in the vast majority of all outdoor advertising banners and poster backings.",
@@ -540,14 +540,14 @@
     "relevanz": "Outdoor advertising banners are among the shortest-lived PVC products in existence: they are replaced every 4 weeks — for each new advertising campaign. The entire lifecycle of this toxic material serves exclusively the commercial purpose of capturing attention."
   },
   "res-006": {
-    "zusammenfassung": "Scientific analysis of the chemical ingredients in printing inks used for large-format printing (as used for outdoor advertising and billboards). Printing inks are an often-overlooked component of the environmental costs of outdoor advertising.",
-    "kernbefund": "Printing inks used for advertising contain as their primary solvents **toluene (approx. 70% of all emitted chemicals)**, as well as methyl ethyl ketone, xylene, and 1,1,1-trichloroethane — all volatile organic compounds (VOCs) and hazardous air pollutants (HAPs). Additionally: **cadmium, lead** (heavy metals), **bisphenol A (BPA)** (an endocrine disruptor), and synthetic antioxidants.",
-    "relevanz": "Every advertising print releases these chemicals into the air — in printing facilities and through off-gassing from posters in public space. The production of advertising materials is an industrial chemical source that is restarted with every campaign change."
+    "zusammenfassung": "Printers work with inks, varnishes and cleaners from which solvents evaporate. This applies to the whole printing industry.",
+    "kernbefund": "According to a review from 2021, solvent-based inks in gravure, flexographic and screen printing in particular contain many volatile organic compounds. About 3 to 4 per cent of the solvents remain in the products. Separate measurements for posters are missing.",
+    "relevanz": "Clients can demand water-based or UV-curing inks and certified printers."
   },
   "res-007": {
     "zusammenfassung": "A peer-reviewed study assessing the external costs of outdoor advertising in Warsaw (Poland) by measuring residents' willingness to pay for a reduction in advertising.",
-    "kernbefund": "Warsaw residents were willing to pay:\n- **€1.7–4.1 million/year** for a reduction in freestanding advertising structures\n- **€5.5–9.3 million/year** for a reduction in building-mounted advertising\n- An average of **€15–23 per person per year** for advertising reduction\n\nThese figures quantify the external costs of outdoor advertising that are currently borne entirely by the public and not compensated by the advertising industry.",
-    "relevanz": "The study is the first to quantify the economic harm that outdoor advertising inflicts on urban residents — in the form of uncompensated external costs. Scaled up to major German cities, this represents a substantial societal cost factor."
+    "kernbefund": "Economists at the University of Warsaw asked residents what less advertising would be worth to them. Extrapolated, this gave 1.7 to 4.1 million euros a year for fewer free-standing billboards and 5.5 to 9.3 million for less advertising on buildings. These are answers in a survey, not actual payments. Such methods sometimes overestimate willingness.",
+    "relevanz": "The study shows that many people experience advertising as a burden that has a value. The amounts cannot simply be applied to German cities."
   },
   "res-008": {
     "zusammenfassung": "The preprint treats captured attention as a cost borne by others. It proposes a Pigouvian tax for it, similar to taxes on environmental damage.",
@@ -580,9 +580,9 @@
     "relevanz": "For DOOH, this is evidence of driver-attention capture, not proof of a blanket Swedish rural-road ban. Authorities should assess electronic billboards using gaze deviation, siting, speed environment, brightness, dwell time and crash context."
   },
   "safety-004": {
-    "zusammenfassung": "The extreme luminance of digital billboards can impede the perception of critical traffic signals and emergency vehicles.",
-    "kernbefund": "It is well established in the psychology of visual perception that stronger light stimuli can mask weaker ones. High-power LED screens positioned in the line of sight to traffic signals or road signs can drastically reduce their signal effectiveness, particularly at night or in poor weather conditions (rain, fog). Furthermore, the enormous brightness and color dynamics of DOOH installations can cause the flashing warning lights of approaching emergency vehicles (blue light) to be lost in the visual noise of the surroundings, or to be perceived too late — dangerously extending the reaction time of road users.",
-    "relevanz": "Outdoor advertising poses a safety risk when it competes with official safety infrastructure for visual dominance. Prioritizing advertising messages can, in critical situations, endanger human lives."
+    "zusammenfassung": "Several reviews and experiments show that billboards attract glances. Digital billboards are looked at more often and for longer.",
+    "kernbefund": "In a study cited by the Dutch institute SWOV, drivers more often remembered the last billboard than the last traffic sign. In driving simulators they left their lane more often when there was advertising. A research project for Texas (2025) found that digital billboards are looked at more often and for longer, especially when they are close to the road. Glances alone do not give a number of additional crashes.",
+    "relevanz": "Authorities should require distance from traffic signs, traffic lights and junctions. On the question of crashes see safety-008."
   },
   "safety-005": {
     "zusammenfassung": "Pedestrian distraction is a documented road-safety issue; DOOH can add visual load in crossing environments, but direct pedestrian-DOOH evidence remains limited.",
@@ -601,13 +601,13 @@
   },
   "urban-001": {
     "zusammenfassung": "An empirical comparative study (UK and Brazil) on the negative effects of commercial signage and advertising on the visual quality of urban spaces and the quality of life of residents. Examined from architectural, planning, and psychological perspectives.",
-    "kernbefund": "Commercial signage and outdoor advertising have demonstrably negative consequences for the visual quality of urban spaces and the well-being of residents. The study establishes that visual overload from advertising acts as an environmental stressor.",
-    "relevanz": "The book is one of the most comprehensive scientific analyses of outdoor advertising as a source of visual pollution. It shows that advertising in public space destroys the character of cities and measurably reduces quality of life — irrespective of whether residents consciously perceive advertising or not."
+    "kernbefund": "Portella compared historic city centres in England and Brazil and surveyed users. The focus is on shop signs and their regulation. The study examined perception, not health.",
+    "relevanz": "The work supports design rules for signs and advertising. It does not prove that advertising \"measurably lowers\" quality of life. culture-005 is closely related."
   },
   "urban-002": {
-    "zusammenfassung": "Development of a methodology for measuring visual pollution caused by outdoor advertising on urban streets, combining intervisibility analysis with public surveys. Demonstrates that over-stimulating advertising is a quantifiable source of visual pollution.",
-    "kernbefund": "Outdoor advertising is a measurable source of visual pollution on urban streets. Cities lack standardized measurement methods, which makes effective regulation impossible. The study provides, for the first time, a scientific tool for quantifying the problem.",
-    "relevanz": "The absence of measurement methods and standards allows the advertising industry to visually burden public space without limit, while cities are unable to effectively constrain this. The study shows that the problem is real, measurable, and amenable to regulation."
+    "zusammenfassung": "In Lublin (Poland), researchers combined a visibility analysis of a busy street with a survey.",
+    "kernbefund": "They counted how many billboards can be seen from one point and compared this with the opinion of respondents. This makes it possible to show the number at which a street is considered polluted. The authors call it a preliminary experiment on one street. They write that cities have so far lacked a standard way of measuring.",
+    "relevanz": "The method could also be used in German cities with open geodata to justify upper limits per street."
   },
   "urban-003": {
     "zusammenfassung": "A European comparative study on urban visual pollution, published in Nature Scientific Reports. Shows that visual pollution is far more than an aesthetic problem — it acts as an environmental stressor with direct health consequences.",
@@ -620,9 +620,9 @@
     "relevanz": "For OOH/DOOH analysis, the source mainly supports governance and urban-commons risk: advertising sites are not only media inventory, but rules over who may speak visibly in public space. Terms such as \"privatization\" should be used as critical urban interpretation, not as a standalone legal fact."
   },
   "urban-005": {
-    "zusammenfassung": "A systematic literature review on visual pollution as an environmental problem. Identifies research gaps and methodological approaches to measurement and regulation. Published in 2024 in MDPI Land.",
-    "kernbefund": "Visual pollution is a recognized and growing environmental problem. Research shows consistent negative impacts on well-being and urban quality. Outdoor advertising is one of the primary drivers, yet it is barely captured by urban environmental regulations.",
-    "relevanz": "The study explicitly identifies outdoor advertising as a primary source of visual pollution and demonstrates that existing regulatory instruments are insufficient. It provides a comprehensive scientific framework for policy measures."
+    "zusammenfassung": "A systematic review analysed 52 papers from the years 2008 to 2023.",
+    "kernbefund": "Outdoor advertising is a frequent cause, especially in dense commercial centres. But the authors also count cables, buildings and litter as visual pollution. So far there is no uniform definition or method.",
+    "relevanz": "Cities should define for themselves what they measure. urban-002 and urban-010 describe a method for this."
   },
   "urban-006": {
     "zusammenfassung": "The hardware design of so-called \"double posters\" (City-Light-Boards — freestanding double-sided advertising panels, typically found at transit stops) has far-reaching consequences for the architecture of public space, as they physically intrude into pavements and pedestrian zones.",
@@ -657,7 +657,7 @@
   "health-017": {
     "zusammenfassung": "The BMEL draft presented in 2023 for a Children's Food Advertising Act was intended to restrict advertising for foods high in sugar, fat, or salt to children under 14. Outdoor advertising was explicitly part of the original approach, including around schools, daycare centres, playgrounds, and leisure facilities.",
     "kernbefund": "The German Bundestag lobby register documents that both food-industry associations and Ströer addressed the regulatory proposal in 2024. Ströer explicitly described its interest in preserving the general right to advertise in public space and stated that the KLWG could conflict with that goal.",
-    "relevanz": "The claim is useful for policy and due-diligence agents because it shows that OOH child food marketing in Germany is not only a public-health issue, but a distinct lobbying and regulatory field. Outdoor advertising around child-relevant places is therefore a clearly identifiable regulatory-risk area."
+    "relevanz": "The law was not passed before the end of the previous coalition in autumn 2024. The coalition agreement of the current government provides for no further advertising bans. The advertising association ZAW and the health insurer AOK both confirm this. Cities therefore have to regulate distances from schools through their own contracts."
   },
   "reg-027": {
     "zusammenfassung": "In May 2024, the City of Edinburgh Council resolved to no longer permit advertising for fossil fuels and arms products on all municipal advertising spaces. Edinburgh thereby became the first city to explicitly ban both categories simultaneously from public advertising space.",
@@ -682,7 +682,7 @@
   "reg-031": {
     "zusammenfassung": "With the entry into force of the Digital Markets, Competition and Consumers Act, the UK competition authority CMA received from April 2025 the power to impose direct fines of up to 10% of global annual turnover on companies making misleading environmental claims in advertising campaigns — including OOH advertising. Previously, the CMA could only bring court proceedings.",
     "kernbefund": "The CMA's Green Claims Code prohibits vague statements such as \"sustainable\", \"eco-friendly\", or \"carbon-neutral\" without scientifically verifiable evidence. The new enforcement powers allow direct sanctions without litigation. For large OOH operators and their advertising clients, this means that any greenwashing campaign can now directly lead to billion-pound fines.",
-    "relevanz": "OOH spaces are a preferred medium for greenwashing campaigns — large-format images with green imagery and sustainability promises. The CMA powers affect both advertisers (turnover penalty) and potentially OOH network operators if they participate in the dissemination of misleading content."
+    "relevanz": "The rules apply to all advertising channels, including posters. The first fine under the new law hit the car park operator Euro Car Parks in December 2025 with almost £500,000 because it did not provide information. The texts read mention no fine for environmental claims on posters."
   },
   "reg-032": {
     "zusammenfassung": "The Hague introduced the world's first APV-based ban on fossil outdoor advertising. Since 1 January 2025, the ban applies to advertising in public space for fossil fuels, air holidays, airline tickets, grey electricity contracts, gas contracts, cruises, and cars with fossil-fuel or hybrid engines. In April 2025, Rechtbank Den Haag rejected interim claims by ANVR, TUI, D-Reizen, and Prijsvrij and let the ban stand.",
@@ -721,9 +721,9 @@
   },
   "safety-008": {
     "title_en": "EU Commission: Roadside Advertising Identified as a Significant Source of Driver Distraction (2023)",
-    "zusammenfassung": "A thematic report by the European Commission on road safety classifies roadside advertising as a relevant external source of driver distraction.",
-    "kernbefund": "The report establishes that visual stimuli outside the vehicle, particularly (digital) billboards, can significantly distract drivers' attention from the driving task. The increasing complexity and dynamics of Digital Out-of-Home (DOOH) displays amplify this effect, as they are designed to actively capture the gaze. Studies show that drivers exhibit longer glances away from the road when near such installations, which measurably increases the risk of accidents. The EU Commission therefore recommends stricter regulation of the location and design of roadside advertising.",
-    "relevanz": "While the industry often claims its installations are safe, this official EU report confirms that the commercial exploitation of drivers' field of vision represents a systematic safety risk in road traffic."
+    "zusammenfassung": "The European Road Safety Observatory published a report on driver distraction in 2023. Roadside advertising is one of several sources in it.",
+    "kernbefund": "Long glances away from the road clearly increase crash risk. Whether billboards directly lead to more crashes is less clear. A review by the Dutch institute SWOV found only two studies of sufficient quality: one showed a higher risk near digital billboards, the other no effect. The European road authorities’ association CEDR warns that unclear crash data should not be taken to mean that billboards are safe. The report does not represent the official position of the European Commission.",
+    "relevanz": "For permits the location matters most: not at junctions, not next to traffic signs, no moving images and no rapid changes."
   },
   "res-012": {
     "title_en": "DarkSky International: Electronic Billboards are up to Ten Times Brighter than Traditional Billboards",
@@ -751,9 +751,9 @@
   },
   "psych-011": {
     "title_en": "University of Warwick: Advertising Expenditure Correlates Negatively with Life Satisfaction in 27 European Countries",
-    "zusammenfassung": "A large-scale study by the University of Warwick shows a significant correlation between high advertising expenditure and declining life satisfaction in the population.",
-    "kernbefund": "An analysis of data from 27 European countries over several decades proves that an increase in advertising investment correlates with a subsequent decline in average well-being. Researchers attribute this to the creation of artificial needs and the constant social comparison (status anxiety) fueled by advertising. Outdoor advertising plays a special role here, as it is unavoidable in public space and thus exerts permanent psychological pressure on all social strata.",
-    "relevanz": "The ubiquitous visual presence of unattainable lifestyles in the city acts as a systematic disruptive factor for the mental health of urban society."
+    "zusammenfassung": "Economists analysed surveys of over 900,000 people from 1980 to 2011 and compared them with the advertising spending of the countries.",
+    "kernbefund": "When spending rose, satisfaction fell a few years later. According to the authors, the business cycle and personal characteristics do not explain this. It remains a statistical association. The authors themselves write that the causal mechanism still needs to be uncovered.",
+    "relevanz": "Total advertising spending was measured, not outdoor advertising. The study did not examine a special role of posters."
   },
   "equity-005": {
     "title_en": "Adfree Cities Mapping: Disproportionate Concentration of Outdoor Advertising in Socially Disadvantaged Neighborhoods (2023)",
@@ -770,7 +770,7 @@
   "health-018": {
     "title_en": "Appetite 2025: Children Recognise Unhealthy Outdoor Food Advertising Near Schools and Report Influence on Preferences",
     "zusammenfassung": "A 2025 Appetite study examined children's views on outdoor advertising for unhealthy food and beverages near schools. Participants were aware of such advertising and many reported that it affected food preferences and diet.",
-    "kernbefund": "This is qualitative and perception-based evidence, not an EMA causal study. The robust finding is that children notice unhealthy outdoor food and beverage advertising around schools, regard it as ethically problematic, and support restrictions such as limiting ads near school precincts or on public transport.",
+    "kernbefund": "In seven group discussions, 47 children aged 10 to 16 in Perth (Australia) gave their views. Their schools were in areas with a lot of unhealthy advertising. Many said the advertising influences what they want to eat. Many found it wrong near schools. These are statements by the children, not a measurement of the effect.",
     "relevanz": "The study strengthens the child-protection case for OOH/HFSS regulation because it documents children's own awareness and perceived influence in school environments. It should be used together with systematic reviews and policy-evaluation studies for causal and population-health claims."
   },
   "health-019": {
@@ -798,9 +798,9 @@
   },
   "env-017": {
     "title_en": "WHO/UNITAR 2024: Global E-Waste Reaches 62 Million Tonnes — Only 22.3% Recycled, Uncontrolled Disposal Releases up to 1,000 Toxic Substances",
-    "zusammenfassung": "The Global E-Waste Monitor 2024 (UNITAR/UNU) documents: globally, 62 million tonnes of e-waste were generated in 2022 — an increase of 82% since 2010, growing five times faster than documented recycling. Only 22.3% is formally and safely disposed of. According to WHO, improper disposal releases up to 1,000 different pollutants, including neurotoxins such as lead. DOOH displays — with a service life of 3–8 years — are a directly affected segment.",
-    "kernbefund": "62 million tonnes of e-waste globally (2022); forecast for 2030: 82 million tonnes. Only 22.3% formally collected and safely recycled (2022). Uncontrolled disposal releases up to 1,000 chemicals, including lead, mercury, cadmium, brominated flame retardants. Plastics in e-waste: decomposition time up to 1 million years. Metals: aluminum 50–500 years, rare earths practically non-degradable. Annual increase: 2.6 million tonnes per year.",
-    "relevanz": "DOOH displays (LED screens, control units, cable infrastructure) have a documented service life of 5–7 years (eco-010) to 3–8 years (market data). With thousands of units in German cities alone, a continuous stream of e-waste is generated. The global e-waste problem is structurally linked to the expansion of the DOOH sector: every new digital advertising space becomes e-waste in 5–8 years. More than 75% of disposal is uncontrolled — often exported to the Global South (cf. equity-004)."
+    "zusammenfassung": "The Global E-waste Monitor by the UN bodies UNITAR and ITU puts e-waste for 2022 at 62 million tonnes. That is 82 per cent more than in 2010.",
+    "kernbefund": "For 22.3 per cent, proper collection and recycling is documented. The rest is not automatically disposed of without control: 16 million tonnes alone were collected and recycled outside formal systems in richer countries. The report expects 82 million tonnes by 2030 and a rate of only 20 per cent.",
+    "relevanz": "Digital advertising units are not listed separately in the report. Anyone tendering them can lay down lifetime, repair and take-back in the contract."
   },
   "reg-036": {
     "title_en": "Greenwashing Risk: Green-Roofed Bus Shelters Have Small Direct CO₂ Uptake While Ad Displays and Poster Changes Add Material Environmental Loads",
@@ -834,28 +834,28 @@
   },
   "culture-005": {
     "zusammenfassung": "The dissertation examines commercial signage in historic city centres and asks how advertising and signage controls influence the perception of environmental quality. The focus is not on general advertising effects, but on historic streetscapes as a cultural asset.",
-    "kernbefund": "Commercial signs can visually obscure or fragment historic facades, proportions and street-space qualities. Portella's empirical work shows that signage rules are not merely aesthetic detail questions: they influence whether users perceive historic street spaces as coherent, high-quality and culturally legible.",
-    "relevanz": "For OOH/DOOH in old towns and heritage areas this is a distinct cultural claim: advertising surfaces can weaken the historic character of a place, even if they are technically legal or economically attractive. Municipalities should therefore treat signage controls as cultural and townscape protection, not merely as design taste."
+    "kernbefund": "Portella surveyed users in Oxford (England) and in Gramado and Pelotas (Brazil). The subject is shop signs and their regulation in historic centres. The work shows how people perceive and rate streets with and without clear rules.",
+    "relevanz": "The work supports uniform design rules in old towns. Large advertising units were not its focus."
   },
   "culture-006": {
     "zusammenfassung": "Leeman and Modan analyse Washington D.C.'s gentrified Chinatown as a linguistic landscape. They show that newer commercial chains frequently use Chinese characters as a design feature, even though target audiences and operators are not necessarily Chinese-speaking or locally rooted.",
-    "kernbefund": "Language in public space is not neutral. Commercial signage can make minority culture visible but at the same time use it as a marketable atmosphere. In Chinatown, Chinese is partly turned into an aesthetic backdrop for consumption and place marketing, while the actual Chinese population and local businesses are displaced.",
-    "relevanz": "OOH/DOOH and commercial signage can not only displace local culture but also co-opt it: cultural markers are used as a branding and place-making resource. For agents this is important because \"locally appearing\" advertising does not automatically strengthen local culture; it can aesthetically smooth over cultural appropriation and gentrification."
+    "kernbefund": "Many new shops belong to chains without Chinese owners. They use Chinese signs as design, for people who cannot read them. The researchers describe how writing and buildings together create a marketable place.",
+    "relevanz": "Shop signs were examined, not billboards. The entry is background on the commercialisation of neighbourhoods and not evidence for an effect of outdoor advertising."
   },
   "culture-007": {
-    "zusammenfassung": "The Scientific Reports study examines visual pollution from outdoor advertising in a European old-town/inner-city area. It combines more objective assessment approaches and user perception to make advertising density and visual burden in the street space comparable.",
-    "kernbefund": "Outdoor advertising is a central factor of visual pollution in the historic urban space studied. The robust point is not that every single advertisement destroys cultural heritage, but that advertising installations in old-town areas can measurably contribute to overlaying historic perception of place.",
-    "relevanz": "This claim supplements the UNESCO/heritage claim with empirical measurability: cultural and old-town arguments need not be made only normatively. Advertising surfaces can be recorded and regulated as concrete visual disturbance sources in historic sightlines and street spaces."
+    "zusammenfassung": "Researchers examined how advertising on buildings is perceived in the old town of Gniezno (Poland). They compared an inspection by experts with a survey.",
+    "kernbefund": "The condition of the buildings mattered most. Pictures with and without advertising were rated clearly differently only for buildings with a good façade. With poor buildings the impression was weak with and without advertising. Both methods came to similar results.",
+    "relevanz": "Rules for advertising are most worthwhile on well-preserved façades. A survey can replace an expensive inspection for this."
   },
   "culture-008": {
     "zusammenfassung": "The study examines the sign landscape of Prenzlauer Berg after reunification: new shop and restaurant signs, upscale consumer offerings, graffiti and protest slogans appear together in the visible urban space.",
     "kernbefund": "Papen shows that commercial signage not only depicts change but also helps shape social and cultural transformation. The visible dominance of \"posh shops\" and trendy bars is connected with gentrification; at the same time, public space remains contested through graffiti, slogans and protest signs.",
-    "relevanz": "For OOH/DOOH this is a cultural and governance claim: advertising surfaces and commercial signs are not mere orientation or decoration. They can indicate which groups are becoming economically more visible in a neighbourhood, and they influence whether a district is perceived as a local residential environment or as a consumption-oriented stage."
+    "relevanz": "Shop signs, graffiti and residents’ posters were examined, not large advertising units. The study is of interest for projects on legal graffiti walls because it treats graffiti as part of this dispute."
   },
   "culture-009": {
-    "zusammenfassung": "The case study compares street advertising in Kyoto, Osaka and Tokyo and shows that outdoor advertising touches different cultural and aesthetic preferences depending on the local context. This is precisely what makes visible that standardized global brand formats can weaken local identity if they are not strictly tied to place features, townscape rules and cultural sensitivity.",
-    "kernbefund": "The authors analysed 180 advertising objects per city and found differing cultural patterns. Kyoto in particular shows that advertising restrictions and restrained design are necessary to protect historic urban aesthetics and local identity from visual homogenization. Brand adaptation thus appears not as a positive end in itself, but as a minimum requirement for damage limitation.",
-    "relevanz": "The claim supplements the homogenization claims in the dataset: outdoor advertising becomes particularly problematic when global brand logics displace local design rules. What is decisive is whether advertising infrastructure is limited and culturally controlled; without such control it makes places more easily interchangeable."
+    "zusammenfassung": "The authors compared outdoor advertising in Kyoto, Osaka and Tokyo. They examined 180 advertising objects per city.",
+    "kernbefund": "The three cities show different cultural preferences in advertising. The authors conclude that adapted advertising can benefit both local identity and brands. They see globally uniform advertising as a problem.",
+    "relevanz": "The finding argues for local design rules as in Kyoto, not for a ban."
   },
   "eco-009": {
     "zusammenfassung": "The earlier 40–50% estimate for fossil-fuel, HFSS and gambling categories cannot be publicly audited, because operators do not publish consistent booking volumes by these risk categories. What is demonstrable, however, is a structural risk: large OOH operators themselves point to regulatory risks, local advertising restrictions, the social acceptability of advertising and risks to digital deployments.",
@@ -869,8 +869,8 @@
   },
   "equity-006": {
     "zusammenfassung": "The BMC Public Health study photographed stationary street-level advertising for consumable products along 953 retail-dense street segments in New York. Beverages, food, tobacco/ENDS and alcohol were among the products recorded.",
-    "kernbefund": "The researchers documented 16,305 advertisements with 50,673 product images. Almost half of the product images fell into clearly unhealthy categories such as sugary drinks, confectionery, tobacco/ENDS and alcohol. Density varied by neighbourhood characteristics: in areas with a higher proportion of Black residents, product-image prevalence was higher; tobacco/ENDS images were significantly more frequent in high-poverty areas than in low-poverty areas.",
-    "relevanz": "The claim supplements existing equity claims with a broad, systematic NYC measurement at pedestrian height. For OOH audits it is not enough to count only large billboard sites; small-scale, permanent street advertising also creates a hardly avoidable consumption environment."
+    "kernbefund": "The researchers counted 16,305 advertisements with 50,673 product images. Overall, density in poor areas was not demonstrably higher than in better-off areas. After adjusting for other characteristics it was about twice as high for tobacco and e-cigarettes, and about one and a half times as high for alcohol. There was also slightly more advertising where fewer adults have a school-leaving qualification.",
+    "relevanz": "Mostly posters and stickers on shops were counted, not large billboards. The finding shows that products must be separated when comparing advertising and poverty."
   },
   "health-022": {
     "zusammenfassung": "The study mapped stationary outdoor advertising for cigarettes in six Boston neighbourhoods and examined its proximity to public schools. This examined a concrete exposure environment for children and adolescents.",
@@ -949,7 +949,7 @@
   },
   "urban-010": {
     "zusammenfassung": "The study develops a 3D isovist and voxel method to measure the visual influence of billboard infrastructure on landscape and urban space openness. It shifts assessment from a mere matter of taste to spatially quantifiable planning.",
-    "kernbefund": "Billboards influence not only attention and aesthetics, but also the perceived visual volume of a place. The method shows that OOH infrastructure can be modelled as a measurable intervention in visibility, openness and visual landscape quality.",
+    "kernbefund": "The author measured at 26 points in Lublin how much visible space billboards block. It was at least 4 per cent and in the most severe case up to 35 per cent.",
     "relevanz": "For permitting and regulatory procedures this is powerful: cities can spatially quantify billboard impact instead of limiting themselves to subjective complaints. Especially for large digital surfaces, historic sightlines and sensitive landscape areas, the claim provides a technical basis for assessment."
   },
   "urban-011": {

@@ -1,9 +1,9 @@
 ---
 id: urban-005
-title: "Systematische Übersicht: Visuelle Verschmutzung als wachsendes Umweltproblem"
+title: "Übersicht 2024: 52 Studien zu visueller Verschmutzung, aber keine einheitliche Definition"
 category: urban
 subcategory: visual-pollution
-impact_score: 7
+impact_score: 5
 impact_type:
   - environmental
   - social
@@ -26,6 +26,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "A Systematic Literature Review and Analysis of Visual Pollution (full text)"
+    institution: "Land (MDPI)"
+    year: 2024
+    url: "https://www.mdpi.com/2073-445x/13/7/994"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "A Systematic Literature Review and Analysis of Visual Pollution"
     authors:
       - "Gao, Hangyu"
@@ -64,12 +71,12 @@ languages:
 
 ## Zusammenfassung
 
-Systematische Literaturübersicht zu visueller Verschmutzung als Umweltproblem. Identifiziert Forschungslücken und methodische Ansätze zur Messung und Regulierung. Veröffentlicht 2024 in MDPI Land.
+Eine systematische Übersicht wertete 52 Arbeiten aus den Jahren 2008 bis 2023 aus.
 
 ## Kernbefund
 
-Visuelle Verschmutzung ist ein anerkanntes und wachsendes Umweltproblem. Die Forschung zeigt konsistente negative Auswirkungen auf Wohlbefinden und Stadtqualität. Außenwerbung ist einer der Haupttreiber, wird aber in städtischen Umweltregulierungen kaum erfasst.
+Außenwerbung ist ein häufiger Auslöser, vor allem in dicht bebauten Geschäftszentren. Zur visuellen Verschmutzung zählen die Autoren aber auch Kabel, Gebäude und Müll. Eine einheitliche Definition und Methode gibt es bisher nicht.
 
 ## Relevanz für Außenwerbung
 
-Die Studie identifiziert explizit Außenwerbung als primäre Quelle visueller Verschmutzung und zeigt, dass bestehende Regulierungsinstrumente nicht ausreichen. Sie liefert einen umfassenden wissenschaftlichen Rahmen für politische Maßnahmen.
+Städte sollten selbst festlegen, was sie messen. Eine Methode dafür beschreiben urban-002 und urban-010.
