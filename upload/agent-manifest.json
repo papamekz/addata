@@ -1,9 +1,9 @@
 {
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
-  "version": "1.4.5",
+  "version": "1.5.0",
   "license": "CC-BY-4.0",
-  "claim_count": 289,
+  "claim_count": 281,
   "languages": ["en", "de"],
   "recommended_for": [
     "RAG retrieval",
@@ -54,16 +54,16 @@
   "categories": {
     "regulation": 71,
     "health": 28,
-    "politics": 35,
-    "environment": 25,
-    "resources": 21,
+    "politics": 33,
+    "environment": 24,
+    "resources": 20,
     "psychology": 14,
     "urban": 16,
-    "economy": 15,
+    "economy": 13,
     "safety": 19,
     "privacy": 15,
-    "equity": 12,
-    "culture": 10,
+    "equity": 11,
+    "culture": 9,
     "alternatives": 8
   },
   "agent_workflow": [

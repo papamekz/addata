@@ -20,19 +20,14 @@
     "relevanz": "The roadmap does not deal with outdoor advertising. Its principles can be applied to advertising screens, but that is an interpretation."
   },
   "culture-001": {
-    "zusammenfassung": "The 2003 paper deals with international advertising and national culture in South-East Asia.",
-    "kernbefund": "Only the title could be read. Whether billboards or particular brands were examined is not known.",
-    "relevanz": "Until a suitable source is available, the entry should not be used as evidence."
+    "zusammenfassung": "In 2003 Katherine Frith compared how Singapore, Malaysia and Vietnam deal with international advertising.",
+    "kernbefund": "She describes international advertising as a force that makes cultures more alike. The three states counter this with their own content rules. They are particularly strict in Vietnam.",
+    "relevanz": "It is about advertising in general, not billboards."
   },
   "culture-002": {
     "zusammenfassung": "The twelve-page essay asks whether global brands and advertising make cultures more alike. It relies on existing literature.",
     "kernbefund": "It starts from city centres filled with the same chains, such as Starbucks and McDonald's. The visible part contains no original data and no statement on beauty ideals. Its conclusion is not accessible there.",
     "relevanz": "The visible part does not deal with outdoor advertising specifically. The text can prompt discussion but is not evidence."
-  },
-  "culture-003": {
-    "zusammenfassung": "Current analysis of how social-media platforms spread global, often Western-coded cultural trends and can thereby put local traditions, languages, and identities under pressure. The source discusses social media, not outdoor advertising specifically.",
-    "kernbefund": "The source describes social media as ambivalent: it can promote cultural homogenisation through global trends and consumer behaviour, while also making cultural diversity visible and helping local cultures document themselves. The robust finding is a platform and globalization risk, not an OOH-specific effect.",
-    "relevanz": "For OOH/DOOH, the source can only provide context: digital advertising screens may carry global brand aesthetics into local spaces, but direct evidence must come from outdoor-advertising or cityscape sources. This claim should not be used as a standalone proof against outdoor advertising."
   },
   "culture-004": {
     "zusammenfassung": "The old town of Jaipur (India) has been a World Heritage Site since 2019. UNESCO has expressed concern about its condition.",
@@ -49,11 +44,6 @@
     "kernbefund": "It arrives at 208 million tonnes of CO₂e, which would be 32 per cent more per resident. This applies to all advertising together, not to posters. The advertising associations reject the method. They refer to a study by the University of Oxford that they commissioned. According to it, there is no agreed procedure so far.",
     "relevanz": "The idea is important: advertised products usually cause more CO₂ than the advertising site. It is not suitable as a fixed figure for outdoor advertising."
   },
-  "eco-007": {
-    "zusammenfassung": "Cities often have bus shelters built by advertising companies and give them advertising rights in return.",
-    "kernbefund": "Such contracts often run for many years, for example 15 in Hamburg and Berlin (see reg-020). The source given does not prove that they lead to debt or high compensation payments.",
-    "relevanz": "Until a suitable source is available, the entry should not be used as evidence."
-  },
   "econ-001": {
     "zusammenfassung": "Exploratory review on the relationship between income inequality, status consumption, and status anxiety. The source supports associations with household debt, spatial inequalities, unsustainable consumption, and higher CO₂ emissions, but not a direct causal effect of individual advertising campaigns.",
     "kernbefund": "Income inequality is linked in the literature to higher status consumption and status anxiety. The review identifies status anxiety as a plausible mechanism through which unequal contexts can contribute to status-driven consumption, household debt, longer commutes, and higher CO₂ emissions.",
@@ -63,11 +53,6 @@
     "zusammenfassung": "The study asks whether growing income gaps raise household debt. The authors conclude that they do and explain it by conspicuous consumption.",
     "kernbefund": "Household debt rose from 60% of disposable income in 1980 to 104% at the end of 2003. The influence of inequality was strongest for instalment loans for durable goods. On this reading, households with smaller income gains borrow to keep up.",
     "relevanz": "Advertising does not appear in the study's abstract or keywords. That outdoor advertising intensifies comparison with others is an assumption, not a result of this work."
-  },
-  "econ-003": {
-    "zusammenfassung": "An NBER working paper on income and consumption in the USA.",
-    "kernbefund": "The source deals with income and consumption in the USA. It is not confirmed that advertising plays an important role in it.",
-    "relevanz": "The entry is not suitable for statements about outdoor advertising. On advertising and satisfaction see psych-011."
   },
   "econ-004": {
     "zusammenfassung": "In five experiments, Nailya Ordabayeva and Pierre Chandon examined how inequality affects buying behaviour at the lower end.",
@@ -144,11 +129,6 @@
     "kernbefund": "Lifecycle studies of LCD/LED displays and LED products show that manufacturing, use, and end-of-life can all carry relevant environmental impacts. LED components contain valuable and sometimes critical metals; recycling potential exists, but is not automatically realised. The Global E-waste Monitor 2024 also documents that e-waste is growing faster than formal collection and recycling.",
     "relevanz": "For DOOH assessment, it is not enough to compare analogue poster waste with 'paperless' screens. A credible environmental argument must disclose electricity use, display manufacturing, replacement cycles, repairability, take-back systems, recycling rates, and the actual disposal pathway."
   },
-  "env-014": {
-    "zusammenfassung": "PVC advertising banner materials — the standard material for large-format advertising — weather under UV radiation and mechanical abrasion into microplastic particles that enter soils, drainage systems, and waterways. In urban areas with a high density of OOH (out-of-home) advertising, this input pathway is significant.",
-    "kernbefund": "It is generally described that plastic waste in cities adds microplastics to stormwater and soils. This record is not based on any measurement of advertising banners. The stated main source could not be confirmed.",
-    "relevanz": "In Germany, advertising banners are replaced every 4 weeks (campaign cycle). Even prior to replacement, existing banners contribute to microplastic pollution through weathering. The problem is only partially addressed by the increasing prevalence of DOOH (which displaces static posters) — DOOH hardware itself contains considerable quantities of plastics (housings, cables, circuit boards)."
-  },
   "env-015": {
     "zusammenfassung": "The Otto Brenner Stiftung (Otto Brenner Foundation) and the University of Leipzig analyzed 9,779 advertising spots from German TV channels and YouTube. Result: **30.3% of all advertising spots** promote climate-damaging products and services — and in the assessment of the researchers, thereby violate the Medienstaatsvertrag (Interstate Media Treaty), which prohibits advertising for highly environmentally harmful behavior.",
     "kernbefund": "Researchers at Leipzig University classified 9,779 spots by the CO₂ emissions of the products. 30.3 per cent were considered harmful to the climate, about a third on television and about a seventh on YouTube. This applied most often to sweets (86 per cent), then cars (78) and toiletries (72). Food counts from four kilograms of CO₂ per kilogram, so cream cheese is included too. The researchers see a breach of the State Media Treaty. No court has found this.",
@@ -173,11 +153,6 @@
     "zusammenfassung": "In its report \"Unavoidable Impact\" (2024), the campaign Adfree Cities analysed 83,672 advertising sites from 2023 industry data and compared them with the official deprivation index.",
     "kernbefund": "82 per cent of the sites were in the poorer half of England and Wales. The most deprived areas of England had 12,687 units and the least deprived 2,000, more than six times as many. The report measures sites, not the products advertised. As possible reasons the author names cheaper land, closeness to main roads and more objections to planning applications in wealthier areas.",
     "relevanz": "The inequality is well documented, deliberate targeting of poorer people is not. For German cities the analysis can be reproduced with site data and social statistics."
-  },
-  "equity-004": {
-    "zusammenfassung": "E-waste is partly taken to poorer countries. Whether this also applies to old advertising screens is open here.",
-    "kernbefund": "There is no documented case in which used advertising screens were exported.",
-    "relevanz": "Cities can demand proof in the contract of what happens to old screens."
   },
   "health-001": {
     "zusammenfassung": "Researchers led by Amy Finlay (University of Liverpool) reviewed 53 studies from 21 countries on outdoor food advertising.",
@@ -231,7 +206,7 @@
   },
   "health-011": {
     "zusammenfassung": "Peer-reviewed chronobiology literature shows that artificial light at night can disrupt circadian regulation and suppress melatonin, depending on timing, intensity, spectrum, and duration.",
-    "kernbefund": "The evidence supports ALAN as a biological risk pathway, not a direct proof that every DOOH screen causes disease. Short-wavelength-rich night-time light is particularly relevant because circadian responses are sensitive to both brightness and spectral composition.",
+    "kernbefund": "Light late in the evening can lower the sleep hormone melatonin and shift the body clock. Strength, colour, timing and duration matter. Blue light has the strongest effect at night. But the author also writes that no direct link with diseases has been established so far. Too little daylight can be disruptive too.",
     "relevanz": "DOOH operators and municipalities should treat night-time screens as potentially health-relevant light sources. Due diligence should check colour temperature, luminance, dimming schedules, residential exposure, and curfews rather than relying on generic brightness claims."
   },
   "health-012": {
@@ -250,14 +225,9 @@
     "relevanz": "The OFT advised councils to weigh up the disadvantages of long terms and to tender street furniture separately from advertising rights. Both can also be examined in German cities."
   },
   "pol-002": {
-    "zusammenfassung": "Many cities do not pay for bus shelters and toilets themselves. Advertising companies build them and may advertise in return.",
-    "kernbefund": "The example of Los Angeles shows a risk: hundreds of promised shelters were not built there. How often this happens is not documented here.",
-    "relevanz": "Cities should write deadlines, penalties and reporting duties into the contract."
-  },
-  "pol-003": {
-    "zusammenfassung": "The entry suspects influence of the industry on rules on light and advertising.",
-    "kernbefund": "The source is only the homepage of an organisation. No particular report is named. Documented cases are in other entries in the politics category.",
-    "relevanz": "Until a suitable source is available, the entry should not be used as evidence."
+    "zusammenfassung": "In 2001 Los Angeles signed a 20-year contract with a joint venture of JCDecaux. Advertising was to pay for bus stops.",
+    "kernbefund": "Up to 1,285 shelters and 150 million dollars were planned. In the end about half of the shelters and 52 per cent of the money came in. The company is not solely responsible: according to the audit, the city approved sites too slowly.",
+    "relevanz": "Cities should set deadlines and penalties and speed up their own permits. Missing shelters mainly affect passengers without a car."
   },
   "pol-004": {
     "zusammenfassung": "The Cologne-based outdoor advertising company Ströer has been in the Bundestag's lobby register since 30 November 2022. The entry was last changed on 29 June 2026.",
@@ -265,19 +235,14 @@
     "relevanz": "The entry shows that a large outdoor advertiser seeks to influence rules on advertising in public space. It does not show whether or how far this succeeds."
   },
   "pol-005": {
-    "zusammenfassung": "Groups in the UK and France monitor applications for new advertising units and help with objections.",
-    "kernbefund": "How many applications fail as a result is not documented here.",
-    "relevanz": "The groups’ guides can serve as practical help. Different procedures apply in Germany."
+    "zusammenfassung": "In Bristol the group Adblock Bristol helps residents object to new advertising units.",
+    "kernbefund": "The city refused a third billboard on the M32 motorway after almost 100 objections. Road safety was decisive. In Bedminster there were more than 230 objections, the city refused and JCDecaux appealed. The group counts about 40 billboards prevented. This is its own figure.",
+    "relevanz": "Objections with verifiable reasons such as traffic lights and junctions help most. Different law applies in Germany."
   },
   "pol-006": {
     "zusammenfassung": "The 'Berlin Werbefrei' petition sought an advertising regulation act. Digital installations, alternating-light displays and advertising on scaffolding would no longer have been permitted in public space. The signature drive from 9 January to 8 May 2026 fell well short of the quorum.",
     "kernbefund": "46,333 signatures were submitted; 173,961 were needed (7% of 2,485,161 eligible voters). District offices checked 27,736 of them and found 23,046 valid; the rest were only counted because the quorum was mathematically out of reach. The official cost estimate put lost revenue at about EUR 48.5 million a year. The initiative disputed this, expecting losses only from 2032 because of the transition period.",
     "relevanz": "The draft law will therefore not go to a vote for now. According to taz, the initiative saw the roughly seven-year gap between its first and second signature drives, partly caused by lengthy legal review, as the main problem. That is its own reading, not an independent causal analysis."
-  },
-  "pol-007": {
-    "zusammenfassung": "The entry is based on a brochure by the organisation Culture Action Europe on cultural policy in cities.",
-    "kernbefund": "The brochure deals with culture in cities in general. The entry names no study on advertising displacing murals.",
-    "relevanz": "The entry should not be used as evidence until a better source is found."
   },
   "pol-008": {
     "zusammenfassung": "Berlin re-tendered the advertising rights on public streets and separated them from running toilets and fountains. The Senate gave the budget committee a forecast of €350 million in revenue over 15 years.",
@@ -290,9 +255,9 @@
     "relevanz": "The public often cannot tell who is behind political outdoor advertising. The case supports a disclosure duty for such bookings. It does not show a criminal offence by the advertising company."
   },
   "pol-010": {
-    "zusammenfassung": "Documentation of the creeping commercialization of public space in Hanover (Hannover) by Ströer (subsidiary DSM — Deutsche Städte Medien GmbH): Between 2014 and 2021, Ströer tripled its advertising infrastructure in the city. The city refuses to provide information about contract details, claiming that the companies themselves should communicate their plans.",
-    "kernbefund": "Ströer's presence in Hanover in 2021 (according to the investigation): **90 City-Star columns, 1,200 large-format posters, 350 Mega-Light installations** (growth from 70 to 210 = ×3 since 2014), **2,200 City-Light post boxes, 11 LED billboards, 200 clock locations, 350 traditional Litfaßsäulen (round advertising columns)**. Origin: In 2009, DSM received approval for 7 City-Star systems in exchange for free election poster spaces at 45 locations. From those 7, the number grew to over 90.\n\nWhen asked about contract details, the city's press spokesperson replied: *\"Companies should communicate their own plans.\"*",
-    "relevanz": "The figures come from research by a civil-rights blog and have not been officially confirmed. For Hanover they show clear growth in installations and a lack of information about contracts. This cannot simply be applied to other cities."
+    "zusammenfassung": "The blog freiheitsfoo has been researching Ströer’s advertising in Hanover for years.",
+    "kernbefund": "In 2021 it arrived at about 4,600 units in the city. According to the blog, the city referred questions on the extent to Ströer. Official minutes from 2019 show that the city did not know the electricity use of the units. For comparison: in 2021 Hamburg gave exact figures in reply to a parliamentary question.",
+    "relevanz": "A question in the council or a request under freedom of information law can clarify such figures."
   },
   "pol-011": {
     "zusammenfassung": "Hamburg awarded the advertising rights on city land for 15 years from 2009. According to the Senate, the contracts guarantee the city €508 million. In the previous 15 years it was about €30 million.",
@@ -305,9 +270,9 @@
     "relevanz": "The case belongs in a review of contract partners, but it does not prove misconduct by Ströer. It should only be cited together with the interest of its author."
   },
   "pol-013": {
-    "zusammenfassung": "Jean-Claude Decaux, founder and chairman of JCDecaux, was convicted by the Tribunal de Bordeaux (Bordeaux Criminal Court, France) for \"favoritisme\" (favoritism/cronyism) and corruption in the awarding of public contracts. The trigger: a contract worth 39.8 million francs (approx. 6 million euros) for school clocks in 204 schools of the Aquitaine Regional Council was awarded without competitive tender to a Decaux subsidiary. Senator Jacques Verlade was convicted of bribery. Decaux received a six-month suspended sentence and a fine of 100,000 francs. He lodged an appeal.",
-    "kernbefund": "According to Marketing Week of February 2000, the Bordeaux criminal court sentenced Jean-Claude Decaux in a corruption case. Negotiations before the contract had breached public procurement rules. It was a first-instance judgment; whether it stood on appeal is not established here.",
-    "relevanz": "JCDecaux is the world's largest OOH corporation and is involved in hundreds of municipal exclusive contracts across Europe. The criminal conviction of the founder for manipulation of public procurement procedures is paradigmatic for the business model: cities are dependent on the corporation's contracting practices, and oversight by public institutions has proved inadequate. This case is the earliest documented criminal offense in the company's history."
+    "zusammenfassung": "In early 2000 the criminal court in Bordeaux convicted Jean-Claude Decaux of favouritism in a public contract. Marketing Week reported this.",
+    "kernbefund": "The penalty was six months suspended and 100,000 francs. The contract worth 39.8 million francs had gone to a subsidiary without other bids. Decaux announced an appeal. Its outcome is not known here. The conviction must therefore not be described as final.",
+    "relevanz": "The case is old and only shows why contracts must be put out to tender."
   },
   "pol-014": {
     "zusammenfassung": "The transparency group FragDenStaat asked for the advertising contracts of the transport company BVG. By its own account it failed in 2019 before the Berlin Administrative Court to obtain the financial terms. BVG does not disclose the terms to the state parliament either.",
@@ -370,9 +335,9 @@
     "relevanz": "For OOH/DOOH assessment, the supported point is not a hard claim of \"unconscious manipulation\", but a defensible mechanism: conspicuity in public sightlines is a precondition for further ad processing and brand memory. Placement, size, brightness, and motion are therefore relevant risk factors for attentional burden."
   },
   "psych-007": {
-    "zusammenfassung": "Sudden movement or changes of light in the field of view attract attention. Experts call this the orienting response.",
-    "kernbefund": "The attached studies concern advertising on the internet and basic perception. They do not show that screens on the street cause lasting stress.",
-    "relevanz": "For drivers it is documented that digital billboards are looked at more often and for longer (safety-004)."
+    "zusammenfassung": "Researchers in Beirut had 100 students drive past digital billboards in a driving simulator.",
+    "kernbefund": "With videos and changing images they drove worse and paid less attention to the road than with still images. Pedestrians react differently: several studies describe that many people hardly notice public screens. There is no evidence that such screens cause lasting stress.",
+    "relevanz": "At roads this argues for still images without animation and for long intervals between changes."
   },
   "psych-008": {
     "zusammenfassung": "Some digital advertising displays have cameras whose software detects faces and estimates characteristics. The industry calls this anonymous video analytics.",
@@ -430,9 +395,9 @@
     "relevanz": "In Germany the answer depends on the state building code and the contract. Cities can lay down in the advertising contract that every conversion to digital needs separate consent."
   },
   "reg-010": {
-    "zusammenfassung": "Digital billboards need consent in Great Britain. Campaign groups report disputes and alleged breaches.",
-    "kernbefund": "The dataset so far has no independently checked figure for this. It is not established that operators systematically disregard the rules.",
-    "relevanz": "Clear conditions and authorities that check them matter. How often rules are broken remains open."
+    "zusammenfassung": "In the UK it is an offence to display advertising that needs consent without having it. Councils take cases to court.",
+    "kernbefund": "In Havering a man paid a total of £10,155 in fines and costs for three billboard-style adverts on trailers. The London borough of Camden refused a digital sign and threatened prosecution. These individual cases do not show how often large advertising companies break the rules.",
+    "relevanz": "In Germany, state building law is comparable. There too, much depends on whether the city carries out checks."
   },
   "reg-011": {
     "zusammenfassung": "Cities such as Sheffield and Edinburgh no longer allow advertising for fossil energy, flights and combustion cars on their own advertising sites. More than a dozen UK councils have similar rules.",
@@ -455,9 +420,9 @@
     "relevanz": "Bans on new billboards have been possible across whole states for decades. This is not a ban on all outdoor advertising."
   },
   "reg-015": {
-    "zusammenfassung": "France's Climate and Resilience Act introduced a national ban on advertising for fossil energy products and strengthened the decentralised framework for policing outdoor advertising.",
-    "kernbefund": "The robust legal claim is twofold: fossil-energy advertising is restricted at national level, and local authorities have a clearer role in enforcing outdoor-advertising rules. The law does not create a simple blanket ban on all digital outdoor advertising; local advertising regulations and national code provisions remain decisive.",
-    "relevanz": "For OOH/DOOH operators, France is a high-regulation environment where product-category bans and local enforcement powers can directly affect concession value, campaign eligibility, and compliance obligations."
+    "zusammenfassung": "The French climate law of 2021 bans advertising for fossil fuels. A decree is still needed for it to take effect.",
+    "kernbefund": "On 2 October 2026 the Council of State (Conseil d’État) ordered the government to issue this decree. Without it, the ban cannot be applied. The draft of August 2026 provides for 1 January 2027 and contains exemptions, for example for equipment that uses fossil fuels. Another change is already in force: since 2024, mayors have been responsible for supervising outdoor advertising.",
+    "relevanz": "So far France is not an example of an effective ban. The status should be checked again from January 2027."
   },
   "reg-016": {
     "zusammenfassung": "Amsterdam's city council voted on 22 January 2026 to ban advertising for fossil products and meat that is visible from public space. It has applied since 1 May 2026. Fines are not due to be issued until 2027.",
@@ -480,9 +445,9 @@
     "relevanz": "Belgium remains relevant as a regulatory signal, but not as a hard proof of a national outdoor advertising ban. For a stronger municipal OOH legal precedent use The Hague (`reg-032`); Belgium is better read as evidence of sectoral media-contract restrictions and parliamentary momentum."
   },
   "reg-020": {
-    "zusammenfassung": "JCDecaux and its subsidiary Wall run shelters and street furniture in German cities and sell the advertising on them. The contracts usually run for many years.",
-    "kernbefund": "Documented examples are contracts of 15 years each in Hamburg (from 2009) and Berlin (from 2019).",
-    "relevanz": "Long terms also bind later city councils. Whether a city can change content or sites during the term depends on the individual contract."
+    "zusammenfassung": "Many German cities give one company the exclusive right to advertise on public land for a long time.",
+    "kernbefund": "In Berlin, Wall, a subsidiary of JCDecaux, holds this right for illuminated and digital advertising until 30 June 2035. In August 2026 Hamburg again awarded the rights to about 2,200 bus shelters to Wall for 15 years. In Leverkusen a 15-year contract with Moplak has been running since 2021. It can be shorter: the contract for Berlin’s bus shelters initially ran for six years.",
+    "relevanz": "New rules on content or screens are best put into the contract before the next tender. Cities should publish when their contracts end."
   },
   "reg-021": {
     "zusammenfassung": "The Hague was the first city in the world to ban fossil outdoor advertising by local law (APV). The ban has applied since 1 January 2025. In July 2026 a new coalition agreed to repeal it.",
@@ -535,14 +500,9 @@
     "relevanz": "Paper posters create waste but need less electricity than screens. A fair comparison has to count both."
   },
   "res-005": {
-    "zusammenfassung": "PVC is also used for advertising banners. This entry concerns the material in general.",
-    "kernbefund": "Vinyl chloride, the raw material of PVC, is considered carcinogenic. Soft PVC can contain plasticisers, and dioxins can form when it is burned. How many banners are made of PVC, how often they are changed and how long they last is not documented here.",
-    "relevanz": "Clients can demand PVC-free material and take-back."
-  },
-  "res-006": {
-    "zusammenfassung": "Printers work with inks, varnishes and cleaners from which solvents evaporate. This applies to the whole printing industry.",
-    "kernbefund": "According to a review from 2021, solvent-based inks in gravure, flexographic and screen printing in particular contain many volatile organic compounds. About 3 to 4 per cent of the solvents remain in the products. Separate measurements for posters are missing.",
-    "relevanz": "Clients can demand water-based or UV-curing inks and certified printers."
+    "zusammenfassung": "Large billboard skins are often made of PVC on polyester fabric. There are figures on this from Australia.",
+    "kernbefund": "The Australian PVC association estimates that about 500 tonnes of such skins go to landfill each year. That is 1.2 million square metres. A study from 2018 gives the reason: PVC and fabric are hard to separate. It also shows a way to use the skins without separating them. This saves 78 per cent of CO₂ compared with new PVC.",
+    "relevanz": "Comparable figures for Germany are missing. Cities can demand take-back and recycling for large-format advertising."
   },
   "res-007": {
     "zusammenfassung": "A peer-reviewed study assessing the external costs of outdoor advertising in Warsaw (Poland) by measuring residents' willingness to pay for a reduction in advertising.",
@@ -570,9 +530,9 @@
     "relevanz": "The finding supports caution over roadside sites. It does not allow conclusions about each individual installation."
   },
   "safety-002": {
-    "zusammenfassung": "A study by the US road authority FHWA is often cited as evidence that digital billboards are harmless. Critics question its method.",
-    "kernbefund": "The criticism is not backed here by a document that can be found. The study comes from a public authority. There is no evidence that the industry supported it.",
-    "relevanz": "safety-008 summarises the state of research on crashes: it is mixed."
+    "zusammenfassung": "At the end of 2013 the US road authority FHWA published a study with eye-glance measurements. It found that digital billboards did not distract drivers for dangerously long.",
+    "kernbefund": "In 2015 the former FHWA researcher Jerry Wachtel presented a critique that was reviewed by experts. He criticises unproven measuring equipment and unexplained differences between the draft and the final version. The critique was also promoted by an association critical of billboards. The industry association cites the study as clearing billboards.",
+    "relevanz": "The study alone is not enough to prove that digital billboards are safe. Conversely, the critique does not prove a danger. See safety-008."
   },
   "safety-003": {
     "zusammenfassung": "A real-world study commissioned by the Swedish Transport Administration examined 12 electronic billboards on a three-lane urban motorway section in Stockholm. The supported result is that drivers looked longer and more often at electronic billboards than at other signs on the same road sections.",
@@ -625,14 +585,14 @@
     "relevanz": "Cities should define for themselves what they measure. urban-002 and urban-010 describe a method for this."
   },
   "urban-006": {
-    "zusammenfassung": "Free-standing advertising units often stand across the pavement.",
-    "kernbefund": "Depending on the location this leaves less space. No study measuring this is given here.",
-    "relevanz": "On site, the free pavement width can easily be measured and compared with the city’s rules."
+    "zusammenfassung": "Since November 2018 Edinburgh has banned advertising boards and other temporary advertising on pavements.",
+    "kernbefund": "After one year the city and organisations for blind and disabled people called the ban a success. The City of London writes that boards narrow pavements and can obstruct. Edinburgh requires at least 1.5 metres of clear pavement.",
+    "relevanz": "This concerns boards put out by shops. The same minimum width can be demanded for fixed advertising units."
   },
   "urban-007": {
-    "zusammenfassung": "It is often claimed that billboards lower the value of nearby houses.",
-    "kernbefund": "The sources given are the homepage of an association critical of billboards and a report hosted by the advertising association OAAA. Both are interested parties. There is no independent figure.",
-    "relevanz": "Until a suitable source is available, the entry should not be used as evidence."
+    "zusammenfassung": "In 2011 the urban planner Jonathan Snyder compared house sales in Philadelphia. The work was published and promoted by associations critical of billboards.",
+    "kernbefund": "Houses within 500 feet (about 150 metres) of a billboard cost $30,826 less. Only a few other features were taken into account. A report by the firm Econsult, published by the advertising association OAAA, attacks the method. Whether the billboards are the cause or stand in cheaper locations anyway remains open.",
+    "relevanz": "Both sides have interests. An independent study for Germany is missing."
   },
   "urban-009": {
     "zusammenfassung": "Electronic billboards can create light trespass when their brightness, direction, operating hours, and proximity to homes are not properly constrained.",

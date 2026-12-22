@@ -1,9 +1,9 @@
 ---
 id: culture-001
-title: "Aufsatz 2003: Werbung und kulturelle Angleichung in den ASEAN-Staaten"
+title: "ASEAN 2003: Regierungen regeln Werbung, um die eigene Kultur zu schützen"
 category: culture
 subcategory: homogenization
-impact_score: 2
+impact_score: 3
 impact_type:
   - cultural
   - social
@@ -18,6 +18,21 @@ source:
   type: peer-reviewed
   open_access: false
   independent: true
+corroborating_sources:
+  - title: "Advertising and the homogenization of cultures: Perspectives from ASEAN (bibliographic record)"
+    institution: "John Benjamins"
+    year: 2003
+    url: "https://benjamins.com/online/ebop/publications/49567"
+    type: peer-reviewed
+    open_access: true
+    independent: true
+  - title: "Advertising and the homogenization of cultures (summary)"
+    institution: "Bohrium"
+    year: 2003
+    url: "https://www.bohrium.com/paper-details/advertising-and-the-homogenization-of-cultures-perspectives-from-asean/811852739196747776-7716"
+    type: grey-literature
+    open_access: true
+    independent: true
 verified: false
 tags:
   - cultural-homogenization
@@ -32,12 +47,12 @@ languages:
 
 ## Zusammenfassung
 
-Der Aufsatz von 2003 behandelt internationale Werbung und nationale Kultur in Südostasien.
+Katherine Frith verglich 2003, wie Singapur, Malaysia und Vietnam mit internationaler Werbung umgehen.
 
 ## Kernbefund
 
-Lesbar war nur der Titel. Ob Plakate oder bestimmte Marken untersucht wurden, ist nicht bekannt.
+Sie beschreibt internationale Werbung als Kraft, die Kulturen angleicht. Die drei Staaten steuern mit eigenen Regeln für Inhalte dagegen. In Vietnam sind sie besonders streng.
 
 ## Relevanz für Außenwerbung
 
-Bis eine passende Quelle vorliegt, sollte der Eintrag nicht als Beleg dienen.
+Es geht um Werbung allgemein, nicht um Plakate.

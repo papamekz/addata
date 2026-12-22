@@ -249,22 +249,16 @@
       "note": "The working paper surveyed 140 marketing and 140 non-marketing respondents about attitudes. For non-marketers no hypothesis was supported, the opposite of the text, which says people without marketing knowledge are most affected. Children are not mentioned. It is a working paper, not peer-reviewed. The English title still says 'demonstrably influences purchasing'."
     },
     "res-005": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "ScienceDirect, Vinyl Council of Australia (search text)",
+      "note": "Belegbare Zahlen zu Werbeplanen gefunden. Allgemeine Aussagen zu PVC ersetzt."
     },
     "res-008": {
       "status": "corrected",
       "checked": "2026-12-22",
       "source_checked": "https://arxiv.org/html/2509.06453v2",
       "note": "According to the page reading, the paper contains no 40% figure, no APA reference, nothing on multitasking and nothing on glucose. It proposes a tax on attention capture aimed mainly at digital platforms. It is a preprint, so 'peer-reviewed' is not supported."
-    },
-    "eco-007": {
-      "status": "needs_primary_source",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "econ-008": {
       "status": "corrected",
@@ -278,29 +272,17 @@
       "source_checked": "https://ideas.repec.org/a/kap/qmktec/v3y2005i2p145-173.html",
       "note": "The abstract covers inequality and consumer borrowing in the US. Advertising appears in neither the abstract, keywords nor reference list, yet title and text make it the driver. Full text not read."
     },
-    "equity-004": {
-      "status": "needs_primary_source",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
-    },
     "culture-001": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "John Benjamins, Bohrium (search text)",
+      "note": "Kurzfassung gefunden. Aussagen zu Marken und Plakaten bleiben gestrichen."
     },
     "culture-002": {
       "status": "corrected",
       "checked": "2026-12-22",
       "source_checked": "https://www.grin.com/document/75671",
       "note": "The source is a 12-page essay by one author (University of Leicester, 2005) published on GRIN. The visible part asks whether culture is homogenising; it shows no data, does not cover outdoor advertising as such and does not mention beauty ideals. The remaining pages were not visible."
-    },
-    "pol-003": {
-      "status": "needs_primary_source",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "pol-004": {
       "status": "corrected",
@@ -327,10 +309,10 @@
       "note": "The city's press file does not describe a full ban or an ad-free district: advertising at tram and bus stops stayed under contract until 2019, and private-site advertising remained. The plan was about 50 young trees, not 326. The €600,000 was the old contract's income; the city put the real shortfall at about €450,000-500,000. '2,051 m²' and '300+ citizen boards' were not found."
     },
     "reg-010": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "The link leads to a how-to guide for objections, not to the named report 'A Failure to Regulate'; it was not opened. The German text was softened earlier, but the English title and text still say 'systematically ignore', 'often accept fines' and 'simply ignored'. The German 'cannot be effectively controlled' is also unsupported."
+      "source_checked": "Havering, Camden (search text)",
+      "note": "Durch amtliche Fälle ersetzt."
     },
     "reg-014": {
       "status": "corrected",
@@ -351,10 +333,10 @@
       "note": "The rules have applied since 27 September 2026 and Germany has transposed them, which the claim does not say. Product climate claims based on offsetting are banned outright, not only 'without evidence'; company-level claims are not covered by that rule. The statement that a Hamburg court confirmed co-liability of screen operators does not follow from the dataset's own reg-022, which concerns Shell as advertiser. Withdrawal of the Green Claims Directive was not confirmed, so it is left out."
     },
     "urban-007": {
-      "status": "needs_primary_source",
+      "status": "source_critique",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "Scenic America, NAR, OAAA/Econsult (search text)",
+      "note": "Studie gefunden. Beide Seiten sind Partei, daher mit Warnhinweis."
     },
     "safety-001": {
       "status": "corrected",
@@ -389,16 +371,16 @@
       "note": "The linked PLOS Medicine study does not contain the 94,867 figure; that comes from a separate modelling paper (Thomas et al. 2022). The 6.7% is a difference from the expected trend: purchases of these products did not fall in absolute terms. Savings are modelled over a lifetime, with a wide interval (£49m-438m). 'Proof' is too strong."
     },
     "health-011": {
-      "status": "needs_primary_source",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Not opened. The wording is already hedged and says the source gives no direct proof about screens; nothing suspicious in the text itself."
+      "source_checked": "CDC, PubMed (search text)",
+      "note": "Beide Übersichten bestätigt. Einschränkung zu Krankheiten ergänzt."
     },
     "reg-015": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Not opened. The German title says the law 'strengthens local DOOH bans', while its own text says it is not a local DOOH ban; the English title is accurate to the text."
+      "source_checked": "Maire-info, französisches Umweltministerium (search text)",
+      "note": "Falsch war: „verbietet“. Das Verbot ist mangels Verordnung bisher nicht anwendbar."
     },
     "urban-003": {
       "status": "duplicate",
@@ -408,34 +390,35 @@
       "duplicate_of": "culture-007"
     },
     "urban-006": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "City of Edinburgh, City of London (search text)",
+      "note": "Belegtes Beispiel statt Vermutung."
     },
     "safety-002": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "Minnesota Legislature, SSTI, Eno Center (search text)",
+      "note": "Kritik als Dokument gefunden, beide Seiten dargestellt."
     },
     "psych-007": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "AUB ScholarWorks, UCL (search text)",
+      "note": "Passende Studie gefunden, Gegenbefund zu Fußgängern ergänzt."
     },
     "pol-002": {
-      "status": "needs_primary_source",
+      "status": "duplicate",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "PBS SoCal, METRO Magazine, LAist (search text)",
+      "note": "Gleicher Vertrag in Los Angeles wie reg-039. Bitte reg-039 zitieren.",
+      "duplicate_of": "reg-039"
     },
     "pol-005": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
+      "source_checked": "Bristol Post/inkl (search text)",
+      "note": "Belegte Fälle aus Bristol ergänzt."
     },
     "pol-018": {
       "status": "corrected",
@@ -450,16 +433,10 @@
       "note": "Previous title called the donations illegal and said the company refused information. Reporting supports suspected covert donations by unknown donors; no conviction was found and Ströer responded in general terms."
     },
     "pol-013": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": "https://www.marketingweek.com/2000/02/03/decaux-sentenced-in-corruption-scandal-2/",
-      "note": "Primary source changed from a letters file of the city of Palo Alto to the original article. Only part of the article text was seen. Appeal outcome unknown: do not call the conviction final."
-    },
-    "env-014": {
-      "status": "needs_primary_source",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "The cited DOI 10.1007/s10311-016-0569-z could not be matched to the stated title in a search. No banner-specific measurement is cited. Do not use as evidence until the source is resolved."
+      "source_checked": "Marketing Week (search text)",
+      "note": "Artikeltext gelesen. Angekündigte Berufung ergänzt; Ausgang nicht gefunden."
     },
     "pol-020": {
       "status": "verified",
@@ -528,16 +505,16 @@
       "note": "„1/13 des Marktpreises“ und „erschleichen“ gestrichen; Einwohnerzahl und Neuvergabe ergänzt. Frankfurter Betrag nur aus der W&V-Quelle bekannt."
     },
     "pol-010": {
-      "status": "needs_primary_source",
+      "status": "source_critique",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Einzige Quelle ist der Blog freiheitsfoo.de; amtliche Zahlen der Stadt Hannover fehlen."
+      "source_checked": "freiheitsfoo, Stadt Hannover, Bürgerschaft Hamburg (search text)",
+      "note": "Zahlen stammen vom Blog. Amtliches Protokoll und Hamburger Vergleich ergänzt."
     },
     "reg-020": {
-      "status": "needs_primary_source",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Wörtliches Zitat nicht auffindbar, entfernt. Tagesspiegel-Interview muss im Original geprüft werden."
+      "source_checked": "Land Berlin, BVG, Stadt Leverkusen, invidis (search text)",
+      "note": "Amtliche Belege für Laufzeiten gefunden, Stand 2026."
     },
     "reg-037": {
       "status": "corrected",
@@ -741,12 +718,6 @@
       "source_checked": "gov.uk, Local Government Lawyer, Compass Lexecon (search text)",
       "note": "Der Eintrag endete bei der Untersuchung von 2011. Ausgang 2012 ergänzt: Zusagen, kein festgestellter Verstoß."
     },
-    "pol-007": {
-      "status": "needs_primary_source",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Behauptung ohne passende Quelle entfernt."
-    },
     "pol-022": {
       "status": "verified",
       "checked": "2026-12-22",
@@ -874,12 +845,6 @@
       "source_checked": "CORDIS (search text)",
       "note": "Konkrete Zahlen aus der Projektseite ergänzt und als grobe Schätzung eingeordnet."
     },
-    "res-006": {
-      "status": "needs_primary_source",
-      "checked": "2026-12-22",
-      "source_checked": "EPA HERO (search text)",
-      "note": "Übertragung allgemeiner Druckdaten auf Plakate war nicht belegt."
-    },
     "res-007": {
       "status": "verified",
       "checked": "2026-12-22",
@@ -928,12 +893,6 @@
       "checked": "2026-12-22",
       "source_checked": "AGRIS, MDPI (search text)",
       "note": "Methode bestätigt, Zahlen ergänzt."
-    },
-    "econ-003": {
-      "status": "needs_primary_source",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "econ-004": {
       "status": "corrected",
@@ -1049,12 +1008,6 @@
       "source_checked": "Demos Helsinki, Nordic Innovation (search text)",
       "note": "Gegensatz zu Werbung im Titel stand nicht in der Quelle und wurde entfernt."
     },
-    "culture-003": {
-      "status": "unconfirmed",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Kein Bezug zu Außenwerbung. Nicht als Beleg verwenden."
-    },
     "culture-004": {
       "status": "corrected",
       "checked": "2026-12-22",
@@ -1118,8 +1071,8 @@
     "reg-008": {
       "status": "unconfirmed",
       "checked": "2026-12-22",
-      "source_checked": "Stadt Köln (search text)",
-      "note": "Pressebericht zu den 700 Fahrradständern nicht wiedergefunden. Aufhebung der Ringe-Satzung 2025 ergänzt."
+      "source_checked": "invidis, FragDenStaat (search text)",
+      "note": "Zweimal gesucht. Bestätigt ist nur der Werbevertrag ab 2015; werbefreie Zonen fanden sich in keiner zweiten Quelle."
     },
     "reg-013": {
       "status": "corrected",
@@ -1175,5 +1128,19 @@
       "source_checked": "Aberystwyth University (search text)",
       "note": "Arbeit und Inhalte bestätigt. Theoretischer Beitrag, keine Wirkungsmessung."
     }
+  },
+  "retired": {
+    "date": "2026-12-22",
+    "reason": "No source found that supports the statement. IDs are not reused.",
+    "ids": [
+      "econ-003",
+      "pol-007",
+      "culture-003",
+      "res-006",
+      "env-014",
+      "equity-004",
+      "pol-003",
+      "eco-007"
+    ]
   }
 }

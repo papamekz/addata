@@ -38,7 +38,7 @@ die sich gegen Außenwerbung oder Werbung im öffentlichen Raum einsetzen.
 - **Was sie tun:** Nationale Vereinigung gegen Werbung in Frankreich. Ca. 15 Lokalgruppen. Kampagnen, Bewusstseinsbildung, gewaltfreier direkter Aktionismus, Lobbyarbeit.
 - **Wichtige Erfolge:**
   - 2016: Verbot gezielter Werbung an Kinder auf öffentlichen audiovisuellen Medien
-  - 2021: Verbot von Fossile-Brennstoffe-Werbung (Frankreich)
+  - 2021: Gesetz gegen Werbung für fossile Energien (Frankreich, mangels Verordnung noch nicht anwendbar)
   - 2021: "Oui Pub"-System (Opt-out für Werbeprospekte)
   - 2015: Gründung des Weltaktionstages gegen Werbung (25. März)
 

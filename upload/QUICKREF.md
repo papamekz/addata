@@ -25,17 +25,17 @@ context, not empirical evidence.
 | Category | Claims | Use for |
 |---|---:|---|
 | `regulation` | 71 | bans, court rulings, greenwashing law, advertising restrictions |
-| `politics` | 35 | corruption, contract opacity, lobbying, market power |
+| `politics` | 33 | corruption, contract opacity, lobbying, market power |
 | `health` | 28 | food, alcohol, gambling, body image, child protection |
-| `environment` | 25 | light pollution, emissions, e-waste, biodiversity |
-| `resources` | 21 | electricity, materials, screen lifecycle, PVC |
+| `environment` | 24 | light pollution, emissions, e-waste, biodiversity |
+| `resources` | 20 | electricity, materials, screen lifecycle, PVC |
 | `urban` | 16 | visual pollution, public space, property values |
 | `psychology` | 14 | attention capture, materialism, body image |
-| `economy` | 15 | advertised emissions, stranded assets, municipal dependency |
+| `economy` | 13 | advertised emissions, stranded assets, municipal dependency |
 | `safety` | 19 | driver distraction, crashes, illegal billboard structures |
 | `privacy` | 15 | GDPR, EU AI Act, biometrics, mobile tracking |
-| `culture` | 10 | heritage, gentrification, language, cultural homogenization |
-| `equity` | 12 | unequal exposure, children, low-income neighborhoods |
+| `culture` | 9 | heritage, gentrification, language, cultural homogenization |
+| `equity` | 11 | unequal exposure, children, low-income neighborhoods |
 | `alternatives` | 8 | ad-free city and revenue models |
 
 ## High-Severity Starting Points

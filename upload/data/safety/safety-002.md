@@ -1,8 +1,8 @@
 ---
 id: safety-002
-title: "Kritik an entlastenden Studien zu digitalen Werbetafeln – Beleg noch nicht nachvollziehbar"
+title: "US-Studie zu digitalen Werbetafeln: Fachgutachten kritisiert Methode, Ergebnis umstritten"
 category: safety
-impact_score: 3
+impact_score: 6
 impact_type:
   - physical
   - social
@@ -14,6 +14,20 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "A Peer-Reviewed Critique of the FHWA Report"
+    institution: "Jerry Wachtel / Minnesota Legislature"
+    year: 2015
+    url: "https://www.lrl.mn.gov/archive/minutes/senate/2025/fintrans/20250212/fintrans_20250212_SF0485-Driver-Visual-Behavior.pdf"
+    type: grey-literature
+    open_access: true
+    independent: true
+  - title: "New critique identifies troubling errors in FHWA’s report"
+    institution: "SSTI, University of Wisconsin"
+    year: 2015
+    url: "https://ssti.us/2015/03/23/new-critique-identifies-troubling-errors-in-fhwas-report-on-driver-distraction-from-digital-signs/"
+    type: grey-literature
+    open_access: true
+    independent: true
   - title: "Digital Advertising Billboards and Driver Distraction"
     institution: "ROSA P / US DOT"
     year: 2015
@@ -38,12 +52,12 @@ languages:
 
 ## Zusammenfassung
 
-Eine Studie der US-Straßenbehörde FHWA wird oft als Beleg genannt, dass digitale Tafeln unbedenklich sind. Kritiker bezweifeln die Methode.
+Die US-Straßenbehörde FHWA veröffentlichte Ende 2013 eine Studie mit Blickmessungen. Danach lenkten digitale Tafeln Fahrer nicht gefährlich lange ab.
 
 ## Kernbefund
 
-Die Kritik ist hier nicht mit einem auffindbaren Dokument belegt. Die Studie stammt von einer Behörde. Dass die Branche sie unterstützt hat, ist nicht belegt.
+Der frühere FHWA-Forscher Jerry Wachtel legte 2015 eine Kritik vor, die Fachleute begutachtet haben. Er bemängelt unerprobte Messgeräte und Unterschiede zwischen Entwurf und Endfassung, die nicht erklärt werden. Verbreitet wurde die Kritik auch von einem werbekritischen Verband. Der Branchenverband verweist auf die Studie als Entlastung.
 
 ## Relevanz für Außenwerbung
 
-Den Forschungsstand zu Unfällen fasst safety-008 zusammen: Er ist uneinheitlich.
+Die Studie allein reicht nicht als Beweis, dass digitale Tafeln sicher sind. Die Kritik beweist umgekehrt keine Gefahr. Siehe safety-008.

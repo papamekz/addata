@@ -97,7 +97,7 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 - **Florence + Genoa** (2025–2026): Councils passed motions for fossil ad bans; implementation pending → `reg-029`
 - **Belgium** (2023): RTBF public-broadcaster contract bans fossil ads; national fossil-ad ban remained a bill → `reg-019`
 - **Switzerland — Vernier** (2024): Federal Supreme Court upholds total commercial billboard ban → `reg-024`
-- **France Loi Climat** (2022): National fossil fuel advertising ban → `reg-015`
+- **France Loi Climat** (2021): fossil fuel advertising ban in law but not yet applicable; decree planned for January 2027 → `reg-015`
 - **UK HFSS** (Jan 2026): TV/online restrictions in force; OOH remains regulatory gap → `health-015`
 - **Germany** (2022): Energiesparverordnung forces DOOH night shutdown → `env-016`
 - **São Paulo**: Bans most outdoor advertising since 2007; four LED panels approved as an exception in March 2026 → `reg-003`
@@ -142,7 +142,7 @@ The OOH industry's core mechanism is the privatization of shared public attentio
 
 - People cannot opt out of OOH advertising. There is no ad blocker for public space.
 - Digital billboards are looked at more often and for longer by drivers (safety-004);
-  whether outdoor screens cause lasting stress is not shown here (psych-007).
+  moving images distracted more than still ones in a simulator (psych-007).
 - Poorer areas have more ad sites in England and Wales (equity-003) and more harmful
   ad content in Los Angeles (equity-002); deliberate targeting is not shown.
 - Cities that signed 15-year contracts may be limited in changing sites or content

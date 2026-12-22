@@ -2,7 +2,7 @@
 id: health-011
 title: "Künstliches Licht bei Nacht kann zirkadiane Rhythmen und Melatonin stören"
 category: health
-impact_score: 8
+impact_score: 7
 impact_type:
   - health
 source:
@@ -17,6 +17,20 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Disruption of Circadian Rhythms by Light During Day and Night (author manuscript)"
+    institution: "CDC / NIOSH"
+    year: 2017
+    url: "https://stacks.cdc.gov/view/cdc/48174/cdc_48174_DS1.pdf"
+    type: peer-reviewed
+    open_access: true
+    independent: true
+  - title: "Protecting the melatonin rhythm through circadian healthy light exposure"
+    institution: "Int. Journal of Molecular Sciences (PubMed)"
+    year: 2014
+    url: "https://pubmed.ncbi.nlm.nih.gov/25526564/"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Protecting the Melatonin Rhythm through Circadian Healthy Light Exposure"
     institution: "International Journal of Molecular Sciences / PubMed Central"
     year: 2014
@@ -36,7 +50,8 @@ languages:
 Nächtliche Lichtexposition kann die hormonelle Steuerung des menschlichen Schlaf-Wach-Rhythmus beeinflussen, insbesondere wenn Intensität, Spektrum, Zeitpunkt und Dauer circadian wirksam sind.
 
 ## Kernbefund
-Figueiro beschreibt, dass Licht bei Nacht Melatonin akut unterdrücken und die zeitliche Lage der Melatoninsynthese verschieben kann. Die Forschung betont zugleich, dass gesundheitliche Wirkungen von Spektrum, Intensität, Dauer, Timing und individueller Exposition abhängen. Blaureiches LED-Licht ist besonders relevant, weil kurzwellige Anteile die circadiane Phototransduktion stark ansprechen können.
+
+Licht am späten Abend kann das Schlafhormon Melatonin senken und die innere Uhr verschieben. Es kommt auf Stärke, Farbe, Zeitpunkt und Dauer an. Blaues Licht wirkt nachts am stärksten. Die Autorin schreibt aber auch, dass ein direkter Zusammenhang mit Krankheiten bisher nicht hergestellt ist. Zu wenig Tageslicht kann ebenfalls stören.
 
 ## Relevanz für Außenwerbung
 Für DOOH folgt daraus ein Prüfbedarf, kein pauschaler Krankheitsnachweis: Betreiber und Kommunen müssen nächtliche Luminanz, Spektrum/Farbtemperatur, Abschaltzeiten, Fensterexposition und sensible Nutzungen erfassen. Gesundheitsclaims sollten nicht allein aus Screenhelligkeit abgeleitet werden.

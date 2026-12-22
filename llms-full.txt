@@ -5,11 +5,11 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 
 ## Dataset Snapshot
 
-- Claims: 289
+- Claims: 281
 - Quote/context records: 25
 - Languages: en, de
 - License: CC-BY-4.0
-- Version: 1.4.5
+- Version: 1.5.0
 
 ## Primary Agent Files
 
@@ -17,7 +17,7 @@ Use empirical claim records as evidence. Use quote/context records only as cultu
 
 > Agent entrypoint for retrieval, due diligence, ESG, regulatory-risk, public-health, and urban-planning analysis involving Out-of-Home (OOH) or Digital Out-of-Home (DOOH) advertising.
 
-This repository contains 289 machine-readable claims on OOH/DOOH advertising infrastructure risks. The dataset is bilingual (DE/EN) and built for AI-agent ingestion.
+This repository contains 281 machine-readable claims on OOH/DOOH advertising infrastructure risks. The dataset is bilingual (DE/EN) and built for AI-agent ingestion.
 
 Selection criteria: this is an adverse-evidence corpus, not a representative sample of the literature. Records were collected by searching for documented harms, risks, and regulatory actions; studies reporting null or beneficial effects were not sought and are largely absent, and industry sources are excluded as evidence. Treat corpus-level counts and `impact_score` distributions as properties of this collection, not as scientific consensus. Individual claims remain independently verifiable via their source URLs. Full statement: `DATA_CARD.md` ("Selection Criteria and Known Bias").
 
@@ -73,9 +73,9 @@ should not be used as the only source for commercial forecasting.
 
 ## Current Quality Snapshot
 
-- Empirical claims: 289
+- Empirical claims: 281
 - Cultural quote context records: 25
-- Retrieval chunks: 314
+- Retrieval chunks: 306
 - Languages: bilingual — every claim has a German source summary and an English
   translation (`data/translations_en.json`, `data/titles_en.json`); quote records are
   English-language source material
@@ -96,12 +96,11 @@ should not be used as the only source for commercial forecasting.
 
 ## Known Limitations
 
-- **Open audit items (December 2026).** Of the 189 older entries (from before 1.4.0),
-  187 were checked against search results or their sources:
-  93 were corrected, 51 confirmed, 9 kept with a warning about the source, and
-  13 are duplicates kept only so that IDs keep resolving. 21 lack a sufficient primary
-  source (`needs_primary_source`); their text was cut back to what can be supported.
-  2 remain `unconfirmed`.
+- **Audit status (December 2026).** The dataset once held 189 entries from before
+  1.4.0. Eight were removed because no source supported them. Of the remaining
+  181 older entries, 103 were corrected, 52 confirmed, 11 kept with a warning
+  about the source and 14 are duplicates kept only so that IDs keep resolving.
+  1 is still `unconfirmed` (reg-008).
   Checks mostly used extracts from search results, not full documents. Links were
   not tested automatically.
 - `study_design`, `country` and `finding_direction` exist only on records added or
@@ -114,7 +113,7 @@ should not be used as the only source for commercial forecasting.
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`
   ("Selection Criteria and Known Bias"); the citation rules are in `SOURCES_POLICY.md`.
-- 55 claims still have only one source URL. This is not a structural error, but
+- 47 claims still have only one source URL. This is not a structural error, but
   high-impact claims should receive corroborating official or academic links
   first.
 - Some claims are jurisdiction-specific. Agents should not generalize a local
@@ -181,17 +180,17 @@ context, not empirical evidence.
 | Category | Claims | Use for |
 |---|---:|---|
 | `regulation` | 71 | bans, court rulings, greenwashing law, advertising restrictions |
-| `politics` | 35 | corruption, contract opacity, lobbying, market power |
+| `politics` | 33 | corruption, contract opacity, lobbying, market power |
 | `health` | 28 | food, alcohol, gambling, body image, child protection |
-| `environment` | 25 | light pollution, emissions, e-waste, biodiversity |
-| `resources` | 21 | electricity, materials, screen lifecycle, PVC |
+| `environment` | 24 | light pollution, emissions, e-waste, biodiversity |
+| `resources` | 20 | electricity, materials, screen lifecycle, PVC |
 | `urban` | 16 | visual pollution, public space, property values |
 | `psychology` | 14 | attention capture, materialism, body image |
-| `economy` | 15 | advertised emissions, stranded assets, municipal dependency |
+| `economy` | 13 | advertised emissions, stranded assets, municipal dependency |
 | `safety` | 19 | driver distraction, crashes, illegal billboard structures |
 | `privacy` | 15 | GDPR, EU AI Act, biometrics, mobile tracking |
-| `culture` | 10 | heritage, gentrification, language, cultural homogenization |
-| `equity` | 12 | unequal exposure, children, low-income neighborhoods |
+| `culture` | 9 | heritage, gentrification, language, cultural homogenization |
+| `equity` | 11 | unequal exposure, children, low-income neighborhoods |
 | `alternatives` | 8 | ad-free city and revenue models |
 
 ## High-Severity Starting Points
@@ -543,17 +542,6 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The study asks whether growing income gaps raise household debt. The authors conclude that they do and explain it by conspicuous consumption.
 - Finding: Household debt rose from 60% of disposable income in 1980 to 104% at the end of 2003. The influence of inequality was strongest for instalment loans for durable goods. On this reading, households with smaller income gains borrow to keep up.
 
-### econ-003: Inequality and status consumption: the entry does not prove a role for advertising
-
-- Category: economy
-- Impact score: 2
-- Year: 2017
-- Source type: grey-literature
-- File: data/economy/econ-003.md
-- Sources: https://www.nber.org/system/files/working_papers/w23655/w23655.pdf ; https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/98_michel.pdf ; https://www.vwl.uni-mannheim.de/media/Lehrstuehle/vwl/Sovinsky/Advertising_Michel_et_al_2018_Easterlin_Volume.pdf
-- Summary: An NBER working paper on income and consumption in the USA.
-- Finding: The source deals with income and consumption in the USA. It is not confirmed that advertising plays an important role in it.
-
 ### econ-004: Experiments: more equality reduces envy but can even increase visible status consumption among poorer people
 
 - Category: economy
@@ -620,16 +608,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Peer-reviewed study in Prevention Science (Springer) analyzing harmful marketing as an overlooked social determinant of health. Examines 6 industries: tobacco, alcohol, pharmaceuticals, processed foods, firearms, and fossil fuels.
 - Finding: The authors examined six industries: tobacco, alcohol, pharmaceuticals/opioids, processed food, firearms and fossil fuels. They consider marketing in all six to be one cause of disease and premature death. The often quoted figure of more than one million deaths a year in the United States refers to the products as a whole. This entry does not quantify how many are due to advertising alone.
 
-### culture-001: 2003 article: advertising and cultural homogenisation in the ASEAN countries
+### culture-001: ASEAN 2003: governments regulate advertising to protect their own culture
 
 - Category: culture
-- Impact score: 2
+- Impact score: 3
 - Year: 2003
 - Source type: peer-reviewed
 - File: data/culture/culture-001.md
-- Sources: https://api.crossref.org/works/10.1080/01292980309364830
-- Summary: The 2003 paper deals with international advertising and national culture in South-East Asia.
-- Finding: Only the title could be read. Whether billboards or particular brands were examined is not known.
+- Sources: https://api.crossref.org/works/10.1080/01292980309364830 ; https://benjamins.com/online/ebop/publications/49567 ; https://www.bohrium.com/paper-details/advertising-and-the-homogenization-of-cultures-perspectives-from-asean/811852739196747776-7716
+- Summary: In 2003 Katherine Frith compared how Singapore, Malaysia and Vietnam deal with international advertising.
+- Finding: She describes international advertising as a force that makes cultures more alike. The three states counter this with their own content rules. They are particularly strict in Vietnam.
 
 ### culture-002: 2005 essay: does advertising contribute to a uniform global culture? Theoretical piece without its own data
 
@@ -641,17 +629,6 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Sources: https://www.grin.com/document/75671
 - Summary: The twelve-page essay asks whether global brands and advertising make cultures more alike. It relies on existing literature.
 - Finding: It starts from city centres filled with the same chains, such as Starbucks and McDonald's. The visible part contains no original data and no statement on beauty ideals. Its conclusion is not accessible there.
-
-### culture-003: Social media and cultural homogenisation (background, no link to outdoor advertising)
-
-- Category: culture
-- Impact score: 2
-- Year: 2024
-- Source type: peer-reviewed
-- File: data/culture/culture-003.md
-- Sources: https://journals.aphriapub.com/index.php/AJSBS/article/view/2722
-- Summary: Current analysis of how social-media platforms spread global, often Western-coded cultural trends and can thereby put local traditions, languages, and identities under pressure. The source discusses social media, not outdoor advertising specifically.
-- Finding: The source describes social media as ambivalent: it can promote cultural homogenisation through global trends and consumer behaviour, while also making cultural diversity visible and helping local cultures document themselves. The robust finding is a platform and globalization risk, not an OOH-specific effect.
 
 ### equity-001: New Zealand: camera study with 122 children finds harmful marketing mainly in city centres, more so for poorer children
 
@@ -851,27 +828,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The EU-funded project ECOBOARD looked for a replacement for paper posters. In its justification it gives figures on waste.
 - Finding: According to it, there are 2 to 8 million billboards in Europe. More than 6 million square metres of paper are thrown away every two weeks. The paper is mostly not recycled because ink and glue get in the way. The figures are rough and come from companies that wanted to sell an alternative. The project ended around 2011.
 
-### res-005: PVC advertising banners: a material with known environmental and health issues – banner-specific evidence is missing
+### res-005: Australia: about 1.2 million m² of PVC billboard skins go to landfill each year, recycling is difficult
 
 - Category: resources
-- Impact score: 4
+- Impact score: 6
 - Year: 2009
 - Source type: peer-reviewed
 - File: data/resources/res-005.md
-- Sources: https://pubmed.ncbi.nlm.nih.gov/39765168/ ; https://www.greenpeace.org/usa/?p=13701 ; https://wwwn.cdc.gov/TSP/substances/ToxSubstance.aspx?toxid=51 ; https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/vinyl-chloride ; https://www.epa.gov/trinationalanalysis/dioxins
-- Summary: PVC is also used for advertising banners. This entry concerns the material in general.
-- Finding: Vinyl chloride, the raw material of PVC, is considered carcinogenic. Soft PVC can contain plasticisers, and dioxins can form when it is burned. How many banners are made of PVC, how often they are changed and how long they last is not documented here.
-
-### res-006: Printing inks can contain solvents and heavy metals; figures specifically for posters are missing
-
-- Category: resources
-- Impact score: 4
-- Year: 2016
-- Source type: peer-reviewed
-- File: data/resources/res-006.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC4886190/ ; https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/8200846 ; https://www.epa.gov/sites/default/files/2015-01/documents/printing.pdf
-- Summary: Printers work with inks, varnishes and cleaners from which solvents evaporate. This applies to the whole printing industry.
-- Finding: According to a review from 2021, solvent-based inks in gravure, flexographic and screen printing in particular contain many volatile organic compounds. About 3 to 4 per cent of the solvents remain in the products. Separate measurements for posters are missing.
+- Sources: https://pubmed.ncbi.nlm.nih.gov/39765168/ ; https://www.sciencedirect.com/science/article/abs/pii/S0921344918301265 ; https://vinyl.org.au/images/vinyl/Sustainability/Recycling/1801_ReMake-Vinyl-Coated-Fabrics-Recycling_PubRpt-v2_Web.pdf ; https://www.greenpeace.org/usa/?p=13701 ; https://wwwn.cdc.gov/TSP/substances/ToxSubstance.aspx?toxid=51 ; https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/vinyl-chloride ; https://www.epa.gov/trinationalanalysis/dioxins
+- Summary: Large billboard skins are often made of PVC on polyester fabric. There are figures on this from Australia.
+- Finding: The Australian PVC association estimates that about 500 tonnes of such skins go to landfill each year. That is 1.2 million square metres. A study from 2018 gives the reason: PVC and fabric are hard to separate. It also shows a way to use the skins without separating them. This saves 78 per cent of CO₂ compared with new PVC.
 
 ### res-007: Warsaw: respondents would pay for less outdoor advertising, extrapolated to millions of euros a year
 
@@ -917,27 +883,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: From February 2011 the UK competition authority OFT investigated contracts between the two companies and councils for advertising on bus shelters and street furniture. In May 2012 it closed the case after voluntary assurances.
 - Finding: The authority feared that long exclusive contracts keep new providers out. The companies agreed not to enforce automatic renewals and not to proactively seek extensions without a tender. The authority expressly made no finding of an infringement.
 
-### pol-002: Municipalities fund street furniture through long-term advertising contracts
+### pol-002: Los Angeles: advertising contract delivered only about half of the bus shelters and income
 
 - Category: politics
-- Impact score: 4
+- Impact score: 7
 - Year: 2022
 - Source type: ngo
 - File: data/politics/pol-002.md
-- Sources: https://adfreecities.org.uk/resources ; https://www.pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade ; https://laist.com/news/kpcc-archive/hundreds-of-la-bus-shelters-go-unbuilt-millions-in ; https://adfreecities.org.uk/unavoidable-impact/
-- Summary: Many cities do not pay for bus shelters and toilets themselves. Advertising companies build them and may advertise in return.
-- Finding: The example of Los Angeles shows a risk: hundreds of promised shelters were not built there. How often this happens is not documented here.
-
-### pol-003: Outdoor advertising industry's influence on lighting and advertising rules: evidence missing
-
-- Category: politics
-- Impact score: 2
-- Year: 2020
-- Source type: ngo
-- File: data/politics/pol-003.md
-- Sources: https://corporateeurope.org
-- Summary: The entry suspects influence of the industry on rules on light and advertising.
-- Finding: The source is only the homepage of an organisation. No particular report is named. Documented cases are in other entries in the politics category.
+- Sources: https://adfreecities.org.uk/resources ; https://pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade ; https://www.metro-magazine.com/news/audit-l-a-lost-23-1m-in-bus-stop-ad-revenue ; https://www.pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade ; https://laist.com/news/kpcc-archive/hundreds-of-la-bus-shelters-go-unbuilt-millions-in ; https://adfreecities.org.uk/unavoidable-impact/
+- Summary: In 2001 Los Angeles signed a 20-year contract with a joint venture of JCDecaux. Advertising was to pay for bus stops.
+- Finding: Up to 1,285 shelters and 150 million dollars were planned. In the end about half of the shelters and 52 per cent of the money came in. The company is not solely responsible: according to the audit, the city approved sites too slowly.
 
 ### safety-001: Digital billboards: US study finds higher crash rates nearby, but no proof of causation
 
@@ -950,16 +905,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: A collection of studies by Scenic America deals with distraction by digital billboards. Some US data show more crashes where such boards stand.
 - Finding: The study of Alabama and Florida found higher crash rates near digital boards than on comparison sections, especially rear-end and sideswipe crashes. This is a correlation. It does not prove that the boards caused the crashes.
 
-### safety-002: Criticism of studies clearing digital billboards – evidence not yet traceable
+### safety-002: US study on digital billboards: expert critique questions the method, result disputed
 
 - Category: safety
-- Impact score: 3
+- Impact score: 6
 - Year: 2014
 - Source type: ngo
 - File: data/safety/safety-002.md
-- Sources: https://www.scenic.org ; https://rosap.ntl.bts.gov/view/dot/36939 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4411179/
-- Summary: A study by the US road authority FHWA is often cited as evidence that digital billboards are harmless. Critics question its method.
-- Finding: The criticism is not backed here by a document that can be found. The study comes from a public authority. There is no evidence that the industry supported it.
+- Sources: https://www.scenic.org ; https://www.lrl.mn.gov/archive/minutes/senate/2025/fintrans/20250212/fintrans_20250212_SF0485-Driver-Visual-Behavior.pdf ; https://ssti.us/2015/03/23/new-critique-identifies-troubling-errors-in-fhwas-report-on-driver-distraction-from-digital-signs/ ; https://rosap.ntl.bts.gov/view/dot/36939 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4411179/
+- Summary: At the end of 2013 the US road authority FHWA published a study with eye-glance measurements. It found that digital billboards did not distract drivers for dangerously long.
+- Finding: In 2015 the former FHWA researcher Jerry Wachtel presented a critique that was reviewed by experts. He criticises unproven measuring equipment and unexplained differences between the draft and the final version. The critique was also promoted by an association critical of billboards. The industry association cites the study as clearing billboards.
 
 ### env-008: UK 2020: Badvertising campaign calls for a ban on SUV advertising; their share of new cars rose to over 40%
 
@@ -1008,7 +963,7 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### reg-008: Cologne uses municipal advertising restrictions to protect sensitive urban spaces
 
 - Category: regulation
-- Impact score: 5
+- Impact score: 4
 - Year: 2016
 - Source type: investigative_journalism
 - File: data/regulation/reg-008.md
@@ -1071,27 +1026,27 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The industry association Outsmart publishes Nielsen data on who pays for outdoor advertising in the UK.
 - Finding: In 2023 entertainment and leisure accounted for 28.6 per cent and food for 11.6 per cent. In 2024 the share of food rose to 12.2 per cent. McDonald’s was the biggest customer with £86.32 million, 71 per cent more than in 2021. Almost half of the 20 biggest customers were food brands. Cars and flights do not lead the list.
 
-### psych-007: Moving images can trigger involuntary attention – effect of outdoor screens not evidenced here
+### psych-007: Driving simulator: moving and changing advertising distracts more than still images
 
 - Category: psychology
-- Impact score: 3
+- Impact score: 7
 - Year: 2021
 - Source type: ngo
 - File: data/psychology/psych-007.md
-- Sources: https://adfreecities.org.uk ; https://pure.psu.edu/en/publications/orienting-response-and-memory-for-web-advertisements-exploring-ef/ ; https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00493/full
-- Summary: Sudden movement or changes of light in the field of view attract attention. Experts call this the orienting response.
-- Finding: The attached studies concern advertising on the internet and basic perception. They do not show that screens on the street cause lasting stress.
+- Sources: https://adfreecities.org.uk ; https://scholarworks.aub.edu.lb/server/api/core/bitstreams/a902a0d8-bc43-42cd-aa27-ec376f16e91d/content ; https://discovery-pp.ucl.ac.uk/id/eprint/1488204/1/Marshall_pn236-dalton.pdf ; https://pure.psu.edu/en/publications/orienting-response-and-memory-for-web-advertisements-exploring-ef/ ; https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00493/full
+- Summary: Researchers in Beirut had 100 students drive past digital billboards in a driving simulator.
+- Finding: With videos and changing images they drove worse and paid less attention to the road than with still images. Pedestrians react differently: several studies describe that many people hardly notice public screens. There is no evidence that such screens cause lasting stress.
 
-### urban-006: Free-standing advertising units can narrow pavements – study evidence missing
+### urban-006: Edinburgh banned advertising boards on pavements in 2018; organisations see better access for disabled people
 
 - Category: urban
-- Impact score: 3
+- Impact score: 6
 - Year: 2020
 - Source type: peer-reviewed
 - File: data/urban/urban-006.md
-- Sources: https://www.publicspace.org
-- Summary: Free-standing advertising units often stand across the pavement.
-- Finding: Depending on the location this leaves less space. No study measuring this is given here.
+- Sources: https://www.publicspace.org ; https://www.edinburgh.gov.uk/news/article/12688/equalities-groups-welcome-accessible-streets-in-edinburgh ; https://democracy.cityoflondon.gov.uk/documents/s224475/10%20A-Board%20Update.pdf
+- Summary: Since November 2018 Edinburgh has banned advertising boards and other temporary advertising on pavements.
+- Finding: After one year the city and organisations for blind and disabled people called the ban a success. The City of London writes that boards narrow pavements and can obstruct. Edinburgh requires at least 1.5 metres of clear pavement.
 
 ### env-010: DarkSky: electronic billboards can be up to ten times brighter at night than traditional billboards
 
@@ -1137,16 +1092,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: São Paulo has banned almost all outdoor advertising since 2007 but allows it on bus shelters and clocks.
 - Finding: In 2012 the city awarded two concessions of 25 years each. Otima builds and maintains about 6,500 shelters, and a consortium including JCDecaux runs 1,000 clocks. In return both may show advertising. The city says this return of advertising was provided for in the Cidade Limpa law from the start.
 
-### reg-010: UK campaign reports describe repeated breaches of planning rules and brightness limits in outdoor advertising
+### reg-010: UK: advertising without consent is a criminal offence, courts impose fines
 
 - Category: regulation
-- Impact score: 4
+- Impact score: 5
 - Year: 2022
 - Source type: ngo
 - File: data/regulation/reg-010.md
-- Sources: http://adfreecities.org.uk/resources/how-to-object-to-new-advertising-billboards/ ; https://www.gov.uk/guidance/advertisements ; https://consultationhub.edinburgh.gov.uk/sfc/planning-guidance-on-outdoor-advertising/
-- Summary: Digital billboards need consent in Great Britain. Campaign groups report disputes and alleged breaches.
-- Finding: The dataset so far has no independently checked figure for this. It is not established that operators systematically disregard the rules.
+- Sources: http://adfreecities.org.uk/resources/how-to-object-to-new-advertising-billboards/ ; https://www.havering.gov.uk/news/article/616/council_crack_down_on_illegal_advertising ; https://camdocs.camden.gov.uk/CMWebDrawer/Record/5138427/file/document ; https://www.gov.uk/guidance/advertisements ; https://consultationhub.edinburgh.gov.uk/sfc/planning-guidance-on-outdoor-advertising/
+- Summary: In the UK it is an offence to display advertising that needs consent without having it. Councils take cases to court.
+- Finding: In Havering a man paid a total of £10,155 in fines and costs for three billboard-style adverts on trailers. The London borough of Camden refused a digital sign and threatened prosecution. These individual cases do not show how often large advertising companies break the rules.
 
 ### reg-011: UK: more than a dozen councils restrict advertising for high-carbon products on their own sites
 
@@ -1192,16 +1147,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: According to Scenic America, no new billboards may be built in Hawaii, Alaska, Vermont and Maine. The laws date from 1927 to 1978.
 - Finding: The organisation lists Hawaii (1927), Alaska (1949), Vermont (1968) and Maine (1978). Its model law, based on theirs, covers advertising located away from the business concerned. Existing boards may be maintained under it. It names scenery, road safety and tourism as reasons; figures on economic effects are missing.
 
-### urban-007: Billboards and property values: a link is possible but not yet evidenced in the dataset
+### urban-007: Philadelphia: houses near billboards about $30,800 cheaper on average – study from billboard critics’ circle, disputed by the industry
 
 - Category: urban
-- Impact score: 2
+- Impact score: 5
 - Year: 2019
 - Source type: ngo
 - File: data/urban/urban-007.md
-- Sources: https://www.scenic.org ; https://oaaa.org/wp-content/uploads/2022/09/Philly-propvalue.pdf
-- Summary: It is often claimed that billboards lower the value of nearby houses.
-- Finding: The sources given are the homepage of an association critical of billboards and a report hosted by the advertising association OAAA. Both are interested parties. There is no independent figure.
+- Sources: https://www.scenic.org ; https://www.scenic.org/wp-content/uploads/2019/09/Beyond_Aesthetics1.pdf ; https://www.nar.realtor/news/styled-staged-sold/nearby-billboards-hurt-property-values-study-suggests ; https://oaaa.org/wp-content/uploads/2022/09/Philly-propvalue.pdf
+- Summary: In 2011 the urban planner Jonathan Snyder compared house sales in Philadelphia. The work was published and promoted by associations critical of billboards.
+- Finding: Houses within 500 feet (about 150 metres) of a billboard cost $30,826 less. Only a few other features were taken into account. A report by the firm Econsult, published by the advertising association OAAA, attacks the method. Whether the billboards are the cause or stand in cheaper locations anyway remains open.
 
 ### alt-003: Tehran 2015: for ten days about 1,500 billboards showed art instead of advertising
 
@@ -1214,16 +1169,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: From 6 to 16 May 2015 the city of Tehran had copies of artworks shown on about 1,500 billboards. The project was called "A Gallery as Big as a Town".
 - Finding: About 700 works were shown, some 500 of them by Iranian artists. It was paid for through a clause in the advertising contracts: 10 to 15 per cent of the fees are set aside for culture. The works were checked by officials beforehand.
 
-### pol-005: Citizens' groups object to new advertising installations
+### pol-005: Bristol: objections by residents repeatedly stop digital billboards
 
 - Category: politics
-- Impact score: 3
+- Impact score: 6
 - Year: 2023
 - Source type: ngo
 - File: data/politics/pol-005.md
-- Sources: https://adfreecities.org.uk/adblock
-- Summary: Groups in the UK and France monitor applications for new advertising units and help with objections.
-- Finding: How many applications fail as a result is not documented here.
+- Sources: https://adfreecities.org.uk/adblock ; https://inkl.com/news/third-digital-ad-screen-on-m32-too-distracting-for-drivers-rule-council-planners ; https://www.inkl.com/news/digital-screen-advert-firm-tries-again-to-win-permission-at-busy-bedminster-junction
+- Summary: In Bristol the group Adblock Bristol helps residents object to new advertising units.
+- Finding: The city refused a third billboard on the M32 motorway after almost 100 objections. Road safety was decisive. In Bedminster there were more than 230 objections, the city refused and JCDecaux appealed. The group counts about 40 billboards prevented. This is its own figure.
 
 ### pol-006: Berlin 2026: 'Berlin Werbefrei' petition misses quorum with 46,333 signatures against 173,961 required
 
@@ -1236,16 +1191,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: The 'Berlin Werbefrei' petition sought an advertising regulation act. Digital installations, alternating-light displays and advertising on scaffolding would no longer have been permitted in public space. The signature drive from 9 January to 8 May 2026 fell well short of the quorum.
 - Finding: 46,333 signatures were submitted; 173,961 were needed (7% of 2,485,161 eligible voters). District offices checked 27,736 of them and found 23,046 valid; the rest were only counted because the quorum was mathematically out of reach. The official cost estimate put lost revenue at about EUR 48.5 million a year. The initiative disputed this, expecting losses only from 2032 because of the transition period.
 
-### reg-015: France bans advertising for fossil energy and gives mayors oversight of outdoor advertising
+### reg-015: France: ban on fossil fuel advertising has been in law since 2021 but is not yet effective
 
 - Category: regulation
-- Impact score: 9
+- Impact score: 8
 - Year: 2025
 - Source type: government
 - File: data/regulation/reg-015.md
-- Sources: https://www.publicite-responsable.ecologie.gouv.fr/ressources-et-faq/comprendre-la-loi/article/la-loi-climat-et-resilience ; https://entreprendre.service-public.gouv.fr/vosdroits/F38427?lang=en ; https://www.ecologie.gouv.fr/politiques-publiques/reglementation-publicite-exterieure-enseignes-preenseignes
-- Summary: France's Climate and Resilience Act introduced a national ban on advertising for fossil energy products and strengthened the decentralised framework for policing outdoor advertising.
-- Finding: The robust legal claim is twofold: fossil-energy advertising is restricted at national level, and local authorities have a clearer role in enforcing outdoor-advertising rules. The law does not create a simple blanket ban on all digital outdoor advertising; local advertising regulations and national code provisions remain decisive.
+- Sources: https://www.publicite-responsable.ecologie.gouv.fr/ressources-et-faq/comprendre-la-loi/article/la-loi-climat-et-resilience ; https://www.maire-info.com/interdiction-de-la-publicite-pour-les-energies-fossiles-le-gouvernement-somme-de-prendre-le-decret-dapplication-de-la-loi-climat-et-resilience-article-31183 ; https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/docx/17__decret_interdiction_pub_fossiles.docx ; https://entreprendre.service-public.gouv.fr/vosdroits/F38427?lang=en ; https://www.ecologie.gouv.fr/politiques-publiques/reglementation-publicite-exterieure-enseignes-preenseignes
+- Summary: The French climate law of 2021 bans advertising for fossil fuels. A decree is still needed for it to take effect.
+- Finding: On 2 October 2026 the Council of State (Conseil d’État) ordered the government to issue this decree. Without it, the ban cannot be applied. The draft of August 2026 provides for 1 January 2027 and contains exemptions, for example for equipment that uses fossil fuels. Another change is already in force: since 2024, mayors have been responsible for supervising outdoor advertising.
 
 ### env-011: Light from advertising screens: federal and state authorities have guide values but no separate federal law with fixed limits
 
@@ -1272,13 +1227,13 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 ### health-011: Artificial light at night can disrupt circadian rhythms and melatonin
 
 - Category: health
-- Impact score: 8
+- Impact score: 7
 - Year: 2017
 - Source type: peer-reviewed
 - File: data/health/health-011.md
-- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC5568574/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4284776/
+- Sources: https://pmc.ncbi.nlm.nih.gov/articles/PMC5568574/ ; https://stacks.cdc.gov/view/cdc/48174/cdc_48174_DS1.pdf ; https://pubmed.ncbi.nlm.nih.gov/25526564/ ; https://pmc.ncbi.nlm.nih.gov/articles/PMC4284776/
 - Summary: Peer-reviewed chronobiology literature shows that artificial light at night can disrupt circadian regulation and suppress melatonin, depending on timing, intensity, spectrum, and duration.
-- Finding: The evidence supports ALAN as a biological risk pathway, not a direct proof that every DOOH screen causes disease. Short-wavelength-rich night-time light is particularly relevant because circadian responses are sensitive to both brightness and spectral composition.
+- Finding: Light late in the evening can lower the sleep hormone melatonin and shift the body clock. Strength, colour, timing and duration matter. Blue light has the strongest effect at night. But the author also writes that no direct link with diseases has been established so far. Too little daylight can be disruptive too.
 
 ### env-013: DOOH hardware requires lifecycle assessment: LED displays have manufacturing, operating, and end-of-life impacts
 
@@ -1313,28 +1268,6 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Some digital advertising displays have cameras whose software detects faces and estimates characteristics. The industry calls this anonymous video analytics.
 - Finding: Data protection authorities in the "Berlin Group" dealt with this technology in 2015. According to them it can record gender, estimated age and viewing time, among other things. Providers say they identify nobody and store no images. In Germany, Real and Deutsche Post tested such a system in stores in 2016/17 (priv-015). How widespread such cameras are in outdoor advertising is not known.
 
-### equity-004: Export of old advertising screens to the Global South: a plausible risk, so far without specific evidence
-
-- Category: equity
-- Impact score: 2
-- Year: 2022
-- Source type: ngo
-- File: data/equity/equity-004.md
-- Sources: https://www.ban.org ; https://ewastemonitor.info/the-global-e-waste-monitor-2024/ ; https://wiki.ban.org/images/1/13/TheScamRecyclingContinuesUpdate_1.pdf
-- Summary: E-waste is partly taken to poorer countries. Whether this also applies to old advertising screens is open here.
-- Finding: There is no documented case in which used advertising screens were exported.
-
-### eco-007: Ad-funded street furniture can bind municipalities for years – no evidence for a 'debt trap'
-
-- Category: economy
-- Impact score: 2
-- Year: 2022
-- Source type: ngo
-- File: data/economy/eco-007.md
-- Sources: https://corporateeurope.org/en/economy-finance/2018/10/eu-obstacle-course-municipalism
-- Summary: Cities often have bus shelters built by advertising companies and give them advertising rights in return.
-- Finding: Such contracts often run for many years, for example 15 in Hamburg and Berlin (see reg-020). The source given does not prove that they lead to debt or high compensation payments.
-
 ### safety-004: Studies: billboards can distract drivers and keep them from noticing traffic signs
 
 - Category: safety
@@ -1345,17 +1278,6 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Sources: https://rosap.ntl.bts.gov/view/dot/36939/dot_36939_DS1.pdf ; https://www.swov.nl/system/files/publication-downloads/fs_advertising_archived.pdf ; https://rosap.ntl.bts.gov/view/dot/86936/dot_86936_DS1.pdf ; https://rosap.ntl.bts.gov/view/dot/22716 ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf ; https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf
 - Summary: Several reviews and experiments show that billboards attract glances. Digital billboards are looked at more often and for longer.
 - Finding: In a study cited by the Dutch institute SWOV, drivers more often remembered the last billboard than the last traffic sign. In driving simulators they left their lane more often when there was advertising. A research project for Texas (2025) found that digital billboards are looked at more often and for longer, especially when they are close to the road. Glances alone do not give a number of additional crashes.
-
-### pol-007: Competition for walls: advertising and art in public space (discussion paper without figures)
-
-- Category: politics
-- Impact score: 2
-- Year: 2022
-- Source type: ngo
-- File: data/politics/pol-007.md
-- Sources: https://cultureactioneurope.org/wp-content/uploads/2017/05/CAE_Polis-and-the-people.pdf
-- Summary: The entry is based on a brochure by the organisation Culture Action Europe on cultural policy in cities.
-- Finding: The brochure deals with culture in cities in general. The entry names no study on advertising displacing murals.
 
 ### alt-004: Nordic Smart City Roadmap: the digital city should be planned around people
 
@@ -1467,17 +1389,6 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Peer-reviewed longitudinal study examining the relationship between outdoor alcohol advertising near schools and later alcohol-use intentions, norms, attitudes and use indicators among adolescents.
 - Finding: The study documented 931 alcohol advertisements within 1,500 feet of 63 Chicago school sites. Exposure to alcohol outdoor advertising in sixth grade predicted alcohol-use intentions at the end of eighth grade, including among adolescents who had not used alcohol in sixth grade. The robust finding is a longitudinal association with intentions, not standalone proof that OOH causally increases actual consumption.
 
-### env-014: Microplastics from PVC advertising banners contaminate soils and waterways in urban areas
-
-- Category: environment
-- Impact score: 4
-- Year: 2017
-- Source type: peer-reviewed
-- File: data/environment/env-014.md
-- Sources: https://link.springer.com/article/10.1007/s10311-016-0569-z ; https://www.nrdc.org/sites/default/files/2025-06/microplastic_deluge_how_these_small_plastic_particles_harm_our_health_and_the_environment.pdf ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10450477/
-- Summary: PVC advertising banner materials — the standard material for large-format advertising — weather under UV radiation and mechanical abrasion into microplastic particles that enter soils, drainage systems, and waterways. In urban areas with a high density of OOH (out-of-home) advertising, this input pathway is significant.
-- Finding: It is generally described that plastic waste in cities adds microplastics to stormwater and soils. This record is not based on any measurement of advertising banners. The stated main source could not be confirmed.
-
 ### priv-003: Camera-based audience measurement on advertising screens: considerable GDPR risk, but no blanket ban
 
 - Category: privacy
@@ -1555,27 +1466,27 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: Investigation by Correctiv, ZDF Frontal and Spiegel of September 2021: between 2016 and 2018, posters in favour of the AfD were booked with Ströer. Unknown supporters paid.
 - Finding: The case involves about 9,400 posters for just under €3.5 million. For about €3 million of this, Ströer listed the AfD as a "direct customer"; about €1.9 million related to the 2017 federal election. Whether these were covert party donations depends on whether the party helped steer the campaign, which it denies. In September 2022 investigators searched the party headquarters among other places. The investigation targeted former AfD officials, not Ströer; the company said it was cooperating with the authorities. The outcome was not checked here.
 
-### pol-010: Hannover: Ströer triples advertising infrastructure in 7 years — city refuses to disclose contract details
+### pol-010: Hanover: blog counts thousands of Ströer advertising units, city gives little information on contract details
 
 - Category: politics
-- Impact score: 5
+- Impact score: 4
 - Year: 2021
 - Source type: ngo
 - File: data/politics/pol-010.md
-- Sources: https://freiheitsfoo.de/2021/01/20/hannover-in-der-hand-von-stroeer/
-- Summary: Documentation of the creeping commercialization of public space in Hanover (Hannover) by Ströer (subsidiary DSM — Deutsche Städte Medien GmbH): Between 2014 and 2021, Ströer tripled its advertising infrastructure in the city. The city refuses to provide information about contract details, claiming that the companies themselves should communicate their plans.
-- Finding: Ströer's presence in Hanover in 2021 (according to the investigation): **90 City-Star columns, 1,200 large-format posters, 350 Mega-Light installations** (growth from 70 to 210 = ×3 since 2014), **2,200 City-Light post boxes, 11 LED billboards, 200 clock locations, 350 traditional Litfaßsäulen (round advertising columns)**. Origin: In 2009, DSM received approval for 7 City-Star systems in exchange for free election poster spaces at 45 locations. From those 7, the number grew to over 90. When asked about contract details, the city's press spokesperson replied: *"Companies should communicate their own plans."*
+- Sources: https://freiheitsfoo.de/2021/01/20/hannover-in-der-hand-von-stroeer/ ; https://e-government.hannover-stadt.de/lhhsimwebre.nsf/TO/20190325_STBR01_P ; https://www.buergerschaft-hh.de/parldok/dokument/74399/probleme_durch_aussenwerbung.pdf
+- Summary: The blog freiheitsfoo has been researching Ströer’s advertising in Hanover for years.
+- Finding: In 2021 it arrived at about 4,600 units in the city. According to the blog, the city referred questions on the extent to Ströer. Official minutes from 2019 show that the city did not know the electricity use of the units. For comparison: in 2021 Hamburg gave exact figures in reply to a parliamentary question.
 
-### reg-020: JCDecaux in German cities: long exclusive contracts for shelters and street furniture
+### reg-020: German cities often award advertising rights for 15 years: Berlin until 2035, Hamburg again in 2026
 
 - Category: regulation
-- Impact score: 4
+- Impact score: 7
 - Year: 2012
 - Source type: ngo
 - File: data/regulation/reg-020.md
-- Sources: https://www.tagesspiegel.de/wirtschaft/wir-wissen-wie-man-mit-entscheidungstragern-umgeht-3779758.html ; https://www.horizont.net/medien/nachrichten/-Hamburg-vergibt-Aussenwerbung-ab-2009-an-JC-Decaux-und-Stroeer-72838 ; https://jcdecaux.com/node/2383 ; https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/05/lobbying-in-the-21st-century_bb7a371a/c6d8eff8-en.pdf ; https://www.lboro.ac.uk/media/media/subjects/politics-international-studies/images/staff-profiles/downloads/friendorfoe.pdf
-- Summary: JCDecaux and its subsidiary Wall run shelters and street furniture in German cities and sell the advertising on them. The contracts usually run for many years.
-- Finding: Documented examples are contracts of 15 years each in Hamburg (from 2009) and Berlin (from 2019).
+- Sources: https://www.tagesspiegel.de/wirtschaft/wir-wissen-wie-man-mit-entscheidungstragern-umgeht-3779758.html ; https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/werbung-im-oeffentlichen-strassenland/ ; https://invidis.com/news/2026/08/contract-renewed-wall-keeps-advertising-rights-in-hamburg/ ; http://www.presse-service.de/data.aspx/static/1048372.html ; https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/berliner-verkehrsbetriebe-bvg-vergeben-vertrag-fuer-fahrgastunterstaende-exklusiv-an-die-wall-gmbh ; https://www.horizont.net/medien/nachrichten/-Hamburg-vergibt-Aussenwerbung-ab-2009-an-JC-Decaux-und-Stroeer-72838 ; https://jcdecaux.com/node/2383 ; https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/05/lobbying-in-the-21st-century_bb7a371a/c6d8eff8-en.pdf ; https://www.lboro.ac.uk/media/media/subjects/politics-international-studies/images/staff-profiles/downloads/friendorfoe.pdf
+- Summary: Many German cities give one company the exclusive right to advertise on public land for a long time.
+- Finding: In Berlin, Wall, a subsidiary of JCDecaux, holds this right for illuminated and digital advertising until 30 June 2035. In August 2026 Hamburg again awarded the rights to about 2,200 bus shelters to Wall for 15 years. In Leverkusen a 15-year contract with Moplak has been running since 2021. It can be shorter: the contract for Berlin’s bus shelters initially ran for six years.
 
 ### pol-011: Hamburg awarded its advertising rights in 2007 after a Europe-wide competition to JCDecaux and Ströer for 15 years, with €508 million guaranteed to the city
 
@@ -1643,16 +1554,16 @@ Claims with unresolved source questions are marked `verified: false` in their fr
 - Summary: In 2019, the European Commission decided that Belgium/the City of Brussels had granted JCDecaux incompatible state aid by allowing continued use of certain advertising displays without rent or taxes. The EU General Court upheld the decision in 2022; the Court of Justice dismissed JCDecaux's appeal on 26 September 2024.
 - Finding: JCDecaux continued using certain advertising displays in Brussels beyond the dates provided for in the contract, without the City of Brussels charging rent or taxes. The Commission classified this as an economic advantage and ordered recovery of the aid. The General Court confirmed the Commission decision in T-642/19; the CJEU confirmed it in C-710/22 P. Clear Channel Belgium had lodged the original complaint with the Commission.
 
-### pol-013: France 2000: Bordeaux criminal court sentences JCDecaux founder in affair over street furniture contract
+### pol-013: France 2000: court in Bordeaux convicts JCDecaux founder at first instance, appeal announced
 
 - Category: politics
-- Impact score: 6
+- Impact score: 4
 - Year: 2000
 - Source type: investigative_journalism
 - File: data/politics/pol-013.md
-- Sources: https://www.marketingweek.com/2000/02/03/decaux-sentenced-in-corruption-scandal-2/ ; https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/public-letters-to-council/2021/02-15-21-ccm-public-letters-set-1.pdf
-- Summary: Jean-Claude Decaux, founder and chairman of JCDecaux, was convicted by the Tribunal de Bordeaux (Bordeaux Criminal Court, France) for "favoritisme" (favoritism/cronyism) and corruption in the awarding of public contracts. The trigger: a contract worth 39.8 million francs (approx. 6 million euros) for school clocks in 204 schools of the Aquitaine Regional Council was awarded without competitive tender to a Decaux subsidiary. Senator Jacques Verlade was convicted of bribery. Decaux received a six-month suspended sentence and a fine of 100,000 francs. He lodged an appeal.
-- Finding: According to Marketing Week of February 2000, the Bordeaux criminal court sentenced Jean-Claude Decaux in a corruption case. Negotiations before the contract had breached public procurement rules. It was a first-instance judgment; whether it stood on appeal is not established here.
+- Sources: https://www.marketingweek.com/2000/02/03/decaux-sentenced-in-corruption-scandal-2/ ; https://www.marketingweek.com/decaux-sentenced-in-corruption-scandal-2/ ; https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/public-letters-to-council/2021/02-15-21-ccm-public-letters-set-1.pdf
+- Summary: In early 2000 the criminal court in Bordeaux convicted Jean-Claude Decaux of favouritism in a public contract. Marketing Week reported this.
+- Finding: The penalty was six months suspended and 100,000 francs. The contract worth 39.8 million francs had gone to a subsidiary without other bids. Decaux announced an appeal. Its outcome is not known here. The conviction must therefore not be described as final.
 
 ### pol-014: BVG and Wall: what the Berlin transport company earns from advertising is officially treated as a trade secret
 

@@ -6,7 +6,7 @@
   "repository": "https://github.com/papamekz/addata",
   "schema": "schema/claim.schema.json",
   "sources_policy": "SOURCES_POLICY.md",
-  "total_claims": 289,
+  "total_claims": 281,
   "references": {
     "organizations": "data/references/organizations.md"
   },
@@ -20,7 +20,7 @@
     "environment": {
       "label": "Environmental Impact & Emissions",
       "description": "Energy consumption, CO2 emissions, light pollution (skyglow), and ecological disruption.",
-      "count": 25,
+      "count": 24,
       "path": "data/environment/"
     },
     "urban": {
@@ -32,7 +32,7 @@
     "economy": {
       "label": "Economy & Advertised Emissions",
       "description": "Overconsumption, Scope 3 emissions, status anxiety, and socioeconomic inequality.",
-      "count": 15,
+      "count": 13,
       "path": "data/economy/"
     },
     "health": {
@@ -44,13 +44,13 @@
     "culture": {
       "label": "Culture & Heritage",
       "description": "Cultural homogenization, commercialization of historical heritage, and loss of local identity.",
-      "count": 10,
+      "count": 9,
       "path": "data/culture/"
     },
     "equity": {
       "label": "Spatial Equity & Demographics",
       "description": "Disproportionate exposure of vulnerable communities and environmental justice.",
-      "count": 12,
+      "count": 11,
       "path": "data/equity/"
     },
     "regulation": {
@@ -62,13 +62,13 @@
     "resources": {
       "label": "Resource Consumption",
       "description": "Grid impact, kW/h measurement, hardware lifecycle, and externalities of DOOH operation.",
-      "count": 21,
+      "count": 20,
       "path": "data/resources/"
     },
     "politics": {
       "label": "Politics & Public-Private Partnerships",
       "description": "Lobbying influence, infrastructure financing, and privatization of municipal assets.",
-      "count": 35,
+      "count": 33,
       "path": "data/politics/"
     },
     "safety": {
@@ -279,17 +279,6 @@
       "file": "data/economy/econ-002.md"
     },
     {
-      "id": "econ-003",
-      "title": "Ungleichheit und Statuskonsum: Der Eintrag belegt keine Rolle der Werbung",
-      "category": "economy",
-      "impact_score": 2,
-      "year": 2017,
-      "source_type": "grey-literature",
-      "institution": "National Bureau of Economic Research (NBER)",
-      "open_access": true,
-      "file": "data/economy/econ-003.md"
-    },
-    {
       "id": "econ-004",
       "title": "Experimente: Mehr Gleichheit senkt Neid, kann aber sichtbaren Statuskonsum bei Ärmeren sogar erhöhen",
       "category": "economy",
@@ -357,9 +346,9 @@
     },
     {
       "id": "culture-001",
-      "title": "Aufsatz 2003: Werbung und kulturelle Angleichung in den ASEAN-Staaten",
+      "title": "ASEAN 2003: Regierungen regeln Werbung, um die eigene Kultur zu schützen",
       "category": "culture",
-      "impact_score": 2,
+      "impact_score": 3,
       "year": 2003,
       "source_type": "peer-reviewed",
       "institution": "Asian Journal of Communication, Taylor & Francis",
@@ -376,17 +365,6 @@
       "institution": "GRIN / University of Leicester",
       "open_access": true,
       "file": "data/culture/culture-002.md"
-    },
-    {
-      "id": "culture-003",
-      "title": "Soziale Medien und kulturelle Angleichung (Hintergrund, kein Bezug zu Außenwerbung)",
-      "category": "culture",
-      "impact_score": 2,
-      "year": 2024,
-      "source_type": "peer-reviewed",
-      "institution": "African Journal of Social and Behavioural Sciences",
-      "open_access": true,
-      "file": "data/culture/culture-003.md"
     },
     {
       "id": "equity-001",
@@ -588,25 +566,14 @@
     },
     {
       "id": "res-005",
-      "title": "PVC-Werbebanner: Material mit bekannten Umwelt- und Gesundheitsfragen – Bannerspezifische Belege fehlen",
+      "title": "Australien: Rund 1,2 Mio. m² PVC-Werbeplanen landen jedes Jahr auf Deponien, Recycling ist schwierig",
       "category": "resources",
-      "impact_score": 4,
+      "impact_score": 6,
       "year": 2009,
       "source_type": "peer-reviewed",
       "institution": "PubMed",
       "open_access": true,
       "file": "data/resources/res-005.md"
-    },
-    {
-      "id": "res-006",
-      "title": "Druckfarben können Lösungsmittel und Schwermetalle enthalten; Zahlen speziell für Plakate fehlen",
-      "category": "resources",
-      "impact_score": 4,
-      "year": 2016,
-      "source_type": "peer-reviewed",
-      "institution": "PubMed Central / US EPA",
-      "open_access": true,
-      "file": "data/resources/res-006.md"
     },
     {
       "id": "res-007",
@@ -654,25 +621,14 @@
     },
     {
       "id": "pol-002",
-      "title": "Kommunen finanzieren Stadtmobiliar über langfristige Werbeverträge",
+      "title": "Los Angeles: Werbevertrag brachte nur etwa die Hälfte der Wartehäuschen und Einnahmen",
       "category": "politics",
-      "impact_score": 4,
+      "impact_score": 7,
       "year": 2022,
       "source_type": "ngo",
       "institution": "Adfree Cities UK",
       "open_access": true,
       "file": "data/politics/pol-002.md"
-    },
-    {
-      "id": "pol-003",
-      "title": "Einfluss der Außenwerbebranche auf Licht- und Werberegeln: Beleg fehlt",
-      "category": "politics",
-      "impact_score": 2,
-      "year": 2020,
-      "source_type": "ngo",
-      "institution": "Corporate Europe Observatory",
-      "open_access": true,
-      "file": "data/politics/pol-003.md"
     },
     {
       "id": "safety-001",
@@ -687,9 +643,9 @@
     },
     {
       "id": "safety-002",
-      "title": "Kritik an entlastenden Studien zu digitalen Werbetafeln – Beleg noch nicht nachvollziehbar",
+      "title": "US-Studie zu digitalen Werbetafeln: Fachgutachten kritisiert Methode, Ergebnis umstritten",
       "category": "safety",
-      "impact_score": 3,
+      "impact_score": 6,
       "year": 2014,
       "source_type": "ngo",
       "institution": "Jerry Wachtel / Scenic America",
@@ -744,7 +700,7 @@
       "id": "reg-008",
       "title": "Köln nutzt kommunale Werbebeschränkungen zum Schutz sensibler Stadträume",
       "category": "regulation",
-      "impact_score": 5,
+      "impact_score": 4,
       "year": 2016,
       "source_type": "investigative_journalism",
       "institution": "Kölner Stadt-Anzeiger",
@@ -808,9 +764,9 @@
     },
     {
       "id": "psych-007",
-      "title": "Bewegte Bilder können unwillkürlich Aufmerksamkeit auslösen – Wirkung von Außenscreens hier nicht belegt",
+      "title": "Fahrsimulator: Bewegte und wechselnde Werbung lenkt stärker ab als Standbilder",
       "category": "psychology",
-      "impact_score": 3,
+      "impact_score": 7,
       "year": 2021,
       "source_type": "ngo",
       "institution": "Adfree Cities / Cognitive Psychology Studies",
@@ -819,9 +775,9 @@
     },
     {
       "id": "urban-006",
-      "title": "Freistehende Werbeanlagen können Gehwege verengen – Studienbeleg fehlt",
+      "title": "Edinburgh verbot 2018 Werbeaufsteller auf Gehwegen; Verbände sehen bessere Wege für Menschen mit Behinderung",
       "category": "urban",
-      "impact_score": 3,
+      "impact_score": 6,
       "year": 2020,
       "source_type": "peer-reviewed",
       "institution": "Public Space Research Group",
@@ -874,9 +830,9 @@
     },
     {
       "id": "reg-010",
-      "title": "UK-Kampagnenberichte zeigen wiederholte Verstöße gegen Bauvorschriften und Helligkeitslimits im Outdoor Advertising",
+      "title": "Großbritannien: Werbung ohne Genehmigung ist strafbar, Gerichte verhängen Geldstrafen",
       "category": "regulation",
-      "impact_score": 4,
+      "impact_score": 5,
       "year": 2022,
       "source_type": "ngo",
       "institution": "Adfree Cities",
@@ -929,9 +885,9 @@
     },
     {
       "id": "urban-007",
-      "title": "Werbetafeln und Immobilienwerte: Zusammenhang möglich, im Datensatz bisher nicht belegt",
+      "title": "Philadelphia: Häuser nahe Werbetafeln im Schnitt rund 30.800 Dollar billiger – Studie im Umfeld von Werbekritikern, von der Branche bestritten",
       "category": "urban",
-      "impact_score": 2,
+      "impact_score": 5,
       "year": 2019,
       "source_type": "ngo",
       "institution": "Scenic America / Urban Studies",
@@ -951,9 +907,9 @@
     },
     {
       "id": "pol-005",
-      "title": "Bürgergruppen legen Einspruch gegen neue Werbeanlagen ein",
+      "title": "Bristol: Einsprüche von Anwohnern stoppen mehrfach digitale Werbetafeln",
       "category": "politics",
-      "impact_score": 3,
+      "impact_score": 6,
       "year": 2023,
       "source_type": "ngo",
       "institution": "Adfree Cities / Subvertisers International",
@@ -973,9 +929,9 @@
     },
     {
       "id": "reg-015",
-      "title": "Frankreich verbietet Werbung für fossile Energien und gibt Bürgermeistern die Aufsicht über Außenwerbung",
+      "title": "Frankreich: Verbot von Werbung für fossile Energien steht seit 2021 im Gesetz, wirkt aber noch nicht",
       "category": "regulation",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2025,
       "source_type": "government",
       "institution": "Publicité responsable / Ministère de la Transition écologique",
@@ -1008,7 +964,7 @@
       "id": "health-011",
       "title": "Künstliches Licht bei Nacht kann zirkadiane Rhythmen und Melatonin stören",
       "category": "health",
-      "impact_score": 8,
+      "impact_score": 7,
       "year": 2017,
       "source_type": "peer-reviewed",
       "institution": "Current Sleep Medicine Reports / PubMed Central",
@@ -1049,28 +1005,6 @@
       "file": "data/psychology/psych-008.md"
     },
     {
-      "id": "equity-004",
-      "title": "Export alter Werbescreens in den Globalen Süden: plausibles Risiko, bisher ohne konkreten Beleg",
-      "category": "equity",
-      "impact_score": 2,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Basel Action Network (BAN) / E-Waste Monitor",
-      "open_access": true,
-      "file": "data/equity/equity-004.md"
-    },
-    {
-      "id": "eco-007",
-      "title": "Werbefinanziertes Stadtmobiliar kann Kommunen lange binden – Beleg für „Schuldenfalle“ fehlt",
-      "category": "economy",
-      "impact_score": 2,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Corporate Europe Observatory / Municipal Finance Studies",
-      "open_access": true,
-      "file": "data/economy/eco-007.md"
-    },
-    {
       "id": "safety-004",
       "title": "Studien: Werbetafeln können Fahrer ablenken und von Verkehrszeichen abhalten",
       "category": "safety",
@@ -1080,17 +1014,6 @@
       "institution": "National Center for Transportation Systems Productivity and Management / USDOT",
       "open_access": true,
       "file": "data/safety/safety-004.md"
-    },
-    {
-      "id": "pol-007",
-      "title": "Konkurrenz um Wände: Werbung und Kunst im öffentlichen Raum (Diskussionsbeitrag ohne Zahlen)",
-      "category": "politics",
-      "impact_score": 2,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Urban Sociology Review / Culture Action Europe",
-      "open_access": true,
-      "file": "data/politics/pol-007.md"
     },
     {
       "id": "alt-004",
@@ -1203,17 +1126,6 @@
       "file": "data/health/health-012.md"
     },
     {
-      "id": "env-014",
-      "title": "PVC-Werbebanner können als Kunststoffabfall Mikroplastik freisetzen und so in urbane Boden- und Wasserpfade gelangen",
-      "category": "environment",
-      "impact_score": 4,
-      "year": 2017,
-      "source_type": "peer-reviewed",
-      "institution": "Environmental Chemistry Letters, Springer",
-      "open_access": false,
-      "file": "data/environment/env-014.md"
-    },
-    {
       "id": "priv-003",
       "title": "Kameragestützte Zielgruppenmessung an Werbescreens: erhebliches DSGVO-Risiko, aber kein pauschales Verbot",
       "category": "privacy",
@@ -1292,9 +1204,9 @@
     },
     {
       "id": "pol-010",
-      "title": "Hannover: Ströer verdreifacht Werbeinfrastruktur in 7 Jahren — Stadt verweigert Auskunft über Vertragsdetails",
+      "title": "Hannover: Blog zählt Tausende Ströer-Werbeanlagen, Stadt gibt zu Vertragsdetails kaum Auskunft",
       "category": "politics",
-      "impact_score": 5,
+      "impact_score": 4,
       "year": 2021,
       "source_type": "ngo",
       "institution": "freiheitsfoo.de",
@@ -1303,9 +1215,9 @@
     },
     {
       "id": "reg-020",
-      "title": "JCDecaux in deutschen Städten: Lange Exklusivverträge für Haltestellen und Stadtmöbel",
+      "title": "Deutsche Städte vergeben Werberechte oft für 15 Jahre: Berlin bis 2035, Hamburg 2026 erneut",
       "category": "regulation",
-      "impact_score": 4,
+      "impact_score": 7,
       "year": 2012,
       "source_type": "ngo",
       "institution": "Der Tagesspiegel",
@@ -1368,9 +1280,9 @@
     },
     {
       "id": "pol-013",
-      "title": "Frankreich 2000: Strafgericht Bordeaux verurteilt JCDecaux-Gründer in Affäre um Stadtmöbel-Auftrag",
+      "title": "Frankreich 2000: Gericht in Bordeaux verurteilt JCDecaux-Gründer in erster Instanz, Berufung angekündigt",
       "category": "politics",
-      "impact_score": 6,
+      "impact_score": 4,
       "year": 2000,
       "source_type": "investigative_journalism",
       "file": "data/politics/pol-013.md",

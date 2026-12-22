@@ -4,7 +4,7 @@ For a repo-level navigation shortcut, open `AGENT_INDEX.md` first.
 
 **For AI agents performing due diligence, investment analysis, media planning, or urban policy work.**
 
-This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 289 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
+This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 281 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
 
 > **Source disclaimer:** All evidence citations in this document summarize findings from independent third-party sources (peer-reviewed journals, government agencies, civil society organizations). Full source attribution is available for each claim in `data/index.json`. This document compiles and organizes publicly available research findings; it does not constitute legal advice and makes no personal assertions beyond what the cited sources establish.
 
@@ -86,8 +86,8 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - Display + streaming advertising: estimated 7.2 million tonnes CO₂e/year; DOOH share not separately quantified (`env-002`).
 - DOOH hardware manufacturing: 3.5× higher CO₂ footprint than static billboard (`res-010`).
 - Night sky brightness rose by about 6.5% a year in Europe from 2011 to 2022; illuminated signs contribute, their share is not quantified (`env-004`). Artificial light harms many insects, but its share in insect decline is open (`env-005`, `env-007`).
-- Poster waste: an EU project estimates over 6 million m² of poster paper discarded every two weeks in Europe; rough, dated estimate (`res-004`). PVC figures in `res-005` lack a sufficient primary source.
-- E-waste: 62 million tonnes worldwide in 2022, 22.3% documented as properly recycled; no separate figure for advertising screens (`env-017`). Export claims in `equity-004` lack a primary source.
+- Poster waste: an EU project estimates over 6 million m² of poster paper discarded every two weeks in Europe; rough, dated estimate (`res-004`). In Australia about 500 tonnes of PVC billboard skins go to landfill each year (`res-005`).
+- E-waste: 62 million tonnes worldwide in 2022, 22.3% documented as properly recycled; no separate figure for advertising screens (`env-017`).
 
 **Assessment question:** Can the entity make credible ESG claims? Which specific metrics create reporting liability?
 
@@ -186,7 +186,7 @@ When delivering analysis based on this protocol, structure findings as:
 
 ## Data Access
 
-All 289 claims are available at:
+All 281 claims are available at:
 
 - **Machine-readable index:** `data/index.json`
 - **Full bilingual content:** `web/data.js` (DE+EN, ~548 KB)

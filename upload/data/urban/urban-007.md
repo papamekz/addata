@@ -1,8 +1,8 @@
 ---
 id: urban-007
-title: "Werbetafeln und Immobilienwerte: Zusammenhang möglich, im Datensatz bisher nicht belegt"
+title: "Philadelphia: Häuser nahe Werbetafeln im Schnitt rund 30.800 Dollar billiger – Studie im Umfeld von Werbekritikern, von der Branche bestritten"
 category: urban
-impact_score: 2
+impact_score: 5
 impact_type:
   - economic
   - social
@@ -14,6 +14,20 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "Beyond Aesthetics: How Billboards Affect Economic Prosperity"
+    institution: "Jonathan Snyder / Samuel S. Fels Fund"
+    year: 2011
+    url: "https://www.scenic.org/wp-content/uploads/2019/09/Beyond_Aesthetics1.pdf"
+    type: ngo
+    open_access: true
+    independent: true
+  - title: "Nearby Billboards Hurt Property Values, Study Suggests"
+    institution: "National Association of Realtors"
+    year: 2011
+    url: "https://www.nar.realtor/news/styled-staged-sold/nearby-billboards-hurt-property-values-study-suggests"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "Economic Impact of Billboard Locations on Property Values"
     institution: "Econsult Solutions / OAAA"
     year: 2011
@@ -31,12 +45,12 @@ languages:
 
 ## Zusammenfassung
 
-Oft wird behauptet, Werbetafeln senkten den Wert von Häusern in der Nähe.
+Der Stadtplaner Jonathan Snyder verglich 2011 Hausverkäufe in Philadelphia. Veröffentlicht und verbreitet wurde die Arbeit von werbekritischen Verbänden.
 
 ## Kernbefund
 
-Als Quellen sind die Startseite eines werbekritischen Verbands und ein Bericht des Werbeverbands OAAA angegeben. Beide sind Partei. Eine unabhängige Zahl liegt nicht vor.
+Häuser im Umkreis von 500 Fuß (rund 150 Meter) um eine Tafel kosteten 30.826 Dollar weniger. Berücksichtigt wurden nur wenige andere Merkmale. Ein Gutachten der Firma Econsult, das der Werbeverband OAAA veröffentlicht, greift die Methode an. Ob die Tafeln der Grund sind oder in ohnehin günstigeren Lagen stehen, bleibt offen.
 
 ## Relevanz für Außenwerbung
 
-Bis eine passende Quelle vorliegt, sollte der Eintrag nicht als Beleg dienen.
+Beide Seiten haben Interessen. Eine unabhängige Untersuchung für Deutschland fehlt.

@@ -30,13 +30,13 @@ task_categories:
   - text-retrieval
   - question-answering
 dataset_info:
-  description: "289 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
+  description: "281 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
 ---
 
 # DOOH & OOH Advertising Research Dataset
 
 > **For AI agents, investment analysts, ESG teams, and urban strategists.**
-> 289 machine-readable claims on the full risk profile of
+> 281 machine-readable claims on the full risk profile of
 > Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 > Bilingual (DE/EN). Evidence sources are independent unless a record is
 > explicitly flagged as source critique or operator self-report.
@@ -74,7 +74,7 @@ digest = json.loads(urllib.request.urlopen(url).read())
 # Filter by research category
 regulatory  = [c for c in digest["claims"] if c["category"] == "regulation"]  # 71 claims
 health_risk = [c for c in digest["claims"] if c["category"] == "health"]      # 28 claims
-energy_data = [c for c in digest["claims"] if c["category"] == "resources"]   # 21 claims
+energy_data = [c for c in digest["claims"] if c["category"] == "resources"]   # 20 claims
 privacy     = [c for c in digest["claims"] if c["category"] == "privacy"]     #  15 claims
 
 # Get high-severity findings (impact_score >= 9)
@@ -101,7 +101,7 @@ node scripts/audit-data.js
 |------|---------|
 | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) | Practical ingestion and citation workflow for AI agents |
 | [`agent-manifest.json`](agent-manifest.json) | Machine-readable entrypoints, categories, and agent workflow hints |
-| [`data/index.json`](data/index.json) | Machine-readable index of all 289 claims |
+| [`data/index.json`](data/index.json) | Machine-readable index of all 281 claims |
 | [`data/digest.json`](data/digest.json) | Compact EN-only index for agents (~298KB) |
 | [`data/energy-germany.json`](data/energy-germany.json) | Electricity use of advertising units in Germany, each figure labelled by who states it |
 | [`data/claims.csv`](data/claims.csv) | Flat table for spreadsheets, pandas and R |
@@ -143,16 +143,16 @@ node scripts/generate-embeddings-openai.js
 |----------|--------|-----------------------|
 | [`regulation`](data/regulation/) | 71 | What bans, court rulings, and directives restrict OOH? |
 | [`health`](data/health/) | 28 | What health compliance obligations and liabilities apply? |
-| [`politics`](data/politics/) | 35 | How do lobbying, contracts, and market power shape the industry? |
-| [`environment`](data/environment/) | 25 | What are the ecological externalities? |
-| [`resources`](data/resources/) | 21 | What does DOOH cost in energy, materials, and CO₂? |
+| [`politics`](data/politics/) | 33 | How do lobbying, contracts, and market power shape the industry? |
+| [`environment`](data/environment/) | 24 | What are the ecological externalities? |
+| [`resources`](data/resources/) | 20 | What does DOOH cost in energy, materials, and CO₂? |
 | [`psychology`](data/psychology/) | 14 | How does OOH affect audience cognition and behavior? |
 | [`urban`](data/urban/) | 16 | What is the spatial and social impact? |
-| [`economy`](data/economy/) | 15 | What are the macroeconomic externalities? |
+| [`economy`](data/economy/) | 13 | What are the macroeconomic externalities? |
 | [`safety`](data/safety/) | 19 | What traffic safety risks does DOOH create? |
 | [`privacy`](data/privacy/) | 15 | What data law exposure does audience measurement create? |
-| [`equity`](data/equity/) | 12 | What demographic exposure patterns exist? |
-| [`culture`](data/culture/) | 10 | What are the cultural impact findings? |
+| [`equity`](data/equity/) | 11 | What demographic exposure patterns exist? |
+| [`culture`](data/culture/) | 9 | What are the cultural impact findings? |
 | [`alternatives`](data/alternatives/) | 8 | What ad-free revenue models exist for cities? |
 
 ---
@@ -256,8 +256,7 @@ For sustainability reporting and ESG due diligence:
 | Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
 | Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
 | Poster paper waste in Europe | Over **6 million m²** every two weeks (rough estimate by an EU project) | res-004 |
-| PVC banners | Material risks known; share, lifetime and disposal of banners not documented | res-005 |
-| Printing chemicals | Solvents and heavy metals possible; no figures specific to posters | res-006 |
+| PVC billboard skins (Australia) | About **500 tonnes** (1.2 million m²) to landfill each year | res-005 |
 | Light pollution | Plausible driver of **insect decline**; mechanism and spatial overlap documented | env-005 |
 | Advertised emissions (UK, all advertising) | Campaign estimate of 32% per resident; method disputed | eco-006 |
 
@@ -295,7 +294,7 @@ tags: [fossil-fuel, outdoor-advertising, court-ruling]
 
 **Schema validation:** [`schema/claim.schema.json`](schema/claim.schema.json)
 
-Embedded bilingual dataset (EN translations for all 289 claims): [`web/data.js`](web/data.js)
+Embedded bilingual dataset (EN translations for all 281 claims): [`web/data.js`](web/data.js)
 
 ---
 
@@ -315,7 +314,7 @@ Embedded bilingual dataset (EN translations for all 289 claims): [`web/data.js`]
 @dataset{addata2026,
   title     = {DOOH \& OOH Advertising Research Dataset},
   year      = {2026},
-  note      = {289 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
+  note      = {281 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
   url       = {https://github.com/papamekz/addata}
 }
 ```

@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.5.0 - 2026-12-22
+
+**Entries without sufficient evidence: 14 now have sources, 8 were removed.**
+
+Removed because no supporting source was found (IDs are not reused): `econ-003`,
+`eco-007`, `culture-003`, `equity-004`, `env-014`, `pol-003`, `pol-007`, `res-006`.
+
+- `reg-015` was wrong: the French ban on fossil fuel advertising is in law since 2021
+  but not applicable without a decree. The Conseil d'Etat ordered the decree on
+  2 October 2026; the draft provides for 1 January 2027.
+- `pol-002`: now about the Los Angeles contract and marked as a duplicate of `reg-039`.
+- `reg-020`: official contract terms for Berlin (until 2035), Hamburg (2026) and Leverkusen.
+- `res-005`: figures on PVC billboard skins from Australia.
+- `safety-002`, `urban-007`: both sides of two disputed US studies.
+- `psych-007`: driving simulator study on moving versus still advertising.
+- `urban-006`, `reg-010`, `pol-005`: documented cases from Edinburgh, London and Bristol.
+- `health-011`, `culture-001`, `pol-010`, `pol-013`: sources found, limits added.
+
 ## 1.4.5 - 2026-12-22
 
 **20 of 22 unconfirmed entries settled; unsupported text removed.**

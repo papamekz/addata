@@ -55,7 +55,7 @@ const TRANSLATIONS = {
     info_use_3_title:   'Qualität prüfen',
     info_use_3_text:    'Bei rechtlichen, finanziellen oder politischen Aussagen DATA_QUALITY.md, SOURCES_POLICY.md und die URL-Quellen gegenprüfen.',
     info_status_head:   'Release-Status',
-    info_status_text:   'Stand Dezember 2026: 55 Einträge haben nur eine Quellen-URL, 21 warten auf eine Primärquelle, bei 2 ist die Quelle noch nicht bestätigt, 13 sind als Dubletten markiert.',
+    info_status_text:   'Stand Dezember 2026: 47 Einträge haben nur eine Quellen-URL, bei 1 ist die Quelle noch nicht bestätigt, 14 sind als Dubletten markiert.',
     content_lang_note:  'Inhalt auf Deutsch',
 
     privacy_html: `
@@ -156,7 +156,7 @@ const TRANSLATIONS = {
     info_use_3_title:   'Check quality',
     info_use_3_text:    'For legal, financial, or policy use, check DATA_QUALITY.md, SOURCES_POLICY.md, and original source URLs.',
     info_status_head:   'Release Status',
-    info_status_text:   'As of December 2026: 55 records have only one source URL, 21 await a primary source, for 2 the source is not yet confirmed, 13 are marked as duplicates.',
+    info_status_text:   'As of December 2026: 47 records have only one source URL, for 1 the source is not yet confirmed, 14 are marked as duplicates.',
     content_lang_note:  'Content in German',
 
     privacy_html: `

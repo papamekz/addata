@@ -1,8 +1,8 @@
 ---
 id: psych-007
-title: "Bewegte Bilder können unwillkürlich Aufmerksamkeit auslösen – Wirkung von Außenscreens hier nicht belegt"
+title: "Fahrsimulator: Bewegte und wechselnde Werbung lenkt stärker ab als Standbilder"
 category: psychology
-impact_score: 3
+impact_score: 7
 impact_type:
   - psychological
   - cognitive
@@ -14,6 +14,20 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "Roadside digital billboard advertisements: Effects of static, transitioning, and animated designs"
+    institution: "Transportation Research Part F / AUB"
+    year: 2021
+    url: "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/a902a0d8-bc43-42cd-aa27-ec376f16e91d/content"
+    type: peer-reviewed
+    open_access: true
+    independent: true
+  - title: "Display Blindness? Looking Again at the Visibility of Situated Displays"
+    institution: "UCL / Open University"
+    year: 2015
+    url: "https://discovery-pp.ucl.ac.uk/id/eprint/1488204/1/Marshall_pn236-dalton.pdf"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Orienting Response and Memory for Web Advertisements: Exploring Effects of Pop-up Windows and Animation"
     institution: "Penn State University"
     year: 2004
@@ -38,12 +52,12 @@ languages:
 
 ## Zusammenfassung
 
-Plötzliche Bewegung oder Lichtwechsel im Blickfeld ziehen Aufmerksamkeit auf sich. Fachleute nennen das Orientierungsreaktion.
+Forscher in Beirut ließen 100 Studierende im Fahrsimulator an digitalen Werbetafeln vorbeifahren.
 
 ## Kernbefund
 
-Die beigefügten Studien betreffen Werbung im Internet und Grundlagen der Wahrnehmung. Dass Bildschirme auf der Straße dauerhaft stressen, zeigen sie nicht.
+Bei Videos und Bildwechseln fuhren sie schlechter und achteten weniger auf die Straße als bei Standbildern. Fußgänger reagieren anders: Mehrere Studien beschreiben, dass viele Menschen öffentliche Bildschirme kaum beachten. Dass solche Bildschirme dauerhaft stressen, ist nicht belegt.
 
 ## Relevanz für Außenwerbung
 
-Für Autofahrer ist belegt, dass digitale Tafeln öfter und länger angesehen werden (safety-004).
+An Straßen spricht das für Standbilder ohne Animation und für lange Wechselzeiten.
