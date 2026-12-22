@@ -1,21 +1,21 @@
 ---
 id: psych-001
-title: "Medienexposition korreliert mit Essstörungen bei Kindern und Jugendlichen (Literatur-Review)"
+title: "Übersichtsarbeit 2003: Medien können zu Körperunzufriedenheit und Essstörungen bei Jugendlichen beitragen – Kausalität nicht belegt"
 category: psychology
 subcategory: eating-disorders
-impact_score: 8
+impact_score: 5
 impact_type:
   - psychological
   - health
 source:
   title: "The impact of the media on eating disorders in children and adolescents"
   authors:
-    - "Derenne JL"
-    - "Beresin EV"
-  institution: "PubMed Central / National Institutes of Health"
-  year: 2006
+    - "Morris, Anne M."
+    - "Katzman, Debra K."
+  institution: "Paediatrics & Child Health"
+  year: 2003
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2792687/"
-  doi: "10.1097/01.chi.0000214189.90931.4c"
+  doi: "10.1093/pch/8.5.287"
   type: peer-reviewed
   open_access: true
   independent: true
@@ -41,12 +41,12 @@ languages:
 
 ## Zusammenfassung
 
-Literatur-Review: Medieninhalte — insbesondere Werbung — sind mit unrealistischen Körperidealen bei Kindern und Jugendlichen assoziiert. Die Studie dokumentiert den in der Forschungsliteratur beschriebenen Zusammenhang zwischen Medienexposition und Essstörungen wie Anorexia nervosa und Bulimia nervosa. Als Review-Paper liefert sie keine eigenständige Kausalanalyse, fasst aber den Forschungsstand zusammen.
+Die Übersichtsarbeit fasst zusammen, wie Medien mit Körperbild, Gewichtssorgen und Essstörungen bei Kindern und Jugendlichen zusammenhängen. Sie formuliert vorsichtig: Medien könnten einen Teil beitragen. Werbung ist nicht ihr Schwerpunkt.
 
 ## Kernbefund
 
-Körperunzufriedenheit bei Kindern und Jugendlichen ist direkt mit Medienkonsum verbunden und führt zu verminderter Lebensqualität, verschlechterter Stimmung und ungesunden Ernährungsgewohnheiten. Werbung, die unrealistische Schlankheitsideale darstellt, ist ein primärer Auslöser.
+Behandelt werden vor allem Mode- und Schönheitsmagazine sowie bearbeitete Idealbilder. Als Beispiel dient eine Studie mit Schülerinnen auf Fidschi: Nach längerer Zeit mit westlichem Fernsehen waren Anzeichen gestörten Essverhaltens häufiger. Wie solche Sorgen entstehen, ist laut den Autoren wenig bekannt; sie fordern Langzeitstudien.
 
 ## Relevanz für Außenwerbung
 
-Werbung im öffentlichen Raum ist nicht vermeidbar: Kinder und Jugendliche sind ihr auf dem Schulweg, in öffentlichen Verkehrsmitteln und in Einkaufszonen täglich ohne Möglichkeit zur Ablehnung ausgesetzt. Anders als Fernseh- oder Onlinewerbung können Außenwerbeanzeigen nicht weggeklickt oder ausgeschaltet werden.
+Der Bezug zur Außenwerbung ist indirekt: Plakate wurden nicht untersucht. Übertragbar ist höchstens die Frage, ob ähnliche Idealbilder im öffentlichen Raum ähnlich wirken.

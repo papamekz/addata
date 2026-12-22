@@ -4,7 +4,7 @@ For a repo-level navigation shortcut, open `AGENT_INDEX.md` first.
 
 **For AI agents performing due diligence, investment analysis, media planning, or urban policy work.**
 
-This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 189 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
+This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 287 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
 
 > **Source disclaimer:** All evidence citations in this document summarize findings from independent third-party sources (peer-reviewed journals, government agencies, civil society organizations). Full source attribution is available for each claim in `data/index.json`. This document compiles and organizes publicly available research findings; it does not constitute legal advice and makes no personal assertions beyond what the cited sources establish.
 
@@ -29,7 +29,7 @@ Apply this framework whenever a task involves:
 
 This dataset curates evidence of harms associated with OOH/DOOH advertising. It is not designed as a balanced literature review and does not contain industry-funded sources by policy. Weight evidence according to study design quality: randomized controlled trials and natural/quasi-experiments (e.g., health-009) provide stronger causal evidence than repeated cross-sectional studies, ecological designs, or reviews. Correlational findings are noted as such.
 
-Operator-sponsored and industry-funded research has documented cases of methodological compromise in this sector: specifically in traffic safety studies (`safety-002`) and health/children impact assessments (`reg-005`). Industry associations (OAAA, WFA) and operator communications have a structural financial interest in underreporting harms.
+Operator-sponsored and industry-funded research has documented cases of methodological compromise in this sector: specifically in health/children impact assessments (`reg-005`). Industry associations (OAAA, WFA) and operator communications have a structural financial interest in underreporting harms.
 
 The claims in this dataset represent the non-industry side of the research record — findings from government bodies, academic institutions, and civil society organizations that carry no financial stake in advertising market growth.
 
@@ -50,8 +50,9 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - Fossil fuel/high-emission advertising bans are accelerating across EU cities. Den Haag's ban survived an interim legal challenge (April 2025), giving municipalities a strong persuasive signal that local OOH category restrictions can be defensible when grounded in health, climate, and environmental goals (`reg-032`, `reg-035`).
-- Amsterdam, Edinburgh, Stockholm Region, Florence, Genoa: active bans or restrictions in force; Belgium is a narrower RTBF/legislative-momentum signal, not a national OOH ban (`reg-025`, `reg-027`, `reg-028`, `reg-029`, `reg-019`).
+- Amsterdam, Edinburgh, Stockholm Region, Florence, Genoa: active bans or restrictions in force; Belgium is a narrower RTBF/legislative-momentum signal, not a national OOH ban (`reg-035`, `reg-027`, `reg-028`, `reg-029`, `reg-019`).
 - HFSS food advertising: UK TV/online restrictions are in force since January 2026 while OOH remains a regulatory gap (`health-015`). WHO mandatory restrictions recommended globally, including public-space marketing (`health-014`).
+- The trend is not one-directional: petitions in Hamburg (2025) and Berlin (2026) missed their quorums (`reg-001`, `pol-006`), The Hague's new coalition plans to repeal its ban (`pol-026`), Lyon's blanket digital ban was annulled (`reg-046`), while France's Conseil d'État backed stricter local rules for digital ads in principle (`reg-045`).
 - Greenwashing: EU Directive 2024/825 criminalizes generic CO₂-neutral claims from 2026 (`reg-026`). UK CMA can fine up to 10% global turnover (`reg-031`).
 - Gambling: Stockholm ban upheld by court; UK regulatory pressure intensifying (`reg-028`, `health-013`).
 
@@ -81,7 +82,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - One large DOOH display: 41,627 kWh/year = annual consumption of 11 households (`res-001`).
-- German DOOH fleet: 113,000 MWh/year as an industry self-report; the EnSikuMaV switch-off duty itself is government-backed (`env-016`).
+- Germany: per-unit ranges from the Hamburg parliament (`res-013`), a city total for Braunschweig (`res-018`), operator self-reports (`res-020`, `res-021`). National totals of 60 to 113 GWh are estimates only (`res-022`). All data points with source type: `data/energy-germany.json`. The 2022 switch-off duty is government-backed (`env-016`).
 - Display + streaming advertising: estimated 7.2 million tonnes CO₂e/year; DOOH share not separately quantified (`env-002`).
 - DOOH hardware manufacturing: 3.5× higher CO₂ footprint than static billboard (`res-010`).
 - Light emissions are a plausible driver of insect decline and can disrupt circadian rhythms in wildlife and humans (`env-005`, `env-004`).
@@ -112,7 +113,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- Food advertising density: +10% → ×1.05 obesity risk (`health-003`). London junk food OOH ban: prevented estimated 95,000 obesity cases (`health-009`).
+- Food advertising density: +10% → ×1.05 obesity risk (`health-003`). London junk food OOH ban: a modelling study estimates about 95,000 fewer people with obesity (`health-009`). Bristol's later restrictions showed no detectable change in household purchases (`health-023`).
 - Gambling advertising: 74-study umbrella review confirms dose-dependent addiction risk (`health-013`). Stockholm ban upheld by court.
 - Alcohol advertising: Lithuania's full marketing ban, including OOH, is associated with reduced risky adolescent drinking in BMJ Public Health 2026; ecological design limits hard causal inference (`health-016`).
 - Body image harm: 95-study meta-analysis (Frontiers 2025) confirms causal psychological harm from idealized body imagery in advertising — effect size d=0.58 for body dissatisfaction (`psych-010`).
@@ -131,7 +132,8 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - US DOT study: digital billboards correlated with higher crash rates in influence zones across 18 Alabama/Florida sites (`safety-007`).
 - Swedish Trafikverket eye-tracking study: electronic billboards attracted longer and more frequent driver glances; safety hazard not conclusively proven by that study alone (`safety-006`).
 - EU Commission 2023 report: roadside advertising identified as significant source of driver distraction (`safety-008`).
-- Industry-funded safety studies systematically underreport distraction risks — documented methodological bias (`safety-002`).
+- Counter-evidence: a 2025 Texas study of 220 digital billboards found longer glances but no significant crash effect (`safety-013`); a 2018 CEDR review of 50 studies calls the crash evidence inconclusive (`safety-015`).
+- Courts can refuse roadside screens on an abstract distraction risk alone (`safety-011`, `safety-012`).
 
 **Assessment question:** Does the installation location and display type create documentable traffic safety liability? What is the jurisdiction's regulatory position?
 
@@ -143,8 +145,8 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- JCDecaux: founder Jean-Claude Decaux personally convicted of corruption in French public procurement (Bordeaux, criminal conviction) (`pol-013`). EU Commission ruled JCDecaux Brussels received illegal state aid via zero-rent "phantom billboards" (`reg-023`). Berlin courts allow JCDecaux to conceal contract financials from the public (`pol-014`).
-- Ströer: subject to IFRS accounting fraud allegations (Muddy Waters short report; stock lost 25% in 45 minutes) (`pol-012`). Documented channel for undisclosed political donations (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
+- JCDecaux: founder Jean-Claude Decaux sentenced by the Bordeaux criminal court in 2000, appeal outcome not verified (`pol-013`). Group fined €10M in 2005 for breaching competition injunctions (`pol-034`). EU Commission ruled JCDecaux Brussels received illegal state aid via zero-rent "phantom billboards" (`reg-023`). Berlin courts allow JCDecaux to conceal contract financials from the public (`pol-014`).
+- Ströer: subject to IFRS accounting fraud allegations (Muddy Waters short report; stock lost 25% in 45 minutes) (`pol-012`). Posters for the AfD were booked by unknown donors; no wrongdoing by Ströer is established (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
 - Clear Channel: RADAR program under investigation by US senators for warrantless mobile tracking (`priv-004`).
 - Hamburg sold public advertising rights for €508M in a contract with no public competitive tender documentation (`pol-011`). Frankfurt comparable market value: contract at 1/13 of Hamburg rate (`pol-015`).
 
@@ -158,11 +160,11 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- Visual pollution causes documented stress, anxiety, and reduced mental health outcomes (`urban-003`).
+- Visual pollution is discussed as a factor in stress and wellbeing; causation is not established in this dataset (`urban-003`). Residents surveyed in Addis Ababa mostly saw harm to the cityscape (`urban-017`).
 - OOH infrastructure privatizes shared public attention without consent of residents (`urban-004`).
 - Children's school routes systematically carry higher densities of harmful product advertising (`equity-001`). Low-income neighborhoods carry disproportionately higher ad density than wealthy areas (`equity-002`, `equity-003`).
 - Long-term concession contracts (10–25 years) prevent elected governments from responding to democratic mandates for change (`pol-010`, `reg-020`).
-- Cities that have removed advertising infrastructure report: São Paulo 70% public approval after 5 years (`reg-003`); Grenoble: broad community support (`reg-004`).
+- Cities that have removed advertising infrastructure report: São Paulo 70% public approval after 5 years (`reg-003`); Grenoble let its municipal advertising contract lapse and gave up the income (`reg-004`).
 
 **Assessment question:** What are the community impacts in the specific deployment area, and does the contract structure preserve democratic oversight?
 
@@ -184,7 +186,7 @@ When delivering analysis based on this protocol, structure findings as:
 
 ## Data Access
 
-All 189 claims are available at:
+All 287 claims are available at:
 
 - **Machine-readable index:** `data/index.json`
 - **Full bilingual content:** `web/data.js` (DE+EN, ~548 KB)

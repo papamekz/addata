@@ -1,5 +1,45 @@
 # Changelog
 
+## 1.4.0 - 2026-12-22
+
+**98 new claims** (189 -> 287), researched for this release: 28 regulation, 9 politics,
+9 safety, 8 environment, 6 health, 6 equity, 5 privacy, 5 economy, 5 urban, 9 resources,
+4 alternatives, 3 psychology, 1 culture. They cover more than 25 countries and include
+mixed and null results, for example `health-023` (Bristol) and `safety-013` (Texas).
+
+**Electricity use in Germany.** New `res-018` to `res-022`, `pol-033`, `reg-071`, a rebuilt
+`res-013` and the table `data/energy-germany.json`. Every figure says whether it is an
+official statement, operator data or an estimate. The 113,000 MWh figure was wrongly
+labelled an industry self-report; it is an RWI estimate for WDR.
+
+**Corrected claims.** 48 older claims were re-checked against their sources.
+
+- Wrong statements about companies: `pol-018` said Ströer financed AfD campaigns; the
+  source says unknown donors paid and Ströer marketed the space. `pol-009` and `pol-013`
+  were reworded for the same reason. `safety-010` includes the 2026 inquiry report.
+- Confirmed with a second source: `pol-020`, `pol-024`, `reg-023`, `priv-009`.
+- `env-014`: the cited DOI could not be matched to the stated paper; now unverified.
+
+- Final outcomes: `reg-001` (Hamburg petition failed, 2025), `pol-006` (Berlin petition
+  failed, 2026), `reg-035` (Amsterdam ban in force, fines from 2027), `reg-026` (EU rules
+  apply since 27 September 2026).
+- Wording or source did not match: `pol-004`, `psych-001`, `psych-002`, `psych-004`,
+  `psych-005`, `res-008`, `econ-002`, `econ-008`, `culture-002`, `reg-004`, `reg-014`,
+  `safety-001`, `health-009`, `priv-003`.
+- 17 claims lack a traceable or sufficient primary source and have status `needs_primary_source`.
+- Duplicates marked, not deleted: `env-010`, `res-012` -> `env-001`; `reg-016`,
+  `reg-025` -> `reg-035`.
+
+**New optional fields**: `study_design`, `country`, `finding_direction`
+(adverse / mixed / null / regulatory), also in digest, RAG chunks and CSV.
+
+**Tooling**: `data/claims.csv` via `scripts/export-csv.js`; `query.js --country` and
+`--direction`; `sync-counts.js` now updates every hard-coded count. The website shows
+evidence type, country and audit notes in the detail view.
+
+**Agent texts**: `AGENT_BRIEF.md`, `SKILL.md` and `README.md` no longer state more than
+the claims support (for example on `psych-010`, `priv-003`, `reg-001`).
+
 ## 1.3.1 - 2026-10-06
 
 Source-verification and bilingual-completeness pass. No claim was added or removed;

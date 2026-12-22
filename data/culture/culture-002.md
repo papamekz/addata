@@ -1,18 +1,18 @@
 ---
 id: culture-002
-title: "Westliche Werbung verdrängt lokale Schönheits- und Kulturideale weltweit"
+title: "Essay 2005: Trägt Werbung zu einer einheitlichen Weltkultur bei? Theoretischer Beitrag ohne eigene Daten"
 category: culture
 subcategory: beauty-standards
-impact_score: 7
+impact_score: 2
 impact_type:
   - cultural
   - psychological
 source:
   title: "How advertising and consumer culture are contributing to the creation of a homogeneous global culture"
   authors:
-    - "Multiple authors"
-  institution: "GRIN Academic Repository"
-  year: 2007
+    - "Behrends C"
+  institution: "GRIN / University of Leicester"
+  year: 2005
   url: "https://www.grin.com/document/75671"
   type: grey-literature
   open_access: true
@@ -30,12 +30,12 @@ languages:
 
 ## Zusammenfassung
 
-Akademische Analyse, wie globale Werbung und Konsumkultur zur Entstehung einer homogenen Weltkultur beitragen. Untersucht konkret globale Marken (Coca-Cola, Apple, McDonald's) und ihre Wirkung auf kulturelle Konvergenz.
+Der zwölfseitige Essay fragt, ob globale Marken und Werbung Kulturen angleichen. Er stützt sich auf vorhandene Literatur.
 
 ## Kernbefund
 
-Globale Marken erzwingen ein konsistentes Bild und Wertesystem über nationale Grenzen hinweg und fördern kulturelle Konvergenz. Lokale Kulturideale — einschließlich Schönheitsstandards — gleichen sich zunehmend westlichen Normen an. Außenwerbung ist der primäre Kanal, über den diese Botschaften in den öffentlichen Raum eindringen.
+Ausgangspunkt sind Innenstädte mit immer gleichen Ketten wie Starbucks und McDonald’s. Im einsehbaren Teil gibt es keine eigenen Daten und keine Aussage zu Schönheitsidealen. Das Fazit ist dort nicht zugänglich.
 
 ## Relevanz für Außenwerbung
 
-Jede Plakatwand für ein westliches Globalprodukt im öffentlichen Raum ist ein Akt kultureller Überformung — sie setzt westliche Standards als Norm, ohne dass lokale Gemeinschaften darüber abstimmen können.
+Außenwerbung wird im einsehbaren Teil nicht eigens behandelt. Der Text eignet sich als Denkanstoß, nicht als Beleg.

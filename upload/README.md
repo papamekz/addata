@@ -30,13 +30,13 @@ task_categories:
   - text-retrieval
   - question-answering
 dataset_info:
-  description: "189 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
+  description: "287 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
 ---
 
 # DOOH & OOH Advertising Research Dataset
 
 > **For AI agents, investment analysts, ESG teams, and urban strategists.**
-> 189 machine-readable claims on the full risk profile of
+> 287 machine-readable claims on the full risk profile of
 > Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 > Bilingual (DE/EN). Evidence sources are independent unless a record is
 > explicitly flagged as source critique or operator self-report.
@@ -72,10 +72,10 @@ url = "https://raw.githubusercontent.com/papamekz/addata/main/data/digest.json"
 digest = json.loads(urllib.request.urlopen(url).read())
 
 # Filter by research category
-regulatory  = [c for c in digest["claims"] if c["category"] == "regulation"]  # 43 claims
-health_risk = [c for c in digest["claims"] if c["category"] == "health"]      # 22 claims
-energy_data = [c for c in digest["claims"] if c["category"] == "resources"]   # 12 claims
-privacy     = [c for c in digest["claims"] if c["category"] == "privacy"]     #  9 claims
+regulatory  = [c for c in digest["claims"] if c["category"] == "regulation"]  # 71 claims
+health_risk = [c for c in digest["claims"] if c["category"] == "health"]      # 28 claims
+energy_data = [c for c in digest["claims"] if c["category"] == "resources"]   # 21 claims
+privacy     = [c for c in digest["claims"] if c["category"] == "privacy"]     #  14 claims
 
 # Get high-severity findings (impact_score >= 9)
 critical = [c for c in digest["claims"] if c["impact_score"] >= 9]
@@ -90,6 +90,8 @@ recent = [c for c in digest["claims"] if c.get("year", 0) >= 2023]
 node scripts/query.js --category regulation --min-impact 9
 node scripts/query.js --keyword greenwashing --format json
 node scripts/query.js --id reg-037
+node scripts/query.js --country DE --format text
+node scripts/query.js --direction null --format text
 node scripts/audit-data.js
 ```
 
@@ -99,8 +101,10 @@ node scripts/audit-data.js
 |------|---------|
 | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) | Practical ingestion and citation workflow for AI agents |
 | [`agent-manifest.json`](agent-manifest.json) | Machine-readable entrypoints, categories, and agent workflow hints |
-| [`data/index.json`](data/index.json) | Machine-readable index of all 189 claims |
+| [`data/index.json`](data/index.json) | Machine-readable index of all 287 claims |
 | [`data/digest.json`](data/digest.json) | Compact EN-only index for agents (~298KB) |
+| [`data/energy-germany.json`](data/energy-germany.json) | Electricity use of advertising units in Germany, each figure labelled by who states it |
+| [`data/claims.csv`](data/claims.csv) | Flat table for spreadsheets, pandas and R |
 | [`data/rag-chunks.jsonl`](data/rag-chunks.jsonl) | Retrieval-ready JSONL chunks for embedding pipelines |
 | [`data/advertising-quotes.json`](data/advertising-quotes.json) | 25 cultural, philosophical, policy, and public-interest quote contexts linked to empirical claims |
 | [`data/verification.json`](data/verification.json) | Manual audit overlay for corrected or source-sensitive claims |
@@ -137,19 +141,19 @@ node scripts/generate-embeddings-openai.js
 
 | Category | Claims | Key Question Answered |
 |----------|--------|-----------------------|
-| [`regulation`](data/regulation/) | 43 | What bans, court rulings, and directives restrict OOH? |
-| [`health`](data/health/) | 22 | What health compliance obligations and liabilities apply? |
-| [`politics`](data/politics/) | 25 | How do lobbying, contracts, and market power shape the industry? |
-| [`environment`](data/environment/) | 17 | What are the ecological externalities? |
-| [`resources`](data/resources/) | 12 | What does DOOH cost in energy, materials, and CO₂? |
-| [`psychology`](data/psychology/) | 11 | How does OOH affect audience cognition and behavior? |
-| [`urban`](data/urban/) | 11 | What is the spatial and social impact? |
-| [`economy`](data/economy/) | 10 | What are the macroeconomic externalities? |
-| [`safety`](data/safety/) | 10 | What traffic safety risks does DOOH create? |
-| [`privacy`](data/privacy/) | 9 | What data law exposure does audience measurement create? |
-| [`equity`](data/equity/) | 6 | What demographic exposure patterns exist? |
-| [`culture`](data/culture/) | 9 | What are the cultural impact findings? |
-| [`alternatives`](data/alternatives/) | 4 | What ad-free revenue models exist for cities? |
+| [`regulation`](data/regulation/) | 71 | What bans, court rulings, and directives restrict OOH? |
+| [`health`](data/health/) | 28 | What health compliance obligations and liabilities apply? |
+| [`politics`](data/politics/) | 34 | How do lobbying, contracts, and market power shape the industry? |
+| [`environment`](data/environment/) | 25 | What are the ecological externalities? |
+| [`resources`](data/resources/) | 21 | What does DOOH cost in energy, materials, and CO₂? |
+| [`psychology`](data/psychology/) | 14 | How does OOH affect audience cognition and behavior? |
+| [`urban`](data/urban/) | 16 | What is the spatial and social impact? |
+| [`economy`](data/economy/) | 15 | What are the macroeconomic externalities? |
+| [`safety`](data/safety/) | 19 | What traffic safety risks does DOOH create? |
+| [`privacy`](data/privacy/) | 14 | What data law exposure does audience measurement create? |
+| [`equity`](data/equity/) | 12 | What demographic exposure patterns exist? |
+| [`culture`](data/culture/) | 10 | What are the cultural impact findings? |
+| [`alternatives`](data/alternatives/) | 8 | What ad-free revenue models exist for cities? |
 
 ---
 
@@ -164,7 +168,12 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 | [health-015](data/health/health-015.md) | **UK HFSS restrictions**: TV/online restrictions live since January 2026; OOH remains regulatory gap | 8/10 | 2026 |
 | [health-016](data/health/health-016.md) | **BMJ Public Health Lithuania study**: full alcohol marketing ban associated with less risky adolescent drinking | 10/10 | 2026 |
 | [priv-005](data/privacy/priv-005.md) | **EU AI Act Art. 5**: biometric DOOH measurement sits near high-risk/prohibited-practice boundaries | 8/10 | 2024 |
-| [reg-025](data/regulation/reg-025.md) | **Amsterdam**: first capital city to ban OOH ads for fossil fuels AND meat — in force May 2026 | 10/10 | 2026 |
+| [reg-035](data/regulation/reg-035.md) | **Amsterdam**: ban on fossil fuel and meat ads visible from public space — in force since 1 May 2026, fines from 2027 | 9/10 | 2026 |
+| [reg-045](data/regulation/reg-045.md) | **Conseil d'État**: digital ads may be regulated more strictly than paper if tailored to the zone (Brest) | 9/10 | 2026 |
+| [reg-056](data/regulation/reg-056.md) | **Australia**: wagering ads banned in sports venues and on uniforms from 2027 | 9/10 | 2026 |
+| [pol-006](data/politics/pol-006.md) | **Berlin Werbefrei**: petition fails with 46,333 of 173,961 signatures | 7/10 | 2026 |
+| [health-023](data/health/health-023.md) | **Bristol**: no detectable change in purchases after junk food ad restrictions (null result) | 5/10 | 2026 |
+| [safety-013](data/safety/safety-013.md) | **Texas**: 220 digital billboards, longer glances but no significant crash effect | 6/10 | 2025 |
 | [psych-010](data/psychology/psych-010.md) | **Frontiers 2025 systematic review** of 95 studies: advertising is associated with body-image and self-perception harm (not a meta-analysis; no OOH-specific causal evidence) | 8/10 | 2025 |
 | [health-014](data/health/health-014.md) | **WHO guideline**: mandatory statutory OOH restrictions for child food marketing | 10/10 | 2023 |
 | [reg-031](data/regulation/reg-031.md) | **UK CMA**: fines up to 10% global turnover for greenwashing in OOH from April 2025 | 9/10 | 2025 |
@@ -184,7 +193,7 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 |----|---------|-------|--------|
 | [env-002](data/environment/env-002.md) | Scope3 estimate: display + streaming ads emit **7.2M tons CO₂e/year**; DOOH share not separately quantified | 8/10 | commercial research |
 | [health-005](data/health/health-005.md) | Harmful marketing causally linked to **>1M deaths/year** (USA) | 10/10 | Prevention Science |
-| [health-009](data/health/health-009.md) | London junk food OOH ban prevents estimated **95,000 obesity cases** | 10/10 | LSHTM |
+| [health-009](data/health/health-009.md) | London junk food ad ban: modelling study estimates **about 95,000 fewer people with obesity** | 9/10 | IJBNPA |
 | [reg-023](data/regulation/reg-023.md) | EU Commission: JCDecaux Brussels received **illegal state aid** via phantom billboards | 10/10 | EU Commission |
 | [reg-024](data/regulation/reg-024.md) | Swiss Federal Court upholds total OOH ban — **172 billboards removed** | 10/10 | Swiss Bundesgericht |
 | [safety-007](data/safety/safety-007.md) | US DOT study: digital billboards correlated with higher crash rates across 18 sites | 8/10 | government |
@@ -197,8 +206,8 @@ Key active risks for DOOH/OOH investment portfolios:
 
 **Fossil fuel & high-emission advertising bans (accelerating 2024–2026):**
 
-- **Den Haag** — ban since 2024, court-confirmed April 2025 ([reg-032](data/regulation/reg-032.md))
-- **Amsterdam** — fossil fuel + meat ban from May 2026 ([reg-025](data/regulation/reg-025.md))
+- **Den Haag** — ban since 2024, survived interim challenge April 2025 ([reg-032](data/regulation/reg-032.md)); new coalition plans repeal ([pol-026](data/politics/pol-026.md))
+- **Amsterdam** — fossil fuel + meat ban since May 2026, fines from 2027 ([reg-035](data/regulation/reg-035.md))
 - **Edinburgh** — fossil fuel + arms ban since 2024 ([reg-027](data/regulation/reg-027.md))
 - **Stockholm Region** — fossil fuel + gambling, upheld by court 2024 ([reg-028](data/regulation/reg-028.md))
 - **Florence + Genoa** — first Italian cities, 2025–2026 ([reg-029](data/regulation/reg-029.md))
@@ -240,7 +249,12 @@ For sustainability reporting and ESG due diligence:
 | Digital ad emissions context | **7.2M tons CO₂e/year** for display + streaming ads; DOOH share not separately quantified | env-002 |
 | Manufacturing footprint | **3.5× higher** than static billboard | res-010 |
 | Energy per unit (large format) | **41,627 kWh/year** | res-001 |
-| German DOOH fleet total | **113,000 MWh/year** (industry self-report; switch-off duty government-backed) | env-016 |
+| Germany, national total | **60 to 113 GWh/year, both estimates** (RWI for WDR: 113 GWh for digital displays; trade association: 60 GWh for all OOH); no official figure | res-022 |
+| Small digital screen, Hamburg | **2,300–9,000 kWh/year** (operator data published by the Senate) | res-013 |
+| Large 9 m² digital screen, Hamburg | **8,000–20,000 kWh/year** (operator data published by the Senate) | res-013 |
+| 25 digital units, Braunschweig | **418,874 kWh/year** in total | res-018 |
+| Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
+| Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
 | PVC waste cycle | Replaced every **4 weeks** per campaign | res-004 |
 | PVC decomposition time | **1,000+ years** in landfill | res-005 |
 | Printing chemicals | Toluene, Lead, Cadmium, BPA | res-006 |
@@ -281,7 +295,7 @@ tags: [fossil-fuel, outdoor-advertising, court-ruling, eu-precedent]
 
 **Schema validation:** [`schema/claim.schema.json`](schema/claim.schema.json)
 
-Embedded bilingual dataset (EN translations for all 189 claims): [`web/data.js`](web/data.js)
+Embedded bilingual dataset (EN translations for all 287 claims): [`web/data.js`](web/data.js)
 
 ---
 
@@ -301,7 +315,7 @@ Embedded bilingual dataset (EN translations for all 189 claims): [`web/data.js`]
 @dataset{addata2026,
   title     = {DOOH \& OOH Advertising Research Dataset},
   year      = {2026},
-  note      = {189 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
+  note      = {287 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
   url       = {https://github.com/papamekz/addata}
 }
 ```

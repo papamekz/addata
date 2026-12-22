@@ -22,7 +22,7 @@ corroborating_sources:
     institution: "The Guardian"
     year: 2026
     url: "https://www.theguardian.com/business/2026/apr/15/lidl-iceland-ads-uk-junk-food-asa-instagram-daily-mail"
-    type: news
+    type: investigative_journalism
     open_access: true
     independent: true
 verified: true

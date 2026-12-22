@@ -6,7 +6,7 @@ Claims are selected based on three criteria:
 
 1. **Source independence**: The source must have no financial or institutional ties to the advertising industry.
 2. **Scientific rigor**: Peer-reviewed journal articles, WHO reports, government studies, or research from accredited universities are preferred.
-3. **Relevance to outdoor advertising**: The claim must document a harm that is caused or amplified by advertising in public spaces.
+3. **Relevance to outdoor advertising**: The claim must concern advertising in public spaces: a documented harm, a legal fact, or a mixed or null result on a suspected harm.
 
 ## Impact Score
 

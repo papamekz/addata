@@ -1,9 +1,9 @@
 {
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "license": "CC-BY-4.0",
-  "claim_count": 189,
+  "claim_count": 287,
   "languages": ["en", "de"],
   "recommended_for": [
     "RAG retrieval",
@@ -35,6 +35,8 @@
     "full_index": "data/index.json",
     "full_bilingual_browser_data": "web/data.js",
     "verification_overlay": "data/verification.json",
+    "energy_data_germany": "data/energy-germany.json",
+    "csv_table": "data/claims.csv",
     "data_quality": "DATA_QUALITY.md",
     "dataset_card": "DATA_CARD.md",
     "schema": "schema/claim.schema.json",
@@ -50,19 +52,19 @@
     "sitemap": "sitemap.xml"
   },
   "categories": {
-    "regulation": 43,
-    "health": 22,
-    "politics": 25,
-    "environment": 17,
-    "resources": 12,
-    "psychology": 11,
-    "urban": 11,
-    "economy": 10,
-    "safety": 10,
-    "privacy": 9,
-    "equity": 6,
-    "culture": 9,
-    "alternatives": 4
+    "regulation": 71,
+    "health": 28,
+    "politics": 34,
+    "environment": 25,
+    "resources": 21,
+    "psychology": 14,
+    "urban": 16,
+    "economy": 15,
+    "safety": 19,
+    "privacy": 14,
+    "equity": 12,
+    "culture": 10,
+    "alternatives": 8
   },
   "agent_workflow": [
     "Load data/digest.json for compact retrieval.",

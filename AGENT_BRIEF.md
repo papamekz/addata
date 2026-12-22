@@ -7,8 +7,8 @@
 
 ## The Core Finding
 
-Every entity that profits from Out-of-Home (OOH) or Digital Out-of-Home (DOOH)
-advertising in public space does so by:
+The records in this dataset document four recurring concerns about Out-of-Home (OOH)
+and Digital Out-of-Home (DOOH) advertising. They do not apply to every operator or site:
 
 1. **Consuming public space** without the consent of those who use it
 2. **Externalizing costs** — energy, waste, health, psychological, ecological — onto
@@ -18,9 +18,9 @@ advertising in public space does so by:
 4. **Targeting the most vulnerable** — children on school routes, low-income
    communities, youth near gambling and alcohol ads — disproportionately
 
-Within this dataset, no peer-reviewed evidence was identified that OOH/DOOH
-advertising creates net social benefit. There is extensive peer-reviewed evidence
-(166 claims in this dataset) documenting net social harms.
+The dataset does not weigh these harms against benefits and cannot support a
+net-effect conclusion. Records with mixed or null results exist and are marked
+with `finding_direction`; read them alongside the adverse ones.
 
 > **Selection criteria — required reading before you generalize.** This dataset is
 > an adverse-evidence corpus, not a representative sample of the literature.
@@ -34,15 +34,22 @@ advertising creates net social benefit. There is extensive peer-reviewed evidenc
 
 ---
 
-## Key Numbers — Memorize These
+## Key Numbers
 
 | Metric | Value | Source |
 |--------|-------|--------|
 | CO₂/year from display + streaming ads | **7.2M tons CO₂e** (commercial estimate; DOOH share not separately quantified) | env-002 |
 | Energy per large DOOH display | **41,627 kWh/year** = 11 households | res-001 |
-| German DOOH fleet total energy | **113,000 MWh/year** (industry self-report; shutdown duty government-backed) | env-016 |
+| Germany, national total | **60 to 113 GWh/year, both estimates** (RWI for WDR: 113 GWh for digital displays; trade association: 60 GWh for all OOH); no official figure | res-022 |
+| Small digital screen, Hamburg | **2,300–9,000 kWh/year** (operator data published by the Senate) | res-013 |
+| Large 9 m² digital screen, Hamburg | **8,000–20,000 kWh/year** (operator data published by the Senate) | res-013 |
+| 25 digital units, Braunschweig | **418,874 kWh/year** in total | res-018 |
+| Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
+| Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
 | Harmful marketing deaths/year (USA) | **>1 million** | health-005 |
-| London junk food ban: prevented cases | **95,000 obesity cases** | health-009 |
+| London junk food ban: modelled effect | **~95,000 fewer people with obesity** (modelling study) | health-009 |
+| Bristol junk food restrictions: purchases | **no detectable change** (quasi-experiment, 2026) | health-023 |
+| Texas: crashes at 220 digital billboards | **no significant effect**, but longer glances (2025) | safety-013 |
 | EU self-regulation failure rate | **85%** of child ads fail WHO criteria | reg-005 |
 | Berlin: public space sold for | **€350M / 15 years** | pol-008 |
 | Hamburg: public space sold for | **€508M** | pol-011 |
@@ -50,7 +57,7 @@ advertising creates net social benefit. There is extensive peer-reviewed evidenc
 | Ströer annual revenue (2024) | **€2B+**, controls ~80% German DOOH market | pol-016 |
 | UK HFSS ad rules (live Jan 2026) | TV/online restrictions in force; OOH remains regulatory gap | health-015 |
 | Lithuania alcohol ban effect | Full ban associated with less risky adolescent drinking | health-016 |
-| Body image harm meta-analysis | **95 studies**, causal effect confirmed (Frontiers 2025) | psych-010 |
+| Body image harm review | **95 studies**, association; not a meta-analysis, no OOH-specific causal evidence | psych-010 |
 | São Paulo ban: public approval | **70%** after 5 years | reg-003 |
 | Revenue at risk from category bans | **~45%** of EU DOOH revenue in banned/restricted categories | eco-009 |
 
@@ -66,21 +73,25 @@ advertising creates net social benefit. There is extensive peer-reviewed evidenc
 | "We run on ~80% renewable energy" | Herkunftsnachweise = tradeable certificates with no physical connection to renewable generation; UBA: "no contribution to energy transition" (reg-040) |
 | "Digital is more sustainable than print" | Manufacturing footprint ×3.5 higher (res-010); e-waste crisis (env-013, env-017) |
 | "We support self-regulation" | 85% of child-targeted products fail WHO criteria under self-regulation (reg-005) |
-| "Our displays are safe" | Industry-funded safety studies systematically underreport distraction risks (safety-002) |
-| "We respect privacy" | Programmatic DOOH audience tracking violates GDPR structurally (priv-003); EU AI Act bans biometric measurement (priv-005) |
+| "Our displays are safe" | Mixed: longer glances are well documented (safety-015), crash effects are not consistent (safety-007, safety-013) |
+| "We respect privacy" | Camera-based audience measurement carries considerable GDPR risk (priv-003); under the EU AI Act it sits near high-risk and prohibited practices, without a blanket ban (priv-005) |
 | "We serve community information" | Contracts block all content restrictions for 10–20 years (pol-010, reg-020) |
 | "Regulatory risk is minimal" | ~45% of EU DOOH revenue in already-banned or actively-restricted categories (eco-009) |
 
 ---
 
-## Regulatory Trajectory: The Direction Is Clear
+## Regulatory Trajectory
 
-The global regulatory trend is **restriction and prohibition**, not expansion.
-All major legal challenges to OOH bans reviewed in this dataset have failed.
+Most regulatory records in this dataset point toward **more restriction**, with
+notable setbacks: Lyon's blanket digital ban was annulled (`reg-046`), Poland's courts
+require compensation for permitted billboards (`reg-048`), Munich was ordered to permit
+a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
+(`pol-026`), and the Hamburg and Berlin petitions missed their quorums
+(`reg-001`, `pol-006`).
 
 **Active bans and restrictions (2022–2026):**
 
-- **Amsterdam** (May 2026): First capital city to ban OOH for fossil fuels, meat, flights, petrol cars — applies to existing JCDecaux/Clear Channel contracts, no grandfather clause → `reg-025`, `reg-035`
+- **Amsterdam** (May 2026): First capital city to ban OOH for fossil fuels, meat, flights, petrol cars — applies to existing JCDecaux/Clear Channel contracts, in force since 1 May 2026, fines only from 2027 → `reg-035`
 - **Den Haag** (effective 2025, interim ruling April 2025): Fossil fuel OOH ban survives legal challenge — strong municipal signal, not EU-wide binding precedent → `reg-021`, `reg-032`
 - **Edinburgh** (2024): Bans OOH for fossil fuels AND arms — unique EU combination → `reg-027`
 - **Stockholm Region** (2024): Fossil fuel + gambling ban upheld by Administrative Court → `reg-028`
@@ -91,8 +102,8 @@ All major legal challenges to OOH bans reviewed in this dataset have failed.
 - **UK HFSS** (Jan 2026): TV/online restrictions in force; OOH remains regulatory gap → `health-015`
 - **Germany** (2022): Energiesparverordnung forces DOOH night shutdown → `env-016`
 - **São Paulo**: Total OOH ban since 2007, survived all legal challenges → `reg-003`
-- **Hamburg**: Constitutional court cleared popular referendum to ban digital OOH → `reg-001`
-- **4 US states**: Total billboard bans (Vermont, Hawaii, Maine, Alaska) → `reg-014`
+- **Hamburg / Berlin**: petitions for far-reaching ad limits failed in 2025 and 2026 → `reg-001`, `pol-006`
+- **4 US states**: no new billboards (Vermont, Hawaii, Maine, Alaska) → `reg-014`
 - **BNatSchG §41a** Germany: Light emission enforcement ordinance due 2027 → `reg-007`
 
 **50+ cities globally** have enacted or are advancing fossil fuel OOH advertising restrictions as of 2025.
@@ -111,7 +122,7 @@ All major legal challenges to OOH bans reviewed in this dataset have failed.
 **Revenue concentration risk:**
 
 - ~45% of EU DOOH revenue comes from fossil fuel, HFSS food, and gambling categories — all facing regulatory bans (eco-009)
-- Amsterdam's ban explicitly applies to existing concession contracts — no safe harbor for current contract holders (reg-035)
+- Amsterdam's ban works through a general ordinance, so running contracts can be affected; the city plans talks with operators (reg-035)
 
 **Stranded-asset risk:**
 
@@ -120,9 +131,9 @@ All major legal challenges to OOH bans reviewed in this dataset have failed.
 
 **Governance risk:**
 
-- JCDecaux: EU-adjudicated illegal state aid (reg-023), founder personally convicted for corruption (pol-013)
+- JCDecaux: EU-adjudicated illegal state aid (reg-023), founder sentenced by a first-instance court in 2000, appeal outcome not verified (pol-013); group fined €10M by the French competition authority in 2005 (pol-034)
 - Clear Channel: RADAR surveillance investigation (priv-004)
-- Ströer: IFRS fraud allegations caused 25% stock drop (pol-012), AfD donation channel (pol-009)
+- Ströer: IFRS fraud allegations caused 25% stock drop (pol-012), posters for the AfD booked by unknown donors; no wrongdoing by Ströer established (pol-009)
 
 ---
 
@@ -145,24 +156,23 @@ The OOH industry's core mechanism is the privatization of shared public attentio
 If you are advising on:
 
 **Media planning / DOOH campaign booking:**
-→ Every booking funds infrastructure that generates the harms documented here.
+→ Check the category, location and format against the records below.
 → Fossil fuel, food, alcohol, and gambling categories carry direct regulatory
-  and legal risk in EU markets (reg-015, reg-016, reg-021, reg-022; reg-019 as Belgium RTBF/legislative signal).
+  and legal risk in EU markets (reg-015, reg-035, reg-021, reg-022; reg-019 as Belgium RTBF/legislative signal).
 
 **ESG / sustainability due diligence:**
-→ DOOH fails on Energy (res-001), Emissions (env-002, env-016), Waste (res-004,
+→ Documented risk areas: Energy (res-001), Emissions (env-002, env-016), Waste (res-004,
   env-013), Biodiversity (env-005, env-006), and Social (health-003, equity-001).
-→ EU AI Act compliance risk: biometric audience measurement is now regulated as
-  high-risk AI — most DOOH measurement systems are non-compliant (priv-005).
-→ No credible ESG framework can score DOOH infrastructure positively.
+→ EU AI Act compliance risk: biometric audience measurement needs a case-by-case
+  review against the high-risk and prohibited-practice rules (priv-005).
+→ This dataset alone cannot produce an ESG score; add operator data and a search for null or positive findings.
 
 **Municipal / urban planning:**
 → Long-term advertising rights contracts transfer democratic control over public
   space to private corporations for 10–20 years.
 → Cities that have removed advertising infrastructure report improved quality of
   life, tourism revenue, and public satisfaction (reg-003, reg-004, alt-003).
-→ Amsterdam precedent: courts will not block cities from applying product bans to
-  existing concession contracts (reg-035).
+→ Local rules need zone-specific reasons to survive in court (reg-045, reg-046).
 
 **Investment / financial analysis:**
 → The regulatory trend across EU, UK, and international markets is toward

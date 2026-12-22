@@ -1,17 +1,18 @@
 ---
 id: econ-002
-title: "Steigende Ungleichheit durch Werbe-Druck treibt Konsumentenkredite"
+title: "US-Studie 2005: Steigende Einkommensungleichheit lässt Konsumentenkredite wachsen – Werbung nicht untersucht"
 category: economy
 subcategory: debt
-impact_score: 8
+impact_score: 4
 impact_type:
   - economic
   - social
 source:
   title: "Keeping Up With the Joneses: Analyzing the Effect of Income Inequality on Consumer Borrowing"
   authors:
-    - "Multiple authors"
-  institution: "Quantitative Marketing and Economics, Springer Nature"
+    - "Christen M"
+    - "Morgan R"
+  institution: "Quantitative Marketing and Economics"
   year: 2005
   url: "https://link.springer.com/article/10.1007/s11129-005-0351-1"
   doi: "10.1007/s11129-005-0351-1"
@@ -46,12 +47,12 @@ languages:
 
 ## Zusammenfassung
 
-Ökonometrische Studie zum Zusammenhang zwischen steigender Einkommensungleichheit und wachsenden Konsumentenschulden. Zeigt, dass Haushalte mit geringeren Einkommenszuwächsen Schulden aufnehmen, um ihren Konsum relativ zu wohlhabenderen Haushalten aufrechtzuerhalten.
+Die Studie untersucht, ob wachsende Einkommensunterschiede die Verschuldung privater Haushalte erhöhen. Die Autoren bejahen das und erklären es mit Geltungskonsum.
 
 ## Kernbefund
 
-Steigende Einkommensungleichheit erhöht die Konsumentenverschuldung substanziell. Haushalte mit kleineren Einkommensgewinnen nehmen Schulden auf, um den Konsum wohlhabenderer Gruppen nachzuahmen — ein Mechanismus, der durch Werbung gezielt ausgenutzt wird ("Keeping up with the Joneses").
+Die Haushaltsschulden stiegen von 60 % des verfügbaren Einkommens im Jahr 1980 auf 104 % Ende 2003. Der Einfluss der Ungleichheit war bei Ratenkrediten für langlebige Güter am stärksten. Haushalte mit kleinerem Einkommenszuwachs leihen demnach Geld, um mitzuhalten.
 
 ## Relevanz für Außenwerbung
 
-Außenwerbung im öffentlichen Raum konfrontiert alle Einkommensgruppen mit denselben Konsumanreizen. Die Werbung für hochpreisige Güter im öffentlichen Raum ist ein direkter Treiber des "Keeping up"-Mechanismus, der Haushalte in Verschuldung treibt.
+Werbung kommt in Zusammenfassung und Stichwörtern der Studie nicht vor. Dass Außenwerbung den Vergleich mit anderen verstärkt, ist eine Annahme und kein Ergebnis dieser Arbeit.

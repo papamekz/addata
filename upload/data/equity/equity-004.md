@@ -1,8 +1,8 @@
 ---
 id: equity-004
-title: "Hardware-Dumping: Export veralteter und energieintensiver Werbeanlagen in den Globalen Süden"
+title: "Export alter Werbescreens in den Globalen Süden: plausibles Risiko, bisher ohne konkreten Beleg"
 category: equity
-impact_score: 9
+impact_score: 3
 impact_type:
   - environmental
   - economic
@@ -18,7 +18,7 @@ corroborating_sources:
     institution: "Global E-waste Monitor"
     year: 2024
     url: "https://ewastemonitor.info/the-global-e-waste-monitor-2024/"
-    type: report
+    type: grey-literature
     open_access: true
     independent: true
   - title: "The Scam Recycling Continues"
@@ -28,7 +28,7 @@ corroborating_sources:
     type: ngo
     open_access: true
     independent: true
-verified: true
+verified: false
 tags: [global-south, equity, dumping, e-waste, eco-colonialism, led]
 languages:
   - de

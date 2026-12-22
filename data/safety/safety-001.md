@@ -1,8 +1,8 @@
 ---
 id: safety-001
-title: "Digitale Werbetafeln erhöhen die Unfallgefahr durch visuelle Ablenkung signifikant"
+title: "Digitale Werbetafeln: US-Studie findet höhere Unfallraten im Umfeld, aber keinen Kausalnachweis"
 category: safety
-impact_score: 9
+impact_score: 7
 impact_type:
   - physical
   - social
@@ -41,10 +41,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Umfassende Studien-Sammlungen von Scenic America zeigen, dass digitale Werbetafeln (DOOH) den Blick von Autofahrern erheblich länger von der Straße ablenken als statische Schilder.
+
+Eine Studiensammlung von Scenic America behandelt die Ablenkung durch digitale Werbetafeln. Einzelne US-Daten zeigen dort mehr Unfälle, wo solche Tafeln stehen.
 
 ## Kernbefund
-Ein Blick weg von der Straße, der länger als zwei Sekunden dauert, gilt in der Verkehrssicherheitsliteratur als riskant. Für digitale Werbetafeln belegen US-Studien zumindest relevante Aufmerksamkeits- und Korrelationssignale: Die DOT/ROSA-Studie zu Alabama und Florida fand in Einflusszonen digitaler Billboards höhere Unfallraten als in Kontrollabschnitten und überrepräsentierte Seiten- und Auffahrunfälle. Der Claim sollte als starkes Vorsorgeargument gelesen werden, nicht als universeller Kausalitätsnachweis für jede Anlage.
+
+Die Studie zu Alabama und Florida fand in der Nähe digitaler Tafeln höhere Unfallraten als auf Vergleichsabschnitten, vor allem Auffahr- und Seitenunfälle. Das ist ein Zusammenhang. Dass die Tafeln die Unfälle verursacht haben, ist damit nicht bewiesen.
 
 ## Relevanz für Außenwerbung
-DOOH-Anlagen sind nicht nur eine visuelle Verschmutzung, sondern ein konkretes Risiko für die öffentliche Verkehrssicherheit. Profitinteressen der Werbeindustrie stehen hier im direkten Widerspruch zum Schutz von Verkehrsteilnehmern.
+
+Der Befund spricht für Vorsicht bei Standorten an Straßen. Er erlaubt keine Aussage über jede einzelne Anlage.

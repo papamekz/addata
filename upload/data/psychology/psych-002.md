@@ -1,17 +1,18 @@
 ---
 id: psych-002
-title: "Werbung verursacht Body-Shame, Depression und Angststörungen bei Jugendlichen"
+title: "Übersichtsarbeit 2024: Soziale Medien hängen mit schlechterem Körperbild und Essstörungen bei Jugendlichen zusammen"
 category: psychology
 subcategory: mental-health
-impact_score: 8
+impact_score: 4
 impact_type:
   - psychological
   - health
 source:
   title: "Social Media Effects Regarding Eating Disorders and Body Image in Young Adolescents"
   authors:
-    - "Multiple authors"
-  institution: "PubMed Central"
+    - "Suhag K"
+    - "Rauniyar S"
+  institution: "Cureus"
   year: 2024
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103119/"
   type: peer-reviewed
@@ -39,12 +40,12 @@ languages:
 
 ## Zusammenfassung
 
-Selbst-Objektivierung durch Werbeexposition ist mit Body-Shame, Depression, Angst und Essstörungen verknüpft. Die Studie analysiert die psychologischen Mechanismen, durch die Werbeinhalte das Selbstbild junger Menschen schädigen.
+Die narrative Übersichtsarbeit wertet Literatur zu sozialen Medien, Körperbild und Essstörungen bei jungen Jugendlichen aus. Es geht vor allem um Plattformen wie Instagram und TikTok, nur am Rand um Werbung.
 
 ## Kernbefund
 
-Exposition gegenüber Beauty- und Diät-Inhalten aus Werbung beschleunigt die Entwicklung von Essstörungen. Ein Bericht des Center for Countering Digital Hate (2023) stellte fest, dass algorithmisch ausgespielter Content das Körperbild-Angst bei 70 % der Jugendlichen verschlechtert. Außenwerbung transportiert dieselben Bilder dauerhaft in den öffentlichen Raum.
+Mehr Zeit im Netz geht in den ausgewerteten Arbeiten mit geringerer Zufriedenheit mit dem eigenen Körper einher. Essstörungen treten zusammen mit Angst, Depression und Selbstverletzung auf. Eine Längsschnittarbeit deutet auf eine mögliche Ursache-Wirkung-Beziehung hin; der größte Teil der Belege ist aber korrelativ. Eine eigene Kausalanalyse gibt es nicht.
 
 ## Relevanz für Außenwerbung
 
-Schönheitswerbung auf Plakatwänden und digitalen Screens im öffentlichen Raum zeigt persistente, unretuschierte Idealbilder, denen Jugendliche täglich auf ihren Wegen ausgesetzt sind — ohne Kontrolle über Frequenz oder Inhalt.
+Außenwerbung wurde nicht untersucht. Der Bezug ist indirekt: Auch Plakate können idealisierte Körper zeigen. Ob sie genauso wirken, belegt diese Quelle nicht.

@@ -53,6 +53,13 @@ function extractTags(raw) {
   return block[1].match(/- (.+)/g)?.map(t => t.replace('- ', '').trim()) || [];
 }
 
+// Optional top-level frontmatter scalar; null when the claim does not declare it.
+function extractScalar(raw, key) {
+  const fm = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  const m = fm && fm[1].match(new RegExp(`^${key}:\\s*"?([^"\\r\\n]+)"?\\s*$`, 'm'));
+  return m ? m[1].trim() : null;
+}
+
 let enriched = 0;
 const empiricalClaims = index.claims.map(claim => {
   const filePath = path.join(__dirname, '..', claim.file);
@@ -75,6 +82,9 @@ const empiricalClaims = index.claims.map(claim => {
     source_urls: sourceUrls,
     source_count: sourceUrls.length,
     tags,
+    study_design:      extractScalar(raw, 'study_design'),
+    country:           extractScalar(raw, 'country'),
+    finding_direction: extractScalar(raw, 'finding_direction'),
     zusammenfassung:    sections['Zusammenfassung'] || null,
     kernbefund:         sections['Kernbefund'] || null,
     relevanz:           sections['Relevanz für Außenwerbung'] || null,
@@ -173,6 +183,9 @@ const digestClaims = empiricalClaims.map(c => ({
   verification_status: c.verification_status || null,
   verification_note:   c.verification_note || null,
   tags:         c.tags || [],
+  study_design:      c.study_design || null,
+  country:           c.country || null,
+  finding_direction: c.finding_direction || null,
   summary:      c.zusammenfassung_en || null,
   finding:      c.kernbefund_en || null,
   file:         c.file,

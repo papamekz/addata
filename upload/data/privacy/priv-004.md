@@ -21,7 +21,7 @@ corroborating_sources:
     institution: "CSO Online"
     year: 2016
     url: "https://www.csoonline.com/article/555083/billboards-can-track-your-location-and-privacy-advocates-dont-like-it.html"
-    type: news
+    type: investigative_journalism
     open_access: true
     independent: true
 verified: true
@@ -35,7 +35,7 @@ tags:
   - usa
   - eu
   - senat
-  - 2016
+  - "2016"
 languages:
   - en
 ---

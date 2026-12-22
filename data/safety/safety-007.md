@@ -34,7 +34,7 @@ tags:
   - florida
   - alabama
   - crashrate
-  - 2015
+  - "2015"
   - peer-reviewed
 languages:
   - en

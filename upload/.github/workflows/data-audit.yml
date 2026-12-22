@@ -20,6 +20,8 @@ jobs:
         run: node scripts/build-data.js
       - name: Export RAG chunks
         run: node scripts/export-rag-jsonl.js
+      - name: Export CSV
+        run: node scripts/export-csv.js
       - name: Audit data
         run: node scripts/audit-data.js
       - name: Check public release structure

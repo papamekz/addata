@@ -1,8 +1,8 @@
 ---
 id: psych-007
-title: "Bewegtbild auf digitalen Werbescreens erzwingt unwillkürliche Aufmerksamkeit ('Orienting Response')"
+title: "Bewegte Bilder können unwillkürlich Aufmerksamkeit auslösen – Wirkung von Außenscreens hier nicht belegt"
 category: psychology
-impact_score: 9
+impact_score: 4
 impact_type:
   - psychological
   - cognitive
@@ -18,7 +18,7 @@ corroborating_sources:
     institution: "Penn State University"
     year: 2004
     url: "https://pure.psu.edu/en/publications/orienting-response-and-memory-for-web-advertisements-exploring-ef/"
-    type: research-index
+    type: grey-literature
     open_access: true
     independent: true
   - title: "Orienting and Emotional Perception: Facilitation, Attenuation, and Detrimental Effects"
@@ -28,7 +28,7 @@ corroborating_sources:
     type: peer-reviewed
     open_access: true
     independent: true
-verified: true
+verified: false
 tags: [orienting-response, attention-theft, dooh, digital-screens, cognitive-load]
 languages:
   - de

@@ -506,6 +506,16 @@ document.addEventListener('DOMContentLoaded', () => {
       ? `${c.year} · QUOTE CONTEXT · ${c.source_quality || 'context'}`
       : `${c.year} · ${(c.source_type || '').toUpperCase()} · ${t('independent_label')}`;
 
+    const evidence = [
+      c.study_design && [t('study_design'), c.study_design],
+      c.country && [t('country'), c.country],
+      c.finding_direction && [t('finding_direction'), t(`direction_${c.finding_direction}`)],
+    ].filter(Boolean).map(([k, v]) => `${k}: ${v}`).join(' · ');
+    const auditKey = { needs_primary_source: 'audit_needs_source', duplicate: 'audit_duplicate' }[c.verification_status];
+    const auditNote = auditKey
+      ? `<div class="modal-section"><div class="modal-section-label">${t('audit_label')}</div><p>${t(auditKey)}</p></div>`
+      : '';
+
     modalBody.innerHTML = `
       <div class="modal-proto-header">
         <span style="font-weight:600;color:${catColor}">⌗ ${escapeHtml(c.id)}</span>
@@ -517,6 +527,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="modal-proto-body">
         <div class="modal-gegenstand-label">${t('subject_label')}</div>
         <h2 class="modal-title">${escapeHtml(claimTitle(c))}</h2>
+        ${auditNote}
         ${section('zusammenfassung', zusammenfassung)}
         ${section(isQuote ? 'quote_deutung' : 'kernbefund', kernbefund)}
         ${section('relevanz', relevanz)}
@@ -525,6 +536,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="modal-source-block">
           <div class="modal-source-name">${escapeHtml(c.institution || '—')}</div>
           <div class="modal-source-meta">${escapeHtml(sourceMeta)}</div>
+          ${evidence ? `<div class="modal-source-meta">${escapeHtml(evidence)}</div>` : ''}
           ${sourceLink}
         </div>
         <div class="modal-proto-severity ${sev.cls}">

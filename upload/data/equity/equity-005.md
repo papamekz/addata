@@ -18,7 +18,7 @@ corroborating_sources:
     institution: "The Guardian"
     year: 2024
     url: "https://www.theguardian.com/media/2024/mar/04/four-in-five-billboard-ads-in-england-and-wales-in-poorer-areas"
-    type: news
+    type: investigative_journalism
     open_access: true
     independent: true
   - title: "Disadvantage and Ad Panel Density in Black Neighborhoods"
