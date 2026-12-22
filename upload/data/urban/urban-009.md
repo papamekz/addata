@@ -1,8 +1,8 @@
 ---
 id: urban-009
-title: "Physische Invasion des Privatraums durch Licht-Immission (Light Trespass)"
+title: "Licht digitaler Werbetafeln kann in Wohnungen fallen; richtig eingestellt können sie auch weniger Streulicht erzeugen als alte Strahler"
 category: urban
-impact_score: 8
+impact_score: 7
 impact_type:
   - social
   - psychological
@@ -14,6 +14,20 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "Electronic billboards: guidance"
+    institution: "DarkSky International"
+    year: 2019
+    url: "https://darksky.org/resources/electronic-billboards/"
+    type: ngo
+    open_access: true
+    independent: true
+  - title: "Light Pollution in London"
+    institution: "London Assembly Environment Committee"
+    year: 2023
+    url: "https://www.london.gov.uk/media/101261/download"
+    type: government
+    open_access: true
+    independent: true
   - title: "Light Pollution in London"
     institution: "Greater London Authority"
     year: 2022
@@ -40,7 +54,8 @@ languages:
 Digital-Out-of-Home-Anlagen können Light Trespass verursachen, wenn Licht aus elektronischen Werbetafeln seitlich in Wohnbereiche, Fassaden oder sensible Nutzungen eindringt.
 
 ## Kernbefund
-DarkSky beschreibt elektronische Werbetafeln als ungeschirmte Lichtquellen, deren Licht lateral in angrenzende Umgebungen und Wohnbereiche austreten kann. Das Risiko steigt bei hoher Nachtluminanz, dynamischen Bildwechseln, fehlender Abschaltung und Nähe zu Wohnnutzung.
+
+DarkSky schreibt, digitale Tafeln könnten nachts bis zu zehnmal heller sein als angestrahlte Plakate. Zugleich können sie den Himmel sogar weniger aufhellen, wenn sie nach den Regeln der Organisation betrieben werden. Ein Ausschuss der London Assembly zählt Werbung 2023 zu den direkten Quellen von Lichtverschmutzung.
 
 ## Relevanz für Außenwerbung
 Für städtische Planung ist Light Trespass ein eigenes Schutzgut: Genehmigungen sollten Blickachsen, Wohnfenster, Schlafzimmer, Helligkeit, Betriebszeiten und Beschwerdemechanismen berücksichtigen. Der Claim ist ein belegtes Immissionsrisiko, nicht der Nachweis für jeden einzelnen DOOH-Standort.

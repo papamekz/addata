@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.5 - 2026-12-22
+
+**20 of 22 unconfirmed entries settled; unsupported text removed.**
+
+- Confirmed with added facts: `reg-041` (26 of 65 contested panels), `pol-019` (removed
+  in October 2021), `pol-021` (company denies a monopoly), `reg-017`, `psych-006`,
+  `health-022` and others.
+- `env-011`: Germany has guide values for light, not a specific federal law with limits.
+- `culture-004`: the threat to Jaipur is mainly demolition and illegal building.
+- `safety-005`: the study found hardly any link between distraction and unsafe crossing.
+- `reg-036`: a second study gives much higher CO2 uptake for green roofs; range added.
+- `urban-009`: well-adjusted digital billboards can also reduce stray light.
+- 11 entries without a suitable primary source still carried unsupported statements in
+  the text although the title had been softened. The text now matches the evidence.
+- `urban-003` marked as a duplicate of `culture-007`.
+
 ## 1.4.4 - 2026-12-22
 
 **Last block of the older entries: all have now been read.**

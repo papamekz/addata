@@ -3,7 +3,7 @@ id: health-022
 title: "Outdoor-Tabakwerbung konzentrierte sich in Boston nahe Schulen und in sozial benachteiligten Nachbarschaften"
 category: health
 subcategory: tobacco-advertising
-impact_score: 8
+impact_score: 7
 impact_type:
   - health
   - children
@@ -22,6 +22,13 @@ source:
   open_access: false
   independent: true
 corroborating_sources:
+  - title: "Outdoor tobacco advertising in 6 Boston neighborhoods (abstract)"
+    institution: "ACNP Bologna"
+    year: 1998
+    url: "https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/57173855"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Outdoor tobacco advertising in six Boston neighborhoods"
     institution: "NCBI Bookshelf"
     year: 1998

@@ -3,7 +3,7 @@ id: urban-012
 title: "Digitale Außenwerbung ist ein materielles Stadtobjekt aus Hardware, Software und Code, nicht nur ein Medienkanal"
 category: urban
 subcategory: material-infrastructure
-impact_score: 8
+impact_score: 5
 impact_type:
   - urban
   - privacy

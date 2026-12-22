@@ -3,7 +3,7 @@ id: econ-001
 title: "Statuskonsum und Statusangst sind mit Schulden und nicht-nachhaltigem Konsum verbunden"
 category: economy
 subcategory: debt
-impact_score: 8
+impact_score: 5
 impact_type:
   - economic
   - psychological
@@ -23,6 +23,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Income inequality, status consumption and status anxiety (abstract)"
+    institution: "DOAJ"
+    year: 2022
+    url: "https://doaj.org/article/1223c596305946fa93e651f7336eafd7"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Income inequality, status consumption and status anxiety"
     authors:
       - "Pybus, Katie"
@@ -71,4 +78,4 @@ Einkommensungleichheit ist in der Literatur mit höherem Statuskonsum und Status
 
 ## Relevanz für Außenwerbung
 
-Außenwerbung für Luxusgüter und Statussymbole kann diesen Mechanismus im öffentlichen Raum verstärken, weil sie soziale Vergleichsbotschaften unausweichlich sichtbar macht. Der robuste Claim ist ein Risikosignal für Produktkategorien und Botschaften mit starkem Statusbezug, nicht der Nachweis, dass OOH allein Haushalte verschuldet.
+Die Übersicht handelt von Ungleichheit und Statuskonsum, nicht von Werbung. Dass Plakate für Luxusgüter den Effekt verstärken, ist denkbar, aber hier nicht untersucht.

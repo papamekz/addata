@@ -2,7 +2,7 @@
 id: equity-004
 title: "Export alter Werbescreens in den Globalen Süden: plausibles Risiko, bisher ohne konkreten Beleg"
 category: equity
-impact_score: 3
+impact_score: 2
 impact_type:
   - environmental
   - economic
@@ -37,10 +37,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Die Modernisierung der Werbeinfrastruktur im Globalen Norden führt zum Export ökologisch schädlicher und ineffizienter Hardware in Entwicklungsländer.
+
+Elektroschrott wird teils in ärmere Länder gebracht. Ob das auch für alte Werbebildschirme gilt, ist hier offen.
 
 ## Kernbefund
-Wenn Werbekonzerne in Europa oder Nordamerika ihre Bestände auf die neueste, energieeffizientere LED-Generation umstellen, werden die alten, stromfressenden und oft instandhaltungsanfälligen Panele häufig als "Gebrauchthardware" in Länder des Globalen Südens exportiert. Dort tragen diese Anlagen zur Überlastung lokaler Stromnetze bei und landen am Ende ihres Lebenszyklus auf informellen Mülldeponien. Dieses Phänomen wird als "Öko-Kolonialismus" kritisiert: Der Globale Norden "reinigt" seine städtische Bilanz, während der ökologische und energetische Schaden in Länder mit schwächeren Umweltgesetzen verschoben wird.
+
+Es liegt kein dokumentierter Fall vor, in dem gebrauchte Werbebildschirme exportiert wurden.
 
 ## Relevanz für Außenwerbung
-Nachhaltigkeitsberichte der Branche sind oft geografisch selektiv. Der globale Fußabdruck der Hardware wird verschleiert, indem der schädliche Teil der Wertschöpfungskette (Entsorgung/Dumping) externalisiert wird.
+
+Städte können im Vertrag einen Nachweis über den Verbleib alter Bildschirme verlangen.

@@ -45,7 +45,7 @@ languages:
 
 ## Zusammenfassung
 
-NBER-Arbeitspapier, das die Langzeitkorrelation zwischen wachsender Einkommensungleichheit und Konsummustern in den USA seit den 1960er Jahren dokumentiert. Analysiert, wie Marketing und Werbung statusgetriebenen Konsum beschleunigen.
+Ein Arbeitspapier des NBER zu Einkommen und Konsum in den USA.
 
 ## Kernbefund
 

@@ -31,11 +31,11 @@ should not be used as the only source for commercial forecasting.
 ## Known Limitations
 
 - **Open audit items (December 2026).** Of the 189 older entries (from before 1.4.0),
-  all have been read. 167 were checked against search results or their sources:
-  86 were corrected, 38 confirmed, 9 kept with a warning about the source,
-  22 lack a sufficient primary source (`needs_primary_source`), and 12 are duplicates
-  kept only so that IDs keep resolving. For the other 22 (`unconfirmed`), the wording
-  was read but the source was not opened or confirmed by a second source.
+  187 were checked against search results or their sources:
+  93 were corrected, 51 confirmed, 9 kept with a warning about the source, and
+  13 are duplicates kept only so that IDs keep resolving. 21 lack a sufficient primary
+  source (`needs_primary_source`); their text was cut back to what can be supported.
+  2 remain `unconfirmed`.
   Checks mostly used extracts from search results, not full documents. Links were
   not tested automatically.
 - `study_design`, `country` and `finding_direction` exist only on records added or
@@ -48,7 +48,7 @@ should not be used as the only source for commercial forecasting.
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`
   ("Selection Criteria and Known Bias"); the citation rules are in `SOURCES_POLICY.md`.
-- 56 claims still have only one source URL. This is not a structural error, but
+- 55 claims still have only one source URL. This is not a structural error, but
   high-impact claims should receive corroborating official or academic links
   first.
 - Some claims are jurisdiction-specific. Agents should not generalize a local

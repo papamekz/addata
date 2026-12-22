@@ -3,7 +3,7 @@ id: psych-003
 title: "Aufmerksamkeitsstarke Werbetaktiken können Manipulationsverdacht auslösen"
 category: psychology
 subcategory: manipulation
-impact_score: 7
+impact_score: 5
 impact_type:
   - psychological
   - cognitive
@@ -19,6 +19,13 @@ source:
   open_access: false
   independent: true
 corroborating_sources:
+  - title: "When Attention-Getting Advertising Tactics Elicit Consumer Inferences of Manipulative Intent (abstract)"
+    institution: "Scilit"
+    year: 1995
+    url: "https://www.scilit.net/publications/bd950a337188924262c6bd9d921bcea2"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "When Attention-Getting Advertising Tactics Elicit Consumer Inferences of Manipulative Intent"
     institution: "Semantic Scholar"
     year: 1995

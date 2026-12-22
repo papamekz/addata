@@ -3,7 +3,7 @@ id: urban-011
 title: "Außenwerbung wird durch räumliche, zeitliche und interaktive Formate Teil der Stadtbeziehung selbst"
 category: urban
 subcategory: urban-experience
-impact_score: 7
+impact_score: 4
 impact_type:
   - urban
   - cultural

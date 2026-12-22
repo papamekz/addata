@@ -256,7 +256,7 @@ For sustainability reporting and ESG due diligence:
 | Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
 | Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
 | Poster paper waste in Europe | Over **6 million m²** every two weeks (rough estimate by an EU project) | res-004 |
-| PVC decomposition time | **1,000+ years** in landfill | res-005 |
+| PVC banners | Material risks known; share, lifetime and disposal of banners not documented | res-005 |
 | Printing chemicals | Solvents and heavy metals possible; no figures specific to posters | res-006 |
 | Light pollution | Plausible driver of **insect decline**; mechanism and spatial overlap documented | env-005 |
 | Advertised emissions (UK, all advertising) | Campaign estimate of 32% per resident; method disputed | eco-006 |

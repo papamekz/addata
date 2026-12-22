@@ -1,9 +1,9 @@
 ---
 id: safety-005
-title: "Pedestrian distraction ist ein reales Sicherheitsproblem; DOOH kann zusätzliche visuelle Last erzeugen"
+title: "Abgelenkte Fußgänger: Kaum Zusammenhang mit unsicherem Queren gefunden, Werbung nicht untersucht"
 category: safety
 subcategory: pedestrian-safety
-impact_score: 6
+impact_score: 3
 impact_type:
   - physical
   - cognitive
@@ -24,6 +24,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Distracted pedestrian behavior: An observational study of risk by situational environments"
+    institution: "NSF Public Access Repository"
+    year: 2022
+    url: "https://par.nsf.gov/servlets/purl/10385824"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Effects of electronic billboards on driver distraction"
     authors:
       - "Dukic, T."
@@ -57,8 +64,8 @@ Peer-reviewte Beobachtungsstudie zu abgelenktem Fußgängerverhalten in verschie
 
 ## Kernbefund
 
-Die Studie zeigt, dass Fußgängerablenkung je nach Umgebung unterschiedlich häufig vorkommt und in Campus-, Innenstadt- und Schulumfeldern beobachtbar ist. Die Zusammenhänge zwischen beobachteter Ablenkung und konkreten unsicheren Querungsverhalten waren jedoch gemischt. Ergänzend belegt die DOOH-Literatur bei Fahrern, dass elektronische Billboards Blickverhalten beeinflussen können.
+Forscher beobachteten 112 Kreuzungen in den USA. Am Campus waren 52,9 Prozent der Menschen abgelenkt, in Ausgehvierteln 16,2 Prozent, meist durch Handy oder Kopfhörer. Mit unsicherem Queren hing das kaum zusammen.
 
 ## Relevanz für Außenwerbung
 
-Für DOOH-Regulierung folgt daraus ein vorsichtiger, aber wichtiger Prüfpunkt: In Bereichen mit hoher Fußgänger- oder Fahrraddichte sollten digitale Werbescreens nicht zusätzlich mit Ampeln, Querungen und Verkehrshinweisen um Aufmerksamkeit konkurrieren. Direkte Fußgänger-DOOH-Studien bleiben eine Evidenzlücke.
+Zu Werbebildschirmen sagt die Studie nichts. Ob sie Fußgänger gefährden, ist offen.

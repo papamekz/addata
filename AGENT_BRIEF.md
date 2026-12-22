@@ -141,8 +141,8 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 The OOH industry's core mechanism is the privatization of shared public attention:
 
 - People cannot opt out of OOH advertising. There is no ad blocker for public space.
-- The "orienting response" — an involuntary neurological reflex — is deliberately
-  exploited by motion and brightness on DOOH screens (psych-007).
+- Digital billboards are looked at more often and for longer by drivers (safety-004);
+  whether outdoor screens cause lasting stress is not shown here (psych-007).
 - Poorer areas have more ad sites in England and Wales (equity-003) and more harmful
   ad content in Los Angeles (equity-002); deliberate targeting is not shown.
 - Cities that signed 15-year contracts may be limited in changing sites or content

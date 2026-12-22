@@ -1,9 +1,9 @@
 ---
 id: culture-003
-title: "Globale Social-Media-Plattformen können kulturelle Homogenisierung beschleunigen"
+title: "Soziale Medien und kulturelle Angleichung (Hintergrund, kein Bezug zu Außenwerbung)"
 category: culture
 subcategory: homogenization
-impact_score: 7
+impact_score: 2
 impact_type:
   - cultural
   - social

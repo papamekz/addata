@@ -3,7 +3,7 @@ id: urban-003
 title: "Visuelle Verschmutzung und Psyche: Zusammenhang wird diskutiert, Ursache nicht belegt"
 category: urban
 subcategory: mental-health
-impact_score: 4
+impact_score: 2
 impact_type:
   - psychological
   - environmental
@@ -47,12 +47,12 @@ languages:
 
 ## Zusammenfassung
 
-Europäische Vergleichsstudie zur urbanen visuellen Verschmutzung, veröffentlicht in Nature Scientific Reports. Zeigt, dass visuelle Verschmutzung weit mehr als ein ästhetisches Problem ist — sie wirkt als Umweltstressor mit direkten Gesundheitsfolgen.
+Der Eintrag stützt sich auf dieselbe Studie aus Gniezno wie culture-007.
 
 ## Kernbefund
 
-Visuelle Verschmutzung ist ein signifikantes Umweltproblem durch rasche Urbanisierung. Sie ist nicht bloß ästhetisch störend, sondern wirkt direkt auf psychische Gesundheit: Sie trägt zu Angst, Stress und verminderter Lebensqualität bei. Werbung ist einer der Haupttreiber visueller Verschmutzung in urbanen Räumen.
+Die Studie misst, wie Häuser mit und ohne Werbung bewertet werden. Stress oder Angst hat sie nach der Kurzfassung nicht gemessen.
 
 ## Relevanz für Außenwerbung
 
-In Städten mit hoher Werbedichte leiden Bewohner nachweislich unter höheren Stressniveaus. Außenwerbung ist ein primärer, vermeidbarer Beitrag zu dieser Belastung.
+Bitte culture-007 verwenden.

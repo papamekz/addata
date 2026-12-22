@@ -21,6 +21,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Creativity, attention and the memory for brands (abstract)"
+    institution: "International Journal of Advertising"
+    year: 2015
+    url: "https://www.tandfonline.com/doi/abs/10.1080/02650487.2014.996117"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Scholarly/Creative work listing for Creativity, attention and the memory for brands"
     institution: "Texas State University Faculty Profiles"
     year: 2015

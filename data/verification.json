@@ -251,8 +251,8 @@
     "res-005": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
-      "source_checked": "https://pubmed.ncbi.nlm.nih.gov/39765168/ (empty page)",
-      "note": "The PubMed page returned no abstract, so nothing could be checked. Internal defects are visible without it: the English version still names Greenpeace as the source and headlines a 1,000-year decomposition time, the German names a 2025 review; the '4-week replacement' and 'vast majority of banners' statements carry no source."
+      "source_checked": null,
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "res-008": {
       "status": "corrected",
@@ -263,8 +263,8 @@
     "eco-007": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
-      "source_checked": "https://corporateeurope.org/en/economy-finance/2018/10/eu-obstacle-course-municipalism",
-      "note": "The linked article is about EU and national rules that hinder progressive city governments. It does not mention advertising, bus shelters, street furniture, 15-20 year contracts, compensation payments or PPPs. The stated source title does not match the page either."
+      "source_checked": null,
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "econ-008": {
       "status": "corrected",
@@ -282,13 +282,13 @@
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only an organisation's homepage; no document is identified, so the statement cannot be traced. The two listed supports are general e-waste reports; neither was opened. No evidence was seen for exports of used advertising panels."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "culture-001": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "Only the title and a Crossref metadata link are available. Search found no readable abstract from the publisher. The text's focus on billboards and named brands could not be confirmed."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "culture-002": {
       "status": "corrected",
@@ -300,7 +300,7 @@
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only an organisation's homepage; no document is identified, so the statement cannot be traced. The named report could not be identified."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "pol-004": {
       "status": "corrected",
@@ -354,7 +354,7 @@
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only an organisation's homepage; no document is identified, so the statement cannot be traced. The only other support is a report hosted by the US outdoor advertising trade body OAAA, marked independent: true, which conflicts with the project's source policy. It was not opened. The text also adds redlining, noise and light effects without a source."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "safety-001": {
       "status": "corrected",
@@ -401,40 +401,41 @@
       "note": "Not opened. The German title says the law 'strengthens local DOOH bans', while its own text says it is not a local DOOH ban; the English title is accurate to the text."
     },
     "urban-003": {
-      "status": "needs_primary_source",
+      "status": "duplicate",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Access to the source page was declined. By its title the study compares two ways of evaluating visual pollution; whether it measured stress or anxiety could not be checked. 'Causes' and 'demonstrably suffer' need direct proof. culture-007 cites the same paper for a different finding."
+      "source_checked": "Scientific Reports (search text)",
+      "note": "Gleiche Studie wie culture-007. Aussagen zu Stress und Angst standen dort nicht als Messergebnis.",
+      "duplicate_of": "culture-007"
     },
     "urban-006": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only a homepage or section page; no document is identified. The homepage is also labelled 'peer-reviewed', and 'studies show' names no study."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "safety-002": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only a homepage or section page; no document is identified. The text calls a US government study 'industry-supported' without a reference."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "psych-007": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only a homepage or section page; no document is identified. 'Forces' and 'permanent stressor' are strong statements with no traceable study on outdoor screens."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "pol-002": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only a homepage or section page; no document is identified. The English text still has '10 to 15 years' and names JCDecaux and Ströer; the German no longer does."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "pol-005": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "The primary source is only a homepage or section page; no document is identified. The link is a section page. The number in the title ('hundreds a year') appears nowhere in the claim's own text."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "pol-018": {
       "status": "corrected",
@@ -535,7 +536,7 @@
     "reg-020": {
       "status": "needs_primary_source",
       "checked": "2026-12-22",
-      "source_checked": "JCDecaux, HORIZONT (search text)",
+      "source_checked": null,
       "note": "Wörtliches Zitat nicht auffindbar, entfernt. Tagesspiegel-Interview muss im Original geprüft werden."
     },
     "reg-037": {
@@ -932,7 +933,7 @@
       "status": "needs_primary_source",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "Zentrale Aussage zur Werbung nicht belegt."
+      "note": "Unbelegte Aussagen im Text gestrichen. Eine passende Primärquelle fehlt weiterhin."
     },
     "econ-004": {
       "status": "corrected",
@@ -1043,136 +1044,136 @@
       "note": "Kampagnenaussage als solche gekennzeichnet, Vorwürfe ohne Beleg gestrichen."
     },
     "alt-004": {
-      "status": "unconfirmed",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Demos Helsinki, Nordic Innovation (search text)",
+      "note": "Gegensatz zu Werbung im Titel stand nicht in der Quelle und wurde entfernt."
     },
     "culture-003": {
       "status": "unconfirmed",
       "checked": "2026-12-22",
       "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "note": "Kein Bezug zu Außenwerbung. Nicht als Beleg verwenden."
     },
     "culture-004": {
-      "status": "unconfirmed",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Local Samosa, ThePrint, LawBeat (search text)",
+      "note": "Ursachen richtiggestellt: vor allem Bauten und Abrisse, nicht Werbung."
     },
     "econ-001": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "DOAJ, White Rose (search text)",
+      "note": "Übersicht bestätigt. Nicht belegter Schluss auf Außenwerbung eingegrenzt."
     },
     "env-011": {
-      "status": "unconfirmed",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Senat Berlin, Niedersachsen, Kanzlei Kotz (search text)",
+      "note": "Titel sprach von „strengen Vorgaben“. Tatsächlich sind es Richtwerte ohne Gesetzesrang."
     },
     "env-012": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "DOAJ, Springer, University of Alberta (search text)",
+      "note": "Übersicht bestätigt, uneinheitliche Befunde ergänzt."
     },
     "env-013": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "BITS Pilani, EPA (search text)",
+      "note": "Studie bestätigt. Sie untersucht Computermonitore, keine Werbebildschirme. Eintrag bleibt vorsichtig."
     },
     "health-022": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "ACNP, PMC1447487 (search text)",
+      "note": "Studie von 1998 bestätigt. Tabakplakate sind in den USA seit 1999 verboten, der Befund ist historisch."
     },
     "pol-019": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Suche brachte keine zweite Bestätigung. Beruht auf zwei belgischen Medienberichten."
+      "source_checked": "BRUZZ (search text)",
+      "note": "Bestätigt. Abbau am 19. Oktober 2021 ergänzt."
     },
     "pol-021": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Suche brachte keine zweite Bestätigung. Beruht auf einer Recherche von BIRN."
+      "source_checked": "Albeu, Balkanweb, Standard (search text)",
+      "note": "Recherche bestätigt. Widerspruch der Firma ergänzt. Alle Medien übernehmen denselben BIRN-Bericht."
     },
     "psych-003": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Scilit, scite (search text)",
+      "note": "Bestätigt. Untersucht wurde Fernsehwerbung."
     },
     "psych-006": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Taylor & Francis (search text)",
+      "note": "Bestätigt durch die Kurzfassung des Verlags."
     },
     "reg-008": {
       "status": "unconfirmed",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Stadt Köln (search text)",
+      "note": "Pressebericht zu den 700 Fahrradständern nicht wiedergefunden. Aufhebung der Ringe-Satzung 2025 ergänzt."
     },
     "reg-013": {
-      "status": "unconfirmed",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Solicitors Journal, Guardian/inkl (search text)",
+      "note": "Fall bestätigt, Antwort der ASA ergänzt, Pauschalurteil im Titel ersetzt."
     },
     "reg-017": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Service-Public (Stand Juli 2026), Assemblée nationale (search text)",
+      "note": "Verbot außerhalb von Ortschaften und 10.000-Einwohner-Regel durch die französische Regierung bestätigt."
     },
     "reg-036": {
-      "status": "unconfirmed",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "AGRIS, Springer (search text)",
+      "note": "Zweite Studie nennt deutlich höhere CO₂-Werte. Spanne ergänzt, „Greenwashing“ aus dem Titel genommen."
     },
     "reg-041": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Der Streit um die Tafeln und der Widerstand mehrerer Gemeinden sind bestätigt (Brussels Times). Die Streichung von 26 Bildschirmen fand sich nur in der angegebenen Quelle."
+      "source_checked": "BRUZZ, fünf Artikel (search text)",
+      "note": "Bestätigt und mit Gesamtzahlen eingeordnet: 26 von 65 angefochtenen Tafeln."
     },
     "safety-005": {
-      "status": "unconfirmed",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "PMC10413048, University of Iowa (search text)",
+      "note": "Titel nannte ein „reales Sicherheitsproblem“; die Studie fand kaum einen Zusammenhang."
     },
     "urban-004": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "University of Southampton (search text)",
+      "note": "Arbeit bestätigt. Es ist eine Deutung auf Basis von Feldforschung, keine Messung."
     },
     "urban-009": {
-      "status": "unconfirmed",
+      "status": "corrected",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "DarkSky, London Assembly (search text)",
+      "note": "Titel „Physische Invasion“ ersetzt. Ergänzt: Bei guter Einstellung kann das Licht auch abnehmen."
     },
     "urban-011": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "University of Manchester (search text)",
+      "note": "Arbeit bestätigt. Theoretischer Beitrag, keine Wirkungsmessung."
     },
     "urban-012": {
-      "status": "unconfirmed",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Text gelesen und Wortlaut für vorsichtig genug befunden. Die Quelle wurde in dieser Runde nicht nachgeschlagen."
+      "source_checked": "Aberystwyth University (search text)",
+      "note": "Arbeit und Inhalte bestätigt. Theoretischer Beitrag, keine Wirkungsmessung."
     }
   }
 }

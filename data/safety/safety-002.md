@@ -2,7 +2,7 @@
 id: safety-002
 title: "Kritik an entlastenden Studien zu digitalen Werbetafeln – Beleg noch nicht nachvollziehbar"
 category: safety
-impact_score: 4
+impact_score: 3
 impact_type:
   - physical
   - social
@@ -37,10 +37,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Die Werbeindustrie zitiert häufig Studien (wie die FHWA-Studie von 2013), um zu behaupten, digitale Werbetafeln seien verkehrssicher. Unabhängige Überprüfungen zeigen jedoch schwere methodische Mängel in diesen industrie-unterstützten Untersuchungen auf.
+
+Eine Studie der US-Straßenbehörde FHWA wird oft als Beleg genannt, dass digitale Tafeln unbedenklich sind. Kritiker bezweifeln die Methode.
 
 ## Kernbefund
-Unabhängige Verkehrssicherheitsexperten (wie Jerry Wachtel) weisen nach, dass entlastende Studien oft an zu kleinen Stichproben, untauglichen Messgeräten und fehlerhaften Versuchsaufbauten leiden. Unabhängige Daten zeigen konsistent ein erhöhtes Risiko für kognitive und visuelle Ablenkung.
+
+Die Kritik ist hier nicht mit einem auffindbaren Dokument belegt. Die Studie stammt von einer Behörde. Dass die Branche sie unterstützt hat, ist nicht belegt.
 
 ## Relevanz für Außenwerbung
-Die Sicherheit von DOOH-Werbung wird durch gezieltes Lobbying und potenziell fehlerhafte Regierungsstudien systematisch verharmlost.
+
+Den Forschungsstand zu Unfällen fasst safety-008 zusammen: Er ist uneinheitlich.

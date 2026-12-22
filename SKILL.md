@@ -160,7 +160,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- Visual pollution is discussed as a factor in stress and wellbeing; causation is not established in this dataset (`urban-003`). Residents surveyed in Addis Ababa mostly saw harm to the cityscape (`urban-017`).
+- In a Polish old town, advertising worsened the impression of well-kept buildings; stress or anxiety was not measured (`culture-007`). Residents surveyed in Addis Ababa mostly saw harm to the cityscape (`urban-017`).
 - Critical urban research argues that outdoor advertising decides who can speak visibly in public space; this is an interpretation, not a legal finding (`urban-004`).
 - Children in a New Zealand camera study met harmful marketing mostly in city centres and near alcohol and gambling outlets, less near schools (`equity-001`). Poorer areas had more ad sites in England and Wales (`equity-003`) and more harmful content in Los Angeles (`equity-002`); intent is not shown.
 - Long-term concession contracts (10–25 years) can limit what later city governments may change (`pol-008`, `pol-011`); terms differ, so check the contract.

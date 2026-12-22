@@ -1,9 +1,9 @@
 ---
 id: urban-004
-title: "Außenwerbung ordnet städtische Kommunikationsräume kommerziellen Regeln unter"
+title: "Forschung zu Adbusting: Außenwerbung bestimmt mit, wer sich im Stadtraum zeigen darf"
 category: urban
 subcategory: public-space
-impact_score: 9
+impact_score: 6
 impact_type:
   - social
   - cultural
@@ -19,6 +19,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Dismantling the advertising city (accepted manuscript)"
+    institution: "University of Southampton"
+    year: 2020
+    url: "https://eprints.soton.ac.uk/494544/1/ACCEPTED_PAPER.pdf"
+    type: peer-reviewed
+    open_access: true
+    independent: true
   - title: "Crossref DOI metadata"
     authors:
       - "Dekeyser, Thomas"

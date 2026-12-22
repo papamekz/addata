@@ -2,7 +2,7 @@
 id: urban-006
 title: "Freistehende Werbeanlagen können Gehwege verengen – Studienbeleg fehlt"
 category: urban
-impact_score: 4
+impact_score: 3
 impact_type:
   - environmental
   - social
@@ -22,10 +22,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Das Hardware-Design von sogenannten "Doppel-Postern" (City-Light-Boards) hat weitreichende Konsequenzen für die Architektur des öffentlichen Raums, da sie physisch in Gehwege und Fußgängerzonen eingreifen.
+
+Freistehende Werbeanlagen stehen oft quer zum Gehweg.
 
 ## Kernbefund
-Während klassische Plakate meist flach an Wänden montiert werden, werden doppelseitige Werbeanlagen (oft 2 bis 3 Meter hoch) freistehend und quer zur Laufrichtung von Fußgängern installiert, um die maximale Sichtbarkeit aus beiden Richtungen zu garantieren. Studien zeigen, dass diese Platzierung Gehwege verengt, Barrierefreiheit für Rollstuhlfahrer einschränkt und städtische Sichtachsen zerschneidet.
+
+Je nach Standort bleibt dadurch weniger Platz. Eine Studie, die das misst, ist hier nicht angegeben.
 
 ## Relevanz für Außenwerbung
-Die Hardware von Doppel-Postern privatisiert den tatsächlichen physischen Raum (den Bürgersteig) und ordnet die Bewegungsfreiheit der Fußgänger der Sichtbarkeit von Werbebotschaften unter.
+
+Vor Ort lässt sich die freie Gehwegbreite einfach nachmessen und mit den Regeln der Stadt vergleichen.

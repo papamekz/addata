@@ -2,7 +2,7 @@
 id: psych-007
 title: "Bewegte Bilder können unwillkürlich Aufmerksamkeit auslösen – Wirkung von Außenscreens hier nicht belegt"
 category: psychology
-impact_score: 4
+impact_score: 3
 impact_type:
   - psychological
   - cognitive
@@ -37,10 +37,13 @@ languages:
 ---
 
 ## Zusammenfassung
-Die Psychologie hinter digitalen Screens (DOOH) basiert auf der Ausnutzung evolutionärer Reflexe. Im Gegensatz zu statischen Plakaten zwingen wechselnde oder bewegte Bilder das menschliche Gehirn dazu, hinzusehen.
+
+Plötzliche Bewegung oder Lichtwechsel im Blickfeld ziehen Aufmerksamkeit auf sich. Fachleute nennen das Orientierungsreaktion.
 
 ## Kernbefund
-Der sogenannte Orientierungsreflex (Orienting Response) ist ein unwillkürlicher neurologischer Mechanismus, der Menschen zwingt, auf plötzliche Veränderungen in ihrem peripheren Sichtfeld (wie Lichtwechsel oder Bewegung auf einem Screen) zu achten, da dies evolutionär mit Gefahr assoziiert ist. DOOH-Anlagen nutzen diesen Reflex gezielt aus, um Aufmerksamkeit zu "stehlen". Man kann sich nicht entscheiden, nicht hinzusehen.
+
+Die beigefügten Studien betreffen Werbung im Internet und Grundlagen der Wahrnehmung. Dass Bildschirme auf der Straße dauerhaft stressen, zeigen sie nicht.
 
 ## Relevanz für Außenwerbung
-Digitale Werbetafeln sind psychologisch weitaus aggressiver als traditionelle OOH-Plakate. Sie stellen einen permanenten kognitiven Stressor im öffentlichen Raum dar, da sie das Gehirn in einem ständigen Zustand der Alarmbereitschaft halten.
+
+Für Autofahrer ist belegt, dass digitale Tafeln öfter und länger angesehen werden (safety-004).

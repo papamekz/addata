@@ -1,9 +1,9 @@
 ---
 id: culture-004
-title: "Visuelle Integrität von Weltkulturerbe-Stätten wird durch Werbung und bauliche Überformung beeinträchtigt"
+title: "Jaipur: UNESCO sorgt sich um das Welterbe, vor allem wegen Abrissen und illegaler Bauten; Plakate kommen hinzu"
 category: culture
 subcategory: heritage
-impact_score: 8
+impact_score: 5
 impact_type:
   - cultural
   - social
@@ -17,6 +17,20 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Jaipur is at risk of losing its UNESCO tag"
+    institution: "Local Samosa"
+    year: 2026
+    url: "https://www.localsamosa.com/people-culture/jaipur-is-at-risk-of-losing-its-unesco-tag-11710800"
+    type: investigative_journalism
+    open_access: true
+    independent: true
+  - title: "UNESCO flags demolition and encroachment in Jaipur"
+    institution: "ThePrint"
+    year: 2026
+    url: "https://theprint.in/feature/unesco-jaipur-world-heritage/2868255"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "What do we visually focus on in a World Heritage Site? A case study of the visual perception of the heritage landscape of the traditional industrial district in Chengdu, China"
     institution: "Sustainability and Society / Nature"
     year: 2022
@@ -40,12 +54,12 @@ languages:
 
 ## Zusammenfassung
 
-Berichte aus UNESCO-geschützten Stadtkernen und die Forschung zur visuellen Integrität von World-Heritage-Orten zeigen, dass Werbung, Poster und bauliche Überformung das historische Stadtbild beeinträchtigen können.
+Die Altstadt von Jaipur (Indien) ist seit 2019 Welterbe. Die UNESCO hat Sorgen um ihren Zustand geäußert.
 
 ## Kernbefund
 
-Kommerzielle Außenwerbung in historischen Innenstädten und World-Heritage-Kontexten kann die visuelle Wahrnehmung überlagern und den Charakter des Ortsbilds verändern. Die zugrunde liegende Forschung beschreibt visuelle Integrität als schutzwürdigen Aspekt von Kulturerbe-Landschaften.
+Der wichtigste Grund sind Abrisse, illegale Bauten und Besetzung von Flächen. Bis Dezember 2026 sollte die Stadt berichten. Auch ein Gericht befasst sich mit dem Fall. Medien zeigen zusätzlich Mauern und Schilder voller Plakate. Dass Werbung der Hauptgrund für die Gefährdung ist, trifft nicht zu.
 
 ## Relevanz für Außenwerbung
 
-Städte mit sensiblen historischen Kernen reagieren häufig mit Werbe- und Gestaltungsvorgaben, wenn das Stadtbild durch Poster, Schilder oder andere Überformungen beeinträchtigt wird. Für OOH ist das vor allem ein Standort-, Gestaltungs- und Genehmigungsrisiko.
+Plakate in Altstädten lassen sich durch Satzungen regeln. Als Beleg dafür, dass Werbung Welterbe gefährdet, reicht der Fall allein nicht.

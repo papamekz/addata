@@ -3,7 +3,7 @@ id: culture-001
 title: "Aufsatz 2003: Werbung und kulturelle Angleichung in den ASEAN-Staaten"
 category: culture
 subcategory: homogenization
-impact_score: 4
+impact_score: 2
 impact_type:
   - cultural
   - social
@@ -32,12 +32,12 @@ languages:
 
 ## Zusammenfassung
 
-Akademische Analyse von Werbung als kulturell homogenisierender Kraft in der ASEAN-Region. Untersucht, wie internationale Werbung nationale Kulturprojekte herausfordert und westliche Kulturelemente weltweit verbreitet.
+Der Aufsatz von 2003 behandelt internationale Werbung und nationale Kultur in Südostasien.
 
 ## Kernbefund
 
-Internationale Werbung — insbesondere für globale Marken im öffentlichen Raum — fungiert als globale kulturelle Homogenisierungskraft. Sie verbreitet ein vereinheitlichtes westliches (v. a. amerikanisches) Erscheinungsbild und Wertesystem über nationale Grenzen hinweg und verdrängt lokale Kulturideale.
+Lesbar war nur der Titel. Ob Plakate oder bestimmte Marken untersucht wurden, ist nicht bekannt.
 
 ## Relevanz für Außenwerbung
 
-Außenwerbung von McDonald's, Coca-Cola, Apple und anderen globalen Marken im öffentlichen Raum prägt das visuelle Erscheinungsbild von Städten weltweit auf nahezu identische Weise — auf Kosten lokaler kultureller Eigenständigkeit.
+Bis eine passende Quelle vorliegt, sollte der Eintrag nicht als Beleg dienen.
