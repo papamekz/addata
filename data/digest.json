@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": "2026-12-22",
-  "total": 287,
+  "total": 288,
   "note": "Compact EN index for AI agent ingestion. Full claim text: read data/{file}. Search: node scripts/query.js --help",
   "categories": {
     "psychology": {
@@ -61,7 +61,7 @@
     "politics": {
       "label": "Politics & Public-Private Partnerships",
       "description": "Lobbying influence, infrastructure financing, and privatization of municipal assets.",
-      "count": 34,
+      "count": 35,
       "path": "data/politics/"
     },
     "safety": {
@@ -3148,21 +3148,25 @@
     },
     {
       "id": "pol-008",
-      "title": "Berlin sells advertising rights in public space for €350 million — 20,643 advertising surfaces in one city",
+      "title": "Berlin expected €350 million in revenue over 15 years when it re-awarded its advertising rights in 2018",
       "category": "politics",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2018,
       "source_type": "government",
       "institution": "Der Tagesspiegel",
       "source_url": "https://www.tagesspiegel.de/berlin/berliner-senat-vergibt-rechte-fuer-aussenwerbung-einnahmen-des-landes-durch-werbung-steigen-signifikant/20834244.html",
       "source_urls": [
         "https://www.tagesspiegel.de/berlin/berliner-senat-vergibt-rechte-fuer-aussenwerbung-einnahmen-des-landes-durch-werbung-steigen-signifikant/20834244.html",
+        "https://www.parlament-berlin.de/adosservice/18/Haupt/vorgang/h18-1224.C-v.pdf",
+        "https://www.berlin.de/sen/uvk/mobilitaet-und-verkehr/infrastruktur/werbung-im-oeffentlichen-strassenland/",
+        "https://taz.de/Oeffentliche-Toiletten-in-Berlin/!5512757/",
+        "https://jcdecaux.com/node/2408",
         "https://www.tagesspiegel.de/berlin/einnahmen-des-landes-durch-werbung-steigen-signifikant-4109344.html",
         "https://www.parlament-berlin.de/ados/18/Haupt/vorgang/h18-1224.A-v.pdf"
       ],
-      "source_count": 3,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 7,
+      "verification_status": "corrected",
+      "verification_note": "Betrag als Prognose gekennzeichnet, Gegenkosten für Toiletten ergänzt. Die Angaben 272 Mio. Euro und 18,5 % entfernt, weil sie nicht bestätigt werden konnten.",
       "tags": [
         "berlin",
         "stadtvertrag",
@@ -3178,8 +3182,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "Berlin sold its advertising rights in public street space in 2018: for the next 15 years (from 2019), the state collects 350 million euros from advertising corporations. Berlin is the most heavily commercialized outdoor advertising city in Germany — 18.5% of total German OOH advertising revenues flow through a single city.",
-      "finding": "Berlin has **20,643 advertising surfaces** that generate annual poster revenues of **272 million euros**. This represents 18.5% of all German outdoor advertising revenues. The rights were awarded in lots to Wall/JCDecaux (169 large-format illuminated panels + 883 display cases), ILG-Außenwerbung (2,500 Litfaßsäulen (round advertising columns)), Mediateam Stadtservice (4,100 poster sites), and Ströer (430 clock locations). Contract terms: 10–15 years.\n\nThe previous model of \"infrastructure in exchange for advertising rights\" (Wall maintained public toilets and fountains in exchange for advertising space) was replaced by direct payments — with the consequence that the Senate must now fund this infrastructure itself.",
+      "summary": "Berlin re-tendered the advertising rights on public streets and separated them from running toilets and fountains. The Senate gave the budget committee a forecast of €350 million in revenue over 15 years.",
+      "finding": "The largest lot for backlit and digital advertising went to Wall (JCDecaux group), the advertising columns to Ilg and the clocks to Ströer. Before that, Wall had run the toilets and used advertising space in return. According to the Senate, the company did not disclose how much it earned from this. Berlin has since paid for the toilets separately: JCDecaux states up to €235.9 million over 15 years if all options are used. So the €350 million is not net profit, and it was a forecast.",
       "file": "data/politics/pol-008.md"
     },
     {
@@ -3221,7 +3225,7 @@
       "id": "pol-010",
       "title": "Hannover: Ströer triples advertising infrastructure in 7 years — city refuses to disclose contract details",
       "category": "politics",
-      "impact_score": 8,
+      "impact_score": 5,
       "year": 2021,
       "source_type": "ngo",
       "institution": "freiheitsfoo.de (Bürgerrechtsblog)",
@@ -3230,8 +3234,8 @@
         "https://freiheitsfoo.de/2021/01/20/hannover-in-der-hand-von-stroeer/"
       ],
       "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "verification_status": "needs_primary_source",
+      "verification_note": "Einzige Quelle ist der Blog freiheitsfoo.de; amtliche Zahlen der Stadt Hannover fehlen.",
       "tags": [
         "hannover",
         "ströer",
@@ -3251,21 +3255,23 @@
     },
     {
       "id": "reg-020",
-      "title": "JCDecaux CEO: 'We know how to deal with decision-makers' — company openly discusses political influence",
+      "title": "JCDecaux in German cities: long exclusive contracts for shelters and street furniture",
       "category": "regulation",
-      "impact_score": 8,
+      "impact_score": 4,
       "year": 2012,
       "source_type": "ngo",
       "institution": "Der Tagesspiegel",
       "source_url": "https://www.tagesspiegel.de/wirtschaft/wir-wissen-wie-man-mit-entscheidungstragern-umgeht-3779758.html",
       "source_urls": [
         "https://www.tagesspiegel.de/wirtschaft/wir-wissen-wie-man-mit-entscheidungstragern-umgeht-3779758.html",
+        "https://www.horizont.net/medien/nachrichten/-Hamburg-vergibt-Aussenwerbung-ab-2009-an-JC-Decaux-und-Stroeer-72838",
+        "https://jcdecaux.com/node/2383",
         "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/05/lobbying-in-the-21st-century_bb7a371a/c6d8eff8-en.pdf",
         "https://www.lboro.ac.uk/media/media/subjects/politics-international-studies/images/staff-profiles/downloads/friendorfoe.pdf"
       ],
-      "source_count": 3,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 5,
+      "verification_status": "needs_primary_source",
+      "verification_note": "Wörtliches Zitat nicht auffindbar, entfernt. Tagesspiegel-Interview muss im Original geprüft werden.",
       "tags": [
         "jcdecaux",
         "lobbying",
@@ -3279,27 +3285,29 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "A Tagesspiegel interview with the JCDecaux CEO: the managing director of the world's largest outdoor advertising company openly admits that the corporation deliberately cultivates networks with political decision-makers in cities in order to secure advertising rights contracts. This is the structural foundation of the \"street furniture\" (Stadtmöbel) business model.",
-      "finding": "JCDecaux's business model is explicitly based on building relationships with political decision-makers in municipalities who decide on the allocation of advertising rights. The CEO stated: *\"We know how to deal with decision-makers.\"* JCDecaux holds a 15-year exclusive contract in Cologne (Köln) for 1,550 passenger shelters and 350 city information systems. In Berlin, JCDecaux/Wall held the dominant street furniture contract for decades. Karlsruhe also renewed its advertising rights contracts with Wall/JCDecaux.",
+      "summary": "JCDecaux and its subsidiary Wall run shelters and street furniture in German cities and sell the advertising on them. The contracts usually run for many years.",
+      "finding": "Documented examples are 15-year contracts in Hamburg (from 2009) and Berlin (from 2019). Note: earlier versions of this entry quoted the head of JCDecaux on dealing with decision-makers and derived a lobbying strategy from it. The quote could not be confirmed in a follow-up search and was removed.",
       "file": "data/regulation/reg-020.md"
     },
     {
       "id": "pol-011",
-      "title": "Hamburg sells public space for €508M: JCDecaux and Ströer share exclusive contract",
+      "title": "Hamburg awarded its advertising rights in 2007 after a Europe-wide competition to JCDecaux and Ströer for 15 years, with €508 million guaranteed to the city",
       "category": "politics",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2023,
       "source_type": "government",
       "institution": "Transparenzportal Hamburg / Hamburgische Bürgerschaft",
       "source_url": "https://suche.transparenz.hamburg.de/dataset/jcdecaux-deutschland-gmbh-vertrag-werbung-an-stadtinformationsanlagen-und-fahrgastunterstaenden",
       "source_urls": [
         "https://suche.transparenz.hamburg.de/dataset/jcdecaux-deutschland-gmbh-vertrag-werbung-an-stadtinformationsanlagen-und-fahrgastunterstaenden",
+        "https://www.horizont.net/medien/nachrichten/-Hamburg-vergibt-Aussenwerbung-ab-2009-an-JC-Decaux-und-Stroeer-72838",
+        "https://media.frag-den-staat.de/files/foi/41320/18_7234BMittVergabe.pdf",
         "https://www.welt.de/regionales/hamburg/article1291343/Aussenwerbung-Werberechte-fuer-500-Millionen-Euro-vergeben.html",
         "https://www.abendblatt.de/hamburg/article107339079/Werbung-in-der-Stadt-Hamburg-kassiert-508-Millionen-Euro.html"
       ],
-      "source_count": 3,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 5,
+      "verification_status": "corrected",
+      "verification_note": "Alter Text drehte den Geldfluss um (Garantie an die Konzerne). In SKILL.md stand zudem fälschlich, es gebe keine öffentliche Ausschreibungsdokumentation.",
       "tags": [
         "hamburg",
         "jcdecaux",
@@ -3314,26 +3322,28 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "Hamburg sold its public space advertising rights for 508 million euros to JCDecaux and Ströer following a Europe-wide tender in 2007/2009. JCDecaux received approximately 2,150 bus shelters (Fahrgastunterstände) and 350 city information systems (Stadtinformationsanlagen) (2009–2024). The contracts are publicly accessible in Hamburg's Transparenzportal (Transparency Portal) — one of the few German cities that publishes contract details.",
-      "finding": "Hamburg guaranteed advertising corporations **508 million euros** in advertising revenues over the contract term in exchange for street furniture. Although the contracts stipulated that advertising systems were to be integrated into bus shelters, freestanding advertising systems flooded the cityscape — at nearly every major intersection in prominent locations. The Hamburgisches Transparenzportal (Hamburg Transparency Portal) publishes the contract documents for both lots (JCDecaux Lot 1: city information systems; JCDecaux Lot 2: 18/1 large-format advertising installations).",
+      "summary": "Hamburg awarded the advertising rights on city land for 15 years from 2009. According to the Senate, the contracts guarantee the city €508 million. In the previous 15 years it was about €30 million.",
+      "finding": "JCDecaux received about 2,150 passenger shelters and 350 city information panels. Ströer/DSM received the advertising columns among other things, and the illuminated large formats were split. The Senate document on the award is public. The money goes to the city, not to the companies. New contracts running to the end of 2041 have existed since August 2026 (see pol-035).",
       "file": "data/politics/pol-011.md"
     },
     {
       "id": "pol-012",
-      "title": "Hedge fund Muddy Waters accuses Ströer of IFRS accounting fraud — stock drops 25% in 45 minutes",
+      "title": "Muddy Waters accused Ströer in 2016 of overstating growth and cash flow; the short seller profited from the share price fall and Ströer rejected the allegations",
       "category": "politics",
-      "impact_score": 8,
+      "impact_score": 4,
       "year": 2016,
       "source_type": "commercial-research",
       "institution": "Muddy Waters Research",
       "source_url": "https://muddywatersresearch.com/research/sax/mw-is-short-stroeer/",
       "source_urls": [
         "https://muddywatersresearch.com/research/sax/mw-is-short-stroeer/",
+        "https://www.boersen-zeitung.de/unternehmen-branchen/stroer-dupiert-muddy-waters",
+        "https://www.boersen-zeitung.de/kapitalmaerkte/zeit-fur-harteren-durchgriff",
         "https://www.institutionalinvestor.com/article/2bsvwyj3bm86748gykvsw/portfolio/muddy-waters-ends-2016-with-a-big-gain"
       ],
-      "source_count": 2,
-      "verification_status": "source_critique",
-      "verification_note": "Commercial short-seller research with independent=false and documented conflict. Retain only as an allegation/market-event claim with careful hedging.",
+      "source_count": 4,
+      "verification_status": "corrected",
+      "verification_note": "Unbelegte Schlussfolgerung gestrichen, Ströer vermeide „systematisch“ Kontrolle. Eigeninteresse des Leerverkäufers und offener Ausgang ergänzt.",
       "tags": [
         "ströer",
         "muddy-waters",
@@ -3347,8 +3357,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "In April 2016, the US short-seller Muddy Waters Research (known for uncovering accounting scandals at Chinese companies) published a report accusing Ströer SE & Co. KGaA of serious IFRS violations. The Ströer share price lost over 25% of its value within 45 minutes of publication (falling from €52 to below €35).",
-      "finding": "Muddy Waters claimed that Ströer's reported organic growth, EBITDA, operating cash flow, and free cash flow were **substantially lower than reported** and violated IFRS (International Financial Reporting Standards) accounting standards — creating the false impression that the company was financing itself from its own resources. Specifically: digital organic growth rates were allegedly presented in a manipulated manner. Ströer rejected all allegations; the Frankfurt public prosecutor's office subsequently investigated Muddy Waters for possible market manipulation. WirtschaftsWoche (a German business weekly) reported again in 2021 on \"suspicious financial conduct\" by the corporation.",
+      "summary": "Short seller Muddy Waters published a 60-page report on Ströer on 21 April 2016. It had bet on a falling share price and disclosed this. The share fell by almost a third at one point.",
+      "finding": "The report accused Ströer of overstating growth and cash generation and criticised its corporate governance. Ströer rejected this and involved the regulator BaFin. According to Börsen-Zeitung, Muddy Waters cut its position sharply on the day of publication and made an estimated €2.5 million. Prosecutors later examined the case for possible market manipulation. No outcome was found for this entry. Nor was any evidence found that the allegations against Ströer were confirmed.",
       "file": "data/politics/pol-012.md"
     },
     {
@@ -3426,19 +3436,20 @@
       "id": "reg-022",
       "title": "Hamburg Regional Court: Shell advertising claiming CO2-neutral driving for 1.1 cents/litre is misleading — fossil climate-neutrality claims legally vulnerable",
       "category": "regulation",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2024,
       "source_type": "ngo",
       "institution": "Deutsche Umwelthilfe e.V. / Landgericht Hamburg",
       "source_url": "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/",
       "source_urls": [
         "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/",
-        "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/",
+        "https://www.goerg.de/de/aktuelles/veroeffentlichungen/15-10-2024/lg-hamburg-werbung-mit-den-begriffen-co2-neutral-sowie-co2-ausgleich-ist-ohne-konkrete-angaben-zu-ausmass-und-form-ergriffener-reduktions-oder-kompensationsmassnahmen-irrefuehrend",
+        "https://www.climatecasechart.com/document/duh-v-shell-plc-co2-neutral-motor-oil_f86e",
         "https://www.worldwithoutfossilads.org/listing/german-court-bans-shell-ads-for-co2-neutral-driving/"
       ],
-      "source_count": 3,
-      "verification_status": "corrected",
-      "verification_note": "Claim supported by DUH press release and independent trade coverage, but source is not the court judgment itself. Wording tightened from broad 'OOH greenwashing banned' to fossil-fuel climate-neutrality claims being legally attackable.",
+      "source_count": 4,
+      "verification_status": "verified",
+      "verification_note": "Urteil vom 09.08.2024 (315 O 108/22) durch zwei weitere Quellen bestätigt; doppelte Quellen-URL entfernt. Urteil erster Instanz, Rechtskraft nicht geprüft.",
       "tags": [
         "shell",
         "greenwashing",
@@ -3530,19 +3541,22 @@
     },
     {
       "id": "pol-014",
-      "title": "Berlin: court allows JCDecaux to keep financial terms of BVG advertising contract secret",
+      "title": "BVG and Wall: what the Berlin transport company earns from advertising is officially treated as a trade secret",
       "category": "politics",
-      "impact_score": 8,
+      "impact_score": 6,
       "year": 2019,
       "source_type": "government",
       "institution": "FragDenStaat / Verwaltungsgericht Berlin",
       "source_url": "https://fragdenstaat.de/blog/2019/09/02/senuvk-werbevertrage/",
       "source_urls": [
-        "https://fragdenstaat.de/blog/2019/09/02/senuvk-werbevertrage/"
+        "https://fragdenstaat.de/blog/2019/09/02/senuvk-werbevertrage/",
+        "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-26135.pdf",
+        "https://www.jcdecaux.com/node/2435",
+        "https://www.tagesspiegel.de/wirtschaft/jcdecaux-kauft-berliner-aussenwerber-vvr-berek-1385002.html"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 4,
+      "verification_status": "corrected",
+      "verification_note": "Falsche Deutung der 103 Mio. Euro berichtigt; „ohne Ausschreibung verlängert“ gestrichen (2018 wurde ausgeschrieben). Das Urteil selbst liegt nur in der Darstellung des Klägers vor.",
       "tags": [
         "berlin",
         "jcdecaux",
@@ -3559,8 +3573,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "FragDenStaat (a German freedom-of-information platform, comparable to \"Ask the State\") filed a freedom of information request for the disclosure of advertising rights contracts between the BVG (Berliner Verkehrsbetriebe, Berlin's public transport operator) and Wall GmbH (a JCDecaux subsidiary) as well as Ströer. The Berlin Administrative Court ruled in 2019: the financial terms of the contracts do not have to be disclosed — even though the contracts themselves contained a clause stating they held \"no trade secrets.\" The court nonetheless weighed JCDecaux's interest in confidentiality more heavily than the public interest in transparency.",
-      "finding": "The public finances public infrastructure through taxes (BVG buses, trams, metro stations), on which JCDecaux exclusively places advertising. The precise financial terms — that is, how much the city receives for the use of its infrastructure — remain secret. The only publicly known figure: BVG advertising revenues amounted to approximately 10 million euros per year according to the authority's own statements. JCDecaux's original bid from 2006 is reported to have been 103 million euros over the contract term. The contract was renewed in 2021 for a further five years without a public tender.",
+      "summary": "The transparency group FragDenStaat asked for the advertising contracts of the transport company BVG. By its own account it failed in 2019 before the Berlin Administrative Court to obtain the financial terms. BVG does not disclose the terms to the state parliament either.",
+      "finding": "In its answer to a parliamentary question (document 19/26135), BVG says it shares in advertising income only indirectly. The terms are protected as a trade secret of BVG and Wall. The shelter contracts from 2019 were put out to tender in 2018, EU-wide according to JCDecaux. The €103 million of 2006 was the purchase price for the BVG advertising subsidiary VVR-Berek, not a bid for an advertising contract.",
       "file": "data/politics/pol-014.md"
     },
     {
@@ -3775,19 +3789,21 @@
     },
     {
       "id": "pol-015",
-      "title": "Frankfurt: Ströer contract at 1/13 of Hamburg market price — public space for €2.6 million/year instead of €34 million/year",
+      "title": "According to W&V, Frankfurt received about €2.6 million a year from outdoor advertising before its re-tender, Hamburg about €34 million",
       "category": "politics",
-      "impact_score": 8,
+      "impact_score": 5,
       "year": 2017,
       "source_type": "ngo",
       "institution": "W&V (Werben & Verkaufen)",
       "source_url": "https://www.fr.de/politik/cdu-org26591/kuriose-fall-einer-kuendigung-11092564.html",
       "source_urls": [
-        "https://www.fr.de/politik/cdu-org26591/kuriose-fall-einer-kuendigung-11092564.html"
+        "https://www.fr.de/politik/cdu-org26591/kuriose-fall-einer-kuendigung-11092564.html",
+        "https://stadtplanungsamt-frankfurt.de/werberechte_16646.html",
+        "https://www.horizont.net/medien/nachrichten/-Hamburg-vergibt-Aussenwerbung-ab-2009-an-JC-Decaux-und-Stroeer-72838"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "corrected",
+      "verification_note": "„1/13 des Marktpreises“ und „erschleichen“ gestrichen; Einwohnerzahl und Neuvergabe ergänzt. Frankfurter Betrag nur aus der W&V-Quelle bekannt.",
       "tags": [
         "frankfurt",
         "ströer",
@@ -3802,8 +3818,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "A W&V (Werben & Verkaufen, a German advertising industry trade publication) investigation (2017) found: Ströer DSM held outdoor advertising rights in Frankfurt at a fixed lease rate of only €409,000 annually plus revenue sharing — a total of approximately €2.6 million per year for the city. By comparison: Hamburg had re-tendered its OOH rights in 2007 and has since received approximately €34 million per year. Frankfurt was thus receiving, by calculation, **1/13 of the Hamburg market price** for comparable-sized public space.",
-      "finding": "The disparity — €2.6 million vs. €34 million for comparable municipal advertising rights — demonstrates how strongly municipal revenues depend on negotiating power and transparency during the award process. Frankfurt was contractually obligated to re-tender by January 1, 2018. The study implies that without this comparative pressure, many German cities are permanently ceding public space to OOH corporations at far below market value — without democratic oversight of the foregone value.",
+      "summary": "In 2017 the trade magazine W&V compared the advertising income of two large cities. Frankfurt had an old contract with Ströer/DSM, Hamburg had re-tendered in 2007.",
+      "finding": "Frankfurt accordingly received about €2.6 million a year and Hamburg about €34 million. The Hamburg figure fits the guaranteed €508 million over 15 years. The comparison has limits: Hamburg has more than twice as many inhabitants, and the type and number of sites differ. Frankfurt re-awarded the rights from 1 January 2018. All four lots went to the Ströer subsidiary again, until the end of 2025. What the city has received since then is not documented here.",
       "file": "data/politics/pol-015.md"
     },
     {
@@ -4418,27 +4434,29 @@
     },
     {
       "id": "priv-006",
-      "title": "Big Brother Watch: DOOH Screens Secretly Use Biometric Facial Detection for Audience Analysis",
+      "title": "Big Brother Watch 2022: UK billboards use phone data and in some cases face detection without identification to measure audiences",
       "category": "privacy",
-      "impact_score": 10,
+      "impact_score": 7,
       "year": 2024,
       "source_type": "ngo",
       "institution": "Big Brother Watch",
       "source_url": "https://bigbrotherwatch.org.uk/press-coverage/how-billboards-are-spying-on-you/",
       "source_urls": [
         "https://bigbrotherwatch.org.uk/press-coverage/how-billboards-are-spying-on-you/",
+        "https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-releases-new-report-the-streets-are-watching-how-billboards-are-spying-on-you/",
+        "https://www.vice.com/en/article/companies-in-the-uk-are-mining-users-personal-data-to-place-billboard-ads/",
         "https://www.edpb.europa.eu/documents/guideline/guidelines-32019-on-processing-of-personal-data-through-video-devices_en",
         "https://ico.org.uk/media2/qhthpvql/ic-486566-f8c8-disclosure.pdf"
       ],
-      "source_count": 3,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 5,
+      "verification_status": "corrected",
+      "verification_note": "Konkrete Befunde und Gegenpositionen der Firmen ergänzt; Wichtigkeit von 10 auf 7 gesenkt.",
       "tags": [],
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "The civil rights organization Big Brother Watch warns of the massive use of surveillance technology in digital advertising columns that capture biometric data from passers-by without their consent.",
-      "finding": "Cameras integrated into modern DOOH installations use 'face detection' software to analyze the age, gender, ethnicity, and emotional response of passers-by in real-time. Although providers claim the data is anonymized, the collection of biometric characteristics takes place in public space without citizens being able to evade or object. Big Brother Watch classifies this as a structural violation of privacy and a step towards comprehensive biometric surveillance of society.",
+      "summary": "The UK civil liberties group Big Brother Watch published the report \"The Streets Are Watching\" in October 2022. It describes how location data from phone apps and cameras in advertising units are used to measure audiences.",
+      "finding": "According to the report, at least one in ten phones in the country contains trackers whose data end up with the German company Adsquare. Ocean Outdoor and Clear Channel reportedly used software from Quividi. Quividi stresses that it only detects that a face is present and identifies nobody. Adsquare points to user consent. Big Brother Watch criticises that passers-by are not informed.",
       "file": "data/privacy/priv-006.md"
     },
     {
@@ -4973,21 +4991,22 @@
     },
     {
       "id": "reg-037",
-      "title": "German Supreme Court 2024: Advertising as 'Climate Neutral' via Carbon Offsets Is Misleading — OOH Operators Use This Model; Carbon Offsets Over 90% Ineffective (Guardian/Zeit 2023); JCDecaux Quietly Dropped the Claim in 2023",
+      "title": "German Federal Court 2024: \"climate neutral\" must be explained in the ad itself; this also affects campaigns that rely on carbon offsets",
       "category": "regulation",
-      "impact_score": 9,
+      "impact_score": 8,
       "year": 2024,
       "source_type": "court_ruling",
       "institution": "Bundesgerichtshof / Wettbewerbszentrale",
       "source_url": "https://www.wettbewerbszentrale.de/bgh-untersagt-werbung-mit-klimaneutral-wettbewerbszentrale-setzt-sich-mit-forderung-nach-erlaeuterung-von-green-claims-durch/",
       "source_urls": [
         "https://www.wettbewerbszentrale.de/bgh-untersagt-werbung-mit-klimaneutral-wettbewerbszentrale-setzt-sich-mit-forderung-nach-erlaeuterung-von-green-claims-durch/",
+        "https://www.jcdecaux.com/node/3021",
         "https://www.theguardian.com/environment/2023/jan/18/revealed-forest-carbon-offsets-biggest-provider-worthless-verra-aoe",
         "https://www.mi-3.com.au/30-10-2023/jcdecaux-wont-be-carbon-neutral-anymore-heres-why-you-shouldnt-be-either"
       ],
-      "source_count": 3,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 4,
+      "verification_status": "corrected",
+      "verification_note": "Urteil und Verra-Recherche getrennt: Der BGH urteilte nicht über Verra-Zertifikate. Unternehmensbegründung von JCDecaux richtig wiedergegeben.",
       "tags": [
         "greenwashing",
         "klimaneutral",
@@ -5003,8 +5022,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "Several OOH/DOOH operators advertise their campaigns as 'climate neutral' — achieved by purchasing carbon offset certificates. The German Federal Court of Justice (BGH) ruled on 27 June 2024 (Az. I ZR 98/23): advertising with the term 'climate neutral' without concrete and directly accessible explanation of the method is misleading and therefore unlawful under § 5 UWG. A joint investigative report by The Guardian, Die Zeit and SourceMaterial (January 2023) found that over 90% of the most widely used carbon offset certificates (Verra REDD+) have no verifiable climate impact. JCDecaux proactively dropped its 'carbon neutral' claim in October 2023 — explicitly citing upcoming EU regulation.",
-      "finding": "BGH ruling 27.06.2024 (Az. I ZR 98/23, 'Katjes'): advertising products as 'climate neutral' without direct and understandable explanation of how and with what limitations neutrality is achieved is a misleading commercial practice under § 5(1) UWG. OOH operators' documented method: 'CO₂ emissions that cannot be avoided are fully offset with certified climate protection projects' (using ClimatePartner/Verra VCS certificates). Guardian/Zeit/SourceMaterial investigation (January 2023, nine months of research): >90% of Verra REDD+ forest carbon credits have no verifiable climate impact; deforestation reduction overstated by average 400%. Companies using the same certificates included Gucci, Shell, Salesforce, easyJet. JCDecaux reversal (October 2023): dropped 'carbon neutral' claim citing 'new sustainability reporting legislation and the banning of climate-neutral terms in Europe.' EU Directive 2024/825 (reg-026) bans offset-based climate-neutral product claims from September 2026.",
+      "summary": "On 27 June 2024 the German Federal Court of Justice ruled (I ZR 98/23, Katjes case) that the ambiguous term \"climate neutral\" must be explained in the advertisement itself. Outdoor advertising companies also offered campaigns with carbon offsets as climate neutral. JCDecaux dropped its own \"carbon neutral\" claim from 2024.",
+      "finding": "The court demands clarity on whether CO₂ is avoided or merely offset. A reference outside the advertisement is not enough. The ruling does not ban offsetting, nor does it assess particular certificates. Separately, the Guardian, Die Zeit and SourceMaterial reported in January 2023 that more than 90 per cent of the rainforest certificates they examined from the provider Verra were probably ineffective. Verra disputes this. JCDecaux justified its step by saying that offsetting does not solve the climate crisis and pointed to new rules in Europe. The company now aims for net zero by 2050. Ströer stated on its website that it offsets unavoidable emissions through climate projects.",
       "file": "data/regulation/reg-037.md"
     },
     {
@@ -5044,20 +5063,22 @@
     },
     {
       "id": "reg-039",
-      "title": "'Free Urban Furniture': JCDecaux Concession Contract in Los Angeles Delivered Only 52% of Promised Revenue and Half the Bus Shelters After 20 Years — Chicago Charged $100,000 Relocation Fee Per Unit",
+      "title": "Los Angeles: about 660 of up to 1,285 planned bus shelters were built in 20 years; an audit also blamed slow permits by the city",
       "category": "regulation",
-      "impact_score": 8,
+      "impact_score": 7,
       "year": 2021,
       "source_type": "investigative_journalism",
       "institution": "PBS SoCal",
       "source_url": "https://www.pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade",
       "source_urls": [
         "https://www.pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade",
+        "https://laist.com/2016-05-02/hundreds-of-la-bus-shelters-go-unbuilt-millions-in",
+        "https://la.streetsblog.org/2012/07/12/desperately-seeking-shade-how-south-l-a-bus-riders-weather-the-elements",
         "https://laist.com/news/kpcc-archive/hundreds-of-la-bus-shelters-go-unbuilt-millions-in"
       ],
-      "source_count": 2,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 4,
+      "verification_status": "corrected",
+      "verification_note": "Mitverantwortung der Stadt (Prüfbericht 2012) fehlte und wurde ergänzt; „systematisch nicht eingehalten“ gestrichen.",
       "tags": [
         "jcdecaux",
         "konzession",
@@ -5073,8 +5094,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "The business model of major OOH operators is based on the promise of providing cities with free urban furniture (bus shelters, kiosks, public toilets) in exchange for exclusive, long-term advertising concessions in public space. Investigative reports from Los Angeles and Chicago document that this promise is systematically unmet: a 20-year JCDecaux contract with Los Angeles delivered only 52% of promised revenue and approximately half the contracted bus shelters at the end of its term. Chicago found that shelters installed under advertising contracts were practically immovable without paying a relocation fee of up to $100,000 per unit.",
-      "finding": "Los Angeles 20-year contract with JCDecaux (2001–2021): promised up to 1,285 new bus shelters → ~660 delivered (~51%); promised $150 million city revenue → ~$78 million (~52%). Result: over 75% of bus stops in the City of Los Angeles have no shelter (LAist 2023). Worst-served stops are in lowest-income neighborhoods. City attempted to renegotiate contract since 2003 without success during the contract term. JCDecaux attributed underperformance to permit approval processes and public backlash against advertising. Chicago: relocation fees up to $100,000 per unit for shelters installed under JCDecaux contracts; city council members described 2020 contract extension as 'making a bad deal worse' (Chicago Sun-Times 2020). Structural issue: exclusive concession rights take effect immediately and completely; operator delivery obligations are difficult to enforce in practice.",
+      "summary": "In 2001 Los Angeles signed a 20-year contract: bus shelters in return for advertising rights. At the end about half the planned shelters stood, and the city received about 52 per cent of the expected $150 million.",
+      "finding": "In 2012 the city controller saw a major cause with the city itself: a permit took 129 days on average. By then the city had missed out on about $23 million. LAist reported in 2016 that 829 sites had been permitted but only 621 shelters built. More than 75 per cent of stops had no shade. For Chicago, the Chicago Sun-Times reports up to $100,000 for moving a shelter; this figure was not re-checked here.",
       "file": "data/regulation/reg-039.md"
     },
     {
@@ -8897,6 +8918,39 @@
       "summary": "In 1998 the French Conseil de la concurrence had imposed injunctions on the Decaux group regarding street furniture contracts. In 2005 it found they had not been observed.",
       "finding": "On 4 July 2005 the authority imposed fines totalling €10 million on companies of the group. Prohibited clauses included priority rights for further street furniture and tacit contract renewal. According to the authority, the market thus remained closed to competitors and the group close to a monopoly. Whether a later court changed the decision was not checked here.",
       "file": "data/politics/pol-034.md"
+    },
+    {
+      "id": "pol-035",
+      "title": "Hamburg 2026: new advertising contracts to 2041 with fewer units, night switch-off and about €30 million a year",
+      "category": "politics",
+      "impact_score": 7,
+      "year": 2026,
+      "source_type": "government",
+      "institution": "Behörde für Verkehr und Mobilitätswende Hamburg",
+      "source_url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bvm/aktuelles/pressemeldungen/neue-werbevertraege-der-freien-und-hansestadt-hamburg-1208086",
+      "source_urls": [
+        "https://www.hamburg.de/politik-und-verwaltung/behoerden/bvm/aktuelles/pressemeldungen/neue-werbevertraege-der-freien-und-hansestadt-hamburg-1208086",
+        "https://meedia.de/news/beitrag/24840-hamburg-erneuert-ooh-vertraege-und-stricht-170-werbeanlagen.html",
+        "https://www.new-business.de/_rubric/detail.php?rubric=MEDIEN&nr=838076nr%3D838076",
+        "https://idooh.media/allgemein/hamburg-vergibt-aussenwerbung-an-wall-und-dsm/"
+      ],
+      "source_count": 4,
+      "verification_status": null,
+      "verification_note": null,
+      "tags": [
+        "hamburg",
+        "werbevertrag",
+        "digital",
+        "rueckbau",
+        "nachtabschaltung",
+        "deutschland"
+      ],
+      "study_design": "case-study",
+      "country": "DE",
+      "finding_direction": "mixed",
+      "summary": "Hamburg re-awarded its public-space advertising rights on 11 August 2026. One lot went to Wall (JCDecaux), four to the Ströer subsidiary DSM. The contracts run until the end of 2041.",
+      "finding": "New digital units are only allowed if analogue ones are removed at a ratio of 1 to 1.5. According to media reports, about 170 units will disappear this way. Digital units switch off at night and shine less brightly. The limits include at most 110 large digital screens and 175 large digital columns. The city expects about €30 million a year in rent. When announced, approval by the state parliament was still pending; whether it was given has not been checked here.",
+      "file": "data/politics/pol-035.md"
     }
   ]
 }

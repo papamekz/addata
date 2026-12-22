@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.4.1 - 2026-12-22
+
+**11 more claims re-checked, mostly about companies and city contracts.**
+
+- `pol-011`: the text reversed the flow of money. Hamburg receives the 508 million euros.
+  `SKILL.md` also wrongly said there were no public tender documents.
+- `pol-014`: 103 million euros was the price of a BVG subsidiary, not a contract bid.
+- `reg-037`: the Federal Court ruling and the Verra investigation are now kept apart.
+- `reg-039`: the 2012 audit blamed slow city permits; this was missing.
+- `pol-008`, `pol-012`, `pol-015`, `priv-006`: conclusions the sources do not support removed.
+- `reg-020`: a quote could not be found and was removed. `pol-010` rests on one blog.
+- `reg-022`: confirmed; a duplicate source link was removed.
+
+**New:** `pol-035`, Hamburg's 2026 advertising contracts (mixed finding).
+
 ## 1.4.0 - 2026-12-22
 
 **98 new claims** (189 -> 287), researched for this release: 28 regulation, 9 politics,

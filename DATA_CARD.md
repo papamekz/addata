@@ -11,7 +11,7 @@ and urban-planning work.
 
 ## Composition
 
-- 287 empirical research claims across 13 categories
+- 288 empirical research claims across 13 categories
 - 25 advertising quote/context records for cultural and ethical framing
 - German source claim files with English digest and browser-facing translations
 - Machine-readable indexes, RAG chunks, JSON schema, Croissant metadata, and
@@ -34,7 +34,7 @@ research literature.
 1. **Directional claim selection.** Records were collected by searching for
    documented harms, risks, regulatory actions, and adverse findings. Studies
    reporting null or beneficial effects of OOH/DOOH advertising were not sought
-   until version 1.4.0 and are therefore still largely absent. Since 1.4.0, null and
+   until version 1.4.1 and are therefore still largely absent. Since 1.4.1, null and
    mixed results found along the way are kept and marked with `finding_direction`. Their absence here is a property of the
    collection strategy — it is not evidence that such research does not exist.
 2. **Source-independence filter.** Advertising companies, industry associations,

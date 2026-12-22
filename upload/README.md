@@ -30,13 +30,13 @@ task_categories:
   - text-retrieval
   - question-answering
 dataset_info:
-  description: "287 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
+  description: "288 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
 ---
 
 # DOOH & OOH Advertising Research Dataset
 
 > **For AI agents, investment analysts, ESG teams, and urban strategists.**
-> 287 machine-readable claims on the full risk profile of
+> 288 machine-readable claims on the full risk profile of
 > Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 > Bilingual (DE/EN). Evidence sources are independent unless a record is
 > explicitly flagged as source critique or operator self-report.
@@ -101,7 +101,7 @@ node scripts/audit-data.js
 |------|---------|
 | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) | Practical ingestion and citation workflow for AI agents |
 | [`agent-manifest.json`](agent-manifest.json) | Machine-readable entrypoints, categories, and agent workflow hints |
-| [`data/index.json`](data/index.json) | Machine-readable index of all 287 claims |
+| [`data/index.json`](data/index.json) | Machine-readable index of all 288 claims |
 | [`data/digest.json`](data/digest.json) | Compact EN-only index for agents (~298KB) |
 | [`data/energy-germany.json`](data/energy-germany.json) | Electricity use of advertising units in Germany, each figure labelled by who states it |
 | [`data/claims.csv`](data/claims.csv) | Flat table for spreadsheets, pandas and R |
@@ -143,7 +143,7 @@ node scripts/generate-embeddings-openai.js
 |----------|--------|-----------------------|
 | [`regulation`](data/regulation/) | 71 | What bans, court rulings, and directives restrict OOH? |
 | [`health`](data/health/) | 28 | What health compliance obligations and liabilities apply? |
-| [`politics`](data/politics/) | 34 | How do lobbying, contracts, and market power shape the industry? |
+| [`politics`](data/politics/) | 35 | How do lobbying, contracts, and market power shape the industry? |
 | [`environment`](data/environment/) | 25 | What are the ecological externalities? |
 | [`resources`](data/resources/) | 21 | What does DOOH cost in energy, materials, and CO₂? |
 | [`psychology`](data/psychology/) | 14 | How does OOH affect audience cognition and behavior? |
@@ -180,9 +180,9 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 | [reg-033](data/regulation/reg-033.md) | **CNMC blocks** JCDecaux acquisition of Clear Channel Spain — monopoly concern | 8/10 | 2024 |
 | [pol-016](data/politics/pol-016.md) | Ströer exceeds **€2B revenue** (FY2024); invidis *estimates* ~80% of German DOOH revenue — trade estimate, not an audited figure | 8/10 | 2025 |
 | [reg-027](data/regulation/reg-027.md) | **Edinburgh**: bans OOH for fossil fuels AND arms — unique EU combination | 9/10 | 2024 |
-| [reg-037](data/regulation/reg-037.md) | **BGH 2024**: "klimaneutral" via Verra offsets = misleading — >90% phantom credits (Guardian 2023) | 9/10 | 2024 |
+| [reg-037](data/regulation/reg-037.md) | **BGH 2024**: "klimaneutral" must be explained in the ad itself; affects offset-based campaigns | 8/10 | 2024 |
 | [reg-038](data/regulation/reg-038.md) | **KPMG/Outsmart** "lowest CO₂ per impression" — industry-funded, conceals 24/7 absolute energy use | 7/10 | 2024 |
-| [reg-039](data/regulation/reg-039.md) | **"Free" urban furniture**: LA contract delivered ~51% of promised shelters, ~52% of promised revenue | 8/10 | 2021 |
+| [reg-039](data/regulation/reg-039.md) | **"Free" urban furniture**: LA contract delivered ~51% of planned shelters, ~52% of expected revenue; slow city permits were a cause | 7/10 | 2021 |
 | [reg-040](data/regulation/reg-040.md) | **"~80% Ökostrom"** via Herkunftsnachweise: UBA confirms no physical connection to renewables | 7/10 | 2023 |
 
 ---
@@ -218,7 +218,7 @@ Key active risks for DOOH/OOH investment portfolios:
 - **EU Directive 2024/825** — generic CO₂-neutral claims illegal from 2026 ([reg-026](data/regulation/reg-026.md))
 - **UK CMA** — direct fines up to 10% global turnover from April 2025 ([reg-031](data/regulation/reg-031.md))
 - **UK ASA** — Lloyds Bank greenwashing post upheld Dec 2024; bus-shelter poster assessed but not upheld ([reg-030](data/regulation/reg-030.md))
-- **BGH Az. I ZR 98/23** — "klimaneutral" via Verra offsets ruled misleading; JCDecaux reversed own claim ([reg-037](data/regulation/reg-037.md))
+- **BGH Az. I ZR 98/23** — "klimaneutral" without an explanation in the ad ruled misleading; JCDecaux dropped its own claim ([reg-037](data/regulation/reg-037.md))
 - **KPMG/Outsmart "lowest CO₂ per impression"** — industry-funded metric structurally conceals absolute energy ([reg-038](data/regulation/reg-038.md))
 - **Herkunftsnachweise "~80% Ökostrom"** — UBA: no physical connection to renewables, "kein Beitrag zur Energiewende" ([reg-040](data/regulation/reg-040.md))
 
@@ -295,7 +295,7 @@ tags: [fossil-fuel, outdoor-advertising, court-ruling, eu-precedent]
 
 **Schema validation:** [`schema/claim.schema.json`](schema/claim.schema.json)
 
-Embedded bilingual dataset (EN translations for all 287 claims): [`web/data.js`](web/data.js)
+Embedded bilingual dataset (EN translations for all 288 claims): [`web/data.js`](web/data.js)
 
 ---
 
@@ -315,7 +315,7 @@ Embedded bilingual dataset (EN translations for all 287 claims): [`web/data.js`]
 @dataset{addata2026,
   title     = {DOOH \& OOH Advertising Research Dataset},
   year      = {2026},
-  note      = {287 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
+  note      = {288 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
   url       = {https://github.com/papamekz/addata}
 }
 ```

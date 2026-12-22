@@ -1,6 +1,6 @@
 # DOOH & OOH Advertising Research Dataset
 
-This repository contains 287 machine-readable research claims
+This repository contains 288 machine-readable research claims
 on Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 Sources are independent unless explicitly flagged as source-critique records in
 `data/verification.json`.

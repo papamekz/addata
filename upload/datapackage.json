@@ -1,8 +1,8 @@
 {
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
-  "description": "287 machine-readable claims documenting evidence-based risks of Out-of-Home and Digital Out-of-Home advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, governance, culture, and equity. Bilingual DE/EN. Sources are independent unless explicitly flagged as source-critique records.",
-  "version": "1.4.0",
+  "description": "288 machine-readable claims documenting evidence-based risks of Out-of-Home and Digital Out-of-Home advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, governance, culture, and equity. Bilingual DE/EN. Sources are independent unless explicitly flagged as source-critique records.",
+  "version": "1.4.1",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -32,7 +32,7 @@
     {
       "name": "claims-index",
       "title": "All Claims — Master Index",
-      "description": "Machine-readable index of all 287 claims with metadata (id, title, category, impact_score, year, source_type, file path).",
+      "description": "Machine-readable index of all 288 claims with metadata (id, title, category, impact_score, year, source_type, file path).",
       "path": "data/index.json",
       "mediatype": "application/json",
       "schema": {
@@ -51,7 +51,7 @@
     {
       "name": "bilingual-embedded-dataset",
       "title": "Embedded Bilingual Dataset (DE+EN)",
-      "description": "Full dataset with German and English content for all 287 claims, embedded as JavaScript constant for direct browser use.",
+      "description": "Full dataset with German and English content for all 288 claims, embedded as JavaScript constant for direct browser use.",
       "path": "web/data.js",
       "mediatype": "application/javascript"
     },
@@ -79,7 +79,7 @@
   "categories": {
     "regulation": { "count": 71, "description": "Bans, court rulings, EU directives, greenwashing law" },
     "health": { "count": 28, "description": "Food marketing, gambling, alcohol, HFSS bans" },
-    "politics": { "count": 34, "description": "Lobbying, market concentration, PPP contracts" },
+    "politics": { "count": 35, "description": "Lobbying, market concentration, PPP contracts" },
     "environment": { "count": 25, "description": "CO2, light pollution, biodiversity, e-waste" },
     "resources": { "count": 21, "description": "Energy consumption, materials, hardware lifecycle" },
     "psychology": { "count": 14, "description": "Cognitive impact, body image, behavioral influence" },

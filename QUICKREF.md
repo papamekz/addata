@@ -25,7 +25,7 @@ context, not empirical evidence.
 | Category | Claims | Use for |
 |---|---:|---|
 | `regulation` | 71 | bans, court rulings, greenwashing law, advertising restrictions |
-| `politics` | 34 | corruption, contract opacity, lobbying, market power |
+| `politics` | 35 | corruption, contract opacity, lobbying, market power |
 | `health` | 28 | food, alcohol, gambling, body image, child protection |
 | `environment` | 25 | light pollution, emissions, e-waste, biodiversity |
 | `resources` | 21 | electricity, materials, screen lifecycle, PVC |
@@ -44,7 +44,7 @@ context, not empirical evidence.
 |---|---|---|
 | EU regulatory exposure | `reg-035`, `reg-045`, `reg-032`, `reg-034`, `reg-026`, `reg-027`, `reg-028` | `node scripts/query.js --category regulation --min-impact 9` |
 | Greenwashing / ESG claims | `reg-026`, `reg-031`, `reg-037`, `reg-038`, `reg-040`, `env-015` | `node scripts/query.js --keyword greenwashing --min-impact 8` |
-| Operator governance and corruption | `pol-024`, `pol-021`, `pol-018`, `pol-009`, `reg-023`, `pol-011` | `node scripts/query.js --category politics --min-impact 9` |
+| Operator governance and corruption | `pol-024`, `pol-021`, `pol-018`, `pol-009`, `reg-023`, `pol-034` | `node scripts/query.js --category politics --min-impact 9` |
 | Child and public health | `health-014`, `health-009`, `health-016`, `health-005`, `health-013`, `equity-001` | `node scripts/query.js --category health --min-impact 9` |
 | Biometric / privacy risk | `priv-006`, `priv-009`, `priv-008`, `priv-003`, `priv-001` | `node scripts/query.js --category privacy --min-impact 9` |
 | Traffic and structural safety | `safety-010`, `safety-008`, `safety-001`, `safety-007`, `safety-009` | `node scripts/query.js --category safety --min-impact 8` |

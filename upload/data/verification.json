@@ -90,10 +90,10 @@
       "note": "Source changed from secondary NGO/press coverage to Vernier/Federal Supreme Court summary. Removed overbroad claims that the precedent automatically applies to all Swiss municipalities or that Zurich/Bern had already followed."
     },
     "reg-022": {
-      "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.duh.de/presse/pressemitteilungen/pressemitteilung/erfolgreiche-klimaklage-der-deutschen-umwelthilfe-gegen-shell-landgericht-hamburg-untersagt-irrefueh/",
-      "note": "Claim supported by DUH press release and independent trade coverage, but source is not the court judgment itself. Wording tightened from broad 'OOH greenwashing banned' to fossil-fuel climate-neutrality claims being legally attackable."
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "DUH, GÖRG, Climate Case Chart (search text)",
+      "note": "Urteil vom 09.08.2024 (315 O 108/22) durch zwei weitere Quellen bestätigt; doppelte Quellen-URL entfernt. Urteil erster Instanz, Rechtskraft nicht geprüft."
     },
     "reg-023": {
       "status": "verified",
@@ -187,10 +187,10 @@
       "note": "Industry source with independent=false. Retain only as an industry self-admission/source-critique claim, not as independent LCA evidence."
     },
     "pol-012": {
-      "status": "source_critique",
-      "checked": "2026-05-02",
-      "source_checked": "https://muddywatersresearch.com/research/sax/mw-is-short-stroeer/",
-      "note": "Commercial short-seller research with independent=false and documented conflict. Retain only as an allegation/market-event claim with careful hedging."
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Börsen-Zeitung (search text)",
+      "note": "Unbelegte Schlussfolgerung gestrichen, Ströer vermeide „systematisch“ Kontrolle. Eigeninteresse des Leerverkäufers und offener Ausgang ergänzt."
     },
     "pol-016": {
       "status": "source_critique",
@@ -498,6 +498,60 @@
       "checked": "2026-12-22",
       "source_checked": "https://invidis.de/2022/07/stroeer-vorbildliche-transparenz-bei-nachhaltigkeit/",
       "note": "Operator self-report. Used because the company documents its own consumption; not independently verified."
+    },
+    "pol-011": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "HORIZONT, Senatsdrucksache 18/7234 (search text)",
+      "note": "Alter Text drehte den Geldfluss um (Garantie an die Konzerne). In SKILL.md stand zudem fälschlich, es gebe keine öffentliche Ausschreibungsdokumentation."
+    },
+    "pol-008": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Hauptausschuss 18/1224 C, berlin.de, taz, JCDecaux (search text)",
+      "note": "Betrag als Prognose gekennzeichnet, Gegenkosten für Toiletten ergänzt. Die Angaben 272 Mio. Euro und 18,5 % entfernt, weil sie nicht bestätigt werden konnten."
+    },
+    "pol-014": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Drs. 19/26135, JCDecaux, Tagesspiegel (search text)",
+      "note": "Falsche Deutung der 103 Mio. Euro berichtigt; „ohne Ausschreibung verlängert“ gestrichen (2018 wurde ausgeschrieben). Das Urteil selbst liegt nur in der Darstellung des Klägers vor."
+    },
+    "pol-015": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Stadtplanungsamt Frankfurt, HORIZONT (search text)",
+      "note": "„1/13 des Marktpreises“ und „erschleichen“ gestrichen; Einwohnerzahl und Neuvergabe ergänzt. Frankfurter Betrag nur aus der W&V-Quelle bekannt."
+    },
+    "pol-010": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Einzige Quelle ist der Blog freiheitsfoo.de; amtliche Zahlen der Stadt Hannover fehlen."
+    },
+    "reg-020": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": "JCDecaux, HORIZONT (search text)",
+      "note": "Wörtliches Zitat nicht auffindbar, entfernt. Tagesspiegel-Interview muss im Original geprüft werden."
+    },
+    "reg-037": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Mi3/JCDecaux, GÖRG (search text)",
+      "note": "Urteil und Verra-Recherche getrennt: Der BGH urteilte nicht über Verra-Zertifikate. Unternehmensbegründung von JCDecaux richtig wiedergegeben."
+    },
+    "reg-039": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "PBS SoCal, LAist, Streetsblog (search text)",
+      "note": "Mitverantwortung der Stadt (Prüfbericht 2012) fehlte und wurde ergänzt; „systematisch nicht eingehalten“ gestrichen."
+    },
+    "priv-006": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Big Brother Watch, VICE, Computing (search text)",
+      "note": "Konkrete Befunde und Gegenpositionen der Firmen ergänzt; Wichtigkeit von 10 auf 7 gesenkt."
     }
   }
 }

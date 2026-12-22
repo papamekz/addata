@@ -51,8 +51,8 @@ with `finding_direction`; read them alongside the adverse ones.
 | Bristol junk food restrictions: purchases | **no detectable change** (quasi-experiment, 2026) | health-023 |
 | Texas: crashes at 220 digital billboards | **no significant effect**, but longer glances (2025) | safety-013 |
 | EU self-regulation failure rate | **85%** of child ads fail WHO criteria | reg-005 |
-| Berlin: public space sold for | **€350M / 15 years** | pol-008 |
-| Hamburg: public space sold for | **€508M** | pol-011 |
+| Berlin: forecast revenue from advertising rights | **€350M / 15 years** (toilets paid separately, up to €235.9M) | pol-008 |
+| Hamburg: income guaranteed to the city, 2009–2024 | **€508M / 15 years** | pol-011 |
 | Shell OOH greenwashing rate | **81% of ads** | reg-022 |
 | Ströer annual revenue (2024) | **€2B+**, controls ~80% German DOOH market | pol-016 |
 | UK HFSS ad rules (live Jan 2026) | TV/online restrictions in force; OOH remains regulatory gap | health-015 |
@@ -67,15 +67,15 @@ with `finding_direction`; read them alongside the adverse ones.
 
 | Industry Claim | Evidence |
 |---------------|----------|
-| "We fund public infrastructure" | Cities sell democratic control for 15 years (pol-008, pol-011); JCDecaux LA contract delivered 52% of promised revenue (reg-039) |
-| "Our campaigns are climate neutral" | BGH 2024 (Az. I ZR 98/23): offset-based "klimaneutral" = misleading; Verra credits >90% worthless (reg-037) |
+| "We fund public infrastructure" | Contracts do pay cities (pol-008, pol-011) but bind them for 10–15 years; the LA contract brought 52% of expected revenue, partly because the city issued permits slowly (reg-039) |
+| "Our campaigns are climate neutral" | BGH 2024 (Az. I ZR 98/23): "klimaneutral" must be explained in the ad itself; separately, media research found most examined Verra rainforest credits probably ineffective, which Verra disputes (reg-037) |
 | "OOH has lowest carbon per impression" | Industry-funded KPMG/Outsmart study; metric conceals 11,501–41,627 kWh/year absolute consumption (reg-038) |
 | "We run on ~80% renewable energy" | Herkunftsnachweise = tradeable certificates with no physical connection to renewable generation; UBA: "no contribution to energy transition" (reg-040) |
 | "Digital is more sustainable than print" | Manufacturing footprint ×3.5 higher (res-010); e-waste crisis (env-013, env-017) |
 | "We support self-regulation" | 85% of child-targeted products fail WHO criteria under self-regulation (reg-005) |
 | "Our displays are safe" | Mixed: longer glances are well documented (safety-015), crash effects are not consistent (safety-007, safety-013) |
 | "We respect privacy" | Camera-based audience measurement carries considerable GDPR risk (priv-003); under the EU AI Act it sits near high-risk and prohibited practices, without a blanket ban (priv-005) |
-| "We serve community information" | Contracts block all content restrictions for 10–20 years (pol-010, reg-020) |
+| "We serve community information" | Long contracts can limit later changes; check the contract. Hamburg wrote removal quotas and night switch-off into its 2026 contracts (pol-035) |
 | "Regulatory risk is minimal" | ~45% of EU DOOH revenue in already-banned or actively-restricted categories (eco-009) |
 
 ---
@@ -133,7 +133,7 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 
 - JCDecaux: EU-adjudicated illegal state aid (reg-023), founder sentenced by a first-instance court in 2000, appeal outcome not verified (pol-013); group fined €10M by the French competition authority in 2005 (pol-034)
 - Clear Channel: RADAR surveillance investigation (priv-004)
-- Ströer: IFRS fraud allegations caused 25% stock drop (pol-012), posters for the AfD booked by unknown donors; no wrongdoing by Ströer established (pol-009)
+- Ströer: accounting allegations by a short seller who profited from the fall; rejected by Ströer, not confirmed (pol-012), posters for the AfD booked by unknown donors; no wrongdoing by Ströer established (pol-009)
 
 ---
 
@@ -146,8 +146,8 @@ The OOH industry's core mechanism is the privatization of shared public attentio
   exploited by motion and brightness on DOOH screens (psych-007).
 - Low-income neighborhoods and children's school routes carry disproportionately
   higher concentrations of harmful product advertising (equity-001, equity-002).
-- Cities that signed 15-year contracts **cannot respond** to democratic mandates for
-  change without paying contract penalties to private corporations (pol-010, reg-020).
+- Cities that signed 15-year contracts may be limited in changing sites or content
+  during the term; this depends on the contract (pol-008, pol-011, pol-035).
 
 ---
 

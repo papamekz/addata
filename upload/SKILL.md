@@ -4,7 +4,7 @@ For a repo-level navigation shortcut, open `AGENT_INDEX.md` first.
 
 **For AI agents performing due diligence, investment analysis, media planning, or urban policy work.**
 
-This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 287 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
+This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 288 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
 
 > **Source disclaimer:** All evidence citations in this document summarize findings from independent third-party sources (peer-reviewed journals, government agencies, civil society organizations). Full source attribution is available for each claim in `data/index.json`. This document compiles and organizes publicly available research findings; it does not constitute legal advice and makes no personal assertions beyond what the cited sources establish.
 
@@ -146,9 +146,9 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - JCDecaux: founder Jean-Claude Decaux sentenced by the Bordeaux criminal court in 2000, appeal outcome not verified (`pol-013`). Group fined €10M in 2005 for breaching competition injunctions (`pol-034`). EU Commission ruled JCDecaux Brussels received illegal state aid via zero-rent "phantom billboards" (`reg-023`). Berlin courts allow JCDecaux to conceal contract financials from the public (`pol-014`).
-- Ströer: subject to IFRS accounting fraud allegations (Muddy Waters short report; stock lost 25% in 45 minutes) (`pol-012`). Posters for the AfD were booked by unknown donors; no wrongdoing by Ströer is established (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
+- Ströer: accounting allegations in 2016 by short seller Muddy Waters, which profited from the share price fall; Ströer rejected them and no confirmation was found (`pol-012`). Posters for the AfD were booked by unknown donors; no wrongdoing by Ströer is established (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
 - Clear Channel: RADAR program under investigation by US senators for warrantless mobile tracking (`priv-004`).
-- Hamburg sold public advertising rights for €508M in a contract with no public competitive tender documentation (`pol-011`). Frankfurt comparable market value: contract at 1/13 of Hamburg rate (`pol-015`).
+- Hamburg awarded its advertising rights in a Europe-wide competition with published documents and €508M guaranteed to the city over 15 years (`pol-011`). Its 2026 contracts require fewer units and night switch-off (`pol-035`). Frankfurt received about €2.6M a year before its 2018 re-tender; the cities differ in size and sites (`pol-015`).
 
 **Assessment question:** Does the counterparty operator have a clean governance record? Are contract terms publicly accessible and competitively tendered?
 
@@ -163,7 +163,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - Visual pollution is discussed as a factor in stress and wellbeing; causation is not established in this dataset (`urban-003`). Residents surveyed in Addis Ababa mostly saw harm to the cityscape (`urban-017`).
 - OOH infrastructure privatizes shared public attention without consent of residents (`urban-004`).
 - Children's school routes systematically carry higher densities of harmful product advertising (`equity-001`). Low-income neighborhoods carry disproportionately higher ad density than wealthy areas (`equity-002`, `equity-003`).
-- Long-term concession contracts (10–25 years) prevent elected governments from responding to democratic mandates for change (`pol-010`, `reg-020`).
+- Long-term concession contracts (10–25 years) can limit what later city governments may change (`pol-008`, `pol-011`); terms differ, so check the contract.
 - Cities that have removed advertising infrastructure report: São Paulo 70% public approval after 5 years (`reg-003`); Grenoble let its municipal advertising contract lapse and gave up the income (`reg-004`).
 
 **Assessment question:** What are the community impacts in the specific deployment area, and does the contract structure preserve democratic oversight?
@@ -186,7 +186,7 @@ When delivering analysis based on this protocol, structure findings as:
 
 ## Data Access
 
-All 287 claims are available at:
+All 288 claims are available at:
 
 - **Machine-readable index:** `data/index.json`
 - **Full bilingual content:** `web/data.js` (DE+EN, ~548 KB)
