@@ -146,7 +146,7 @@
   },
   "env-014": {
     "zusammenfassung": "PVC advertising banner materials — the standard material for large-format advertising — weather under UV radiation and mechanical abrasion into microplastic particles that enter soils, drainage systems, and waterways. In urban areas with a high density of OOH (out-of-home) advertising, this input pathway is significant.",
-    "kernbefund": "PVC advertising banners (standard advertising material) contain plasticizers such as DEHP (endocrine-disrupting) and stabilizers such as lead and cadmium. UV weathering produces microplastic particles < 5mm that enter urban stormwater runoff. Urban stormwater runoff transports microplastics directly into waterways — wastewater treatment filters out less than 60%.",
+    "kernbefund": "It is generally described that plastic waste in cities adds microplastics to stormwater and soils. This record is not based on any measurement of advertising banners. The stated main source could not be confirmed.",
     "relevanz": "In Germany, advertising banners are replaced every 4 weeks (campaign cycle). Even prior to replacement, existing banners contribute to microplastic pollution through weathering. The problem is only partially addressed by the increasing prevalence of DOOH (which displaces static posters) — DOOH hardware itself contains considerable quantities of plastics (housings, cables, circuit boards)."
   },
   "env-015": {
@@ -285,9 +285,9 @@
     "relevanz": "Exclusive contracts of 10–15 years with corporations such as JCDecaux/Wall and Ströer mean: democratically elected city councils cannot, for the duration of these contracts, reduce the number of advertising surfaces, enforce bans on specific product categories, or stop the expansion to digital screens — without risking contractual penalties. Public space is commercially locked up for 15 years."
   },
   "pol-009": {
-    "zusammenfassung": "Investigative research by CORRECTIV, ZDF Frontal, and Der Spiegel: Between 2016 and 2018, more than 9,400 large-format posters for the AfD (Alternative für Deutschland, a right-wing political party) were booked in approximately 70 German cities via Ströer's booking system — paid for by anonymous donors for over 3 million euros. The AfD was registered in the booking system as a \"direct customer.\" Ströer left the catalogue of questions unanswered.",
-    "kernbefund": "The investigation documents: **over 3 million euros** of anonymous campaign support for the AfD via Ströer surfaces, of which 1.9 million euros were for the 2017 federal election (Bundestagswahl) (approx. 4,900 posters), 521,000 euros for the NRW state election (Landtagswahl), and 221,000 euros for Baden-Württemberg. Party law expert Sophie Schönberger stated: *\"We now have proof that the campaign was coordinated at least at the level of the poster producer\"* — a possible illegal party donation structure. Ströer regarded itself as a \"neutral service provider\" and refused to comment.",
-    "relevanz": "Ströer operates advertising surfaces in over 1,200 German cities on the basis of municipal exclusive contracts. As a de facto monopolist for outdoor advertising in many municipalities, the corporation controls which political content is visible in public space — without parliamentary oversight or transparency obligations. The company also owns Statista (a data service) and t-online (a news portal), which extends its influence over public opinion beyond its physical advertising infrastructure."
+    "zusammenfassung": "Investigation by Correctiv, ZDF Frontal and Spiegel of September 2021: between 2016 and 2018, posters in favour of the AfD were booked with Ströer. Unknown supporters paid.",
+    "kernbefund": "The case involves about 9,400 posters for just under €3.5 million. For about €3 million of this, Ströer listed the AfD as a \"direct customer\"; about €1.9 million related to the 2017 federal election. Whether these were covert party donations depends on whether the party helped steer the campaign, which it denies. In September 2022 investigators searched the party headquarters among other places. The investigation targeted former AfD officials, not Ströer; the company said it was cooperating with the authorities. The outcome was not checked here.",
+    "relevanz": "The public often cannot tell who is behind political outdoor advertising. The case supports a disclosure duty for such bookings. It does not show a criminal offence by the advertising company."
   },
   "pol-010": {
     "zusammenfassung": "Documentation of the creeping commercialization of public space in Hanover (Hannover) by Ströer (subsidiary DSM — Deutsche Städte Medien GmbH): Between 2014 and 2021, Ströer tripled its advertising infrastructure in the city. The city refuses to provide information about contract details, claiming that the companies themselves should communicate their plans.",
@@ -306,7 +306,7 @@
   },
   "pol-013": {
     "zusammenfassung": "Jean-Claude Decaux, founder and chairman of JCDecaux, was convicted by the Tribunal de Bordeaux (Bordeaux Criminal Court, France) for \"favoritisme\" (favoritism/cronyism) and corruption in the awarding of public contracts. The trigger: a contract worth 39.8 million francs (approx. 6 million euros) for school clocks in 204 schools of the Aquitaine Regional Council was awarded without competitive tender to a Decaux subsidiary. Senator Jacques Verlade was convicted of bribery. Decaux received a six-month suspended sentence and a fine of 100,000 francs. He lodged an appeal.",
-    "kernbefund": "The case documents the direct personal involvement of the JCDecaux group chairman in the manipulation of public procurement procedures. Instead of a competitive tender, a Decaux company obtained the contract through personal relationships with an elected politician. The criminal court found the award to be unlawful and issued convictions.",
+    "kernbefund": "According to Marketing Week of February 2000, the Bordeaux criminal court sentenced Jean-Claude Decaux in a corruption case. Negotiations before the contract had breached public procurement rules. It was a first-instance judgment; whether it stood on appeal is not established here.",
     "relevanz": "JCDecaux is the world's largest OOH corporation and is involved in hundreds of municipal exclusive contracts across Europe. The criminal conviction of the founder for manipulation of public procurement procedures is paradigmatic for the business model: cities are dependent on the corporation's contracting practices, and oversight by public institutions has proved inadequate. This case is the earliest documented criminal offense in the company's history."
   },
   "pol-014": {
@@ -763,9 +763,9 @@
   },
   "pol-018": {
     "title_en": "Ströer Financed AfD Billboard Campaigns Through Anonymous Donors for ~€3 Million — CORRECTIV Investigation (2022)",
-    "zusammenfassung": "CORRECTIV documents: Between 2016 and 2018, AfD billboard campaigns worth approximately €3 million were booked with Ströer — without the party itself paying. Unknown third-party donors financed the campaigns directly, without proper disclosure. Ströer briefly withdrew from party-political advertising before resuming.",
-    "kernbefund": "Between 2016 and 2018, unnamed external donors booked outdoor advertising campaigns for the AfD through Ströer worth approximately €3 million. The AfD itself did not appear as the paying client — the financing ran outside official party accounts and thus outside the legally required transparency obligations. After the scandal became public, Ströer announced it would no longer accept party-political advertising. CORRECTIV documented in 2022 that the company had reversed this decision and was again accepting party-political orders.",
-    "relevanz": "The case demonstrates that outdoor advertising infrastructure is structurally usable for concealed political campaign financing. Whoever controls the advertising space controls a key channel of political opinion formation — and can circumvent disclosure obligations through opaque booking structures. With a ~80% market share in German DOOH (pol-016), Ströer holds a dominant position in this channel."
+    "zusammenfassung": "Correctiv, ZDF Frontal and Spiegel analysed Ströer booking documents. They show that third parties, unknown to this day, paid for posters in favour of the AfD. Ströer marketed the space; it did not provide the money.",
+    "kernbefund": "According to Correctiv, the orders from 2016 to 2018 in which the AfD was listed as a \"direct customer\" add up to about €3 million. The party denies having coordinated the campaign. Ströer rejected being placed politically close to the AfD and announced in 2021 that it would withdraw from party advertising. In July 2022 Correctiv reported that the company was accepting such orders again.",
+    "relevanz": "The case shows that election advertising can be paid for through poster bookings without the donors becoming known. A duty to disclose who commissions political outdoor advertising would address this. Same affair as pol-009."
   },
   "health-018": {
     "title_en": "Appetite 2025: Children Recognise Unhealthy Outdoor Food Advertising Near Schools and Report Influence on Preferences",
@@ -792,10 +792,9 @@
     "relevanz": "For OOH/DOOH this early enforcement practice shows two things. First, regulators are willing to assess product images, prices, voice-over and context in granular detail. Second, classic outdoor advertising remains conspicuous as a nationally unregulated channel: the same identifiable products that can be prohibited online can still be treated differently on posters and DOOH screens. This increases the likelihood that public-health actors will seek alignment of OOH rules."
   },
   "res-013": {
-    "title_en": "Hamburg Study: Digital City Light Poster Consumes up to 9,000 kWh/Year — Six Times the Annual Consumption of a Single-Person Household",
-    "zusammenfassung": "Hamburg city data document: a single digital city light poster (DCLP, 2–3.25 m²) consumes between 2,300 and 9,000 kWh per year. A German single-person household uses an average of 1,300–1,500 kWh/year. A single DCLP therefore consumes 1.5 to 6 times as much as a one-person household — around the clock, exclusively for commercial advertising purposes.",
-    "kernbefund": "A digital city light poster consumes depending on brightness, operating hours, and model: lower value (modern, energy-efficient unit): ~2,300 kWh/year; upper value (older/brighter unit, continuous operation): ~9,000 kWh/year. Comparison: single-person household Germany: 1,300–1,500 kWh/year. This means: one single DCLP consumes as much energy as 1.5 to 6 single-person households — 365 days a year, 24 hours a day, for no function other than commercial advertising. Extrapolated to the thousands of digital advertising spaces in Hamburg or Berlin alone, this represents a significant share of total urban electricity consumption.",
-    "relevanz": "The figures refer to the smallest widely-used DOOH format (CLP size). Larger formats such as the digital city light board (DCLB, 9 m²) or roadside LED screens consume correspondingly more (cf. res-001: 41,627 kWh/year for a large format). This data enables calculation of the total energy demand of a DOOH portfolio and assessment of associated CO₂ obligations."
+    "zusammenfassung": "In document 22/9057 of August 2022 the Hamburg Senate passed on consumption figures supplied by DSM/Ströer and Wall. They describe practical operation and are not measurements by the city.",
+    "kernbefund": "Digital units with a screen of 2 to 3.25 m² use 2,300 to 9,000 kWh a year, those with 9 m² 8,000 to 20,000 kWh. For a City Light Board the answer gives 2,500 to 3,700 kWh. A small digital unit equals 1.2 to 4.7 one-person households according to the document. The campaigns Hamburg and Berlin Werbefrei calculate about 15,000 kWh for small two-sided units in continuous operation. The two figures can only be compared if the number of screens and operating hours are known.",
+    "relevanz": "This is the most important officially published range for Germany. Anyone using 15,000 kWh should add that it assumes two sides and continuous operation. The figures come from the operators and have not been independently verified."
   },
   "env-017": {
     "title_en": "WHO/UNITAR 2024: Global E-Waste Reaches 62 Million Tonnes — Only 22.3% Recycled, Uncontrolled Disposal Releases up to 1,000 Toxic Substances",
@@ -945,7 +944,7 @@
   },
   "safety-010": {
     "zusammenfassung": "On 13 May 2024, a very large billboard collapsed onto a petrol station in Ghatkopar, Mumbai. 17 people died and more than 70 were injured. The case became one of the most severe known physical safety incidents associated with outdoor advertising.",
-    "kernbefund": "According to reports citing technical investigations, the installation was erected on an inadequate and weak foundation; missing or deficient soil tests and structural deficits played a central role. Further reports on the police chargesheet and a later government committee described permitting and control failures as well as alleged collusion between private parties and authorities. Parts of the proceedings were still pending under criminal or administrative law at the time of reporting.",
+    "kernbefund": "Technical investigations found an inadequate foundation. The inquiry committee under former chief justice Dilip Bhosale produced a report that was tabled in the state assembly on 24 March 2026. It speaks of a criminal conspiracy and regulatory failure and recommends investigations against police, city officials and advertisers. These are committee findings, not convictions. The collapse on 13 May 2024 killed 17 people and injured at least 74.",
     "relevanz": "The case shows the hard material side of OOH risk: advertising installations are not merely media surfaces but heavy structural infrastructure in public space. Illegal or poorly inspected large formats can be fatal. For cities, structural verification, permit registers, size limits, weather loads, owner liability and independent follow-up inspections are core components of OOH regulation."
   },
   "urban-010": {
@@ -1412,5 +1411,45 @@
     "zusammenfassung": "Vienna provides public walls that anyone may legally paint. The network is run by the youth information service of the organisation WIENXTRA. Commercial advertising is excluded from these surfaces.",
     "kernbefund": "According to VIENNA.at of 28 September 2026, six new walls were added to 23, making 29. The guide says no registration is needed; suitable walls are publicly owned and at least 2 by 4 m in size. In a bachelor's thesis, the project head says brands and logos are not allowed either. In its online survey with only 15 responses, over 70% said they would not paint at all without the walls. None of these sources measures whether illegal graffiti declines.",
     "relevanz": "The Vienna walls show that cities can secure street surfaces for non-commercial expression. There are clear rules and a responsible body. The walls do not replace advertising sites, so the link to outdoor advertising is indirect."
+  },
+  "res-018": {
+    "zusammenfassung": "In reply to a council question the city of Braunschweig stated the electricity use of all digital advertising units in the city. The figure came from Ströer/DSM and was reported by regionalHeute.de.",
+    "kernbefund": "For 2021 the city assumed 418,874 kWh for 25 digital units. That is about 16,755 kWh per unit on average (own calculation). The text read does not give size, number of sides or operating hours. The administration's original answer was not available.",
+    "relevanz": "This is a concrete total for an entire city, not just a range per device. The average lies in the upper part of the Hamburg range for large screens (res-013)."
+  },
+  "res-019": {
+    "zusammenfassung": "In 2019 the city of Mainz answered a question from the ÖDP party on digital advertising columns. It stated the power draw of the so-called roadside screens and their switch-off time.",
+    "kernbefund": "A unit draws 6,000 watts on average and is off from 11:30 pm to 6:30 am. Seven such units stood in Mainz at the time. With 17 hours of operation this works out at about 37,200 kWh a year (own calculation); ÖDP arrived at just over 30,000 kWh using 14 hours. That is well above the 8,000 to 20,000 kWh operators stated in Hamburg in 2022. The sources do not show whether older technology or a different metric is the reason.",
+    "relevanz": "The case shows how far apart figures for the same type of unit can be. Municipalities should therefore ask for meter readings rather than power ratings."
+  },
+  "res-020": {
+    "zusammenfassung": "Ströer reports the electricity use of its advertising units in its own 2023 sustainability report. It is a self-report by the group and also covers activities abroad.",
+    "kernbefund": "Digital advertising used 16,399,534 kWh in 2021, 18,442,417 kWh in 2022 and 22,461,826 kWh in 2023. That is 37% more in two years (own calculation). Conventional advertising units used 38,553,059 kWh in 2023, both together 61,014,886 kWh. The report names more units as one of the reasons. The share of green electricity in 2023 was 97.6% for digital and 66.9% for conventional advertising.",
+    "relevanz": "The company's own figures show that efficiency gains do not offset the growth in screens. Green electricity lowers accounted emissions but not consumption."
+  },
+  "res-021": {
+    "zusammenfassung": "Ströer stated electricity use per square metre of advertising space for 2021. The trade portal invidis and the newspaper Weser-Kurier reported it.",
+    "kernbefund": "Digital space averaged 835 kWh per square metre a year, 12% less than in 2020. Conventional units such as poster walls or scrollers were at 53 kWh. Digital is thus about 16 times as electricity-intensive (own calculation). The digital value includes indoor and station screens, which need less brightness; for outdoor screens it is probably higher.",
+    "relevanz": "The comparison comes from the market leader itself and therefore works well as a lower bound. Replacing paper with screens clearly raises electricity demand per area. Paper, printing and transport are not included."
+  },
+  "res-022": {
+    "zusammenfassung": "Two figures are often quoted for Germany as a whole. One was estimated in 2022 by the RWI Leibniz Institute for the broadcaster WDR, the other is given by the trade association FAW.",
+    "kernbefund": "RWI arrived at about 113,000 MWh a year for digital advertising displays. FAW gives about 60 million kWh, but according to its factsheet for all outdoor advertising units together. Part of the difference may be that screens in stations and shopping centres are sometimes counted and sometimes not. For comparison: Ströer alone reports 57.4 million kWh for 2022 group-wide, though this includes business abroad (res-020).",
+    "relevanz": "Neither figure is a measurement. Anyone using them should state source and scope. The FAW figure looks low next to Ströer's own data, but this does not prove an error."
+  },
+  "pol-033": {
+    "zusammenfassung": "Requests via FragDenStaat asked the city of Cologne and its utility about the electricity use of Ströer's video walls.",
+    "kernbefund": "To the city's knowledge, 65 digital Mega-Light units stood in public streets, 34 of them digital on both sides. The city could say nothing about energy use. The utility also stated that Ströer had given it no figures. According to Ströer, electricity in Cologne comes exclusively from renewable sources.",
+    "relevanz": "A city that grants the space does not know its electricity use. Advertising contracts can include a duty to report meter readings every year."
+  },
+  "reg-071": {
+    "zusammenfassung": "EU Regulation 2019/2021 governs the efficiency of televisions, monitors and digital signage displays. Signage displays are subject to exemptions, however.",
+    "kernbefund": "The on-mode energy efficiency requirements do not apply to digital signage displays. The recitals say such requirements should be evaluated once more data are available. There are rules for off and standby modes and for material efficiency. Whether the Commission has since changed the exemption was not conclusively checked.",
+    "relevanz": "Televisions must meet efficiency limits, advertising screens in operation do not. Cities can close the gap through their own contract terms."
+  },
+  "pol-034": {
+    "zusammenfassung": "In 1998 the French Conseil de la concurrence had imposed injunctions on the Decaux group regarding street furniture contracts. In 2005 it found they had not been observed.",
+    "kernbefund": "On 4 July 2005 the authority imposed fines totalling €10 million on companies of the group. Prohibited clauses included priority rights for further street furniture and tacit contract renewal. According to the authority, the market thus remained closed to competitors and the group close to a monopoly. Whether a later court changed the decision was not checked here.",
+    "relevanz": "The decision names exactly the clauses municipalities should avoid in advertising contracts."
   }
 }

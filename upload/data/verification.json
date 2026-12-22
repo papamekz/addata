@@ -96,16 +96,16 @@
       "note": "Claim supported by DUH press release and independent trade coverage, but source is not the court judgment itself. Wording tightened from broad 'OOH greenwashing banned' to fossil-fuel climate-neutrality claims being legally attackable."
     },
     "reg-023": {
-      "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0710",
-      "note": "Updated from 2015 Commission investigation press release to final CJEU appeal judgment C-710/22 P. Wording tightened to concrete EU state-aid recovery risk, avoiding broad corruption/systematic-use assertions."
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.bailii.org/eu/cases/EUECJ/2024/C71022P.html",
+      "note": "Court of Justice judgment of 26 September 2024 (C-710/22 P) confirmed; the case is final."
     },
     "env-016": {
       "status": "corrected",
-      "checked": "2026-05-02",
+      "checked": "2026-12-22",
       "source_checked": "https://www.adzine.de/2022/09/energiesparverordnung-trifft-auf-unverstaendnis-bei-den-aussenwerbern/",
-      "note": "Previous wording incorrectly said the German government confirmed 113,000 MWh/year. The shutdown duty is government-backed via EnSikuMaV; the 113,000 MWh figure is an industry self-report and is now labelled accordingly."
+      "note": "The shutdown duty is backed by EnSikuMaV. The figure of 113,000 MWh a year is an estimate by the RWI institute for WDR, not an industry self-report as previously noted; the trade association FAW states 60 million kWh for all outdoor advertising. See res-022."
     },
     "env-001": {
       "status": "corrected",
@@ -432,6 +432,72 @@
       "checked": "2026-12-22",
       "source_checked": null,
       "note": "The primary source is only a homepage or section page; no document is identified. The link is a section page. The number in the title ('hundreds a year') appears nowhere in the claim's own text."
+    },
+    "pol-018": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://correctiv.org/?p=119666",
+      "note": "Serious correction: the previous title said Ströer financed the campaigns. The source says unknown third parties paid and Ströer marketed the space."
+    },
+    "pol-009": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/",
+      "note": "Previous title called the donations illegal and said the company refused information. Reporting supports suspected covert donations by unknown donors; no conviction was found and Ströer responded in general terms."
+    },
+    "pol-013": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.marketingweek.com/2000/02/03/decaux-sentenced-in-corruption-scandal-2/",
+      "note": "Primary source changed from a letters file of the city of Palo Alto to the original article. Only part of the article text was seen. Appeal outcome unknown: do not call the conviction final."
+    },
+    "env-014": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The cited DOI 10.1007/s10311-016-0569-z could not be matched to the stated title in a search. No banner-specific measurement is cited. Do not use as evidence until the source is resolved."
+    },
+    "pol-020": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.novinky.cz/clanek/ekonomika-firma-jcdecaux-pravomocne-odsouzena-za-manipulaci-s-verejnou-zakazkou-40372267",
+      "note": "Final conviction on appeal (Prague Municipal Court, September 2021) confirmed by a second report: 50,000 CZK each; first instance had set 300,000 CZK for the company."
+    },
+    "pol-024": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.sec.gov/news/press-release/2023-206",
+      "note": "Confirmed by SEC press release 2023-206. Settlement on a neither-admit-nor-deny basis; the conduct concerned the former subsidiary Clear Media."
+    },
+    "priv-009": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "https://oipc.bc.ca/investigation-reports/3480",
+      "note": "Confirmed by the joint investigation of three Canadian authorities. The 5 million items are numerical face representations; the company expressly disagreed with the findings and removed the cameras."
+    },
+    "safety-010": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.freepressjournal.in/mumbai/ghatkopar-hoarding-collapse-was-criminal-conspiracy-regulatory-failure-inquiry-committee-recommends-firs-against-police-bmc-officials",
+      "note": "Updated: the inquiry committee report tabled in March 2026 speaks of a criminal conspiracy and recommends prosecutions. These are findings of a committee, not convictions."
+    },
+    "res-013": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.buergerschaft-hh.de/parldok/dokument/80770/genehmigung_fuer_beleuchtete_rotierende_und_vor_allem_fuer_digitale_werbetraeger_monitore_im_oeffentlichen_raum.pdf",
+      "note": "Primary source changed from a press report to the Hamburg parliamentary document. Figures are operator data passed on by the Senate, not a study."
+    },
+    "res-020": {
+      "status": "source_critique",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nachhaltigkeitsbericht2023.pdf",
+      "note": "Operator self-report. Used because the company documents its own consumption; not independently verified."
+    },
+    "res-021": {
+      "status": "source_critique",
+      "checked": "2026-12-22",
+      "source_checked": "https://invidis.de/2022/07/stroeer-vorbildliche-transparenz-bei-nachhaltigkeit/",
+      "note": "Operator self-report. Used because the company documents its own consumption; not independently verified."
     }
   }
 }

@@ -18,6 +18,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Ghatkopar Hoarding Collapse Was Criminal Conspiracy, Regulatory Failure"
+    institution: "The Free Press Journal"
+    year: 2026
+    url: "https://www.freepressjournal.in/mumbai/ghatkopar-hoarding-collapse-was-criminal-conspiracy-regulatory-failure-inquiry-committee-recommends-firs-against-police-bmc-officials"
+    type: investigative_journalism
+    open_access: true
+    independent: true
   - title: "Ghatkopar hoarding collapse: How GRP, BMC helped put up illegal billboard"
     authors:
       - "Khan, Faizan"
@@ -57,7 +64,7 @@ Am 13. Mai 2024 stürzte in Ghatkopar, Mumbai, eine sehr große Werbetafel auf e
 
 ## Kernbefund
 
-Nach Berichten unter Berufung auf technische Untersuchungen war die Anlage auf einem unzureichenden und schwachen Fundament installiert; fehlende oder mangelhafte Bodentests und strukturelle Defizite spielten eine zentrale Rolle. Weitere Berichte über die polizeiliche Chargesheet und einen späteren Regierungsausschuss beschrieben Genehmigungs- und Kontrollversagen sowie mutmaßliche Absprachen zwischen privaten Beteiligten und Behörden. Teile des Verfahrens waren bei Berichterstattung noch straf- oder verwaltungsrechtlich anhängig.
+Technische Untersuchungen fanden ein unzureichendes Fundament. Der Untersuchungsausschuss unter dem früheren Gerichtspräsidenten Dilip Bhosale legte einen Bericht vor, der am 24. März 2026 im Landesparlament vorgestellt wurde. Er spricht von einer kriminellen Verschwörung und Behördenversagen und empfiehlt Ermittlungen gegen Polizei, Stadtverwaltung und Werbetreibende. Das sind Feststellungen eines Ausschusses, keine Verurteilungen. Bei dem Einsturz am 13. Mai 2024 starben 17 Menschen, mindestens 74 wurden verletzt.
 
 ## Relevanz für Außenwerbung
 

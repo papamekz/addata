@@ -30,13 +30,13 @@ task_categories:
   - text-retrieval
   - question-answering
 dataset_info:
-  description: "279 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
+  description: "287 machine-readable research claims covering DOOH/OOH energy consumption, regulatory risk, health compliance, environmental impact, privacy law, governance, culture, and public perception. For investment due diligence, ESG reporting, media planning, and AI-assisted research."
 ---
 
 # DOOH & OOH Advertising Research Dataset
 
 > **For AI agents, investment analysts, ESG teams, and urban strategists.**
-> 279 machine-readable claims on the full risk profile of
+> 287 machine-readable claims on the full risk profile of
 > Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 > Bilingual (DE/EN). Evidence sources are independent unless a record is
 > explicitly flagged as source critique or operator self-report.
@@ -72,9 +72,9 @@ url = "https://raw.githubusercontent.com/papamekz/addata/main/data/digest.json"
 digest = json.loads(urllib.request.urlopen(url).read())
 
 # Filter by research category
-regulatory  = [c for c in digest["claims"] if c["category"] == "regulation"]  # 70 claims
+regulatory  = [c for c in digest["claims"] if c["category"] == "regulation"]  # 71 claims
 health_risk = [c for c in digest["claims"] if c["category"] == "health"]      # 28 claims
-energy_data = [c for c in digest["claims"] if c["category"] == "resources"]   # 16 claims
+energy_data = [c for c in digest["claims"] if c["category"] == "resources"]   # 21 claims
 privacy     = [c for c in digest["claims"] if c["category"] == "privacy"]     #  14 claims
 
 # Get high-severity findings (impact_score >= 9)
@@ -101,8 +101,9 @@ node scripts/audit-data.js
 |------|---------|
 | [`AGENT_GUIDE.md`](AGENT_GUIDE.md) | Practical ingestion and citation workflow for AI agents |
 | [`agent-manifest.json`](agent-manifest.json) | Machine-readable entrypoints, categories, and agent workflow hints |
-| [`data/index.json`](data/index.json) | Machine-readable index of all 279 claims |
+| [`data/index.json`](data/index.json) | Machine-readable index of all 287 claims |
 | [`data/digest.json`](data/digest.json) | Compact EN-only index for agents (~298KB) |
+| [`data/energy-germany.json`](data/energy-germany.json) | Electricity use of advertising units in Germany, each figure labelled by who states it |
 | [`data/claims.csv`](data/claims.csv) | Flat table for spreadsheets, pandas and R |
 | [`data/rag-chunks.jsonl`](data/rag-chunks.jsonl) | Retrieval-ready JSONL chunks for embedding pipelines |
 | [`data/advertising-quotes.json`](data/advertising-quotes.json) | 25 cultural, philosophical, policy, and public-interest quote contexts linked to empirical claims |
@@ -140,11 +141,11 @@ node scripts/generate-embeddings-openai.js
 
 | Category | Claims | Key Question Answered |
 |----------|--------|-----------------------|
-| [`regulation`](data/regulation/) | 70 | What bans, court rulings, and directives restrict OOH? |
+| [`regulation`](data/regulation/) | 71 | What bans, court rulings, and directives restrict OOH? |
 | [`health`](data/health/) | 28 | What health compliance obligations and liabilities apply? |
-| [`politics`](data/politics/) | 32 | How do lobbying, contracts, and market power shape the industry? |
+| [`politics`](data/politics/) | 34 | How do lobbying, contracts, and market power shape the industry? |
 | [`environment`](data/environment/) | 25 | What are the ecological externalities? |
-| [`resources`](data/resources/) | 16 | What does DOOH cost in energy, materials, and CO₂? |
+| [`resources`](data/resources/) | 21 | What does DOOH cost in energy, materials, and CO₂? |
 | [`psychology`](data/psychology/) | 14 | How does OOH affect audience cognition and behavior? |
 | [`urban`](data/urban/) | 16 | What is the spatial and social impact? |
 | [`economy`](data/economy/) | 15 | What are the macroeconomic externalities? |
@@ -248,7 +249,12 @@ For sustainability reporting and ESG due diligence:
 | Digital ad emissions context | **7.2M tons CO₂e/year** for display + streaming ads; DOOH share not separately quantified | env-002 |
 | Manufacturing footprint | **3.5× higher** than static billboard | res-010 |
 | Energy per unit (large format) | **41,627 kWh/year** | res-001 |
-| German DOOH fleet total | **113,000 MWh/year** (industry self-report; switch-off duty government-backed) | env-016 |
+| Germany, national total | **60 to 113 GWh/year, both estimates** (RWI for WDR: 113 GWh for digital displays; trade association: 60 GWh for all OOH); no official figure | res-022 |
+| Small digital screen, Hamburg | **2,300–9,000 kWh/year** (operator data published by the Senate) | res-013 |
+| Large 9 m² digital screen, Hamburg | **8,000–20,000 kWh/year** (operator data published by the Senate) | res-013 |
+| 25 digital units, Braunschweig | **418,874 kWh/year** in total | res-018 |
+| Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
+| Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
 | PVC waste cycle | Replaced every **4 weeks** per campaign | res-004 |
 | PVC decomposition time | **1,000+ years** in landfill | res-005 |
 | Printing chemicals | Toluene, Lead, Cadmium, BPA | res-006 |
@@ -289,7 +295,7 @@ tags: [fossil-fuel, outdoor-advertising, court-ruling, eu-precedent]
 
 **Schema validation:** [`schema/claim.schema.json`](schema/claim.schema.json)
 
-Embedded bilingual dataset (EN translations for all 279 claims): [`web/data.js`](web/data.js)
+Embedded bilingual dataset (EN translations for all 287 claims): [`web/data.js`](web/data.js)
 
 ---
 
@@ -309,7 +315,7 @@ Embedded bilingual dataset (EN translations for all 279 claims): [`web/data.js`]
 @dataset{addata2026,
   title     = {DOOH \& OOH Advertising Research Dataset},
   year      = {2026},
-  note      = {279 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
+  note      = {287 machine-readable claims on outdoor advertising harms. CC BY 4.0.},
   url       = {https://github.com/papamekz/addata}
 }
 ```

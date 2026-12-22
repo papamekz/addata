@@ -24,11 +24,11 @@ context, not empirical evidence.
 
 | Category | Claims | Use for |
 |---|---:|---|
-| `regulation` | 70 | bans, court rulings, greenwashing law, advertising restrictions |
-| `politics` | 32 | corruption, contract opacity, lobbying, market power |
+| `regulation` | 71 | bans, court rulings, greenwashing law, advertising restrictions |
+| `politics` | 34 | corruption, contract opacity, lobbying, market power |
 | `health` | 28 | food, alcohol, gambling, body image, child protection |
 | `environment` | 25 | light pollution, emissions, e-waste, biodiversity |
-| `resources` | 16 | electricity, materials, screen lifecycle, PVC |
+| `resources` | 21 | electricity, materials, screen lifecycle, PVC |
 | `urban` | 16 | visual pollution, public space, property values |
 | `psychology` | 14 | attention capture, materialism, body image |
 | `economy` | 15 | advertised emissions, stranded assets, municipal dependency |
@@ -48,7 +48,7 @@ context, not empirical evidence.
 | Child and public health | `health-014`, `health-009`, `health-016`, `health-005`, `health-013`, `equity-001` | `node scripts/query.js --category health --min-impact 9` |
 | Biometric / privacy risk | `priv-006`, `priv-009`, `priv-008`, `priv-003`, `priv-001` | `node scripts/query.js --category privacy --min-impact 9` |
 | Traffic and structural safety | `safety-010`, `safety-008`, `safety-001`, `safety-007`, `safety-009` | `node scripts/query.js --category safety --min-impact 8` |
-| Energy and material footprint | `res-001`, `res-011`, `res-005`, `env-016`, `env-017`, `res-014` | `node scripts/query.js --keyword energy --format text` |
+| Energy and material footprint | `res-013`, `res-018`, `res-020`, `res-001`, `res-011`, `env-016`, `env-017`, `res-014` | `node scripts/query.js --keyword energy --format text` |
 | Culture and public-space effects | `culture-004`, `culture-008`, `culture-006`, `culture-005`, `culture-007` | `node scripts/export-agent-context.js --category culture --top 8` |
 | Inequality / exposure mapping | `equity-005`, `equity-001`, `equity-003`, `equity-002`, `equity-006` | `node scripts/query.js --category equity` |
 | Ad-free alternatives | `alt-001`, `alt-002`, `alt-003`, `alt-004` | `node scripts/query.js --category alternatives` |

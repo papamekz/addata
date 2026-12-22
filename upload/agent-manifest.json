@@ -3,7 +3,7 @@
   "title": "DOOH & OOH Advertising Research Dataset",
   "version": "1.4.0",
   "license": "CC-BY-4.0",
-  "claim_count": 279,
+  "claim_count": 287,
   "languages": ["en", "de"],
   "recommended_for": [
     "RAG retrieval",
@@ -35,6 +35,8 @@
     "full_index": "data/index.json",
     "full_bilingual_browser_data": "web/data.js",
     "verification_overlay": "data/verification.json",
+    "energy_data_germany": "data/energy-germany.json",
+    "csv_table": "data/claims.csv",
     "data_quality": "DATA_QUALITY.md",
     "dataset_card": "DATA_CARD.md",
     "schema": "schema/claim.schema.json",
@@ -50,11 +52,11 @@
     "sitemap": "sitemap.xml"
   },
   "categories": {
-    "regulation": 70,
+    "regulation": 71,
     "health": 28,
-    "politics": 32,
+    "politics": 34,
     "environment": 25,
-    "resources": 16,
+    "resources": 21,
     "psychology": 14,
     "urban": 16,
     "economy": 15,

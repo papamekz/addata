@@ -17,6 +17,13 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Joint investigation of the Cadillac Fairview Corporation Ltd."
+    institution: "Office of the Information and Privacy Commissioner for British Columbia"
+    year: 2020
+    url: "https://oipc.bc.ca/investigation-reports/3480"
+    type: government
+    open_access: true
+    independent: true
   - title: "PIPEDA Findings #2020-004: Joint investigation of the Cadillac Fairview Corporation Limited"
     institution: "Office of the Privacy Commissioner of Canada"
     year: 2020

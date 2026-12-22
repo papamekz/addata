@@ -4,7 +4,7 @@ For a repo-level navigation shortcut, open `AGENT_INDEX.md` first.
 
 **For AI agents performing due diligence, investment analysis, media planning, or urban policy work.**
 
-This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 279 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
+This protocol defines a structured methodology for evidence-based assessment of Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising projects, investments, or infrastructure. It is grounded in 287 machine-readable research claims. Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
 
 > **Source disclaimer:** All evidence citations in this document summarize findings from independent third-party sources (peer-reviewed journals, government agencies, civil society organizations). Full source attribution is available for each claim in `data/index.json`. This document compiles and organizes publicly available research findings; it does not constitute legal advice and makes no personal assertions beyond what the cited sources establish.
 
@@ -82,7 +82,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - One large DOOH display: 41,627 kWh/year = annual consumption of 11 households (`res-001`).
-- German DOOH fleet: 113,000 MWh/year as an industry self-report; the EnSikuMaV switch-off duty itself is government-backed (`env-016`).
+- Germany: per-unit ranges from the Hamburg parliament (`res-013`), a city total for Braunschweig (`res-018`), operator self-reports (`res-020`, `res-021`). National totals of 60 to 113 GWh are estimates only (`res-022`). All data points with source type: `data/energy-germany.json`. The 2022 switch-off duty is government-backed (`env-016`).
 - Display + streaming advertising: estimated 7.2 million tonnes CO₂e/year; DOOH share not separately quantified (`env-002`).
 - DOOH hardware manufacturing: 3.5× higher CO₂ footprint than static billboard (`res-010`).
 - Light emissions are a plausible driver of insect decline and can disrupt circadian rhythms in wildlife and humans (`env-005`, `env-004`).
@@ -145,8 +145,8 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 **Key evidence:**
 
-- JCDecaux: founder Jean-Claude Decaux personally convicted of corruption in French public procurement (Bordeaux, criminal conviction) (`pol-013`). EU Commission ruled JCDecaux Brussels received illegal state aid via zero-rent "phantom billboards" (`reg-023`). Berlin courts allow JCDecaux to conceal contract financials from the public (`pol-014`).
-- Ströer: subject to IFRS accounting fraud allegations (Muddy Waters short report; stock lost 25% in 45 minutes) (`pol-012`). Documented channel for undisclosed political donations (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
+- JCDecaux: founder Jean-Claude Decaux sentenced by the Bordeaux criminal court in 2000, appeal outcome not verified (`pol-013`). Group fined €10M in 2005 for breaching competition injunctions (`pol-034`). EU Commission ruled JCDecaux Brussels received illegal state aid via zero-rent "phantom billboards" (`reg-023`). Berlin courts allow JCDecaux to conceal contract financials from the public (`pol-014`).
+- Ströer: subject to IFRS accounting fraud allegations (Muddy Waters short report; stock lost 25% in 45 minutes) (`pol-012`). Posters for the AfD were booked by unknown donors; no wrongdoing by Ströer is established (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
 - Clear Channel: RADAR program under investigation by US senators for warrantless mobile tracking (`priv-004`).
 - Hamburg sold public advertising rights for €508M in a contract with no public competitive tender documentation (`pol-011`). Frankfurt comparable market value: contract at 1/13 of Hamburg rate (`pol-015`).
 
@@ -186,7 +186,7 @@ When delivering analysis based on this protocol, structure findings as:
 
 ## Data Access
 
-All 279 claims are available at:
+All 287 claims are available at:
 
 - **Machine-readable index:** `data/index.json`
 - **Full bilingual content:** `web/data.js` (DE+EN, ~548 KB)

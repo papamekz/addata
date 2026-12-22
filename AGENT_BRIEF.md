@@ -40,7 +40,12 @@ with `finding_direction`; read them alongside the adverse ones.
 |--------|-------|--------|
 | CO₂/year from display + streaming ads | **7.2M tons CO₂e** (commercial estimate; DOOH share not separately quantified) | env-002 |
 | Energy per large DOOH display | **41,627 kWh/year** = 11 households | res-001 |
-| German DOOH fleet total energy | **113,000 MWh/year** (industry self-report; shutdown duty government-backed) | env-016 |
+| Germany, national total | **60 to 113 GWh/year, both estimates** (RWI for WDR: 113 GWh for digital displays; trade association: 60 GWh for all OOH); no official figure | res-022 |
+| Small digital screen, Hamburg | **2,300–9,000 kWh/year** (operator data published by the Senate) | res-013 |
+| Large 9 m² digital screen, Hamburg | **8,000–20,000 kWh/year** (operator data published by the Senate) | res-013 |
+| 25 digital units, Braunschweig | **418,874 kWh/year** in total | res-018 |
+| Ströer, all digital units | **22.5 million kWh** in 2023, +37% since 2021 (self-report) | res-020 |
+| Digital vs conventional space, Ströer | **835 vs 53 kWh per m² and year** (self-report, 2021) | res-021 |
 | Harmful marketing deaths/year (USA) | **>1 million** | health-005 |
 | London junk food ban: modelled effect | **~95,000 fewer people with obesity** (modelling study) | health-009 |
 | Bristol junk food restrictions: purchases | **no detectable change** (quasi-experiment, 2026) | health-023 |
@@ -126,9 +131,9 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 
 **Governance risk:**
 
-- JCDecaux: EU-adjudicated illegal state aid (reg-023), founder personally convicted for corruption (pol-013)
+- JCDecaux: EU-adjudicated illegal state aid (reg-023), founder sentenced by a first-instance court in 2000, appeal outcome not verified (pol-013); group fined €10M by the French competition authority in 2005 (pol-034)
 - Clear Channel: RADAR surveillance investigation (priv-004)
-- Ströer: IFRS fraud allegations caused 25% stock drop (pol-012), AfD donation channel (pol-009)
+- Ströer: IFRS fraud allegations caused 25% stock drop (pol-012), posters for the AfD booked by unknown donors; no wrongdoing by Ströer established (pol-009)
 
 ---
 

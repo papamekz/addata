@@ -6,7 +6,7 @@
   "repository": "https://github.com/papamekz/addata",
   "schema": "schema/claim.schema.json",
   "sources_policy": "SOURCES_POLICY.md",
-  "total_claims": 279,
+  "total_claims": 287,
   "references": {
     "organizations": "data/references/organizations.md"
   },
@@ -56,19 +56,19 @@
     "regulation": {
       "label": "Regulatory Frameworks",
       "description": "Smart city planning laws, zoning bans, digital upgrade loopholes, and self-regulation failures.",
-      "count": 70,
+      "count": 71,
       "path": "data/regulation/"
     },
     "resources": {
       "label": "Resource Consumption",
       "description": "Grid impact, kW/h measurement, hardware lifecycle, and externalities of DOOH operation.",
-      "count": 16,
+      "count": 21,
       "path": "data/resources/"
     },
     "politics": {
       "label": "Politics & Public-Private Partnerships",
       "description": "Lobbying influence, infrastructure financing, and privatization of municipal assets.",
-      "count": 32,
+      "count": 34,
       "path": "data/politics/"
     },
     "safety": {
@@ -1206,7 +1206,7 @@
       "id": "env-014",
       "title": "PVC-Werbebanner können als Kunststoffabfall Mikroplastik freisetzen und so in urbane Boden- und Wasserpfade gelangen",
       "category": "environment",
-      "impact_score": 8,
+      "impact_score": 4,
       "year": 2017,
       "source_type": "peer-reviewed",
       "institution": "Environmental Chemistry Letters, Springer",
@@ -1281,9 +1281,9 @@
     },
     {
       "id": "pol-009",
-      "title": "Ströer-Buchungssystem als Kanal für 3 Mio. Euro illegale AfD-Wahlkampfspenden — Konzern verweigert Auskunft",
+      "title": "AfD-Spendenaffäre: Bei Ströer wurden laut Recherche 9.400 Plakate für rund 3,5 Mio. Euro gebucht, Geldgeber unbekannt",
       "category": "politics",
-      "impact_score": 9,
+      "impact_score": 7,
       "year": 2021,
       "source_type": "ngo",
       "institution": "CORRECTIV / ZDF Frontal / Der Spiegel",
@@ -1368,12 +1368,14 @@
     },
     {
       "id": "pol-013",
-      "title": "JCDecaux-Gründer Jean-Claude Decaux wegen Korruption strafrechtlich verurteilt — Bordeaux Tribunal, Frankreich",
+      "title": "Frankreich 2000: Strafgericht Bordeaux verurteilt JCDecaux-Gründer in Affäre um Stadtmöbel-Auftrag",
       "category": "politics",
-      "impact_score": 7,
+      "impact_score": 6,
       "year": 2000,
-      "source_type": "government",
-      "file": "data/politics/pol-013.md"
+      "source_type": "investigative_journalism",
+      "file": "data/politics/pol-013.md",
+      "institution": "Marketing Week",
+      "open_access": true
     },
     {
       "id": "pol-014",
@@ -1756,9 +1758,9 @@
     },
     {
       "id": "pol-018",
-      "title": "Ströer finanzierte AfD-Plakatkampagnen durch anonyme Spender für ~3 Millionen Euro — CORRECTIV-Recherche (2022)",
+      "title": "AfD-Plakatkampagne 2016–2018: Unbekannte Spender buchten bei Ströer für rund 3 Mio. Euro; 2022 nahm Ströer wieder Parteiwerbung an",
       "category": "politics",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2022,
       "source_type": "investigative_journalism",
       "institution": "CORRECTIV",
@@ -1811,12 +1813,12 @@
     },
     {
       "id": "res-013",
-      "title": "Hamburger Studie: Digitales City-Light-Poster verbraucht bis zu 9.000 kWh/Jahr — das 6-Fache eines deutschen Einpersonenhaushalts",
+      "title": "Hamburg 2022: Kleine digitale Werbescreens brauchen laut Betreibern 2.300 bis 9.000 kWh im Jahr, große mit 9 m² 8.000 bis 20.000 kWh",
       "category": "resources",
       "impact_score": 8,
       "year": 2022,
-      "source_type": "investigative_journalism",
-      "institution": "fink.hamburg / Hamburger Stadtdaten",
+      "source_type": "government",
+      "institution": "Bürgerschaft der Freien und Hansestadt Hamburg",
       "open_access": true,
       "file": "data/resources/res-013.md"
     },
@@ -3128,6 +3130,94 @@
       "institution": "VIENNA.at",
       "open_access": true,
       "file": "data/alternatives/alt-008.md"
+    },
+    {
+      "id": "res-018",
+      "title": "Braunschweig 2021: 25 digitale Werbeträger brauchen zusammen rund 418.874 kWh Strom im Jahr",
+      "category": "resources",
+      "impact_score": 8,
+      "year": 2023,
+      "source_type": "investigative_journalism",
+      "institution": "regionalHeute.de",
+      "open_access": true,
+      "file": "data/resources/res-018.md"
+    },
+    {
+      "id": "res-019",
+      "title": "Mainz 2019: Große LED-Werbescreens ziehen laut Stadt im Schnitt 6.000 Watt, nachts sind sie sieben Stunden aus",
+      "category": "resources",
+      "impact_score": 7,
+      "year": 2019,
+      "source_type": "government",
+      "institution": "Landeshauptstadt Mainz (Kopie: ÖDP Mainz)",
+      "open_access": true,
+      "file": "data/resources/res-019.md"
+    },
+    {
+      "id": "res-020",
+      "title": "Ströer 2021–2023: Stromverbrauch der digitalen Werbeträger steigt in zwei Jahren um 37 % auf 22,5 Mio. kWh",
+      "category": "resources",
+      "impact_score": 8,
+      "year": 2023,
+      "source_type": "industry_report",
+      "institution": "Ströer SE & Co. KGaA",
+      "open_access": true,
+      "file": "data/resources/res-020.md"
+    },
+    {
+      "id": "res-021",
+      "title": "Ströer 2021: Digitale Werbefläche braucht je Quadratmeter 835 kWh im Jahr, klassische 53 kWh",
+      "category": "resources",
+      "impact_score": 8,
+      "year": 2022,
+      "source_type": "industry_report",
+      "institution": "invidis",
+      "open_access": true,
+      "file": "data/resources/res-021.md"
+    },
+    {
+      "id": "res-022",
+      "title": "Deutschland 2022: Schätzungen zum Strom für digitale Außenwerbung reichen von unter 60 bis 113 Mio. kWh – eine amtliche Zahl fehlt",
+      "category": "resources",
+      "impact_score": 6,
+      "year": 2022,
+      "source_type": "investigative_journalism",
+      "institution": "Weser-Kurier",
+      "open_access": true,
+      "file": "data/resources/res-022.md"
+    },
+    {
+      "id": "pol-033",
+      "title": "Köln 2021: Stadt und Stadtwerke können den Stromverbrauch von 65 großen Digitalscreens nicht nennen",
+      "category": "politics",
+      "impact_score": 6,
+      "year": 2021,
+      "source_type": "government",
+      "institution": "Stadt Köln / FragDenStaat",
+      "open_access": true,
+      "file": "data/politics/pol-033.md"
+    },
+    {
+      "id": "reg-071",
+      "title": "EU seit 2021: Für digitale Werbedisplays gilt keine Effizienzgrenze im Betrieb",
+      "category": "regulation",
+      "impact_score": 7,
+      "year": 2019,
+      "source_type": "government",
+      "institution": "Europäische Kommission / EUR-Lex",
+      "open_access": true,
+      "file": "data/regulation/reg-071.md"
+    },
+    {
+      "id": "pol-034",
+      "title": "Frankreich 2005: Wettbewerbsbehörde verhängt 10 Mio. Euro gegen Decaux-Gruppe wegen Missachtung früherer Auflagen",
+      "category": "politics",
+      "impact_score": 7,
+      "year": 2005,
+      "source_type": "government",
+      "institution": "Autorité de la concurrence (Conseil de la concurrence)",
+      "open_access": true,
+      "file": "data/politics/pol-034.md"
     }
   ]
 }

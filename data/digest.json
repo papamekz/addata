@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "generated": "2026-12-22",
-  "total": 279,
+  "total": 287,
   "note": "Compact EN index for AI agent ingestion. Full claim text: read data/{file}. Search: node scripts/query.js --help",
   "categories": {
     "psychology": {
@@ -49,19 +49,19 @@
     "regulation": {
       "label": "Regulatory Frameworks",
       "description": "Smart city planning laws, zoning bans, digital upgrade loopholes, and self-regulation failures.",
-      "count": 70,
+      "count": 71,
       "path": "data/regulation/"
     },
     "resources": {
       "label": "Resource Consumption",
       "description": "Grid impact, kW/h measurement, hardware lifecycle, and externalities of DOOH operation.",
-      "count": 16,
+      "count": 21,
       "path": "data/resources/"
     },
     "politics": {
       "label": "Politics & Public-Private Partnerships",
       "description": "Lobbying influence, infrastructure financing, and privatization of municipal assets.",
-      "count": 32,
+      "count": 34,
       "path": "data/politics/"
     },
     "safety": {
@@ -2955,7 +2955,7 @@
       "id": "env-014",
       "title": "Microplastics from PVC advertising banners contaminate soils and waterways in urban areas",
       "category": "environment",
-      "impact_score": 8,
+      "impact_score": 4,
       "year": 2017,
       "source_type": "peer-reviewed",
       "institution": "Environmental Chemistry Letters, Springer",
@@ -2966,8 +2966,8 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC10450477/"
       ],
       "source_count": 3,
-      "verification_status": null,
-      "verification_note": null,
+      "verification_status": "needs_primary_source",
+      "verification_note": "The cited DOI 10.1007/s10311-016-0569-z could not be matched to the stated title in a search. No banner-specific measurement is cited. Do not use as evidence until the source is resolved.",
       "tags": [
         "microplastics",
         "pvc",
@@ -2981,7 +2981,7 @@
       "country": null,
       "finding_direction": null,
       "summary": "PVC advertising banner materials — the standard material for large-format advertising — weather under UV radiation and mechanical abrasion into microplastic particles that enter soils, drainage systems, and waterways. In urban areas with a high density of OOH (out-of-home) advertising, this input pathway is significant.",
-      "finding": "PVC advertising banners (standard advertising material) contain plasticizers such as DEHP (endocrine-disrupting) and stabilizers such as lead and cadmium. UV weathering produces microplastic particles < 5mm that enter urban stormwater runoff. Urban stormwater runoff transports microplastics directly into waterways — wastewater treatment filters out less than 60%.",
+      "finding": "It is generally described that plastic waste in cities adds microplastics to stormwater and soils. This record is not based on any measurement of advertising banners. The stated main source could not be confirmed.",
       "file": "data/environment/env-014.md"
     },
     {
@@ -3184,20 +3184,21 @@
     },
     {
       "id": "pol-009",
-      "title": "Ströer booking system used as channel for €3 million in illegal AfD campaign donations — company refuses to provide information",
+      "title": "AfD donation affair: 9,400 posters for about €3.5 million were booked with Ströer according to reporters, donors unknown",
       "category": "politics",
-      "impact_score": 9,
+      "impact_score": 7,
       "year": 2021,
       "source_type": "ngo",
       "institution": "CORRECTIV / ZDF Frontal / Der Spiegel",
       "source_url": "https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/",
       "source_urls": [
         "https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/",
+        "https://correctiv.org/aktuelles/afd-spendenskandal/2022/09/28/afd-spendenskandal-durchsuchung-bei-afd-parteizentrale-und-an-weiteren-orten/",
         "https://www.tagesschau.de/investigativ/ndr-wdr/afd-spenden-135.html"
       ],
-      "source_count": 2,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "corrected",
+      "verification_note": "Previous title called the donations illegal and said the company refused information. Reporting supports suspected covert donations by unknown donors; no conviction was found and Ströer responded in general terms.",
       "tags": [
         "ströer",
         "afd",
@@ -3212,8 +3213,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "Investigative research by CORRECTIV, ZDF Frontal, and Der Spiegel: Between 2016 and 2018, more than 9,400 large-format posters for the AfD (Alternative für Deutschland, a right-wing political party) were booked in approximately 70 German cities via Ströer's booking system — paid for by anonymous donors for over 3 million euros. The AfD was registered in the booking system as a \"direct customer.\" Ströer left the catalogue of questions unanswered.",
-      "finding": "The investigation documents: **over 3 million euros** of anonymous campaign support for the AfD via Ströer surfaces, of which 1.9 million euros were for the 2017 federal election (Bundestagswahl) (approx. 4,900 posters), 521,000 euros for the NRW state election (Landtagswahl), and 221,000 euros for Baden-Württemberg. Party law expert Sophie Schönberger stated: *\"We now have proof that the campaign was coordinated at least at the level of the poster producer\"* — a possible illegal party donation structure. Ströer regarded itself as a \"neutral service provider\" and refused to comment.",
+      "summary": "Investigation by Correctiv, ZDF Frontal and Spiegel of September 2021: between 2016 and 2018, posters in favour of the AfD were booked with Ströer. Unknown supporters paid.",
+      "finding": "The case involves about 9,400 posters for just under €3.5 million. For about €3 million of this, Ströer listed the AfD as a \"direct customer\"; about €1.9 million related to the 2017 federal election. Whether these were covert party donations depends on whether the party helped steer the campaign, which it denies. In September 2022 investigators searched the party headquarters among other places. The investigation targeted former AfD officials, not Ströer; the company said it was cooperating with the authorities. The outcome was not checked here.",
       "file": "data/politics/pol-009.md"
     },
     {
@@ -3469,11 +3470,12 @@
       "source_url": "https://infocuria.curia.europa.eu/tabs/redirect/juris/liste.jsf%3Bjsessionid%3DD57B3B424F4F3910F5F7DD55FE48B92A?language=fr&num=C-710%2F22",
       "source_urls": [
         "https://infocuria.curia.europa.eu/tabs/redirect/juris/liste.jsf%3Bjsessionid%3DD57B3B424F4F3910F5F7DD55FE48B92A?language=fr&num=C-710%2F22",
+        "https://www.bailii.org/eu/cases/EUECJ/2024/C71022P.html",
         "https://www.brusselstimes.com/1243043/european-court-of-justice-orders-jcdecaux-belgium-to-refund-state-aid"
       ],
-      "source_count": 2,
-      "verification_status": "corrected",
-      "verification_note": "Updated from 2015 Commission investigation press release to final CJEU appeal judgment C-710/22 P. Wording tightened to concrete EU state-aid recovery risk, avoiding broad corruption/systematic-use assertions.",
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Court of Justice judgment of 26 September 2024 (C-710/22 P) confirmed; the case is final.",
       "tags": [
         "jcdecaux",
         "brüssel",
@@ -3495,20 +3497,20 @@
     },
     {
       "id": "pol-013",
-      "title": "JCDecaux founder Jean-Claude Decaux criminally convicted of corruption — Bordeaux Tribunal, France",
+      "title": "France 2000: Bordeaux criminal court sentences JCDecaux founder in affair over street furniture contract",
       "category": "politics",
-      "impact_score": 7,
+      "impact_score": 6,
       "year": 2000,
-      "source_type": "government",
-      "institution": "City of Palo Alto public letter archive",
-      "source_url": "https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/public-letters-to-council/2021/02-15-21-ccm-public-letters.pdf",
+      "source_type": "investigative_journalism",
+      "institution": "Marketing Week",
+      "source_url": "https://www.marketingweek.com/2000/02/03/decaux-sentenced-in-corruption-scandal-2/",
       "source_urls": [
-        "https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/public-letters-to-council/2021/02-15-21-ccm-public-letters.pdf",
+        "https://www.marketingweek.com/2000/02/03/decaux-sentenced-in-corruption-scandal-2/",
         "https://www.cityofpaloalto.org/files/assets/public/agendas-minutes-reports/public-letters-to-council/2021/02-15-21-ccm-public-letters-set-1.pdf"
       ],
       "source_count": 2,
-      "verification_status": null,
-      "verification_note": null,
+      "verification_status": "needs_primary_source",
+      "verification_note": "Primary source changed from a letters file of the city of Palo Alto to the original article. Only part of the article text was seen. Appeal outcome unknown: do not call the conviction final.",
       "tags": [
         "jcdecaux",
         "korruption",
@@ -3523,7 +3525,7 @@
       "country": null,
       "finding_direction": null,
       "summary": "Jean-Claude Decaux, founder and chairman of JCDecaux, was convicted by the Tribunal de Bordeaux (Bordeaux Criminal Court, France) for \"favoritisme\" (favoritism/cronyism) and corruption in the awarding of public contracts. The trigger: a contract worth 39.8 million francs (approx. 6 million euros) for school clocks in 204 schools of the Aquitaine Regional Council was awarded without competitive tender to a Decaux subsidiary. Senator Jacques Verlade was convicted of bribery. Decaux received a six-month suspended sentence and a fine of 100,000 francs. He lodged an appeal.",
-      "finding": "The case documents the direct personal involvement of the JCDecaux group chairman in the manipulation of public procurement procedures. Instead of a competitive tender, a Decaux company obtained the contract through personal relationships with an elected politician. The criminal court found the award to be unlawful and issued convictions.",
+      "finding": "According to Marketing Week of February 2000, the Bordeaux criminal court sentenced Jean-Claude Decaux in a corruption case. Negotiations before the contract had breached public procurement rules. It was a first-instance judgment; whether it stood on appeal is not established here.",
       "file": "data/politics/pol-013.md"
     },
     {
@@ -3650,7 +3652,7 @@
       ],
       "source_count": 3,
       "verification_status": "corrected",
-      "verification_note": "Previous wording incorrectly said the German government confirmed 113,000 MWh/year. The shutdown duty is government-backed via EnSikuMaV; the 113,000 MWh figure is an industry self-report and is now labelled accordingly.",
+      "verification_note": "The shutdown duty is backed by EnSikuMaV. The figure of 113,000 MWh a year is an estimate by the RWI institute for WDR, not an industry self-report as previously noted; the trade association FAW states 60 million kWh for all outdoor advertising. See res-022.",
       "tags": [
         "energieverbrauch",
         "dooh",
@@ -4698,20 +4700,21 @@
     },
     {
       "id": "pol-018",
-      "title": "Ströer Financed AfD Billboard Campaigns Through Anonymous Donors for ~€3 Million — CORRECTIV Investigation (2022)",
+      "title": "AfD poster campaign 2016–2018: unknown donors booked about €3 million with Ströer; in 2022 Ströer resumed accepting party advertising",
       "category": "politics",
-      "impact_score": 9,
+      "impact_score": 6,
       "year": 2022,
       "source_type": "investigative_journalism",
       "institution": "CORRECTIV",
       "source_url": "https://correctiv.org/aktuelles/afd-spendenskandal/2022/07/01/rueckzug-vom-rueckzug-plakatwerber-stroeer-nimmt-wieder-auftraege-fuer-parteipolitische-werbung-an/",
       "source_urls": [
         "https://correctiv.org/aktuelles/afd-spendenskandal/2022/07/01/rueckzug-vom-rueckzug-plakatwerber-stroeer-nimmt-wieder-auftraege-fuer-parteipolitische-werbung-an/",
+        "https://correctiv.org/top-stories/2021/09/15/afd-wahlkampf-werbung-millionenauftraege-anonyme-spender-spendenaffaere/",
         "https://www.tagesschau.de/investigativ/ndr-wdr/afd-spenden-135.html"
       ],
-      "source_count": 2,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "corrected",
+      "verification_note": "Serious correction: the previous title said Ströer financed the campaigns. The source says unknown third parties paid and Ströer marketed the space.",
       "tags": [
         "stroer",
         "afd",
@@ -4724,8 +4727,8 @@
       "study_design": null,
       "country": null,
       "finding_direction": null,
-      "summary": "CORRECTIV documents: Between 2016 and 2018, AfD billboard campaigns worth approximately €3 million were booked with Ströer — without the party itself paying. Unknown third-party donors financed the campaigns directly, without proper disclosure. Ströer briefly withdrew from party-political advertising before resuming.",
-      "finding": "Between 2016 and 2018, unnamed external donors booked outdoor advertising campaigns for the AfD through Ströer worth approximately €3 million. The AfD itself did not appear as the paying client — the financing ran outside official party accounts and thus outside the legally required transparency obligations. After the scandal became public, Ströer announced it would no longer accept party-political advertising. CORRECTIV documented in 2022 that the company had reversed this decision and was again accepting party-political orders.",
+      "summary": "Correctiv, ZDF Frontal and Spiegel analysed Ströer booking documents. They show that third parties, unknown to this day, paid for posters in favour of the AfD. Ströer marketed the space; it did not provide the money.",
+      "finding": "According to Correctiv, the orders from 2016 to 2018 in which the AfD was listed as a \"direct customer\" add up to about €3 million. The party denies having coordinated the campaign. Ströer rejected being placed politically close to the AfD and announced in 2021 that it would withdraw from party advertising. In July 2022 Correctiv reported that the company was accepting such orders again.",
       "file": "data/politics/pol-018.md"
     },
     {
@@ -4863,33 +4866,35 @@
     },
     {
       "id": "res-013",
-      "title": "Hamburg Study: Digital City Light Poster Consumes up to 9,000 kWh/Year — Six Times the Annual Consumption of a Single-Person Household",
+      "title": "Hamburg 2022: small digital ad screens use 2,300 to 9,000 kWh a year according to operators, large 9 m² screens 8,000 to 20,000 kWh",
       "category": "resources",
       "impact_score": 8,
       "year": 2022,
-      "source_type": "investigative_journalism",
-      "institution": "fink.hamburg (unter Berufung auf Hamburger Stadtdaten)",
-      "source_url": "https://fink.hamburg/2022/11/licht-aus-werbung-raus/",
+      "source_type": "government",
+      "institution": "Bürgerschaft der Freien und Hansestadt Hamburg",
+      "source_url": "https://www.buergerschaft-hh.de/parldok/dokument/80770/genehmigung_fuer_beleuchtete_rotierende_und_vor_allem_fuer_digitale_werbetraeger_monitore_im_oeffentlichen_raum.pdf",
       "source_urls": [
-        "https://fink.hamburg/2022/11/licht-aus-werbung-raus/"
+        "https://www.buergerschaft-hh.de/parldok/dokument/80770/genehmigung_fuer_beleuchtete_rotierende_und_vor_allem_fuer_digitale_werbetraeger_monitore_im_oeffentlichen_raum.pdf",
+        "https://fink.hamburg/2022/11/licht-aus-werbung-raus/",
+        "https://www.berlin.de/wahlen/abstimmungen/volksbegehren-werbefrei/allgemeine-informationen/voe_werberegulierungsgesetz_stand_10072025.pdf?ts=1767892337"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "corrected",
+      "verification_note": "Primary source changed from a press report to the Hamburg parliamentary document. Figures are operator data passed on by the Senate, not a study.",
       "tags": [
         "energie",
         "stromverbrauch",
         "dclp",
+        "dclb",
         "hamburg",
-        "haushalt",
-        "klimaschutz",
-        "digital"
+        "drucksache",
+        "deutschland"
       ],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "Hamburg city data document: a single digital city light poster (DCLP, 2–3.25 m²) consumes between 2,300 and 9,000 kWh per year. A German single-person household uses an average of 1,300–1,500 kWh/year. A single DCLP therefore consumes 1.5 to 6 times as much as a one-person household — around the clock, exclusively for commercial advertising purposes.",
-      "finding": "A digital city light poster consumes depending on brightness, operating hours, and model: lower value (modern, energy-efficient unit): ~2,300 kWh/year; upper value (older/brighter unit, continuous operation): ~9,000 kWh/year. Comparison: single-person household Germany: 1,300–1,500 kWh/year. This means: one single DCLP consumes as much energy as 1.5 to 6 single-person households — 365 days a year, 24 hours a day, for no function other than commercial advertising. Extrapolated to the thousands of digital advertising spaces in Hamburg or Berlin alone, this represents a significant share of total urban electricity consumption.",
+      "study_design": "official statement passing on operator data",
+      "country": "DE",
+      "finding_direction": "adverse",
+      "summary": "In document 22/9057 of August 2022 the Hamburg Senate passed on consumption figures supplied by DSM/Ströer and Wall. They describe practical operation and are not measurements by the city.",
+      "finding": "Digital units with a screen of 2 to 3.25 m² use 2,300 to 9,000 kWh a year, those with 9 m² 8,000 to 20,000 kWh. For a City Light Board the answer gives 2,500 to 3,700 kWh. A small digital unit equals 1.2 to 4.7 one-person households according to the document. The campaigns Hamburg and Berlin Werbefrei calculate about 15,000 kWh for small two-sided units in continuous operation. The two figures can only be compared if the number of screens and operating hours are known.",
       "file": "data/resources/res-013.md"
     },
     {
@@ -5608,8 +5613,8 @@
         "https://www.novinky.cz/clanek/ekonomika-firma-jcdecaux-pravomocne-odsouzena-za-manipulaci-s-verejnou-zakazkou-40372267"
       ],
       "source_count": 2,
-      "verification_status": null,
-      "verification_note": null,
+      "verification_status": "verified",
+      "verification_note": "Final conviction on appeal (Prague Municipal Court, September 2021) confirmed by a second report: 50,000 CZK each; first instance had set 300,000 CZK for the company.",
       "tags": [
         "jcdecaux",
         "prague",
@@ -5737,11 +5742,12 @@
       "source_url": "https://fcpa.stanford.edu/fcpac-reports/2023-fcpa-q3-report.pdf",
       "source_urls": [
         "https://fcpa.stanford.edu/fcpac-reports/2023-fcpa-q3-report.pdf",
+        "https://www.sec.gov/news/press-release/2023-206",
         "https://static.cahill.com/docs/CGR%20Memo%20-%20Clear%20Channel%20and%20Albemarle%20FCPA%20Settlements%20%E2%80%93%20Key%20Takeaways%20for%20Compliance%20Officers.pdf"
       ],
-      "source_count": 2,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Confirmed by SEC press release 2023-206. Settlement on a neither-admit-nor-deny basis; the conduct concerned the former subsidiary Clear Media.",
       "tags": [
         "clear-channel",
         "clear-media",
@@ -5805,11 +5811,12 @@
       "source_url": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2020/nr-c_201029/?wbdisable=true",
       "source_urls": [
         "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2020/nr-c_201029/?wbdisable=true",
+        "https://oipc.bc.ca/investigation-reports/3480",
         "https://www.priv.gc.ca/en/opc-actions-and-decisions/investigations/investigations-into-businesses/2020/pipeda-2020-004/?wbdisable=true"
       ],
-      "source_count": 2,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Confirmed by the joint investigation of three Canadian authorities. The 5 million items are numerical face representations; the company expressly disagreed with the findings and removed the cameras.",
       "tags": [
         "anonymous-video-analytics",
         "facial-detection",
@@ -5839,12 +5846,13 @@
       "source_url": "https://www.newindianexpress.com/nation/2024/Jun/06/ghatkopar-hoarding-that-claimed-17-lives-was-installed-on-weak-foundation-mumbai-institute-report",
       "source_urls": [
         "https://www.newindianexpress.com/nation/2024/Jun/06/ghatkopar-hoarding-that-claimed-17-lives-was-installed-on-weak-foundation-mumbai-institute-report",
+        "https://www.freepressjournal.in/mumbai/ghatkopar-hoarding-collapse-was-criminal-conspiracy-regulatory-failure-inquiry-committee-recommends-firs-against-police-bmc-officials",
         "https://www.hindustantimes.com/cities/mumbai-news/vjti-report-ghatkopar-billboard-was-installed-on-weak-foundation-101717614448557.html",
         "https://www.hindustantimes.com/cities/mumbai-news/panel-blames-ips-officer-officials-for-ghatkopar-hoarding-collapse-101774380422870.html"
       ],
-      "source_count": 3,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 4,
+      "verification_status": "verified",
+      "verification_note": "Updated: the inquiry committee report tabled in March 2026 speaks of a criminal conspiracy and recommends prosecutions. These are findings of a committee, not convictions.",
       "tags": [
         "ghatkopar",
         "mumbai",
@@ -5860,7 +5868,7 @@
       "country": null,
       "finding_direction": null,
       "summary": "On 13 May 2024, a very large billboard collapsed onto a petrol station in Ghatkopar, Mumbai. 17 people died and more than 70 were injured. The case became one of the most severe known physical safety incidents associated with outdoor advertising.",
-      "finding": "According to reports citing technical investigations, the installation was erected on an inadequate and weak foundation; missing or deficient soil tests and structural deficits played a central role. Further reports on the police chargesheet and a later government committee described permitting and control failures as well as alleged collusion between private parties and authorities. Parts of the proceedings were still pending under criminal or administrative law at the time of reporting.",
+      "finding": "Technical investigations found an inadequate foundation. The inquiry committee under former chief justice Dilip Bhosale produced a report that was tabled in the state assembly on 24 March 2026. It speaks of a criminal conspiracy and regulatory failure and recommends investigations against police, city officials and advertisers. These are committee findings, not convictions. The collapse on 13 May 2024 killed 17 people and injured at least 74.",
       "file": "data/safety/safety-010.md"
     },
     {
@@ -8636,6 +8644,259 @@
       "summary": "Vienna provides public walls that anyone may legally paint. The network is run by the youth information service of the organisation WIENXTRA. Commercial advertising is excluded from these surfaces.",
       "finding": "According to VIENNA.at of 28 September 2026, six new walls were added to 23, making 29. The guide says no registration is needed; suitable walls are publicly owned and at least 2 by 4 m in size. In a bachelor's thesis, the project head says brands and logos are not allowed either. In its online survey with only 15 responses, over 70% said they would not paint at all without the walls. None of these sources measures whether illegal graffiti declines.",
       "file": "data/alternatives/alt-008.md"
+    },
+    {
+      "id": "res-018",
+      "title": "Braunschweig 2021: 25 digital advertising units use about 418,874 kWh of electricity a year in total",
+      "category": "resources",
+      "impact_score": 8,
+      "year": 2023,
+      "source_type": "investigative_journalism",
+      "institution": "regionalHeute.de",
+      "source_url": "https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/",
+      "source_urls": [
+        "https://regionalheute.de/braunschweig/wie-gross-ist-die-belastung-durch-beleuchtete-werbeanlagen-braunschweig-1694012490/"
+      ],
+      "source_count": 1,
+      "verification_status": null,
+      "verification_note": null,
+      "tags": [
+        "energie",
+        "stromverbrauch",
+        "braunschweig",
+        "stroeer",
+        "dooh",
+        "deutschland",
+        "stadtrat"
+      ],
+      "study_design": "official statement passing on operator data (press-reported)",
+      "country": "DE",
+      "finding_direction": "adverse",
+      "summary": "In reply to a council question the city of Braunschweig stated the electricity use of all digital advertising units in the city. The figure came from Ströer/DSM and was reported by regionalHeute.de.",
+      "finding": "For 2021 the city assumed 418,874 kWh for 25 digital units. That is about 16,755 kWh per unit on average (own calculation). The text read does not give size, number of sides or operating hours. The administration's original answer was not available.",
+      "file": "data/resources/res-018.md"
+    },
+    {
+      "id": "res-019",
+      "title": "Mainz 2019: large LED ad screens draw 6,000 watts on average according to the city and are off for seven hours at night",
+      "category": "resources",
+      "impact_score": 7,
+      "year": 2019,
+      "source_type": "government",
+      "institution": "Landeshauptstadt Mainz (Kopie: ÖDP Mainz)",
+      "source_url": "https://www.oedp-mainz.de/fileadmin/user_upload/01-instanzen/11005/02-Aktuelles/05-Antraege/Antwort_auf_Anfrage_Stadtrat_Werbestelen.pdf",
+      "source_urls": [
+        "https://www.oedp-mainz.de/fileadmin/user_upload/01-instanzen/11005/02-Aktuelles/05-Antraege/Antwort_auf_Anfrage_Stadtrat_Werbestelen.pdf",
+        "https://www.oedp-mainz.de/aktuelles/antraege-stadtrat/antrag-details/news/werbeanlagen-im-stadtgebiet-und-in-staedtischen-un"
+      ],
+      "source_count": 2,
+      "verification_status": null,
+      "verification_note": null,
+      "tags": [
+        "energie",
+        "leistungsaufnahme",
+        "mainz",
+        "roadside-screen",
+        "led",
+        "stroeer",
+        "deutschland"
+      ],
+      "study_design": "official statement",
+      "country": "DE",
+      "finding_direction": "adverse",
+      "summary": "In 2019 the city of Mainz answered a question from the ÖDP party on digital advertising columns. It stated the power draw of the so-called roadside screens and their switch-off time.",
+      "finding": "A unit draws 6,000 watts on average and is off from 11:30 pm to 6:30 am. Seven such units stood in Mainz at the time. With 17 hours of operation this works out at about 37,200 kWh a year (own calculation); ÖDP arrived at just over 30,000 kWh using 14 hours. That is well above the 8,000 to 20,000 kWh operators stated in Hamburg in 2022. The sources do not show whether older technology or a different metric is the reason.",
+      "file": "data/resources/res-019.md"
+    },
+    {
+      "id": "res-020",
+      "title": "Ströer 2021–2023: electricity use of digital advertising units rises 37% in two years to 22.5 million kWh",
+      "category": "resources",
+      "impact_score": 8,
+      "year": 2023,
+      "source_type": "industry_report",
+      "institution": "Ströer SE & Co. KGaA",
+      "source_url": "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nachhaltigkeitsbericht2023.pdf",
+      "source_urls": [
+        "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nachhaltigkeitsbericht2023.pdf"
+      ],
+      "source_count": 1,
+      "verification_status": "source_critique",
+      "verification_note": "Operator self-report. Used because the company documents its own consumption; not independently verified.",
+      "tags": [
+        "energie",
+        "stromverbrauch",
+        "stroeer",
+        "dooh",
+        "nachhaltigkeitsbericht",
+        "deutschland",
+        "selbstauskunft"
+      ],
+      "study_design": "operator self-report",
+      "country": "DE",
+      "finding_direction": "adverse",
+      "summary": "Ströer reports the electricity use of its advertising units in its own 2023 sustainability report. It is a self-report by the group and also covers activities abroad.",
+      "finding": "Digital advertising used 16,399,534 kWh in 2021, 18,442,417 kWh in 2022 and 22,461,826 kWh in 2023. That is 37% more in two years (own calculation). Conventional advertising units used 38,553,059 kWh in 2023, both together 61,014,886 kWh. The report names more units as one of the reasons. The share of green electricity in 2023 was 97.6% for digital and 66.9% for conventional advertising.",
+      "file": "data/resources/res-020.md"
+    },
+    {
+      "id": "res-021",
+      "title": "Ströer 2021: digital advertising space uses 835 kWh per square metre a year, conventional space 53 kWh",
+      "category": "resources",
+      "impact_score": 8,
+      "year": 2022,
+      "source_type": "industry_report",
+      "institution": "invidis",
+      "source_url": "https://invidis.de/2022/07/stroeer-vorbildliche-transparenz-bei-nachhaltigkeit/",
+      "source_urls": [
+        "https://invidis.de/2022/07/stroeer-vorbildliche-transparenz-bei-nachhaltigkeit/",
+        "https://www.weser-kurier.de/bremen/wirtschaft/leuchtreklame-energiesparen-in-der-werbung-doc7m9dwq05ccx591tglb6"
+      ],
+      "source_count": 2,
+      "verification_status": "source_critique",
+      "verification_note": "Operator self-report. Used because the company documents its own consumption; not independently verified.",
+      "tags": [
+        "energie",
+        "stromverbrauch",
+        "stroeer",
+        "quadratmeter",
+        "digital-vs-analog",
+        "deutschland",
+        "selbstauskunft"
+      ],
+      "study_design": "operator self-report",
+      "country": "DE",
+      "finding_direction": "adverse",
+      "summary": "Ströer stated electricity use per square metre of advertising space for 2021. The trade portal invidis and the newspaper Weser-Kurier reported it.",
+      "finding": "Digital space averaged 835 kWh per square metre a year, 12% less than in 2020. Conventional units such as poster walls or scrollers were at 53 kWh. Digital is thus about 16 times as electricity-intensive (own calculation). The digital value includes indoor and station screens, which need less brightness; for outdoor screens it is probably higher.",
+      "file": "data/resources/res-021.md"
+    },
+    {
+      "id": "res-022",
+      "title": "Germany 2022: estimates of electricity for digital outdoor advertising range from below 60 to 113 million kWh – no official figure exists",
+      "category": "resources",
+      "impact_score": 6,
+      "year": 2022,
+      "source_type": "investigative_journalism",
+      "institution": "Weser-Kurier",
+      "source_url": "https://www.weser-kurier.de/bremen/wirtschaft/leuchtreklame-energiesparen-in-der-werbung-doc7m9dwq05ccx591tglb6",
+      "source_urls": [
+        "https://www.weser-kurier.de/bremen/wirtschaft/leuchtreklame-energiesparen-in-der-werbung-doc7m9dwq05ccx591tglb6",
+        "https://aussenmedien.de/media/wissen/2022_08_19_ooh-factsheet.pdf",
+        "https://invidis.de/2022/08/dooh-oeffentliche-druck-waechst/"
+      ],
+      "source_count": 3,
+      "verification_status": null,
+      "verification_note": null,
+      "tags": [
+        "energie",
+        "deutschland",
+        "rwi",
+        "faw",
+        "dooh",
+        "schaetzung",
+        "datenluecke"
+      ],
+      "study_design": "comparison of estimates",
+      "country": "DE",
+      "finding_direction": "mixed",
+      "summary": "Two figures are often quoted for Germany as a whole. One was estimated in 2022 by the RWI Leibniz Institute for the broadcaster WDR, the other is given by the trade association FAW.",
+      "finding": "RWI arrived at about 113,000 MWh a year for digital advertising displays. FAW gives about 60 million kWh, but according to its factsheet for all outdoor advertising units together. Part of the difference may be that screens in stations and shopping centres are sometimes counted and sometimes not. For comparison: Ströer alone reports 57.4 million kWh for 2022 group-wide, though this includes business abroad (res-020).",
+      "file": "data/resources/res-022.md"
+    },
+    {
+      "id": "pol-033",
+      "title": "Cologne 2021: city and municipal utility cannot state the electricity use of 65 large digital screens",
+      "category": "politics",
+      "impact_score": 6,
+      "year": 2021,
+      "source_type": "government",
+      "institution": "Stadt Köln / FragDenStaat",
+      "source_url": "https://fragdenstaat.de/anfrage/videowalls-roadside-screen-der-firma-stroer/",
+      "source_urls": [
+        "https://fragdenstaat.de/anfrage/videowalls-roadside-screen-der-firma-stroer/",
+        "https://fragdenstaat.de/en/request/videowalls-der-firma-stroer/"
+      ],
+      "source_count": 2,
+      "verification_status": null,
+      "verification_note": null,
+      "tags": [
+        "transparenz",
+        "koeln",
+        "stroeer",
+        "energie",
+        "informationsfreiheit",
+        "konzession",
+        "deutschland"
+      ],
+      "study_design": "freedom of information request",
+      "country": "DE",
+      "finding_direction": "adverse",
+      "summary": "Requests via FragDenStaat asked the city of Cologne and its utility about the electricity use of Ströer's video walls.",
+      "finding": "To the city's knowledge, 65 digital Mega-Light units stood in public streets, 34 of them digital on both sides. The city could say nothing about energy use. The utility also stated that Ströer had given it no figures. According to Ströer, electricity in Cologne comes exclusively from renewable sources.",
+      "file": "data/politics/pol-033.md"
+    },
+    {
+      "id": "reg-071",
+      "title": "EU since 2021: no efficiency limit in operation for digital signage displays",
+      "category": "regulation",
+      "impact_score": 7,
+      "year": 2019,
+      "source_type": "government",
+      "institution": "Europäische Kommission / EUR-Lex",
+      "source_url": "https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX%3A32019R2021",
+      "source_urls": [
+        "https://eur-lex.europa.eu/legal-content/de/TXT/?uri=CELEX%3A32019R2021",
+        "https://www.legislation.gov.uk/eur/2019/2021/2020-12-31"
+      ],
+      "source_count": 2,
+      "verification_status": null,
+      "verification_note": null,
+      "tags": [
+        "oekodesign",
+        "eu",
+        "digital-signage",
+        "energieeffizienz",
+        "regulierungsluecke",
+        "displays"
+      ],
+      "study_design": "legislation",
+      "country": "EU",
+      "finding_direction": "regulatory",
+      "summary": "EU Regulation 2019/2021 governs the efficiency of televisions, monitors and digital signage displays. Signage displays are subject to exemptions, however.",
+      "finding": "The on-mode energy efficiency requirements do not apply to digital signage displays. The recitals say such requirements should be evaluated once more data are available. There are rules for off and standby modes and for material efficiency. Whether the Commission has since changed the exemption was not conclusively checked.",
+      "file": "data/regulation/reg-071.md"
+    },
+    {
+      "id": "pol-034",
+      "title": "France 2005: competition authority fines Decaux group €10 million for breaching earlier injunctions",
+      "category": "politics",
+      "impact_score": 7,
+      "year": 2005,
+      "source_type": "government",
+      "institution": "Autorité de la concurrence (Conseil de la concurrence)",
+      "source_url": "https://www.autoritedelaconcurrence.fr/en/communiques-de-presse/4th-july-2005-market-street-advertising-furniture",
+      "source_urls": [
+        "https://www.autoritedelaconcurrence.fr/en/communiques-de-presse/4th-july-2005-market-street-advertising-furniture",
+        "https://www.autoritedelaconcurrence.fr/fr/entityprint/pdf/node/130"
+      ],
+      "source_count": 2,
+      "verification_status": null,
+      "verification_note": null,
+      "tags": [
+        "jcdecaux",
+        "wettbewerbsrecht",
+        "stadtmoebel",
+        "frankreich",
+        "monopol",
+        "bussgeld"
+      ],
+      "study_design": "competition authority decision",
+      "country": "FR",
+      "finding_direction": "adverse",
+      "summary": "In 1998 the French Conseil de la concurrence had imposed injunctions on the Decaux group regarding street furniture contracts. In 2005 it found they had not been observed.",
+      "finding": "On 4 July 2005 the authority imposed fines totalling €10 million on companies of the group. Prohibited clauses included priority rights for further street furniture and tacit contract renewal. According to the authority, the market thus remained closed to competitors and the group close to a monopoly. Whether a later court changed the decision was not checked here.",
+      "file": "data/politics/pol-034.md"
     }
   ]
 }
