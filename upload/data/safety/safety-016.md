@@ -20,6 +20,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Display Blindness? Looking Again at the Visibility of Situated Displays"
+    institution: "UCL / Open University"
+    year: 2015
+    url: "https://discovery-pp.ucl.ac.uk/id/eprint/1488204/1/Marshall_pn236-dalton.pdf"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - driving-simulator
@@ -46,4 +54,4 @@ Ein Team der American University of Beirut verglich statische, wechselnde und an
 
 ## Relevanz für Außenwerbung
 
-Im kontrollierten Vergleich schneiden Bewegtbild und Motivwechsel schlechter ab als Standbilder. Das stützt Regeln gegen Animation und für lange Anzeigedauern. Simulatorwerte lassen sich nicht direkt in reale Unfallzahlen umrechnen.
+Das stützt Regeln gegen Animation und für lange Anzeigedauern an Straßen. Simulatorwerte lassen sich nicht direkt in Unfallzahlen umrechnen. Fußgänger reagieren anders: Studien beschreiben, dass viele Menschen öffentliche Bildschirme kaum beachten.

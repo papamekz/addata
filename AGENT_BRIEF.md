@@ -142,7 +142,7 @@ The OOH industry's core mechanism is the privatization of shared public attentio
 
 - People cannot opt out of OOH advertising. There is no ad blocker for public space.
 - Digital billboards are looked at more often and for longer by drivers (safety-004);
-  moving images distracted more than still ones in a simulator (psych-007).
+  moving images distracted more than still ones in a simulator (safety-016).
 - Poorer areas have more ad sites in England and Wales (equity-003) and more harmful
   ad content in Los Angeles (equity-002); deliberate targeting is not shown.
 - Cities that signed 15-year contracts may be limited in changing sites or content

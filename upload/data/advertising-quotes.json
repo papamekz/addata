@@ -40,7 +40,7 @@
       "source_quality": "attributed with work/chapter reference",
       "context_note": "Debord's concept is useful because it treats advertising images as part of a broader social relation, not as isolated signs. In OOH contexts, the quote helps explain why domination of public sightlines matters politically and culturally.",
       "context_note_de": "Debords Begriff ist nützlich, weil er Werbebilder als Teil sozialer Beziehungen versteht, nicht als isolierte Zeichen. Für OOH erklärt das Zitat, warum die Besetzung öffentlicher Sichtachsen politisch und kulturell relevant ist.",
-      "related_claims": ["urban-004", "culture-004", "psych-007"]
+      "related_claims": ["urban-004", "culture-004", "safety-016"]
     },
     {
       "id": "quote-004",
@@ -92,7 +92,7 @@
       "source_quality": "secondary excerpt in Guardian reproduction of No Logo, citing Ogilvy's book",
       "context_note": "Ogilvy is useful here because the critique comes from inside the advertising profession. The quote frames billboards as visual degradation of landscape and public space, connecting cultural critique with urban design and environmental claims.",
       "context_note_de": "Ogilvy ist hier besonders brauchbar, weil die Kritik aus der Werbebranche selbst kommt. Das Zitat deutet Billboards als visuelle Verschlechterung von Landschaft und öffentlichem Raum und verbindet Kulturkritik mit Stadtbild- und Umweltclaims.",
-      "related_claims": ["urban-003", "culture-004", "res-012"]
+      "related_claims": ["culture-007", "culture-004", "env-001"]
     },
     {
       "id": "quote-017",
@@ -112,7 +112,7 @@
       "context_note_de": "Ogilvys längerer Punkt ist, dass Werbetreibende die Intelligenz von Konsumenten beleidigen, wenn sie sich auf leere Slogans und vage Adjektive verlassen, statt belastbare Informationen zu liefern.",
       "completeness_note": "The linked sources contain a longer passage. The dataset displays the central short excerpt and paraphrases the continuation for copyright-safe use.",
       "completeness_note_de": "Die verlinkten Quellen enthalten eine längere Passage. Der Datensatz zeigt den zentralen kurzen Ausschnitt und paraphrasiert die Fortsetzung urheberrechtlich sicher.",
-      "related_claims": ["psych-003", "psych-007", "reg-031"]
+      "related_claims": ["psych-003", "safety-016", "reg-031"]
     },
     {
       "id": "quote-008",
@@ -139,7 +139,7 @@
       "context_note": "The value of this record is the consent critique: public advertising occupies attention without asking permission. Because authorship is disputed, treat it as cultural street-art context rather than a clean Banksy quotation.",
       "context_note_de": "Der Wert dieses Eintrags liegt in der Zustimmungskritik: Außenwerbung besetzt Aufmerksamkeit, ohne vorher zu fragen. Wegen der umstrittenen Autorschaft sollte der Eintrag als Street-Art-Kontext gelten, nicht als sauberes Banksy-Zitat.",
       "attribution_note": "The longer text is widely attributed to Banksy, but reporting has noted overlap with Sean Tejaratchi's 1999 zine essay. Keep this record as disputed cultural context, not a clean quotation.",
-      "related_claims": ["urban-004", "psych-007", "equity-005"]
+      "related_claims": ["urban-004", "safety-016", "equity-003"]
     },
     {
       "id": "quote-010",
@@ -152,7 +152,7 @@
       "source_quality": "secondary excerpt; essay has academic DOI listing at De Gruyter",
       "context_note": "Williams describes advertising as a ritual system that attaches hopes, identities, and social meanings to commodities. This helps agents interpret why purely factual ad-disclosure can miss the symbolic work advertising performs.",
       "context_note_de": "Williams beschreibt Werbung als rituelles System, das Hoffnungen, Identitäten und soziale Bedeutungen an Waren bindet. Das hilft Agents zu verstehen, warum rein faktische Werbeoffenlegung die symbolische Arbeit von Werbung oft verfehlt.",
-      "related_claims": ["psych-007", "psych-009", "eco-006"]
+      "related_claims": ["safety-016", "psych-009", "eco-006"]
     },
     {
       "id": "quote-011",
@@ -191,7 +191,7 @@
       "source_quality": "secondary excerpt; verify against book text for formal citation",
       "context_note": "Postman is pointing at a shift from propositional truth to image management. The quote is useful for greenwashing and political-ad claims, where mood, identity, and spectacle can crowd out verifiable claims.",
       "context_note_de": "Postman beschreibt eine Verschiebung von überprüfbarer Aussage zu Image-Management. Das Zitat ist nützlich für Greenwashing- und politische Werbeclaims, bei denen Stimmung, Identität und Spektakel überprüfbare Aussagen verdrängen können.",
-      "related_claims": ["reg-031", "reg-037", "psych-007"]
+      "related_claims": ["reg-031", "reg-037", "safety-016"]
     },
     {
       "id": "quote-014",
@@ -217,7 +217,7 @@
       "source_quality": "poem archive; New Yorker publication record also exists",
       "context_note": "Nash's poem works as satire of roadside advertising replacing landscape. Because poetry uses compression and irony, use this as cultural texture for visual-pollution claims rather than as factual evidence.",
       "context_note_de": "Nashs Gedicht funktioniert als Satire auf Straßenwerbung, die Landschaft ersetzt. Weil Lyrik mit Verdichtung und Ironie arbeitet, sollte der Eintrag als kulturelle Textur für Visual-Pollution-Claims dienen, nicht als Sachbeleg.",
-      "related_claims": ["urban-003", "culture-004", "res-012"]
+      "related_claims": ["culture-007", "culture-004", "env-001"]
     },
     {
       "id": "quote-016",
@@ -247,7 +247,7 @@
       "source_quality": "secondary quote pages; MagicalQuote gives book, chapter, and edition/page reference",
       "context_note": "Orwell's metaphor treats advertising as crude attention-making rather than reasoned communication. For OOH, it is useful as a literary frame for noise, repetition, and stimulus in shared public space.",
       "context_note_de": "Orwells Metapher deutet Werbung als grobes Aufmerksamkeitssignal statt als vernünftige Kommunikation. Für OOH eignet sie sich als literarischer Rahmen für Lärm, Wiederholung und Reizsteuerung im öffentlichen Raum.",
-      "related_claims": ["psych-007", "urban-004", "culture-004"]
+      "related_claims": ["safety-016", "urban-004", "culture-004"]
     },
     {
       "id": "quote-019",
@@ -281,7 +281,7 @@
       "source_quality": "Wired review of The Book of Gossage plus secondary quote page citing the 1986 collection",
       "context_note": "Gossage was an advertising insider and critic. The quote is useful because it undercuts the industry's assumption that bought space automatically deserves attention; public-space advertising still imposes exposure even when it is not wanted.",
       "context_note_de": "Gossage war Werbepraktiker und Werbekritiker zugleich. Das Zitat untergräbt die Branchenannahme, dass gekaufter Raum automatisch Aufmerksamkeit verdient; Außenwerbung erzwingt dennoch Exposition, auch wenn sie nicht gewollt ist.",
-      "related_claims": ["psych-006", "psych-007", "urban-004"]
+      "related_claims": ["psych-006", "safety-016", "urban-004"]
     },
     {
       "id": "quote-021",

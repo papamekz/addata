@@ -1,25 +1,25 @@
 {
   "version": "1.0",
   "generated": "2026-12-22",
-  "total": 281,
+  "total": 266,
   "note": "Compact EN index for AI agent ingestion. Full claim text: read data/{file}. Search: node scripts/query.js --help",
   "categories": {
     "psychology": {
       "label": "Psychology & Cognitive Impact",
       "description": "Audience attention metrics, cognitive load, behavioral influence, and orienting response data.",
-      "count": 14,
+      "count": 13,
       "path": "data/psychology/"
     },
     "environment": {
       "label": "Environmental Impact & Emissions",
       "description": "Energy consumption, CO2 emissions, light pollution (skyglow), and ecological disruption.",
-      "count": 24,
+      "count": 23,
       "path": "data/environment/"
     },
     "urban": {
       "label": "Urban Infrastructure & Spatial Analysis",
       "description": "Visual pollution, public space privatization, physical obstruction, and pedestrian flow.",
-      "count": 16,
+      "count": 14,
       "path": "data/urban/"
     },
     "economy": {
@@ -31,7 +31,7 @@
     "health": {
       "label": "Public Health",
       "description": "Harmful product promotion (junk food, gambling), obesity rates, and societal health externalities.",
-      "count": 28,
+      "count": 27,
       "path": "data/health/"
     },
     "culture": {
@@ -43,37 +43,37 @@
     "equity": {
       "label": "Spatial Equity & Demographics",
       "description": "Disproportionate exposure of vulnerable communities and environmental justice.",
-      "count": 11,
+      "count": 10,
       "path": "data/equity/"
     },
     "regulation": {
       "label": "Regulatory Frameworks",
       "description": "Smart city planning laws, zoning bans, digital upgrade loopholes, and self-regulation failures.",
-      "count": 71,
+      "count": 68,
       "path": "data/regulation/"
     },
     "resources": {
       "label": "Resource Consumption",
       "description": "Grid impact, kW/h measurement, hardware lifecycle, and externalities of DOOH operation.",
-      "count": 20,
+      "count": 17,
       "path": "data/resources/"
     },
     "politics": {
       "label": "Politics & Public-Private Partnerships",
       "description": "Lobbying influence, infrastructure financing, and privatization of municipal assets.",
-      "count": 33,
+      "count": 32,
       "path": "data/politics/"
     },
     "safety": {
       "label": "Traffic Safety",
       "description": "Driver distraction studies, accident risks due to DOOH, and lighting glare hazards.",
-      "count": 19,
+      "count": 18,
       "path": "data/safety/"
     },
     "privacy": {
       "label": "Privacy & Data Surveillance",
       "description": "Programmatic audience tracking, facial detection, and Wi-Fi sniffing in public spaces.",
-      "count": 15,
+      "count": 14,
       "path": "data/privacy/"
     },
     "alternatives": {
@@ -280,10 +280,11 @@
       "source_url": "https://darksky.org/resources/guides-and-how-tos/electronic-billboards/",
       "source_urls": [
         "https://darksky.org/resources/guides-and-how-tos/electronic-billboards/",
+        "https://www.london.gov.uk/sites/default/files/2023-05/Environment%20Committee%20-%20Light%20Pollution%20Report.pdf",
         "https://darksky.org/app/uploads/2019/10/EMC-Guidelines-IDA2019-1.1.pdf",
         "https://www.scenic.org/wp-content/uploads/2022/05/19-05-13-Environmental-Impacts-Flyer-RV-04-2019-FINAL.pdf"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "verification_status": "corrected",
       "verification_note": "DarkSky supports high luminance, glare, lack of shielding, curfews, and ecological/light-pollution risk. The previous 30x household-energy headline was not supported by the cited DarkSky source and was replaced.",
       "tags": [
@@ -399,38 +400,6 @@
       "file": "data/environment/env-004.md"
     },
     {
-      "id": "urban-001",
-      "title": "Book by Adriana Portella: disordered shop signs and advertising worsen how people perceive city centres",
-      "category": "urban",
-      "impact_score": 5,
-      "year": 2014,
-      "source_type": "book",
-      "institution": "University College London, The Bartlett School of Planning / Routledge",
-      "source_url": "https://www.routledge.com/Visual-Pollution-Advertising-Signage-and-Environmental-Quality/Portella/p/book/9781138273764",
-      "source_urls": [
-        "https://www.routledge.com/Visual-Pollution-Advertising-Signage-and-Environmental-Quality/Portella/p/book/9781138273764",
-        "https://pubmed.ncbi.nlm.nih.gov/14709704/",
-        "https://pubmed.ncbi.nlm.nih.gov/32244358/"
-      ],
-      "source_count": 3,
-      "verification_status": "duplicate",
-      "verification_note": "Gleiche Arbeit wie culture-005 (Dissertation und Buch). Aussagen zur Lebensqualität gingen zu weit.",
-      "tags": [
-        "visual-pollution",
-        "urban-quality",
-        "quality-of-life",
-        "signage",
-        "planning",
-        "architecture"
-      ],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "An empirical comparative study (UK and Brazil) on the negative effects of commercial signage and advertising on the visual quality of urban spaces and the quality of life of residents. Examined from architectural, planning, and psychological perspectives.",
-      "finding": "Portella compared historic city centres in England and Brazil and surveyed users. The focus is on shop signs and their regulation. The study examined perception, not health.",
-      "file": "data/urban/urban-001.md"
-    },
-    {
       "id": "urban-002",
       "title": "Lublin 2016: visual pollution from advertising can be measured by counting visible billboards and surveying people",
       "category": "urban",
@@ -460,38 +429,6 @@
       "summary": "In Lublin (Poland), researchers combined a visibility analysis of a busy street with a survey.",
       "finding": "They counted how many billboards can be seen from one point and compared this with the opinion of respondents. This makes it possible to show the number at which a street is considered polluted. The authors call it a preliminary experiment on one street. They write that cities have so far lacked a standard way of measuring.",
       "file": "data/urban/urban-002.md"
-    },
-    {
-      "id": "urban-003",
-      "title": "Visual pollution and mental health: a link is discussed, causation not established",
-      "category": "urban",
-      "impact_score": 2,
-      "year": 2024,
-      "source_type": "peer-reviewed",
-      "institution": "Scientific Reports, Nature Publishing Group",
-      "source_url": "https://www.nature.com/articles/s41598-024-56403-9",
-      "source_urls": [
-        "https://www.nature.com/articles/s41598-024-56403-9",
-        "https://pubmed.ncbi.nlm.nih.gov/31610855/",
-        "https://pubmed.ncbi.nlm.nih.gov/14709704/"
-      ],
-      "source_count": 3,
-      "verification_status": "duplicate",
-      "verification_note": "Gleiche Studie wie culture-007. Aussagen zu Stress und Angst standen dort nicht als Messergebnis.",
-      "tags": [
-        "visual-pollution",
-        "stress",
-        "anxiety",
-        "mental-health",
-        "urban-environment",
-        "quality-of-life"
-      ],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "The entry is based on the same Gniezno study as culture-007.",
-      "finding": "The study measures how buildings are rated with and without advertising. According to the abstract it did not measure stress or anxiety.",
-      "file": "data/urban/urban-003.md"
     },
     {
       "id": "urban-004",
@@ -751,39 +688,6 @@
       "summary": "Cross-sectional study quantifying the relationship between the density of food advertising in a neighborhood and the residents' risk of overweight. Published in BMC Public Health.",
       "finding": "The study linked telephone surveys of almost 2,600 adults in 220 census tracts in Los Angeles and Louisiana with counted outdoor advertising. For every 10 per cent more food advertising, the odds of overweight were higher by a factor of 1.05 (95% confidence interval 1.003 to 1.093). The effect is small and only just statistically significant. Respondents reported height and weight themselves, and the advertising was recorded in 2004 and 2005.",
       "file": "data/health/health-003.md"
-    },
-    {
-      "id": "health-004",
-      "title": "WHO: voluntary restrictions on food advertising to children are ineffective",
-      "category": "health",
-      "impact_score": 9,
-      "year": 2023,
-      "source_type": "who-report",
-      "institution": "World Health Organization (WHO)",
-      "source_url": "https://www.who.int/publications/i/item/9789240075412",
-      "source_urls": [
-        "https://www.who.int/publications/i/item/9789240075412",
-        "https://www.ncbi.nlm.nih.gov/books/NBK594727/",
-        "https://www.who.int/news/item/03-07-2023-who-recommends-stronger-policies-to-protect-children-from-the-harmful-impact-of-food-marketing",
-        "https://www.who.int/news/item/07-07-2023-who-and-unicef-release-toolkit-to-help-countries-protect-children-from-harmful-food-marketing"
-      ],
-      "source_count": 4,
-      "verification_status": "duplicate",
-      "verification_note": "Same source and finding as health-014. WHO guideline 2023 on food marketing. Use health-014. Kept so that the ID keeps resolving.",
-      "tags": [
-        "children",
-        "food-marketing",
-        "who",
-        "regulation",
-        "voluntary-bans",
-        "mandatory-policy"
-      ],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "WHO guideline and ELENA (e-Library of Evidence for Nutrition Actions) intervention on food marketing to children. The WHO recommends binding legislative measures to protect children from marketing for foods high in saturated fats, trans fats, free sugars, and salt.",
-      "finding": "Voluntary self-regulatory commitments by the advertising industry are demonstrably ineffective. The WHO calls for binding, state-enforced restrictions — including for outdoor advertising — because otherwise children are left defenseless against aggressive marketing.",
-      "file": "data/health/health-004.md"
     },
     {
       "id": "health-005",
@@ -1432,38 +1336,6 @@
       "file": "data/resources/res-002.md"
     },
     {
-      "id": "res-003",
-      "title": "Energy crisis 2022: Germany required illuminated advertising to be switched off at night",
-      "category": "resources",
-      "impact_score": 6,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "AV Interactive / AV Magazine",
-      "source_url": "https://www.avinteractive.com/territories-news/europe/germany-switches-digital-signs-off-at-night-to-save-energy-22-08-2022/",
-      "source_urls": [
-        "https://www.avinteractive.com/territories-news/europe/germany-switches-digital-signs-off-at-night-to-save-energy-22-08-2022/",
-        "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/09/20220928-cabinet-adopts-changes-to-energy-saving-ordinance.html"
-      ],
-      "source_count": 2,
-      "verification_status": "duplicate",
-      "verification_note": "Gleicher Vorgang wie env-016. Bitte env-016 zitieren.",
-      "tags": [
-        "energy",
-        "germany",
-        "night-shutdown",
-        "energy-crisis",
-        "digital-billboard",
-        "kurfuerstendamm",
-        "deutsch"
-      ],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "During the energy crisis of 2022 (triggered by Russia's halt of gas supplies), Germany, together with Austria, Spain and France, mandated that digital advertising screens be switched off between 10 pm and 6 am. Berlin's Kurfürstendamm (a major commercial boulevard) and other high-visibility advertising sites went dark at night.",
-      "finding": "From September 2022 the ordinance EnSikuMaV banned the operation of illuminated advertising at night. Lighting needed for road safety was exempt. The rule was temporary. Details and consumption figures are in env-016.",
-      "file": "data/resources/res-003.md"
-    },
-    {
       "id": "res-004",
       "title": "EU project ECOBOARD: over 6 million m² of poster paper is thrown away in Europe every two weeks (estimate)",
       "category": "resources",
@@ -1653,34 +1525,6 @@
       "file": "data/politics/pol-001.md"
     },
     {
-      "id": "pol-002",
-      "title": "Los Angeles: advertising contract delivered only about half of the bus shelters and income",
-      "category": "politics",
-      "impact_score": 7,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Adfree Cities UK",
-      "source_url": "https://adfreecities.org.uk/resources",
-      "source_urls": [
-        "https://adfreecities.org.uk/resources",
-        "https://pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade",
-        "https://www.metro-magazine.com/news/audit-l-a-lost-23-1m-in-bus-stop-ad-revenue",
-        "https://www.pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade",
-        "https://laist.com/news/kpcc-archive/hundreds-of-la-bus-shelters-go-unbuilt-millions-in",
-        "https://adfreecities.org.uk/unavoidable-impact/"
-      ],
-      "source_count": 6,
-      "verification_status": "duplicate",
-      "verification_note": "Gleicher Vertrag in Los Angeles wie reg-039. Bitte reg-039 zitieren.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "In 2001 Los Angeles signed a 20-year contract with a joint venture of JCDecaux. Advertising was to pay for bus stops.",
-      "finding": "Up to 1,285 shelters and 150 million dollars were planned. In the end about half of the shelters and 52 per cent of the money came in. The company is not solely responsible: according to the audit, the city approved sites too slowly.",
-      "file": "data/politics/pol-002.md"
-    },
-    {
       "id": "safety-001",
       "title": "Digital billboards: US study finds higher crash rates nearby, but no proof of causation",
       "category": "safety",
@@ -1772,13 +1616,15 @@
       "source_url": "https://adfreecities.org.uk/unavoidable-impact/",
       "source_urls": [
         "https://adfreecities.org.uk/unavoidable-impact/",
+        "https://www.theguardian.com/media/2024/mar/04/four-in-five-billboard-ads-in-england-and-wales-in-poorer-areas",
+        "https://adfreecities.org.uk/wp-content/uploads/2024/03/Unavoidable-Impact-Advertising-Inequality-Full-Report-Adfree-Cities-4th-March-2024-WEB.pdf",
         "https://the-media-leader.com/?p=289489",
         "https://uk.news.yahoo.com/four-five-billboard-ads-england-060022993.html",
         "https://www.worldwithoutfossilads.org/listing/outdoor-advertising-may-reinforce-social-inequalities-in-health/",
         "https://adfreecities.org.uk/unavoidable-impact/",
         "https://pubmed.ncbi.nlm.nih.gov/24524512/"
       ],
-      "source_count": 6,
+      "source_count": 8,
       "verification_status": "corrected",
       "verification_note": "Zahlen ergänzt. Aussagen zu Produkten und zu gezielter Ausrichtung gestrichen, weil der Bericht sie nicht misst.",
       "tags": [],
@@ -1826,11 +1672,12 @@
       "institution": "Deutscher Bundestag",
       "source_url": "https://www.lobbyregister.bundestag.de/suche/R005503",
       "source_urls": [
-        "https://www.lobbyregister.bundestag.de/suche/R005503"
+        "https://www.lobbyregister.bundestag.de/suche/R005503",
+        "https://www.lobbyregister.bundestag.de/media/08/92/785368/Lobbyregister-Regelungsvorhaben-Detailansicht-RV0002234-2026-06-29_15-55-45.pdf"
       ],
-      "source_count": 1,
-      "verification_status": "corrected",
-      "verification_note": "The federal lobby register entry shows interests, staff and spending. It mentions no NRW municipalities, no contracts and no monopoly. The Correctiv research cited in the text is not linked. The accusation of a monopoly gained through lobbying is therefore unsupported and is made against a named company. The entry dates from 2022, not 2021.",
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Bestätigt durch das registrierte Vorhaben von Ströer.",
       "tags": [],
       "study_design": null,
       "country": null,
@@ -1864,57 +1711,6 @@
       "file": "data/regulation/reg-008.md"
     },
     {
-      "id": "priv-001",
-      "title": "DOOH screens can capture biometric and movement data for audience analysis",
-      "category": "privacy",
-      "impact_score": 9,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Big Brother Watch",
-      "source_url": "https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-releases-new-report-the-streets-are-watching-how-billboards-are-spying-on-you/",
-      "source_urls": [
-        "https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-releases-new-report-the-streets-are-watching-how-billboards-are-spying-on-you/",
-        "https://bigbrotherwatch.org.uk/wp-content/uploads/2022/10/The-Streets-Are-Watching-You.pdf",
-        "https://adfreecities.org.uk/2023/08/plugged-in-outdoor-advertising-surveillance-commercial-behaviours-thomas-dekeyser/",
-        "https://ico.org.uk/media2/migrated/2619985/ico-opinion-the-use-of-lfr-in-public-places-20210618.pdf",
-        "https://www.cnil.fr/sites/cnil/files/atoms/files/facial-recognition.pdf"
-      ],
-      "source_count": 5,
-      "verification_status": "duplicate",
-      "verification_note": "Same source and finding as priv-006. Big Brother Watch report 2022. Use priv-006. Kept so that the ID keeps resolving.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "Modern digital advertising screens (DOOH) are increasingly equipped with cameras and sensors that capture biometric data and movement profiles of passers-by in order to deliver targeted advertising (\"programmatic\") to specific audience segments.",
-      "finding": "Investigations by NGOs show that companies use technologies for Automated Facial Detection (AFD) as well as Wi-Fi sniffing to analyze the age, gender, mood, and dwell time of individuals in front of screens. This occurs in public space, usually without the active consent (opt-in) of those affected, raising serious data protection and ethical concerns.",
-      "file": "data/privacy/priv-001.md"
-    },
-    {
-      "id": "safety-003",
-      "title": "Swedish real-world study: electronic billboards attract longer glances than traffic signs",
-      "category": "safety",
-      "impact_score": 8,
-      "year": 2013,
-      "source_type": "peer-reviewed",
-      "institution": "Traffic Injury Prevention / Trafikverket",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/23682577/",
-      "source_urls": [
-        "https://pubmed.ncbi.nlm.nih.gov/23682577/",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4411179/"
-      ],
-      "source_count": 2,
-      "verification_status": "duplicate",
-      "verification_note": "Same source and finding as safety-006. Swedish eye-tracking study. Use safety-006. Kept so that the ID keeps resolving.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "A real-world study commissioned by the Swedish Transport Administration examined 12 electronic billboards on a three-lane urban motorway section in Stockholm. The supported result is that drivers looked longer and more often at electronic billboards than at other signs on the same road sections.",
-      "finding": "The authors report significantly longer dwell time, higher fixation count and longer maximum fixation duration for electronic billboards. Important caveat: the publication itself states that the data cannot conclusively answer whether the billboards constitute a traffic safety hazard; it supports a clear effect on gaze behaviour.",
-      "file": "data/safety/safety-003.md"
-    },
-    {
       "id": "health-008",
       "title": "Gambling advertising is linked to greater intention to gamble; how much posters contribute has hardly been studied",
       "category": "health",
@@ -1942,32 +1738,6 @@
       "file": "data/health/health-008.md"
     },
     {
-      "id": "res-011",
-      "title": "A double-sided digital billboard consumes the annual electricity equivalent of 3 to 4 average households",
-      "category": "resources",
-      "impact_score": 9,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Adfree Cities / New Weather Institute",
-      "source_url": "https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/",
-      "source_urls": [
-        "https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/",
-        "https://adfreecities.org.uk/2019/11/the-electricity-cost-of-digital-adverts/",
-        "https://adfreecities.org.uk/2022/12/the-electricity-costs-of-digital-out-of-home-advertising-screens/",
-        "https://adfreecities.org.uk/open-letter-to-switch-off-billboards-at-night-to-save-energy/"
-      ],
-      "source_count": 4,
-      "verification_status": "duplicate",
-      "verification_note": "Same source and finding as res-001. Adfree Cities electricity figures. Use res-001. Kept so that the ID keeps resolving.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "Despite the shift to LED technology, the absolute energy consumption of digital billboards (DOOH) remains immensely high, as they illuminate continuously around the clock, require cooling, and emit extremely high brightness.",
-      "finding": "Research confirms that a typical double-sided digital advertising screen at a bus stop consumes approximately 11,000 to 14,000 kWh of electricity per year. This is equivalent to the electricity consumption of three to four average households. This massive consumption of resources takes place in the midst of a global energy and climate crisis.",
-      "file": "data/resources/res-011.md"
-    },
-    {
       "id": "eco-005",
       "title": "UK: entertainment and food spend the most on outdoor advertising, McDonald’s leads with £86 million",
       "category": "economy",
@@ -1990,33 +1760,6 @@
       "summary": "The industry association Outsmart publishes Nielsen data on who pays for outdoor advertising in the UK.",
       "finding": "In 2023 entertainment and leisure accounted for 28.6 per cent and food for 11.6 per cent. In 2024 the share of food rose to 12.2 per cent. McDonald’s was the biggest customer with £86.32 million, 71 per cent more than in 2021. Almost half of the 20 biggest customers were food brands. Cars and flights do not lead the list.",
       "file": "data/economy/eco-005.md"
-    },
-    {
-      "id": "psych-007",
-      "title": "Driving simulator: moving and changing advertising distracts more than still images",
-      "category": "psychology",
-      "impact_score": 7,
-      "year": 2021,
-      "source_type": "ngo",
-      "institution": "Adfree Cities / Cognitive Psychology Studies",
-      "source_url": "https://adfreecities.org.uk",
-      "source_urls": [
-        "https://adfreecities.org.uk",
-        "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/a902a0d8-bc43-42cd-aa27-ec376f16e91d/content",
-        "https://discovery-pp.ucl.ac.uk/id/eprint/1488204/1/Marshall_pn236-dalton.pdf",
-        "https://pure.psu.edu/en/publications/orienting-response-and-memory-for-web-advertisements-exploring-ef/",
-        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00493/full"
-      ],
-      "source_count": 5,
-      "verification_status": "corrected",
-      "verification_note": "Passende Studie gefunden, Gegenbefund zu Fußgängern ergänzt.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "Researchers in Beirut had 100 students drive past digital billboards in a driving simulator.",
-      "finding": "With videos and changing images they drove worse and paid less attention to the road than with still images. Pedestrians react differently: several studies describe that many people hardly notice public screens. There is no evidence that such screens cause lasting stress.",
-      "file": "data/psychology/psych-007.md"
     },
     {
       "id": "urban-006",
@@ -2042,31 +1785,6 @@
       "summary": "Since November 2018 Edinburgh has banned advertising boards and other temporary advertising on pavements.",
       "finding": "After one year the city and organisations for blind and disabled people called the ban a success. The City of London writes that boards narrow pavements and can obstruct. Edinburgh requires at least 1.5 metres of clear pavement.",
       "file": "data/urban/urban-006.md"
-    },
-    {
-      "id": "env-010",
-      "title": "DarkSky: electronic billboards can be up to ten times brighter at night than traditional billboards",
-      "category": "environment",
-      "impact_score": 9,
-      "year": 2019,
-      "source_type": "ngo",
-      "institution": "DarkSky International",
-      "source_url": "https://darksky.org/resources/guides-and-how-tos/electronic-billboards/",
-      "source_urls": [
-        "https://darksky.org/resources/guides-and-how-tos/electronic-billboards/",
-        "https://darksky.org/app/uploads/2019/10/EMC-Guidelines-IDA2019-1.1.pdf",
-        "https://www.scenic.org/wp-content/uploads/2022/05/19-05-13-Environmental-Impacts-Flyer-RV-04-2019-FINAL.pdf"
-      ],
-      "source_count": 3,
-      "verification_status": "duplicate",
-      "verification_note": "Duplicate record of env-001; cite env-001 instead. DarkSky page not opened in this audit. Duplicate confirmed locally: env-001, env-010 and res-012 share the same URL and the same headline figure. The wording is hedged; res-012's title says 'are' instead of 'can be'.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "DarkSky International warns that electronic billboards and electronic message centres can be far brighter at night than traditional billboards and can worsen glare, skyglow, and ecological light pollution if not tightly regulated.",
-      "finding": "DarkSky states that electronic billboards may be up to ten times brighter than static billboards at night. The robust claim is therefore a luminance and light-pollution risk from changing, high-brightness outdoor displays, especially where curfews, dimming, shielding, and maximum brightness limits are absent.",
-      "file": "data/environment/env-010.md"
     },
     {
       "id": "reg-009",
@@ -2193,31 +1911,6 @@
       "summary": "Cities such as Sheffield and Edinburgh no longer allow advertising for fossil energy, flights and combustion cars on their own advertising sites. More than a dozen UK councils have similar rules.",
       "finding": "These are council policies, not laws. In Sheffield the rule applies to billboards on council land only once existing contracts expire. Bus stops, phone boxes and private sites are not covered. In Somerset it concerns only roundabout signs. Sheffield expected a small loss of income of about £14,000 to £21,000.",
       "file": "data/regulation/reg-011.md"
-    },
-    {
-      "id": "reg-012",
-      "title": "The Swiss Federal Supreme Court confirms the legality of municipal advertising bans",
-      "category": "regulation",
-      "impact_score": 10,
-      "year": 2024,
-      "source_type": "court_ruling",
-      "institution": "Ville de Vernier / Tribunal fédéral",
-      "source_url": "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
-      "source_urls": [
-        "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
-        "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
-        "https://www.vernier.ch/sites/default/files/council-object/2023-02/DA_182_Projet_et_annexe.pdf"
-      ],
-      "source_count": 3,
-      "verification_status": "duplicate",
-      "verification_note": "Same source and finding as reg-024. Vernier ruling of the Swiss Federal Supreme Court. Use reg-024. Kept so that the ID keeps resolving.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "The legal assumption that a municipal complete ban on commercial poster advertising is automatically an impermissible interference with economic freedom was rejected by Switzerland's highest court in the Vernier case.",
-      "finding": "The municipality of Vernier (Canton of Geneva) adopted a ban on commercial poster advertising visible from public space, aiming to protect landscape quality, living environment, and residents from unwanted commercial exposure. Companies and private individuals appealed. In 2024, the Swiss Federal Supreme Court rejected the appeals: the ban is compatible with fundamental rights and pursues environmental and social goals in the public interest.",
-      "file": "data/regulation/reg-012.md"
     },
     {
       "id": "reg-013",
@@ -2618,31 +2311,6 @@
       "summary": "The Nordic Smart City Roadmap frames smart-city development as a human-centred, inclusive, and collaborative process. Technology should support social values, quality of life, participation, privacy, and the common good, rather than becoming an end in itself or mainly commercial display infrastructure.",
       "finding": "The Roadmap pushes back against a narrow, technology-driven understanding of smart cities and instead sets citizen participation, inclusion, privacy, living-environment quality, biodiversity, health, and well-being as guiding principles. It does not prove a blanket effect of ad-free smart-city districts, but it provides a credible counter-model to infrastructure concepts that monetise public digital surfaces primarily as advertising carriers.",
       "file": "data/alternatives/alt-004.md"
-    },
-    {
-      "id": "reg-016",
-      "title": "Amsterdam: ban on meat and fossil advertising in force since 1 May 2026, fines only from 2027",
-      "category": "regulation",
-      "impact_score": 9,
-      "year": 2026,
-      "source_type": "government",
-      "institution": "Gemeente Amsterdam",
-      "source_url": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
-      "source_urls": [
-        "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
-        "https://www.nhnieuws.nl/nieuws/359543/voorlopig-nog-reclames-voor-vliegvakanties-en-vlees-in-straatbeeld-handhaving-per-2027",
-        "https://www.rijksoverheid.nl/documenten/kamerstukken/2026/02/10/kamervragen-over-het-besluit-de-gemeente-amsterdam-verbod-fossiele-reclame"
-      ],
-      "source_count": 3,
-      "verification_status": "duplicate",
-      "verification_note": "Duplicate record of reg-035; cite reg-035 instead. The text says the start date is open. The ban has been in force since 1 May 2026, with fines from 2027. Duplicate of reg-025 and reg-035. The Haarlem statement was not checked.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "Amsterdam's city council voted on 22 January 2026 to ban advertising for fossil products and meat that is visible from public space. It has applied since 1 May 2026. Fines are not due to be issued until 2027.",
-      "finding": "Article 4.10 of the city ordinance (APV) applies to buildings, land and structures on it. It covers advertising for fossil fuels, flights, flight holidays, cruises, gas and grey-electricity contracts, cars with combustion engines and meat products, including mixed ads. Advertising at the place of sale is exempt. The city is giving operators until 2027 to adapt and intends to discuss existing contracts and financial consequences with them.",
-      "file": "data/regulation/reg-016.md"
     },
     {
       "id": "health-009",
@@ -3483,13 +3151,14 @@
       "source_url": "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
       "source_urls": [
         "https://www.vernier.ch/actualites/affichage-commercial-le-tribunal-federal-rejette-les-recours",
+        "https://www.vernier.ch/sites/default/files/council-object/2023-02/DA_182_Projet_et_annexe.pdf",
         "https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_151_I_3",
         "https://vernier.ch/sites/default/files/2024-07/CP%20Interdiction%20affichage%20commercial.pdf",
         "https://www.radiolac.ch/actualite/geneve/vernier-interdit-laffichage-commercial-dans-la-commune/",
         "https://www.vernier.ch/sites/default/files/2026-06/Compte-rendu-d%27activite-n5.pdf",
         "https://www.vernier.ch/sites/default/files/2025-05/2024_CRAF_web.pdf"
       ],
-      "source_count": 6,
+      "source_count": 7,
       "verification_status": "verified",
       "verification_note": "Urteil mit Datum und amtlicher Fundstelle bestätigt; Einnahmen der Stadt ergänzt.",
       "tags": [
@@ -3511,44 +3180,6 @@
       "file": "data/regulation/reg-024.md"
     },
     {
-      "id": "reg-025",
-      "title": "Amsterdam: ban on meat and fossil advertising in force since 1 May 2026, fines only from 2027",
-      "category": "regulation",
-      "impact_score": 9,
-      "year": 2026,
-      "source_type": "government",
-      "institution": "Gemeente Amsterdam",
-      "source_url": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
-      "source_urls": [
-        "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
-        "https://www.nhnieuws.nl/nieuws/359543/voorlopig-nog-reclames-voor-vliegvakanties-en-vlees-in-straatbeeld-handhaving-per-2027",
-        "https://api.openraadsinformatie.nl/v1/resolve/api.notubiz.nl/document/16477799",
-        "https://nltimes.nl/2026/01/23/amsterdam-bans-fossil-fuel-meat-advertising-public-spaces"
-      ],
-      "source_count": 4,
-      "verification_status": "duplicate",
-      "verification_note": "Duplicate record of reg-035; cite reg-035 instead. The published ordinance covers immovable property and structures on it. Trams, trains and buses, and a second phase in April 2028 against corporate image ads, do not appear in it. The 27:17 vote was not found in the opened pages. Fines start only in 2027. The council proposal cited in the file was not opened, so the 2028 phase may stem from there, but it is not in the published text. Duplicate of reg-016 and reg-035.",
-      "tags": [
-        "amsterdam",
-        "niederlande",
-        "fossil-fuel",
-        "werbeverbot",
-        "fleisch",
-        "ooh",
-        "dooh",
-        "hauptstadt",
-        "klimaschutz",
-        "\"2026\"",
-        "eu"
-      ],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "Amsterdam's city council voted on 22 January 2026 to ban advertising for fossil products and meat that is visible from public space. It has applied since 1 May 2026. Fines are not due to be issued until 2027.",
-      "finding": "Article 4.10 of the city ordinance (APV) applies to buildings, land and structures on it. It covers advertising for fossil fuels, flights, flight holidays, cruises, gas and grey-electricity contracts, cars with combustion engines and meat products, including mixed ads. Advertising at the place of sale is exempt. The city is giving operators until 2027 to adapt and intends to discuss existing contracts and financial consequences with them.",
-      "file": "data/regulation/reg-025.md"
-    },
-    {
       "id": "env-016",
       "title": "German Energy Saving Ordinance restricted illuminated outdoor advertising — the industry points to high DOOH electricity use",
       "category": "environment",
@@ -3559,10 +3190,12 @@
       "source_url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/E/ensikumav.pdf?__blob=publicationFile&v=8",
       "source_urls": [
         "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/E/ensikumav.pdf?__blob=publicationFile&v=8",
+        "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2022/09/20220928-cabinet-adopts-changes-to-energy-saving-ordinance.html",
+        "https://www.avinteractive.com/territories-news/europe/germany-switches-digital-signs-off-at-night-to-save-energy-22-08-2022/",
         "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2022/09/20220928-kabinett-beschliesst-anpassungen-bei-energieeinspar-verordnung.html",
         "https://invidis.de/2022/09/energieeinsparverordnung-kampagne-zeigt-dooh-effizienz/"
       ],
-      "source_count": 3,
+      "source_count": 5,
       "verification_status": "corrected",
       "verification_note": "The shutdown duty is backed by EnSikuMaV. The figure of 113,000 MWh a year is an estimate by the RWI institute for WDR, not an industry self-report as previously noted; the trade association FAW states 60 million kWh for all outdoor advertising. See res-022.",
       "tags": [
@@ -3808,13 +3441,14 @@
       "source_url": "https://www.who.int/publications/i/item/9789240075412",
       "source_urls": [
         "https://www.who.int/publications/i/item/9789240075412",
+        "https://www.ncbi.nlm.nih.gov/books/NBK594727/",
         "https://globalfoodlaws.georgetown.edu/?p=1800",
         "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10575484/",
         "https://www.who.int/teams/maternal-newborn-child-adolescent-health-and-ageing/adolescent-and-young-adult-health/resource-bank-for-adolescent-health/who-guidelines",
         "https://www.who.int/news/item/07-07-2023-who-and-unicef-release-toolkit-to-help-countries-protect-children-from-harmful-food-marketing",
         "https://www.who.int/news/item/03-07-2023-who-recommends-stronger-policies-to-protect-children-from-the-harmful-impact-of-food-marketing"
       ],
-      "source_count": 6,
+      "source_count": 7,
       "verification_status": "corrected",
       "verification_note": "Stärke der Empfehlung („bedingt“) ergänzt; Aussage, die Anforderungen gälten direkt für die Branche, gestrichen.",
       "tags": [
@@ -4014,11 +3648,12 @@
       "institution": "Advertising Standards Authority (ASA), UK",
       "source_url": "https://www.asa.org.uk/rulings/lloyds-bank-plc-a24-1244509-lloyds-bank-plc.html",
       "source_urls": [
-        "https://www.asa.org.uk/rulings/lloyds-bank-plc-a24-1244509-lloyds-bank-plc.html"
+        "https://www.asa.org.uk/rulings/lloyds-bank-plc-a24-1244509-lloyds-bank-plc.html",
+        "https://www.lewissilkin.com/insights/2024/12/30/lloyds-bank-falls-at-the-final-hurdle-in-defending-its-green-claims-102js4m"
       ],
-      "source_count": 1,
-      "verification_status": "corrected",
-      "verification_note": "Previous wording overstated the ruling as an OOH ban. ASA upheld a LinkedIn post; the bus-shelter poster was assessed but not upheld.",
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch zweite Quelle bestätigt.",
       "tags": [
         "greenwashing",
         "outdoor-advertising",
@@ -4329,30 +3964,6 @@
       "file": "data/safety/safety-008.md"
     },
     {
-      "id": "res-012",
-      "title": "DarkSky: electronic billboards can be up to ten times brighter at night than traditional billboards",
-      "category": "resources",
-      "impact_score": 8,
-      "year": 2023,
-      "source_type": "ngo",
-      "institution": "DarkSky International",
-      "source_url": "https://darksky.org/resources/guides-and-how-tos/electronic-billboards/",
-      "source_urls": [
-        "https://darksky.org/resources/guides-and-how-tos/electronic-billboards/",
-        "https://www.london.gov.uk/sites/default/files/2023-05/Environment%20Committee%20-%20Light%20Pollution%20Report.pdf"
-      ],
-      "source_count": 2,
-      "verification_status": "duplicate",
-      "verification_note": "Duplicate record of env-001; cite env-001 instead. Same source and same finding as env-001. Its text adds 'measurements show' and 'massively' beyond the hedged wording in env-001.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "The organization DarkSky International documents that electronic billboards (LED) have massively higher light emissions than illuminated static posters, leading to significant light pollution.",
-      "finding": "Digital billboards often emit light directly into the environment instead of illuminating a surface. Measurements show that at night they can be up to ten times brighter than traditional billboards illuminated from above. This extreme brightness contributes massively to 'skyglow,' disrupts the orientation of nocturnal animals (insects, birds), and affects the circadian rhythm of residents. DarkSky recommends strict limits for luminance (candelas per m²) and automatic shutdown systems during night hours.",
-      "file": "data/resources/res-012.md"
-    },
-    {
       "id": "priv-006",
       "title": "Big Brother Watch 2022: UK billboards use phone data and in some cases face detection without identification to measure audiences",
       "category": "privacy",
@@ -4363,12 +3974,13 @@
       "source_url": "https://bigbrotherwatch.org.uk/press-coverage/how-billboards-are-spying-on-you/",
       "source_urls": [
         "https://bigbrotherwatch.org.uk/press-coverage/how-billboards-are-spying-on-you/",
+        "https://bigbrotherwatch.org.uk/wp-content/uploads/2022/10/The-Streets-Are-Watching-You.pdf",
         "https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-releases-new-report-the-streets-are-watching-how-billboards-are-spying-on-you/",
         "https://www.vice.com/en/article/companies-in-the-uk-are-mining-users-personal-data-to-place-billboard-ads/",
         "https://www.edpb.europa.eu/documents/guideline/guidelines-32019-on-processing-of-personal-data-through-video-devices_en",
         "https://ico.org.uk/media2/qhthpvql/ic-486566-f8c8-disclosure.pdf"
       ],
-      "source_count": 5,
+      "source_count": 6,
       "verification_status": "corrected",
       "verification_note": "Konkrete Befunde und Gegenpositionen der Firmen ergänzt; Wichtigkeit von 10 auf 7 gesenkt.",
       "tags": [],
@@ -4473,31 +4085,6 @@
       "file": "data/psychology/psych-011.md"
     },
     {
-      "id": "equity-005",
-      "title": "Adfree Cities Mapping: Disproportionate Concentration of Outdoor Advertising in Socially Disadvantaged Neighborhoods (2023)",
-      "category": "equity",
-      "impact_score": 9,
-      "year": 2023,
-      "source_type": "ngo",
-      "institution": "Adfree Cities",
-      "source_url": "https://adfreecities.org.uk/wp-content/uploads/2024/03/Unavoidable-Impact-Advertising-Inequality-Full-Report-Adfree-Cities-4th-March-2024-WEB.pdf",
-      "source_urls": [
-        "https://adfreecities.org.uk/wp-content/uploads/2024/03/Unavoidable-Impact-Advertising-Inequality-Full-Report-Adfree-Cities-4th-March-2024-WEB.pdf",
-        "https://www.theguardian.com/media/2024/mar/04/four-in-five-billboard-ads-in-england-and-wales-in-poorer-areas",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2078248/"
-      ],
-      "source_count": 3,
-      "verification_status": "duplicate",
-      "verification_note": "Same source and finding as equity-003. Adfree Cities report \"Unavoidable Impact\". Use equity-003. Kept so that the ID keeps resolving.",
-      "tags": [],
-      "study_design": null,
-      "country": null,
-      "finding_direction": null,
-      "summary": "A mapping study by Adfree Cities proves that billboards are systematically placed more frequently in poorer urban neighborhoods, while wealthier areas remain largely ad-free.",
-      "finding": "Spatial analysis shows a correlation between the deprivation index of a neighborhood and the density of outdoor advertising installations. Residents in socially disadvantaged areas are exposed to a significantly higher 'visual load' from advertising, especially for harmful products such as fast food, gambling, and alcohol. This reinforces existing health and social inequalities, as the affected population groups can hardly avoid the commercial pressure in their immediate living environment.",
-      "file": "data/equity/equity-005.md"
-    },
-    {
       "id": "eco-009",
       "title": "OOH/DOOH revenue exposure to regulated categories is plausible but not publicly auditable",
       "category": "economy",
@@ -4544,12 +4131,14 @@
       "source_url": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
       "source_urls": [
         "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
+        "https://www.rijksoverheid.nl/documenten/kamerstukken/2026/02/10/kamervragen-over-het-besluit-de-gemeente-amsterdam-verbod-fossiele-reclame",
+        "https://api.openraadsinformatie.nl/v1/resolve/api.notubiz.nl/document/16477799",
         "https://www.nhnieuws.nl/nieuws/359543/voorlopig-nog-reclames-voor-vliegvakanties-en-vlees-in-straatbeeld-handhaving-per-2027",
         "https://nltimes.nl/2026/01/23/amsterdam-bans-fossil-fuel-meat-advertising-public-spaces",
         "https://www.gemeente.nu/bedrijfsvoering/ondernemersbeleid/verbod-op-reclames-voor-vlees-en-fossiele-brandstoffen-in-amsterdam/",
         "https://www.euronews.com/2026/02/06/amsterdam-to-enact-landmark-ban-on-fossil-fuel-and-meat-advertising-in-public-spaces"
       ],
-      "source_count": 5,
+      "source_count": 7,
       "verification_status": "corrected",
       "verification_note": "The ordinance was published on 10 March 2026 and took effect on 1 May 2026, but fines start only in 2027. The claim speaks of a future start and omits both the enforcement delay and the point-of-sale exemption.",
       "tags": [
@@ -4715,11 +4304,13 @@
       "institution": "UK Government",
       "source_url": "https://www.gov.uk/government/consultations/brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink/outcome/response-to-brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink",
       "source_urls": [
-        "https://www.gov.uk/government/consultations/brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink/outcome/response-to-brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink"
+        "https://www.gov.uk/government/consultations/brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink/outcome/response-to-brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink",
+        "https://www.nesta.org.uk/report/mind-the-gaps-food-advertising/",
+        "https://obesityhealthalliance.org.uk/wp-content/uploads/2026/01/OHA-Letter-Less-Healthy-Advertising-Regulations-05.01.2026.pdf"
       ],
-      "source_count": 1,
+      "source_count": 3,
       "verification_status": "verified",
-      "verification_note": "Added during UK HFSS audit. Official UK response confirms an explicit brand-advertising exemption for the TV/online LHF restrictions.",
+      "verification_note": "Bestätigt. Die Regeln gelten nur für Fernsehen und Internet, nicht für Plakate.",
       "tags": [
         "hfss",
         "food-marketing",
@@ -4998,11 +4589,13 @@
       "source_url": "https://www.pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade",
       "source_urls": [
         "https://www.pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade",
+        "https://www.metro-magazine.com/news/audit-l-a-lost-23-1m-in-bus-stop-ad-revenue",
+        "https://pbssocal.org/news-community/decades-long-battle-over-sidewalk-advertising-leaves-l-a-bus-riders-waiting-for-shade",
         "https://laist.com/2016-05-02/hundreds-of-la-bus-shelters-go-unbuilt-millions-in",
         "https://la.streetsblog.org/2012/07/12/desperately-seeking-shade-how-south-l-a-bus-riders-weather-the-elements",
         "https://laist.com/news/kpcc-archive/hundreds-of-la-bus-shelters-go-unbuilt-millions-in"
       ],
-      "source_count": 4,
+      "source_count": 6,
       "verification_status": "corrected",
       "verification_note": "Mitverantwortung der Stadt (Prüfbericht 2012) fehlte und wurde ergänzt; „systematisch nicht eingehalten“ gestrichen.",
       "tags": [
@@ -5070,9 +4663,10 @@
       "source_url": "https://discovery.ucl.ac.uk/10817/",
       "source_urls": [
         "https://discovery.ucl.ac.uk/10817/",
+        "https://www.routledge.com/Visual-Pollution-Advertising-Signage-and-Environmental-Quality/Portella/p/book/9781138273764",
         "https://researchportal.hw.ac.uk/en/publications/visual-pollution-advertising-signage-and-environmental-quality-3/"
       ],
-      "source_count": 2,
+      "source_count": 3,
       "verification_status": "verified",
       "verification_note": "Arbeit und Untersuchungsorte bestätigt.",
       "tags": [
@@ -5968,11 +5562,12 @@
       "institution": "Health & Place",
       "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9227708/",
       "source_urls": [
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9227708/"
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9227708/",
+        "https://strathprints.strath.ac.uk/id/eprint/92277"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch Hochschularchive bestätigt. Es ist dieselbe Studie, eine unabhängige zweite fehlt.",
       "tags": [
         "scotland",
         "gps",
@@ -6145,11 +5740,13 @@
       "institution": "University of Otago",
       "source_url": "https://www.otago.ac.nz/news/newsroom/anywhere-anytime-new-zealand-childrens-exposure-to-alcohol-marketing",
       "source_urls": [
-        "https://www.otago.ac.nz/news/newsroom/anywhere-anytime-new-zealand-childrens-exposure-to-alcohol-marketing"
+        "https://www.otago.ac.nz/news/newsroom/anywhere-anytime-new-zealand-childrens-exposure-to-alcohol-marketing",
+        "https://www.rnz.co.nz/national/programmes/afternoons/audio/2018656176/calls-for-restrictions-on-alcohol-ads-around-kids",
+        "https://ourarchive.otago.ac.nz/handle/10523/8265"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Durch zweite Quelle bestätigt.",
       "tags": [
         "new-zealand",
         "kidscam",
@@ -6175,11 +5772,13 @@
       "institution": "Conseil d'État",
       "source_url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-11-19/495007",
       "source_urls": [
-        "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-11-19/495007"
+        "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-11-19/495007",
+        "https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/analyses-de-jurisprudence/fiches-mensuelles-d-analyse-de-jurisprudence/analyses-du-conseil-d-etat-du-16-au-30-novembre-2026",
+        "https://www.actu-environnement.com/ae/news/publicite-numerique-reglement-brest-conseil-etat-48834.php4"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Durch zweite Quelle bestätigt.",
       "tags": [
         "france",
         "brest",
@@ -6238,11 +5837,13 @@
       "institution": "Naczelny Sąd Administracyjny (via dlajurysty.pl)",
       "source_url": "https://dlajurysty.pl/orzeczenia/pokaz/490283/II-OSK-1153-25",
       "source_urls": [
-        "https://dlajurysty.pl/orzeczenia/pokaz/490283/II-OSK-1153-25"
+        "https://dlajurysty.pl/orzeczenia/pokaz/490283/II-OSK-1153-25",
+        "https://nowawarszawa.pl/tsue-bada-legalnosc-uchwaly-krajobrazowej-w-krakowie-obawy-o-faworyzowanie-spolek-miejskich-dotycza-tez-warszawy/",
+        "https://oohlife.org/co-nowego/tsue-przyjrzy-sie-uchwalom-krajobrazowym-dlaczego-to-wazne-dla-rynku-ooh/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Durch zweite Quelle bestätigt.",
       "tags": [
         "poland",
         "krakow",
@@ -6583,11 +6184,14 @@
       "institution": "Ville de Lancy",
       "source_url": "https://www.lancy.ch/sites/default/files/documents/fin-de-l-affichage-publicitaire-a-lancy-web.pdf",
       "source_urls": [
-        "https://www.lancy.ch/sites/default/files/documents/fin-de-l-affichage-publicitaire-a-lancy-web.pdf"
+        "https://www.lancy.ch/sites/default/files/documents/fin-de-l-affichage-publicitaire-a-lancy-web.pdf",
+        "https://latele.ch/articles/l-interdiction-de-la-publicite-commerciale-votee-a-bardonnex-ge",
+        "https://www.ge.ch/votations/20241124/doc/Brochure-Lancy.pdf",
+        "https://www.letemps.ch/suisse/geneve/a-geneve-la-commune-de-lancy-decide-de-se-passer-de-la-publicite"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 4,
+      "verification_status": "verified",
+      "verification_note": "Durch amtliche Abstimmungsbroschüre und Presse bestätigt, Zahlen ergänzt.",
       "tags": [
         "switzerland",
         "geneva-canton",
@@ -6738,11 +6342,12 @@
       "institution": "New York City Comptroller",
       "source_url": "https://comptroller.nyc.gov/reports/audit-report-on-the-cemusa-ny-llcs-payment-of-franchise-fees-in-compliance-with-its-coordinated-street-furniture-franchise-agreement-with-the-department-of-transportation",
       "source_urls": [
-        "https://comptroller.nyc.gov/reports/audit-report-on-the-cemusa-ny-llcs-payment-of-franchise-fees-in-compliance-with-its-coordinated-street-furniture-franchise-agreement-with-the-department-of-transportation"
+        "https://comptroller.nyc.gov/reports/audit-report-on-the-cemusa-ny-llcs-payment-of-franchise-fees-in-compliance-with-its-coordinated-street-furniture-franchise-agreement-with-the-department-of-transportation",
+        "https://a860-gpp.nyc.gov/downloads/qn59q500f?locale=en"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch den vollständigen Bericht bestätigt. Er stammt von derselben Behörde. Die 11,8 Mio. betreffen Sachleistungen (Werbeflächen), keine Barzahlung.",
       "tags": [
         "new-york",
         "cemusa",
@@ -6893,11 +6498,12 @@
       "institution": "NSW Government",
       "source_url": "https://nsw.gov.au/ministerial-releases/minns-government-moves-to-ban-gambling-advertising-from-trains",
       "source_urls": [
-        "https://nsw.gov.au/ministerial-releases/minns-government-moves-to-ban-gambling-advertising-from-trains"
+        "https://nsw.gov.au/ministerial-releases/minns-government-moves-to-ban-gambling-advertising-from-trains",
+        "https://adnews.com.au/news/nsw-bans-gambling-advertising-on-public-transport"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch zweite Quelle bestätigt.",
       "tags": [
         "new-south-wales",
         "sydney",
@@ -7298,11 +6904,13 @@
       "institution": "Kyung Hee University / Sustainability",
       "source_url": "https://mdpi.com/2071-1050/10/4/1007",
       "source_urls": [
-        "https://mdpi.com/2071-1050/10/4/1007"
+        "https://mdpi.com/2071-1050/10/4/1007",
+        "https://econpapers.repec.org/RePEc:gam:jsusta:v:10:y:2018:i:4:p:1007-:d:138650",
+        "https://www.koreatimes.co.kr/amp/southkorea/society/20260331/seoul-tightens-nighttime-brightness-limits-on-outdoor-billboards"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Bestätigt. Neue Regeln von 2026 ergänzt.",
       "tags": [
         "light-pollution",
         "luminance",
@@ -7606,11 +7214,13 @@
       "institution": "Dublin City University / An Coimisiún Toghcháin (Electoral Commission)",
       "source_url": "https://www.electoralcommission.ie/app/uploads/2026/06/Election-Posters-in-Ireland-Practice-attitudes-and-impacts-DCU_PDF.pdf",
       "source_urls": [
-        "https://www.electoralcommission.ie/app/uploads/2026/06/Election-Posters-in-Ireland-Practice-attitudes-and-impacts-DCU_PDF.pdf"
+        "https://www.electoralcommission.ie/app/uploads/2026/06/Election-Posters-in-Ireland-Practice-attitudes-and-impacts-DCU_PDF.pdf",
+        "https://www.irishexaminer.com/news/politics/arid-41868480.html",
+        "https://www.electoralcommission.ie/?p=16183"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 3,
+      "verification_status": "verified",
+      "verification_note": "Durch zweite Quelle bestätigt.",
       "tags": [
         "election-posters",
         "plastic-waste",
@@ -7699,11 +7309,12 @@
       "institution": "US Federal Highway Administration",
       "source_url": "https://rosap.ntl.bts.gov/view/dot/49029/dot_49029_DS1.pdf",
       "source_urls": [
-        "https://rosap.ntl.bts.gov/view/dot/49029/dot_49029_DS1.pdf"
+        "https://rosap.ntl.bts.gov/view/dot/49029/dot_49029_DS1.pdf",
+        "https://ssti.us/2015/03/23/new-critique-identifies-troubling-errors-in-fhwas-report-on-driver-distraction-from-digital-signs/"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Bestätigt. Fachkritik an der Methode ergänzt.",
       "tags": [
         "digital-billboards",
         "eye-tracking",
@@ -7729,11 +7340,12 @@
       "institution": "SWOV / TRL for CEDR (Conference of European Directors of Roads)",
       "source_url": "https://www.cedr.eu/download/other_public_files/research_programme/call_2016/call_2016_safety/adverts_results/ADVERTS-D1.1-Literature-Review.pdf",
       "source_urls": [
-        "https://www.cedr.eu/download/other_public_files/research_programme/call_2016/call_2016_safety/adverts_results/ADVERTS-D1.1-Literature-Review.pdf"
+        "https://www.cedr.eu/download/other_public_files/research_programme/call_2016/call_2016_safety/adverts_results/ADVERTS-D1.1-Literature-Review.pdf",
+        "https://www.cedr.eu/download/other_public_files/research_programme/call_2016/call_2016_safety/adverts_results/ADVERTS-D1.2-Executive-Summary.pdf"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch die Kurzfassung desselben Projekts bestätigt.",
       "tags": [
         "systematic-review",
         "driver-distraction",
@@ -7791,11 +7403,12 @@
       "institution": "Transportation Research Part F: Traffic Psychology and Behaviour",
       "source_url": "https://scholarworks.aub.edu.lb/items/673a63e3-3600-4c10-8ff4-3fbbf487320e",
       "source_urls": [
-        "https://scholarworks.aub.edu.lb/items/673a63e3-3600-4c10-8ff4-3fbbf487320e"
+        "https://scholarworks.aub.edu.lb/items/673a63e3-3600-4c10-8ff4-3fbbf487320e",
+        "https://discovery-pp.ucl.ac.uk/id/eprint/1488204/1/Marshall_pn236-dalton.pdf"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "psych-007 (gleiche Studie) wurde hier eingegliedert. Die zweite Quelle betrifft nur Fußgänger, für die Messwerte gibt es nur diese eine Studie.",
       "tags": [
         "driving-simulator",
         "animated-ads",
@@ -8282,11 +7895,12 @@
       "institution": "The Economic Journal (Royal Economic Society)",
       "source_url": "https://ideas.repec.org/a/wly/econjl/v128y2018i613p2106-2130.html",
       "source_urls": [
-        "https://ideas.repec.org/a/wly/econjl/v128y2018i613p2106-2130.html"
+        "https://ideas.repec.org/a/wly/econjl/v128y2018i613p2106-2130.html",
+        "https://core.ac.uk/download/162129755.pdf"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch Kurzfassung und Manuskript bestätigt. Beide gehören zur selben Studie, eine unabhängige zweite Studie fehlt.",
       "tags": [
         "consumption",
         "macroeconomics",
@@ -8404,11 +8018,12 @@
       "institution": "Royal National Institute of Blind People (RNIB)",
       "source_url": "https://media.rnib.org.uk/documents/In_My_Way_-_Navigating_pedestrian_journeys_with_sight_loss_2025_PDF.pdf",
       "source_urls": [
-        "https://media.rnib.org.uk/documents/In_My_Way_-_Navigating_pedestrian_journeys_with_sight_loss_2025_PDF.pdf"
+        "https://media.rnib.org.uk/documents/In_My_Way_-_Navigating_pedestrian_journeys_with_sight_loss_2025_PDF.pdf",
+        "https://www.transportxtra.com/publications/local-transport-today/news/79068/rnib-calls-for-action-on-pavement-obstructions"
       ],
-      "source_count": 1,
-      "verification_status": null,
-      "verification_note": null,
+      "source_count": 2,
+      "verification_status": "verified",
+      "verification_note": "Durch zweite Quelle bestätigt.",
       "tags": [
         "accessibility",
         "blind-people",
@@ -8685,11 +8300,12 @@
       "institution": "Ströer SE & Co. KGaA",
       "source_url": "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nachhaltigkeitsbericht2023.pdf",
       "source_urls": [
-        "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nachhaltigkeitsbericht2023.pdf"
+        "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nachhaltigkeitsbericht2023.pdf",
+        "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nh_2021_d.pdf"
       ],
-      "source_count": 1,
+      "source_count": 2,
       "verification_status": "source_critique",
-      "verification_note": "Operator self-report. Used because the company documents its own consumption; not independently verified.",
+      "verification_note": "Eigenangaben der Firma, durch zwei Berichte belegt. Bericht für 2025 liegt vor, seine Zahlen sind noch nicht eingearbeitet.",
       "tags": [
         "energie",
         "stromverbrauch",

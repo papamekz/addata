@@ -19,6 +19,15 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Visual Pollution: Advertising, Signage and Environmental Quality"
+    authors:
+      - "Portella, Adriana"
+    institution: "University College London, The Bartlett School of Planning / Routledge"
+    year: 2014
+    url: "https://www.routledge.com/Visual-Pollution-Advertising-Signage-and-Environmental-Quality/Portella/p/book/9781138273764"
+    type: book
+    open_access: false
+    independent: true
   - title: "Visual pollution: Advertising, signage and environmental quality"
     institution: "Heriot-Watt Research Portal / Routledge"
     year: 2014

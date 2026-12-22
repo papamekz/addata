@@ -109,11 +109,6 @@
     "kernbefund": "The report analyses measurement data on night-time brightness across the state. A brochure by the agency gives businesses and municipalities tips on making outdoor lighting less disturbing. This entry gives no separate share of advertising units in light pollution because none appeared in the texts read.",
     "relevanz": "For cities in North Rhine-Westphalia, including Münster, the report and brochure are an official basis for regulating brightness and switch-off times."
   },
-  "env-010": {
-    "zusammenfassung": "DarkSky International warns that electronic billboards and electronic message centres can be far brighter at night than traditional billboards and can worsen glare, skyglow, and ecological light pollution if not tightly regulated.",
-    "kernbefund": "DarkSky states that electronic billboards may be up to ten times brighter than static billboards at night. The robust claim is therefore a luminance and light-pollution risk from changing, high-brightness outdoor displays, especially where curfews, dimming, shielding, and maximum brightness limits are absent.",
-    "relevanz": "For DOOH due diligence, the key question is not simply whether a screen uses modern LEDs, but whether the concession contract contains enforceable limits on night-time luminance, transition speed, shielding, ecological siting, and shutoff hours."
-  },
   "env-011": {
     "zusammenfassung": "Under the Federal Immission Control Act, light counts as an immission. In 2012 federal and state authorities adopted joint guidance on how to measure and assess it.",
     "kernbefund": "The LAI guidance gives guide values for brightened rooms and glare. They depend on the area and the time of day. The Berlin Senate writes that there is no enforceable specific federal rule for light. Courts can use the guidance as expert help. This has already happened with LED advertising.",
@@ -169,11 +164,6 @@
     "kernbefund": "The study linked telephone surveys of almost 2,600 adults in 220 census tracts in Los Angeles and Louisiana with counted outdoor advertising. For every 10 per cent more food advertising, the odds of overweight were higher by a factor of 1.05 (95% confidence interval 1.003 to 1.093). The effect is small and only just statistically significant. Respondents reported height and weight themselves, and the advertising was recorded in 2004 and 2005.",
     "relevanz": "The study shows an association, not a cause. Studies before and after a ban provide stronger evidence, such as health-009 (London). The evaluation from Bristol (health-023) belongs to the overall picture."
   },
-  "health-004": {
-    "zusammenfassung": "WHO guideline and ELENA (e-Library of Evidence for Nutrition Actions) intervention on food marketing to children. The WHO recommends binding legislative measures to protect children from marketing for foods high in saturated fats, trans fats, free sugars, and salt.",
-    "kernbefund": "Voluntary self-regulatory commitments by the advertising industry are demonstrably ineffective. The WHO calls for binding, state-enforced restrictions — including for outdoor advertising — because otherwise children are left defenseless against aggressive marketing.",
-    "relevanz": "The WHO explicitly names outdoor advertising as one of the channels that must be regulated. This is one of the highest international health authorities classifying outdoor advertising targeting children as harmful to health."
-  },
   "health-005": {
     "zusammenfassung": "Peer-reviewed study in Prevention Science (Springer) analyzing harmful marketing as an overlooked social determinant of health. Examines 6 industries: tobacco, alcohol, pharmaceuticals, processed foods, firearms, and fossil fuels.",
     "kernbefund": "The authors examined six industries: tobacco, alcohol, pharmaceuticals/opioids, processed food, firearms and fossil fuels. They consider marketing in all six to be one cause of disease and premature death. The often quoted figure of more than one million deaths a year in the United States refers to the products as a whole. This entry does not quantify how many are due to advertising alone.",
@@ -223,11 +213,6 @@
     "zusammenfassung": "From February 2011 the UK competition authority OFT investigated contracts between the two companies and councils for advertising on bus shelters and street furniture. In May 2012 it closed the case after voluntary assurances.",
     "kernbefund": "The authority feared that long exclusive contracts keep new providers out. The companies agreed not to enforce automatic renewals and not to proactively seek extensions without a tender. The authority expressly made no finding of an infringement.",
     "relevanz": "The OFT advised councils to weigh up the disadvantages of long terms and to tender street furniture separately from advertising rights. Both can also be examined in German cities."
-  },
-  "pol-002": {
-    "zusammenfassung": "In 2001 Los Angeles signed a 20-year contract with a joint venture of JCDecaux. Advertising was to pay for bus stops.",
-    "kernbefund": "Up to 1,285 shelters and 150 million dollars were planned. In the end about half of the shelters and 52 per cent of the money came in. The company is not solely responsible: according to the audit, the city approved sites too slowly.",
-    "relevanz": "Cities should set deadlines and penalties and speed up their own permits. Missing shelters mainly affect passengers without a car."
   },
   "pol-004": {
     "zusammenfassung": "The Cologne-based outdoor advertising company Ströer has been in the Bundestag's lobby register since 30 November 2022. The entry was last changed on 29 June 2026.",
@@ -284,11 +269,6 @@
     "kernbefund": "Frankfurt accordingly received about €2.6 million a year and Hamburg about €34 million. The Hamburg figure fits the guaranteed €508 million over 15 years. The comparison has limits: Hamburg has more than twice as many inhabitants, and the type and number of sites differ. Frankfurt re-awarded the rights from 1 January 2018. All four lots went to the Ströer subsidiary again, until the end of 2025. What the city has received since then is not documented here.",
     "relevanz": "Old contracts without competition can cost cities a lot of money. Two cities are not enough to derive a general market price."
   },
-  "priv-001": {
-    "zusammenfassung": "Modern digital advertising screens (DOOH) are increasingly equipped with cameras and sensors that capture biometric data and movement profiles of passers-by in order to deliver targeted advertising (\"programmatic\") to specific audience segments.",
-    "kernbefund": "Investigations by NGOs show that companies use technologies for Automated Facial Detection (AFD) as well as Wi-Fi sniffing to analyze the age, gender, mood, and dwell time of individuals in front of screens. This occurs in public space, usually without the active consent (opt-in) of those affected, raising serious data protection and ethical concerns.",
-    "relevanz": "Outdoor advertising is evolving from a passive broadcast medium into a proactive surveillance infrastructure in public space. Citizens can barely escape this tracking (opt-out illusion), since they must move through public space."
-  },
   "priv-002": {
     "zusammenfassung": "The linking of physical advertising locations with digital identity markers enables seamless tracking of citizens in public space.",
     "kernbefund": "Modern DOOH kiosks (Digital-Out-of-Home) frequently use Wi-Fi and Bluetooth sensors to passively capture the unique MAC addresses or mobile advertising IDs of passers-by. This data is cross-referenced with location data from apps and third-party providers to measure the so-called \"path-to-purchase\": tracking whether a person who passed a poster later enters the advertised store or searches for the product online. NGOs such as Big Brother Watch criticize that this cross-referencing occurs without the informed consent of citizens and transforms public space into a private surveillance network.",
@@ -333,11 +313,6 @@
     "zusammenfassung": "A field study of billboards along an urban expressway finds that creativity alone does not reliably increase brand memory. Only when an ad crosses an attention threshold through size, visual salience, or brand familiarity can creativity improve recognition.",
     "kernbefund": "The study finds evidence for an \"attention capture threshold\": creative design improves brand memory in this field context only when the billboard is already sufficiently conspicuous in the visual field. Billboard size, visual salience, and brand familiarity increase recognition rates.",
     "relevanz": "For OOH/DOOH assessment, the supported point is not a hard claim of \"unconscious manipulation\", but a defensible mechanism: conspicuity in public sightlines is a precondition for further ad processing and brand memory. Placement, size, brightness, and motion are therefore relevant risk factors for attentional burden."
-  },
-  "psych-007": {
-    "zusammenfassung": "Researchers in Beirut had 100 students drive past digital billboards in a driving simulator.",
-    "kernbefund": "With videos and changing images they drove worse and paid less attention to the road than with still images. Pedestrians react differently: several studies describe that many people hardly notice public screens. There is no evidence that such screens cause lasting stress.",
-    "relevanz": "At roads this argues for still images without animation and for long intervals between changes."
   },
   "psych-008": {
     "zusammenfassung": "Some digital advertising displays have cameras whose software detects faces and estimates characteristics. The industry calls this anonymous video analytics.",
@@ -404,11 +379,6 @@
     "kernbefund": "These are council policies, not laws. In Sheffield the rule applies to billboards on council land only once existing contracts expire. Bus stops, phone boxes and private sites are not covered. In Somerset it concerns only roundabout signs. Sheffield expected a small loss of income of about £14,000 to £21,000.",
     "relevanz": "Councils can control what is advertised on their own sites. How much changes on the street depends on existing contracts and the share of private sites."
   },
-  "reg-012": {
-    "zusammenfassung": "The legal assumption that a municipal complete ban on commercial poster advertising is automatically an impermissible interference with economic freedom was rejected by Switzerland's highest court in the Vernier case.",
-    "kernbefund": "The municipality of Vernier (Canton of Geneva) adopted a ban on commercial poster advertising visible from public space, aiming to protect landscape quality, living environment, and residents from unwanted commercial exposure. Companies and private individuals appealed. In 2024, the Swiss Federal Supreme Court rejected the appeals: the ban is compatible with fundamental rights and pursues environmental and social goals in the public interest.",
-    "relevanz": "This ruling is a strong Swiss precedent for municipal advertising regulation. It gives municipalities a robust example that zero-billboard policies can be proportionate when clearly grounded in landscape protection, living quality, visual pollution, and protection from unwanted advertising. For other countries it is relevant comparative law, not a directly binding legal basis."
-  },
   "reg-013": {
     "zusammenfassung": "The ASA is the self-regulatory body of the UK advertising industry. In 2025 it advertised that it checks advertising across all media. Three campaign groups complained about this.",
     "kernbefund": "The groups say the ASA has no remit at all for some advertising, for example in shop windows or at airports. The ASA declined to investigate because it would not be appropriate to judge its own advertising. It explained that \"all media\" does not mean \"all ads\". The same groups have also obtained many bans through the ASA. So it is not ineffective.",
@@ -423,11 +393,6 @@
     "zusammenfassung": "The French climate law of 2021 bans advertising for fossil fuels. A decree is still needed for it to take effect.",
     "kernbefund": "On 2 October 2026 the Council of State (Conseil d’État) ordered the government to issue this decree. Without it, the ban cannot be applied. The draft of August 2026 provides for 1 January 2027 and contains exemptions, for example for equipment that uses fossil fuels. Another change is already in force: since 2024, mayors have been responsible for supervising outdoor advertising.",
     "relevanz": "So far France is not an example of an effective ban. The status should be checked again from January 2027."
-  },
-  "reg-016": {
-    "zusammenfassung": "Amsterdam's city council voted on 22 January 2026 to ban advertising for fossil products and meat that is visible from public space. It has applied since 1 May 2026. Fines are not due to be issued until 2027.",
-    "kernbefund": "Article 4.10 of the city ordinance (APV) applies to buildings, land and structures on it. It covers advertising for fossil fuels, flights, flight holidays, cruises, gas and grey-electricity contracts, cars with combustion engines and meat products, including mixed ads. Advertising at the place of sale is exempt. The city is giving operators until 2027 to adapt and intends to discuss existing contracts and financial consequences with them.",
-    "relevanz": "Here the city regulates advertising content through a general ordinance, not only through contracts. This creates a risk for operators even in running contracts. No effect on consumption or climate has been measured yet."
   },
   "reg-017": {
     "zusammenfassung": "French environmental law places strict limits on outdoor advertising outside agglomerations and in smaller municipalities, with detailed exceptions and local-plan mechanisms.",
@@ -469,11 +434,6 @@
     "kernbefund": "According to the ruling, the rule pursues legitimate environmental and social aims and does not violate fundamental rights. The city says almost all of 172 panels were removed; 26 sites remained for culture and sport. The financial cut was small: the panels brought the city about 138,000 francs a year.",
     "relevanz": "The Federal Supreme Court ruling is one of the strongest judicial confirmations that far-reaching OOH bans can be legally sustainable. For DOOH investors counting on long-term revenue from public locations, Vernier shows a concrete regulatory risk: municipalities may not only restrict advertising surfaces, but under certain conditions largely remove them from visible public space."
   },
-  "reg-025": {
-    "zusammenfassung": "Amsterdam's city council voted on 22 January 2026 to ban advertising for fossil products and meat that is visible from public space. It has applied since 1 May 2026. Fines are not due to be issued until 2027.",
-    "kernbefund": "Article 4.10 of the city ordinance (APV) applies to buildings, land and structures on it. It covers advertising for fossil fuels, flights, flight holidays, cruises, gas and grey-electricity contracts, cars with combustion engines and meat products, including mixed ads. Advertising at the place of sale is exempt. The city is giving operators until 2027 to adapt and intends to discuss existing contracts and financial consequences with them.",
-    "relevanz": "Here the city regulates advertising content through a general ordinance, not only through contracts. This creates a risk for operators even in running contracts. No effect on consumption or climate has been measured yet."
-  },
   "reg-026": {
     "zusammenfassung": "EU Directive 2024/825 has applied since 27 September 2026. Germany transposed it in February 2026, among other things by amending its Unfair Competition Act (UWG).",
     "kernbefund": "General claims such as 'green' or 'eco' are not allowed unless they are specified and justified. Products may not be advertised as climate neutral if this rests on offsetting outside their own value chain. According to the German Environment Agency, this rule does not cover claims about a whole company. Labels need a public body or independent certification.",
@@ -488,11 +448,6 @@
     "zusammenfassung": "Members of the group AdBlock Leeds extrapolated the electricity use of outdoor advertising. These are estimates, not measurements.",
     "kernbefund": "For the whole UK they give 84 to 451 GWh a year. For London the figure is 24 to 84 GWh. The ranges are wide because operator data are missing. For Greater Manchester they give 4.1 to 20 GWh, as much as 3,300 to 16,000 residents use at home.",
     "relevanz": "The figures are too uncertain for comparisons. For Germany, res-013, res-018 and res-020 should be used."
-  },
-  "res-003": {
-    "zusammenfassung": "During the energy crisis of 2022 (triggered by Russia's halt of gas supplies), Germany, together with Austria, Spain and France, mandated that digital advertising screens be switched off between 10 pm and 6 am. Berlin's Kurfürstendamm (a major commercial boulevard) and other high-visibility advertising sites went dark at night.",
-    "kernbefund": "From September 2022 the ordinance EnSikuMaV banned the operation of illuminated advertising at night. Lighting needed for road safety was exempt. The rule was temporary. Details and consumption figures are in env-016.",
-    "relevanz": "The case shows that a night-time switch-off can be ordered and implemented at short notice. There is no permanent nationwide obligation."
   },
   "res-004": {
     "zusammenfassung": "The EU-funded project ECOBOARD looked for a replacement for paper posters. In its justification it gives figures on waste.",
@@ -519,11 +474,6 @@
     "kernbefund": "Genoptic describes digital LED billboards as infrastructure with material, energy, and e-waste impacts across their lifecycle; however, the source is an industry supplier, not an independent LCA study. Methodological sources such as Scope3 and the UPE CO2 calculator confirm the same accounting frame: outdoor advertising should include production, distribution, operation, maintenance, and disposal, not only paper savings or LED efficiency.",
     "relevanz": "For ESG and procurement assessments, digital screens should not be treated simply as a paper-light alternative to static posters. Every new DOOH unit adds hardware, electricity demand, maintenance, and eventual electronic waste to public space; claims about green outdoor advertising must disclose these lifecycle burdens."
   },
-  "res-011": {
-    "zusammenfassung": "Despite the shift to LED technology, the absolute energy consumption of digital billboards (DOOH) remains immensely high, as they illuminate continuously around the clock, require cooling, and emit extremely high brightness.",
-    "kernbefund": "Research confirms that a typical double-sided digital advertising screen at a bus stop consumes approximately 11,000 to 14,000 kWh of electricity per year. This is equivalent to the electricity consumption of three to four average households. This massive consumption of resources takes place in the midst of a global energy and climate crisis.",
-    "relevanz": "DOOH is in direct contradiction to urban and national energy-saving targets. The \"Net Zero\" strategies promoted by the industry often only offset, but do not reduce, the exorbitant direct electricity consumption of the hardware."
-  },
   "safety-001": {
     "zusammenfassung": "A collection of studies by Scenic America deals with distraction by digital billboards. Some US data show more crashes where such boards stand.",
     "kernbefund": "The study of Alabama and Florida found higher crash rates near digital boards than on comparison sections, especially rear-end and sideswipe crashes. This is a correlation. It does not prove that the boards caused the crashes.",
@@ -533,11 +483,6 @@
     "zusammenfassung": "At the end of 2013 the US road authority FHWA published a study with eye-glance measurements. It found that digital billboards did not distract drivers for dangerously long.",
     "kernbefund": "In 2015 the former FHWA researcher Jerry Wachtel presented a critique that was reviewed by experts. He criticises unproven measuring equipment and unexplained differences between the draft and the final version. The critique was also promoted by an association critical of billboards. The industry association cites the study as clearing billboards.",
     "relevanz": "The study alone is not enough to prove that digital billboards are safe. Conversely, the critique does not prove a danger. See safety-008."
-  },
-  "safety-003": {
-    "zusammenfassung": "A real-world study commissioned by the Swedish Transport Administration examined 12 electronic billboards on a three-lane urban motorway section in Stockholm. The supported result is that drivers looked longer and more often at electronic billboards than at other signs on the same road sections.",
-    "kernbefund": "The authors report significantly longer dwell time, higher fixation count and longer maximum fixation duration for electronic billboards. Important caveat: the publication itself states that the data cannot conclusively answer whether the billboards constitute a traffic safety hazard; it supports a clear effect on gaze behaviour.",
-    "relevanz": "For DOOH, this is evidence of driver-attention capture, not proof of a blanket Swedish rural-road ban. Authorities should assess electronic billboards using gaze deviation, siting, speed environment, brightness, dwell time and crash context."
   },
   "safety-004": {
     "zusammenfassung": "Several reviews and experiments show that billboards attract glances. Digital billboards are looked at more often and for longer.",
@@ -559,20 +504,10 @@
     "kernbefund": "The study compared crash data at 18 DOOH sites with control points downstream. Result: the presence of digital billboards was correlated with increased crash rates in billboard influence zones, and sideswipe and rear-end crashes were overrepresented. Important caveat: the source frames the finding as correlation and notes that the relationship between digital billboards and traffic safety is complex.",
     "relevanz": "Digital billboards on high-speed roads are a documented safety concern, but the precise supported wording is correlation with higher crash rates, not isolated causal proof. Road authorities should require site-specific crash analysis, sightline review, brightness limits and display-change controls before permitting DOOH near high-speed traffic."
   },
-  "urban-001": {
-    "zusammenfassung": "An empirical comparative study (UK and Brazil) on the negative effects of commercial signage and advertising on the visual quality of urban spaces and the quality of life of residents. Examined from architectural, planning, and psychological perspectives.",
-    "kernbefund": "Portella compared historic city centres in England and Brazil and surveyed users. The focus is on shop signs and their regulation. The study examined perception, not health.",
-    "relevanz": "The work supports design rules for signs and advertising. It does not prove that advertising \"measurably lowers\" quality of life. culture-005 is closely related."
-  },
   "urban-002": {
     "zusammenfassung": "In Lublin (Poland), researchers combined a visibility analysis of a busy street with a survey.",
     "kernbefund": "They counted how many billboards can be seen from one point and compared this with the opinion of respondents. This makes it possible to show the number at which a street is considered polluted. The authors call it a preliminary experiment on one street. They write that cities have so far lacked a standard way of measuring.",
     "relevanz": "The method could also be used in German cities with open geodata to justify upper limits per street."
-  },
-  "urban-003": {
-    "zusammenfassung": "The entry is based on the same Gniezno study as culture-007.",
-    "kernbefund": "The study measures how buildings are rated with and without advertising. According to the abstract it did not measure stress or anxiety.",
-    "relevanz": "Please use culture-007."
   },
   "urban-004": {
     "zusammenfassung": "Critical urban analysis of subvertising and outdoor advertising. The study describes the \"advertising city\" as a regime that orders the communicative use of urban surfaces and makes alternatives to commercial use of public sightlines visible.",
@@ -685,12 +620,6 @@
     "kernbefund": "Long glances away from the road clearly increase crash risk. Whether billboards directly lead to more crashes is less clear. A review by the Dutch institute SWOV found only two studies of sufficient quality: one showed a higher risk near digital billboards, the other no effect. The European road authorities’ association CEDR warns that unclear crash data should not be taken to mean that billboards are safe. The report does not represent the official position of the European Commission.",
     "relevanz": "For permits the location matters most: not at junctions, not next to traffic signs, no moving images and no rapid changes."
   },
-  "res-012": {
-    "title_en": "DarkSky International: Electronic Billboards are up to Ten Times Brighter than Traditional Billboards",
-    "zusammenfassung": "The organization DarkSky International documents that electronic billboards (LED) have massively higher light emissions than illuminated static posters, leading to significant light pollution.",
-    "kernbefund": "Digital billboards often emit light directly into the environment instead of illuminating a surface. Measurements show that at night they can be up to ten times brighter than traditional billboards illuminated from above. This extreme brightness contributes massively to 'skyglow,' disrupts the orientation of nocturnal animals (insects, birds), and affects the circadian rhythm of residents. DarkSky recommends strict limits for luminance (candelas per m²) and automatic shutdown systems during night hours.",
-    "relevanz": "The switch from paper to digital is often marketed as 'more efficient,' but ignores the massive ecological costs of light pollution, which do not exist to this extent with conventional posters."
-  },
   "priv-006": {
     "title_en": "Big Brother Watch: DOOH Screens Secretly Use Biometric Facial Detection for Audience Analysis",
     "zusammenfassung": "The UK civil liberties group Big Brother Watch published the report \"The Streets Are Watching\" in October 2022. It describes how location data from phone apps and cameras in advertising units are used to measure audiences.",
@@ -715,12 +644,6 @@
     "kernbefund": "When spending rose, satisfaction fell a few years later. According to the authors, the business cycle and personal characteristics do not explain this. It remains a statistical association. The authors themselves write that the causal mechanism still needs to be uncovered.",
     "relevanz": "Total advertising spending was measured, not outdoor advertising. The study did not examine a special role of posters."
   },
-  "equity-005": {
-    "title_en": "Adfree Cities Mapping: Disproportionate Concentration of Outdoor Advertising in Socially Disadvantaged Neighborhoods (2023)",
-    "zusammenfassung": "A mapping study by Adfree Cities proves that billboards are systematically placed more frequently in poorer urban neighborhoods, while wealthier areas remain largely ad-free.",
-    "kernbefund": "Spatial analysis shows a correlation between the deprivation index of a neighborhood and the density of outdoor advertising installations. Residents in socially disadvantaged areas are exposed to a significantly higher 'visual load' from advertising, especially for harmful products such as fast food, gambling, and alcohol. This reinforces existing health and social inequalities, as the affected population groups can hardly avoid the commercial pressure in their immediate living environment.",
-    "relevanz": "The distribution of advertising space is a matter of social justice. Poorer neighborhoods are instrumentalized as 'advertising zones,' while protection from commercial harassment is considered the standard in rich neighborhoods."
-  },
   "pol-018": {
     "title_en": "Ströer Financed AfD Billboard Campaigns Through Anonymous Donors for ~€3 Million — CORRECTIV Investigation (2022)",
     "zusammenfassung": "Correctiv, ZDF Frontal and Spiegel analysed Ströer booking documents. They show that third parties, unknown to this day, paid for posters in favour of the AfD. Ströer marketed the space; it did not provide the money.",
@@ -737,7 +660,7 @@
     "title_en": "UK HFSS rules contain brand-advertising exemption — product advertising is restricted while brand advertising remains an avoidance form",
     "zusammenfassung": "In 2025, the UK government confirmed an explicit brand-advertising exemption within the HFSS/LHF advertising restrictions. The restrictions target identifiable less healthy food or drink products; pure brand advertising remains permitted as long as it does not identify or realistically depict a specific less healthy product.",
     "kernbefund": "The brand-advertising exemption narrows the practical reach of the HFSS rules. Brands with large portfolios of less healthy products can continue to advertise the brand, logo or product range as long as the specific creative does not make an in-scope product identifiable. The government justifies this on the grounds of not discouraging reformulation and healthier product lines; from a public-health perspective, however, it creates a communicative workaround because brand associations can operate even without concrete product depiction.",
-    "relevanz": "The exemption matters twice for OOH/DOOH: first, the national UK HFSS rule applies to TV/online rather than as a general OOH ban; second, the brand exemption shows how advertisers can shift from product advertising to brand communication even in regulated channels. Outdoor advertising is especially attractive for such brand campaigns because large logos, colours and claims can support recognition and demand in public space without showing a product."
+    "relevanz": "The rules have applied since 5 January 2026 to television and paid advertising on the internet. Posters are not covered. The foundation Nesta estimates that only 8 per cent of spending on food advertising is affected. Health associations demand that outdoor advertising be included and the exemption for brands be removed."
   },
   "health-020": {
     "title_en": "ASA/CAP enforce UK LHF rules from January 2026 — ban covers TV/ODPS before 9pm and paid online, not OOH",
@@ -1045,7 +968,7 @@
   "reg-052": {
     "zusammenfassung": "In Lancy, canton of Geneva, residents voted on 24 November 2024 on a ban on commercial advertising. The municipal council had adopted the rules in April 2024, and two parties triggered a referendum against them. The vote went in favour of the ban.",
     "kernbefund": "The ban covers public land and private land visible from it. The municipality counts around 170 fixed advertising panels on public land. Shop signs, advertising in a shop's own window, and advertising for culture, education, associations and sport remain allowed. The municipality said implementation could start from January 2025; the document does not show how many panels were removed.",
-    "relevanz": "Lancy shows that a far-reaching advertising ban can survive a popular vote. Hamburg and Berlin, by contrast, failed at the signature stage. The procedures are only partly comparable given different rules and city sizes."
+    "relevanz": "The majority was narrow. The brochure gives 175 panels on public land, plus 44 on private land. The ban was to begin on 1 January 2025, when the old contract ended. A similar proposal failed in the city of Geneva in 2023. In the municipality of Bardonnex the local parliament adopted a ban at the end of 2026, against which a referendum was still possible."
   },
   "reg-053": {
     "zusammenfassung": "Austin, Texas allowed no new billboards advertising things located elsewhere and barred owners from converting existing ones to digital. Billboard companies sued on free-speech grounds. The Supreme Court sided with the city on the key threshold question in 2022, and the appeals court upheld the rule in 2023.",
@@ -1160,7 +1083,7 @@
   "env-023": {
     "zusammenfassung": "Researchers at Kyung Hee University checked whether illuminated advertising and decorative lighting in Seoul meet brightness limits. Measurements were made after sunset with a luminance camera.",
     "kernbefund": "They examined 97 areas, 71 of them commercial. About 30% of advertising lighting overall exceeded the limits (800 cd/m² in residential, 1,000 cd/m² in commercial areas); in residential areas it was 39%. Externally floodlit signs exceeded most often. Decorative lighting exceeded its limits in 73% of cases, clearly more often. The number of signs measured is not given in the text we read.",
-    "relevanz": "Limits alone are not enough if nobody checks them. At the same time, most advertising installations complied. The authors recommend a night-time curfew and limits that take the size and number of signs into account."
+    "relevanz": "Most advertising units kept to the limits. But limits only help if someone measures. In April 2026 Seoul introduced additional limits for large digital billboards from 30 square metres, after its own measurements on 52 billboards."
   },
   "reg-064": {
     "zusammenfassung": "On 1 April 2026 Seoul introduced new brightness requirements for digital billboards of 30 m² or more. They are based on a survey of 52 large billboards.",
@@ -1240,7 +1163,7 @@
   "safety-016": {
     "zusammenfassung": "A team at the American University of Beirut compared static, transitioning and animated digital billboards in a driving simulator. It measured driving performance, gaze and brain activity.",
     "kernbefund": "One hundred students drove through a simulated city. Lane deviation was 0.21 metres without advertising, 0.30 with static, 0.54 with transitioning and 0.67 with animated billboards. Reaction time at traffic lights rose from 1.36 to 1.90 seconds with animation, and the share of fixations on the road fell from 92 to 77%. Speed did not differ significantly; the sample was young and night driving was not tested.",
-    "relevanz": "In a controlled comparison, moving images and changing content perform worse than still images. This supports rules against animation and in favour of long display times. Simulator values cannot be converted directly into real crash numbers."
+    "relevanz": "This supports rules against animation and for long display times at roads. Simulator values cannot be converted directly into crash figures. Pedestrians react differently: studies describe that many people hardly notice public screens."
   },
   "safety-017": {
     "zusammenfassung": "A University of Bologna field study examined which advertising signs along a two-lane road are actually looked at. Drivers wore an eye-tracking device.",

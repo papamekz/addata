@@ -37,9 +37,9 @@
     },
     "health-019": {
       "status": "verified",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.gov.uk/government/consultations/brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink/outcome/response-to-brand-advertising-exemption-from-advertising-restrictions-for-less-healthy-food-or-drink",
-      "note": "Added during UK HFSS audit. Official UK response confirms an explicit brand-advertising exemption for the TV/online LHF restrictions."
+      "checked": "2026-12-22",
+      "source_checked": "Nesta, Obesity Health Alliance (search text)",
+      "note": "Bestätigt. Die Regeln gelten nur für Fernsehen und Internet, nicht für Plakate."
     },
     "health-020": {
       "status": "verified",
@@ -54,17 +54,10 @@
       "note": "Added during UK HFSS enforcement audit. ASA confirms first rulings applying the LHF identifiability test to Iceland and Lidl ads."
     },
     "reg-030": {
-      "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.asa.org.uk/rulings/lloyds-bank-plc-a24-1244509-lloyds-bank-plc.html",
-      "note": "Previous wording overstated the ruling as an OOH ban. ASA upheld a LinkedIn post; the bus-shelter poster was assessed but not upheld."
-    },
-    "reg-025": {
-      "status": "duplicate",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
-      "note": "Duplicate record of reg-035; cite reg-035 instead. The published ordinance covers immovable property and structures on it. Trams, trains and buses, and a second phase in April 2028 against corporate image ads, do not appear in it. The 27:17 vote was not found in the opened pages. Fines start only in 2027. The council proposal cited in the file was not opened, so the 2028 phase may stem from there, but it is not in the published text. Duplicate of reg-016 and reg-035.",
-      "duplicate_of": "reg-035"
+      "source_checked": "Lewis Silkin, Marketing Week (search text)",
+      "note": "Durch zweite Quelle bestätigt."
     },
     "reg-021": {
       "status": "corrected",
@@ -77,13 +70,6 @@
       "checked": "2026-12-22",
       "source_checked": "IE-Forum, CMS Law, rechtspraak.nl (search text)",
       "note": "Urteil mit Aktenzeichen durch zwei weitere Quellen bestätigt; Hinweis auf geplante Abschaffung ergänzt."
-    },
-    "reg-012": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Same source and finding as reg-024. Vernier ruling of the Swiss Federal Supreme Court. Use reg-024. Kept so that the ID keeps resolving.",
-      "duplicate_of": "reg-024"
     },
     "reg-024": {
       "status": "verified",
@@ -151,13 +137,6 @@
       "source_checked": "https://digitallibrary.un.org/record/4086999/files/A_HRC_59_42-EN.pdf",
       "note": "Previous wording named the wrong rapporteur and was too OOH-specific. Revised to Elisa Morgera's A/HRC/59/42 recommendations to ban fossil advertising/promotion/sponsorship and criminalize fossil-fuel disinformation/greenwashing."
     },
-    "safety-003": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Same source and finding as safety-006. Swedish eye-tracking study. Use safety-006. Kept so that the ID keeps resolving.",
-      "duplicate_of": "safety-006"
-    },
     "safety-006": {
       "status": "corrected",
       "checked": "2026-05-03",
@@ -169,13 +148,6 @@
       "checked": "2026-05-03",
       "source_checked": "https://rosap.ntl.bts.gov/view/dot/36939",
       "note": "Previous wording implied direct causal proof and fixed headline percentages. Revised to the US DOT repository abstract: digital billboard presence was correlated with increased crash rates in influence zones across 18 Alabama/Florida sites."
-    },
-    "reg-016": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
-      "note": "Duplicate record of reg-035; cite reg-035 instead. The text says the start date is open. The ban has been in force since 1 May 2026, with fines from 2027. Duplicate of reg-025 and reg-035. The Haarlem statement was not checked.",
-      "duplicate_of": "reg-035"
     },
     "reg-019": {
       "status": "corrected",
@@ -285,10 +257,10 @@
       "note": "The source is a 12-page essay by one author (University of Leicester, 2005) published on GRIN. The visible part asks whether culture is homogenising; it shows no data, does not cover outdoor advertising as such and does not mention beauty ideals. The remaining pages were not visible."
     },
     "pol-004": {
-      "status": "corrected",
+      "status": "verified",
       "checked": "2026-12-22",
-      "source_checked": "https://www.lobbyregister.bundestag.de/suche/R005503",
-      "note": "The federal lobby register entry shows interests, staff and spending. It mentions no NRW municipalities, no contracts and no monopoly. The Correctiv research cited in the text is not linked. The accusation of a monopoly gained through lobbying is therefore unsupported and is made against a named company. The entry dates from 2022, not 2021."
+      "source_checked": "Lobbyregister des Bundestages (search text)",
+      "note": "Bestätigt durch das registrierte Vorhaben von Ströer."
     },
     "pol-006": {
       "status": "corrected",
@@ -344,20 +316,6 @@
       "source_checked": null,
       "note": "Not judged against the sources, which were not opened: the title contradicts the claim's own German text, which says there is no universal causal proof and describes a correlation. The English version is an older, stronger one ('dramatically increases'). The dataset's own note on safety-007 (US DOT abstract) also says 'correlated'."
     },
-    "env-010": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Duplicate record of env-001; cite env-001 instead. DarkSky page not opened in this audit. Duplicate confirmed locally: env-001, env-010 and res-012 share the same URL and the same headline figure. The wording is hedged; res-012's title says 'are' instead of 'can be'.",
-      "duplicate_of": "env-001"
-    },
-    "res-012": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Duplicate record of env-001; cite env-001 instead. Same source and same finding as env-001. Its text adds 'measurements show' and 'massively' beyond the hedged wording in env-001.",
-      "duplicate_of": "env-001"
-    },
     "priv-003": {
       "status": "corrected",
       "checked": "2026-12-22",
@@ -382,13 +340,6 @@
       "source_checked": "Maire-info, französisches Umweltministerium (search text)",
       "note": "Falsch war: „verbietet“. Das Verbot ist mangels Verordnung bisher nicht anwendbar."
     },
-    "urban-003": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": "Scientific Reports (search text)",
-      "note": "Gleiche Studie wie culture-007. Aussagen zu Stress und Angst standen dort nicht als Messergebnis.",
-      "duplicate_of": "culture-007"
-    },
     "urban-006": {
       "status": "corrected",
       "checked": "2026-12-22",
@@ -400,19 +351,6 @@
       "checked": "2026-12-22",
       "source_checked": "Minnesota Legislature, SSTI, Eno Center (search text)",
       "note": "Kritik als Dokument gefunden, beide Seiten dargestellt."
-    },
-    "psych-007": {
-      "status": "corrected",
-      "checked": "2026-12-22",
-      "source_checked": "AUB ScholarWorks, UCL (search text)",
-      "note": "Passende Studie gefunden, Gegenbefund zu Fußgängern ergänzt."
-    },
-    "pol-002": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": "PBS SoCal, METRO Magazine, LAist (search text)",
-      "note": "Gleicher Vertrag in Los Angeles wie reg-039. Bitte reg-039 zitieren.",
-      "duplicate_of": "reg-039"
     },
     "pol-005": {
       "status": "corrected",
@@ -471,8 +409,8 @@
     "res-020": {
       "status": "source_critique",
       "checked": "2026-12-22",
-      "source_checked": "https://www.stroeer.de/media/02_downloads/03_nachhaltigkeit/stroeer_nachhaltigkeitsbericht2023.pdf",
-      "note": "Operator self-report. Used because the company documents its own consumption; not independently verified."
+      "source_checked": "Ströer-Berichte 2021 und 2023 (search text)",
+      "note": "Eigenangaben der Firma, durch zwei Berichte belegt. Bericht für 2025 liegt vor, seine Zahlen sind noch nicht eingearbeitet."
     },
     "res-021": {
       "status": "source_critique",
@@ -534,20 +472,6 @@
       "source_checked": "Big Brother Watch, VICE, Computing (search text)",
       "note": "Konkrete Befunde und Gegenpositionen der Firmen ergänzt; Wichtigkeit von 10 auf 7 gesenkt."
     },
-    "res-011": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Same source and finding as res-001. Adfree Cities electricity figures. Use res-001. Kept so that the ID keeps resolving.",
-      "duplicate_of": "res-001"
-    },
-    "health-004": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Same source and finding as health-014. WHO guideline 2023 on food marketing. Use health-014. Kept so that the ID keeps resolving.",
-      "duplicate_of": "health-014"
-    },
     "pol-026": {
       "status": "verified",
       "checked": "2026-12-22",
@@ -565,20 +489,6 @@
       "checked": "2026-12-22",
       "source_checked": "Adfree Cities 2019, Guardian/inkl (search text)",
       "note": "„Gemessen“ war falsch: Die Werte beruhen auf Auskünften, Bauanträgen und Rechnung. Wertende Schlusssätze gestrichen."
-    },
-    "priv-001": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Same source and finding as priv-006. Big Brother Watch report 2022. Use priv-006. Kept so that the ID keeps resolving.",
-      "duplicate_of": "priv-006"
-    },
-    "equity-005": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Same source and finding as equity-003. Adfree Cities report \"Unavoidable Impact\". Use equity-003. Kept so that the ID keeps resolving.",
-      "duplicate_of": "equity-003"
     },
     "equity-003": {
       "status": "corrected",
@@ -832,13 +742,6 @@
       "source_checked": "WEAll, Leeds Now (search text)",
       "note": "„Gemessen“ war falsch, die Zahlen für Leeds sind widersprüchlich."
     },
-    "res-003": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": "env-016",
-      "note": "Gleicher Vorgang wie env-016. Bitte env-016 zitieren.",
-      "duplicate_of": "env-016"
-    },
     "res-004": {
       "status": "corrected",
       "checked": "2026-12-22",
@@ -868,13 +771,6 @@
       "checked": "2026-12-22",
       "source_checked": "AFP/Jordan Times, Irish Times, Gulf News (search text)",
       "note": "Ablauf bestätigt, Finanzierung ergänzt, „massive Heilwirkung“ gestrichen."
-    },
-    "urban-001": {
-      "status": "duplicate",
-      "checked": "2026-12-22",
-      "source_checked": null,
-      "note": "Gleiche Arbeit wie culture-005 (Dissertation und Buch). Aussagen zur Lebensqualität gingen zu weit.",
-      "duplicate_of": "culture-005"
     },
     "urban-002": {
       "status": "verified",
@@ -1127,6 +1023,90 @@
       "checked": "2026-12-22",
       "source_checked": "Aberystwyth University (search text)",
       "note": "Arbeit und Inhalte bestätigt. Theoretischer Beitrag, keine Wirkungsmessung."
+    },
+    "reg-045": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Conseil d’État, Actu-Environnement (search text)",
+      "note": "Durch zweite Quelle bestätigt."
+    },
+    "reg-047": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "NowaWarszawa, OOH Life (search text)",
+      "note": "Durch zweite Quelle bestätigt."
+    },
+    "reg-052": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Kanton Genf, Le Temps, La Télé (search text)",
+      "note": "Durch amtliche Abstimmungsbroschüre und Presse bestätigt, Zahlen ergänzt."
+    },
+    "reg-059": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "AdNews, B&T (search text)",
+      "note": "Durch zweite Quelle bestätigt."
+    },
+    "pol-028": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "NYC Comptroller, NYC Department of Records (search text)",
+      "note": "Durch den vollständigen Bericht bestätigt. Er stammt von derselben Behörde. Die 11,8 Mio. betreffen Sachleistungen (Werbeflächen), keine Barzahlung."
+    },
+    "res-016": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Irish Examiner, Electoral Commission (search text)",
+      "note": "Durch zweite Quelle bestätigt."
+    },
+    "equity-009": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Strathprints, Stirling (search text)",
+      "note": "Durch Hochschularchive bestätigt. Es ist dieselbe Studie, eine unabhängige zweite fehlt."
+    },
+    "equity-011": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "RNZ, University of Otago (search text)",
+      "note": "Durch zweite Quelle bestätigt."
+    },
+    "equity-012": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "RNIB, Local Transport Today (search text)",
+      "note": "Durch zweite Quelle bestätigt."
+    },
+    "env-023": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "EconPapers, Korea Times (search text)",
+      "note": "Bestätigt. Neue Regeln von 2026 ergänzt."
+    },
+    "eco-013": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "EconPapers, CORE (search text)",
+      "note": "Durch Kurzfassung und Manuskript bestätigt. Beide gehören zur selben Studie, eine unabhängige zweite Studie fehlt."
+    },
+    "safety-014": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "SSTI, Minnesota Legislature (search text)",
+      "note": "Bestätigt. Fachkritik an der Methode ergänzt."
+    },
+    "safety-015": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "CEDR, SWOV (search text)",
+      "note": "Durch die Kurzfassung desselben Projekts bestätigt."
+    },
+    "safety-016": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "AUB ScholarWorks, UCL (search text)",
+      "note": "psych-007 (gleiche Studie) wurde hier eingegliedert. Die zweite Quelle betrifft nur Fußgänger, für die Messwerte gibt es nur diese eine Studie."
     }
   },
   "retired": {
@@ -1142,5 +1122,26 @@
       "pol-003",
       "eco-007"
     ]
+  },
+  "merged": {
+    "date": "2026-12-22",
+    "reason": "Same source and finding. Use the record on the right.",
+    "ids": {
+      "reg-025": "reg-035",
+      "reg-012": "reg-024",
+      "safety-003": "safety-006",
+      "reg-016": "reg-035",
+      "env-010": "env-001",
+      "res-012": "env-001",
+      "urban-003": "culture-007",
+      "pol-002": "reg-039",
+      "res-011": "res-001",
+      "health-004": "health-014",
+      "priv-001": "priv-006",
+      "equity-005": "equity-003",
+      "res-003": "env-016",
+      "urban-001": "culture-005",
+      "psych-007": "safety-016"
+    }
   }
 }

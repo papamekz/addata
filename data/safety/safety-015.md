@@ -18,6 +18,14 @@ source:
   type: grey-literature
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "ADVERTS: Executive Summary"
+    institution: "CEDR"
+    year: 2018
+    url: "https://www.cedr.eu/download/other_public_files/research_programme/call_2016/call_2016_safety/adverts_results/ADVERTS-D1.2-Executive-Summary.pdf"
+    type: government
+    open_access: true
+    independent: true
 verified: true
 tags:
   - systematic-review

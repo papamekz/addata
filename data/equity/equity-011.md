@@ -16,6 +16,21 @@ source:
   type: grey-literature
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Calls for restrictions on alcohol ads around kids"
+    institution: "Radio New Zealand"
+    year: 2018
+    url: "https://www.rnz.co.nz/national/programmes/afternoons/audio/2018656176/calls-for-restrictions-on-alcohol-ads-around-kids"
+    type: investigative_journalism
+    open_access: true
+    independent: true
+  - title: "The extent and nature of children’s real-time exposure to alcohol marketing"
+    institution: "University of Otago"
+    year: 2018
+    url: "https://ourarchive.otago.ac.nz/handle/10523/8265"
+    type: grey-literature
+    open_access: true
+    independent: true
 verified: true
 tags:
   - new-zealand

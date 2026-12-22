@@ -17,6 +17,12 @@ corroborating_sources:
   - title: "The Streets Are Watching: How Billboards Are Spying On You"
     institution: "Big Brother Watch"
     year: 2022
+    url: "https://bigbrotherwatch.org.uk/wp-content/uploads/2022/10/The-Streets-Are-Watching-You.pdf"
+    type: ngo
+    independent: true
+  - title: "The Streets Are Watching: How Billboards Are Spying On You"
+    institution: "Big Brother Watch"
+    year: 2022
     url: "https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-releases-new-report-the-streets-are-watching-how-billboards-are-spying-on-you/"
     type: ngo
     open_access: true

@@ -26,6 +26,14 @@ source:
   type: peer-reviewed
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "Exposure to unhealthy product advertising (repository copy)"
+    institution: "University of Strathclyde"
+    year: 2021
+    url: "https://strathprints.strath.ac.uk/id/eprint/92277"
+    type: peer-reviewed
+    open_access: true
+    independent: true
 verified: true
 tags:
   - scotland

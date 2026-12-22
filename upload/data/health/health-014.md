@@ -18,6 +18,12 @@ source:
   open_access: true
   independent: true
 corroborating_sources:
+  - title: "Policies to protect children from the harmful impact of food marketing: WHO guideline"
+    institution: "World Health Organization"
+    year: 2023
+    url: "https://www.ncbi.nlm.nih.gov/books/NBK594727/"
+    type: who-report
+    independent: true
   - title: "Policies to Protect Children from the Harmful Impact of Food Marketing: WHO Guideline (summary)"
     institution: "Global Food Laws, Georgetown University"
     year: 2023

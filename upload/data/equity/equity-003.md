@@ -13,6 +13,19 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
+  - title: "Adfree Cities launches new research on ads and inequality"
+    institution: "The Guardian"
+    year: 2024
+    url: "https://www.theguardian.com/media/2024/mar/04/four-in-five-billboard-ads-in-england-and-wales-in-poorer-areas"
+    type: investigative_journalism
+    open_access: true
+    independent: true
+  - title: "Mapping the Social Inequalities of Billboard Locations"
+    institution: "Adfree Cities"
+    year: 2023
+    url: "https://adfreecities.org.uk/wp-content/uploads/2024/03/Unavoidable-Impact-Advertising-Inequality-Full-Report-Adfree-Cities-4th-March-2024-WEB.pdf"
+    type: ngo
+    independent: true
   - title: "OOH ads concentrated in lower-income areas, Adfree Cities research finds"
     institution: "The Media Leader"
     year: 2024

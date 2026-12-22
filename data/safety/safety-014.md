@@ -20,6 +20,14 @@ source:
   type: government
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "New critique identifies troubling errors in FHWA’s report"
+    institution: "SSTI, University of Wisconsin"
+    year: 2015
+    url: "https://ssti.us/2015/03/23/new-critique-identifies-troubling-errors-in-fhwas-report-on-driver-distraction-from-digital-signs/"
+    type: grey-literature
+    open_access: true
+    independent: true
 verified: true
 tags:
   - digital-billboards

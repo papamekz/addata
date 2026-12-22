@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.5.1 - 2026-12-22
+
+**15 duplicate records merged, second sources for 18 records.**
+
+- Merged into the record with the same source: `reg-012` to `reg-024`, `reg-016` and
+  `reg-025` to `reg-035`, `safety-003` to `safety-006`, `env-010` and `res-012` to
+  `env-001`, `res-011` to `res-001`, `res-003` to `env-016`, `urban-003` to
+  `culture-007`, `urban-001` to `culture-005`, `pol-002` to `reg-039`, `health-004` to
+  `health-014`, `priv-001` to `priv-006`, `equity-005` to `equity-003`, `psych-007` to
+  `safety-016`. Additional sources were moved along. The mapping is in
+  `data/verification.json` under `merged`.
+- `health-019`: UK rules cover television and online only; reach estimated by Nesta.
+- `reg-052`: narrow majority in Lancy, 175 public and 44 private panels, Bardonnex added.
+- `env-023`: new brightness limits in Seoul since April 2026.
+- `eco-013`, `equity-009`, `pol-028`, `safety-015`: the second link is another copy or
+  part of the same work, not independent evidence. `safety-016`: the measurements rest
+  on one study.
+- 29 records still have only one source URL (previously 47).
+
 ## 1.5.0 - 2026-12-22
 
 **Entries without sufficient evidence: 14 now have sources, 8 were removed.**

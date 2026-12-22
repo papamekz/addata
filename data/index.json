@@ -6,7 +6,7 @@
   "repository": "https://github.com/papamekz/addata",
   "schema": "schema/claim.schema.json",
   "sources_policy": "SOURCES_POLICY.md",
-  "total_claims": 281,
+  "total_claims": 266,
   "references": {
     "organizations": "data/references/organizations.md"
   },
@@ -14,19 +14,19 @@
     "psychology": {
       "label": "Psychology & Cognitive Impact",
       "description": "Audience attention metrics, cognitive load, behavioral influence, and orienting response data.",
-      "count": 14,
+      "count": 13,
       "path": "data/psychology/"
     },
     "environment": {
       "label": "Environmental Impact & Emissions",
       "description": "Energy consumption, CO2 emissions, light pollution (skyglow), and ecological disruption.",
-      "count": 24,
+      "count": 23,
       "path": "data/environment/"
     },
     "urban": {
       "label": "Urban Infrastructure & Spatial Analysis",
       "description": "Visual pollution, public space privatization, physical obstruction, and pedestrian flow.",
-      "count": 16,
+      "count": 14,
       "path": "data/urban/"
     },
     "economy": {
@@ -38,7 +38,7 @@
     "health": {
       "label": "Public Health",
       "description": "Harmful product promotion (junk food, gambling), obesity rates, and societal health externalities.",
-      "count": 28,
+      "count": 27,
       "path": "data/health/"
     },
     "culture": {
@@ -50,37 +50,37 @@
     "equity": {
       "label": "Spatial Equity & Demographics",
       "description": "Disproportionate exposure of vulnerable communities and environmental justice.",
-      "count": 11,
+      "count": 10,
       "path": "data/equity/"
     },
     "regulation": {
       "label": "Regulatory Frameworks",
       "description": "Smart city planning laws, zoning bans, digital upgrade loopholes, and self-regulation failures.",
-      "count": 71,
+      "count": 68,
       "path": "data/regulation/"
     },
     "resources": {
       "label": "Resource Consumption",
       "description": "Grid impact, kW/h measurement, hardware lifecycle, and externalities of DOOH operation.",
-      "count": 20,
+      "count": 17,
       "path": "data/resources/"
     },
     "politics": {
       "label": "Politics & Public-Private Partnerships",
       "description": "Lobbying influence, infrastructure financing, and privatization of municipal assets.",
-      "count": 33,
+      "count": 32,
       "path": "data/politics/"
     },
     "safety": {
       "label": "Traffic Safety",
       "description": "Driver distraction studies, accident risks due to DOOH, and lighting glare hazards.",
-      "count": 19,
+      "count": 18,
       "path": "data/safety/"
     },
     "privacy": {
       "label": "Privacy & Data Surveillance",
       "description": "Programmatic audience tracking, facial detection, and Wi-Fi sniffing in public spaces.",
-      "count": 15,
+      "count": 14,
       "path": "data/privacy/"
     },
     "alternatives": {
@@ -202,17 +202,6 @@
       "file": "data/environment/env-004.md"
     },
     {
-      "id": "urban-001",
-      "title": "Buch von Adriana Portella: Ungeordnete Ladenschilder und Werbung verschlechtern, wie Menschen Stadtzentren wahrnehmen",
-      "category": "urban",
-      "impact_score": 5,
-      "year": 2014,
-      "source_type": "book",
-      "institution": "University College London / Routledge",
-      "open_access": false,
-      "file": "data/urban/urban-001.md"
-    },
-    {
       "id": "urban-002",
       "title": "Lublin 2016: Visuelle Verschmutzung durch Werbung lässt sich messen, indem man sichtbare Tafeln zählt und Menschen befragt",
       "category": "urban",
@@ -222,17 +211,6 @@
       "institution": "IJGIS, Taylor & Francis",
       "open_access": false,
       "file": "data/urban/urban-002.md"
-    },
-    {
-      "id": "urban-003",
-      "title": "Visuelle Verschmutzung und Psyche: Zusammenhang wird diskutiert, Ursache nicht belegt",
-      "category": "urban",
-      "impact_score": 2,
-      "year": 2024,
-      "source_type": "peer-reviewed",
-      "institution": "Scientific Reports, Nature Publishing Group",
-      "open_access": true,
-      "file": "data/urban/urban-003.md"
     },
     {
       "id": "urban-004",
@@ -321,17 +299,6 @@
       "institution": "BMC Public Health, Springer Nature",
       "open_access": true,
       "file": "data/health/health-003.md"
-    },
-    {
-      "id": "health-004",
-      "title": "WHO: Freiwillige Beschränkungen für Kinderlebensmittelwerbung sind wirkungslos — Pflichtregeln notwendig",
-      "category": "health",
-      "impact_score": 9,
-      "year": 2023,
-      "source_type": "who-report",
-      "institution": "World Health Organization",
-      "open_access": true,
-      "file": "data/health/health-004.md"
     },
     {
       "id": "health-005",
@@ -543,17 +510,6 @@
       "file": "data/resources/res-002.md"
     },
     {
-      "id": "res-003",
-      "title": "Energiekrise 2022: Deutschland schrieb für beleuchtete Werbung nachts eine Abschaltung vor",
-      "category": "resources",
-      "impact_score": 6,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "AV Interactive",
-      "open_access": true,
-      "file": "data/resources/res-003.md"
-    },
-    {
       "id": "res-004",
       "title": "EU-Projekt ECOBOARD: Alle zwei Wochen landen in Europa über 6 Mio. m² Plakatpapier im Müll (Schätzung)",
       "category": "resources",
@@ -618,17 +574,6 @@
       "institution": "Statista",
       "open_access": false,
       "file": "data/politics/pol-001.md"
-    },
-    {
-      "id": "pol-002",
-      "title": "Los Angeles: Werbevertrag brachte nur etwa die Hälfte der Wartehäuschen und Einnahmen",
-      "category": "politics",
-      "impact_score": 7,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Adfree Cities UK",
-      "open_access": true,
-      "file": "data/politics/pol-002.md"
     },
     {
       "id": "safety-001",
@@ -708,28 +653,6 @@
       "file": "data/regulation/reg-008.md"
     },
     {
-      "id": "priv-001",
-      "title": "DOOH-Screens können biometrische und Bewegungsdaten zur Zielgruppenanalyse erfassen",
-      "category": "privacy",
-      "impact_score": 9,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Big Brother Watch",
-      "open_access": true,
-      "file": "data/privacy/priv-001.md"
-    },
-    {
-      "id": "safety-003",
-      "title": "Schwedische Real-World-Studie: Elektronische Werbetafeln ziehen längere Blicke an als Verkehrsschilder",
-      "category": "safety",
-      "impact_score": 8,
-      "year": 2013,
-      "source_type": "peer-reviewed",
-      "institution": "Traffic Injury Prevention / Trafikverket",
-      "open_access": true,
-      "file": "data/safety/safety-003.md"
-    },
-    {
       "id": "health-008",
       "title": "Glücksspielwerbung hängt mit mehr Spielabsicht zusammen; wie stark Plakate dazu beitragen, ist wenig erforscht",
       "category": "health",
@@ -739,17 +662,6 @@
       "institution": "Adfree Cities / Gambling With Lives / Coalition Against Gambling Ads",
       "open_access": true,
       "file": "data/health/health-008.md"
-    },
-    {
-      "id": "res-011",
-      "title": "Eine doppelseitige digitale Werbetafel verbraucht jährlich den Strom von 3 bis 4 Durchschnittshaushalten",
-      "category": "resources",
-      "impact_score": 9,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Adfree Cities / New Weather Institute",
-      "open_access": true,
-      "file": "data/resources/res-011.md"
     },
     {
       "id": "eco-005",
@@ -763,17 +675,6 @@
       "file": "data/economy/eco-005.md"
     },
     {
-      "id": "psych-007",
-      "title": "Fahrsimulator: Bewegte und wechselnde Werbung lenkt stärker ab als Standbilder",
-      "category": "psychology",
-      "impact_score": 7,
-      "year": 2021,
-      "source_type": "ngo",
-      "institution": "Adfree Cities / Cognitive Psychology Studies",
-      "open_access": true,
-      "file": "data/psychology/psych-007.md"
-    },
-    {
       "id": "urban-006",
       "title": "Edinburgh verbot 2018 Werbeaufsteller auf Gehwegen; Verbände sehen bessere Wege für Menschen mit Behinderung",
       "category": "urban",
@@ -783,17 +684,6 @@
       "institution": "Public Space Research Group",
       "open_access": true,
       "file": "data/urban/urban-006.md"
-    },
-    {
-      "id": "env-010",
-      "title": "DarkSky: Elektronische Werbetafeln können nachts bis zu zehnmal heller sein als traditionelle Billboards",
-      "category": "environment",
-      "impact_score": 9,
-      "year": 2019,
-      "source_type": "ngo",
-      "institution": "DarkSky International",
-      "open_access": true,
-      "file": "data/environment/env-010.md"
     },
     {
       "id": "reg-009",
@@ -849,17 +739,6 @@
       "institution": "Badvertising UK / City Councils",
       "open_access": true,
       "file": "data/regulation/reg-011.md"
-    },
-    {
-      "id": "reg-012",
-      "title": "Das Schweizer Bundesgericht bestätigt die Legalität kommunaler Werbeverbote in Vernier",
-      "category": "regulation",
-      "impact_score": 10,
-      "year": 2024,
-      "source_type": "court_ruling",
-      "institution": "Ville de Vernier / Tribunal fédéral",
-      "open_access": true,
-      "file": "data/regulation/reg-012.md"
     },
     {
       "id": "reg-013",
@@ -1025,17 +904,6 @@
       "institution": "Nordic Innovation",
       "open_access": true,
       "file": "data/alternatives/alt-004.md"
-    },
-    {
-      "id": "reg-016",
-      "title": "Amsterdam: Verbot von Fleisch- und Fossilwerbung gilt seit 1. Mai 2026, Bußgelder erst ab 2027",
-      "category": "regulation",
-      "impact_score": 9,
-      "year": 2026,
-      "source_type": "government",
-      "institution": "Gemeente Amsterdam",
-      "open_access": true,
-      "file": "data/regulation/reg-016.md"
     },
     {
       "id": "health-009",
@@ -1308,17 +1176,6 @@
       "file": "data/regulation/reg-024.md"
     },
     {
-      "id": "reg-025",
-      "title": "Amsterdam: Verbot von Fleisch- und Fossilwerbung gilt seit 1. Mai 2026, Bußgelder erst ab 2027",
-      "category": "regulation",
-      "impact_score": 9,
-      "year": 2026,
-      "source_type": "government",
-      "institution": "Gemeente Amsterdam",
-      "file": "data/regulation/reg-025.md",
-      "open_access": true
-    },
-    {
       "id": "env-016",
       "title": "Deutschland führte 2022 eine befristete Abschaltpflicht für beleuchtete Außenwerbung ein; die Branche verweist auf hohen DOOH-Stromverbrauch",
       "category": "environment",
@@ -1559,17 +1416,6 @@
       "file": "data/safety/safety-008.md"
     },
     {
-      "id": "res-012",
-      "title": "DarkSky: Elektronische Werbetafeln können nachts bis zu zehnmal heller sein als traditionelle Billboards",
-      "category": "resources",
-      "impact_score": 8,
-      "year": 2023,
-      "source_type": "ngo",
-      "institution": "DarkSky International",
-      "open_access": true,
-      "file": "data/resources/res-012.md"
-    },
-    {
       "id": "priv-006",
       "title": "Big Brother Watch 2022: Britische Werbetafeln nutzen Handydaten und teils Gesichtserkennung ohne Identifizierung, um Zielgruppen zu messen",
       "category": "privacy",
@@ -1612,17 +1458,6 @@
       "institution": "University of Warwick",
       "open_access": true,
       "file": "data/psychology/psych-011.md"
-    },
-    {
-      "id": "equity-005",
-      "title": "Adfree Cities Mapping: Überproportionale Konzentration von Außenwerbung in sozial benachteiligten Stadtvierteln (2023)",
-      "category": "equity",
-      "impact_score": 9,
-      "year": 2023,
-      "source_type": "ngo",
-      "institution": "Adfree Cities",
-      "open_access": true,
-      "file": "data/equity/equity-005.md"
     },
     {
       "id": "eco-009",

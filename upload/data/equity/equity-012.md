@@ -16,6 +16,14 @@ source:
   type: ngo
   open_access: true
   independent: true
+corroborating_sources:
+  - title: "RNIB calls for action on pavement obstructions"
+    institution: "Local Transport Today"
+    year: 2025
+    url: "https://www.transportxtra.com/publications/local-transport-today/news/79068/rnib-calls-for-action-on-pavement-obstructions"
+    type: investigative_journalism
+    open_access: true
+    independent: true
 verified: true
 tags:
   - accessibility
