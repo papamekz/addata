@@ -110,7 +110,7 @@ for (const rel of PUBLIC_METADATA) {
   const p = path.join(ROOT, rel);
   if (!fs.existsSync(p)) continue;
   const text = fs.readFileSync(p, 'utf8');
-  if (/\b(144|161|163|166|185)\b/.test(text)) fail(`stale claim count in ${rel}`);
+  if (/\b(144|161|163|166|185|189)\b(?=[^\n]{0,40}\bclaims\b)/i.test(text)) fail(`stale claim count in ${rel}`);
 }
 if (ok) pass('no stale public claim counts in metadata');
 

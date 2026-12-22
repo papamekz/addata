@@ -1,8 +1,8 @@
 ---
 id: safety-002
-title: "Methodische Mängel in industrie-finanzierten Sicherheitsstudien zu digitalen Werbetafeln"
+title: "Kritik an entlastenden Studien zu digitalen Werbetafeln – Beleg noch nicht nachvollziehbar"
 category: safety
-impact_score: 8
+impact_score: 4
 impact_type:
   - physical
   - social
@@ -28,7 +28,7 @@ corroborating_sources:
     type: peer-reviewed
     open_access: true
     independent: true
-verified: true
+verified: false
 tags: [traffic-safety, industry-bias, research-flaws]
 languages:
   - de

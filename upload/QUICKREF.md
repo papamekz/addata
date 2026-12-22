@@ -24,31 +24,31 @@ context, not empirical evidence.
 
 | Category | Claims | Use for |
 |---|---:|---|
-| `regulation` | 43 | bans, court rulings, greenwashing law, advertising restrictions |
-| `politics` | 25 | corruption, contract opacity, lobbying, market power |
-| `health` | 22 | food, alcohol, gambling, body image, child protection |
-| `environment` | 17 | light pollution, emissions, e-waste, biodiversity |
-| `resources` | 12 | electricity, materials, screen lifecycle, PVC |
-| `urban` | 11 | visual pollution, public space, property values |
-| `psychology` | 11 | attention capture, materialism, body image |
-| `economy` | 10 | advertised emissions, stranded assets, municipal dependency |
-| `safety` | 10 | driver distraction, crashes, illegal billboard structures |
-| `privacy` | 9 | GDPR, EU AI Act, biometrics, mobile tracking |
-| `culture` | 9 | heritage, gentrification, language, cultural homogenization |
-| `equity` | 6 | unequal exposure, children, low-income neighborhoods |
-| `alternatives` | 4 | ad-free city and revenue models |
+| `regulation` | 70 | bans, court rulings, greenwashing law, advertising restrictions |
+| `politics` | 32 | corruption, contract opacity, lobbying, market power |
+| `health` | 28 | food, alcohol, gambling, body image, child protection |
+| `environment` | 25 | light pollution, emissions, e-waste, biodiversity |
+| `resources` | 16 | electricity, materials, screen lifecycle, PVC |
+| `urban` | 16 | visual pollution, public space, property values |
+| `psychology` | 14 | attention capture, materialism, body image |
+| `economy` | 15 | advertised emissions, stranded assets, municipal dependency |
+| `safety` | 19 | driver distraction, crashes, illegal billboard structures |
+| `privacy` | 14 | GDPR, EU AI Act, biometrics, mobile tracking |
+| `culture` | 10 | heritage, gentrification, language, cultural homogenization |
+| `equity` | 12 | unequal exposure, children, low-income neighborhoods |
+| `alternatives` | 8 | ad-free city and revenue models |
 
 ## High-Severity Starting Points
 
 | Context | Start with | Query |
 |---|---|---|
-| EU regulatory exposure | `reg-025`, `reg-032`, `reg-034`, `reg-026`, `reg-027`, `reg-028` | `node scripts/query.js --category regulation --min-impact 9` |
+| EU regulatory exposure | `reg-035`, `reg-045`, `reg-032`, `reg-034`, `reg-026`, `reg-027`, `reg-028` | `node scripts/query.js --category regulation --min-impact 9` |
 | Greenwashing / ESG claims | `reg-026`, `reg-031`, `reg-037`, `reg-038`, `reg-040`, `env-015` | `node scripts/query.js --keyword greenwashing --min-impact 8` |
 | Operator governance and corruption | `pol-024`, `pol-021`, `pol-018`, `pol-009`, `reg-023`, `pol-011` | `node scripts/query.js --category politics --min-impact 9` |
 | Child and public health | `health-014`, `health-009`, `health-016`, `health-005`, `health-013`, `equity-001` | `node scripts/query.js --category health --min-impact 9` |
 | Biometric / privacy risk | `priv-006`, `priv-009`, `priv-008`, `priv-003`, `priv-001` | `node scripts/query.js --category privacy --min-impact 9` |
 | Traffic and structural safety | `safety-010`, `safety-008`, `safety-001`, `safety-007`, `safety-009` | `node scripts/query.js --category safety --min-impact 8` |
-| Energy and material footprint | `res-001`, `res-011`, `res-005`, `env-016`, `env-017`, `res-012` | `node scripts/query.js --keyword energy --format text` |
+| Energy and material footprint | `res-001`, `res-011`, `res-005`, `env-016`, `env-017`, `res-014` | `node scripts/query.js --keyword energy --format text` |
 | Culture and public-space effects | `culture-004`, `culture-008`, `culture-006`, `culture-005`, `culture-007` | `node scripts/export-agent-context.js --category culture --top 8` |
 | Inequality / exposure mapping | `equity-005`, `equity-001`, `equity-003`, `equity-002`, `equity-006` | `node scripts/query.js --category equity` |
 | Ad-free alternatives | `alt-001`, `alt-002`, `alt-003`, `alt-004` | `node scripts/query.js --category alternatives` |

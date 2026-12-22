@@ -1,28 +1,33 @@
 ---
 id: psych-005
-title: "Subliminale Werbung kann Kaufentscheidungen unter engen Bedingungen beeinflussen"
+title: "Unterschwellige Werbung: Belege für Kaufwirkung sind schwach und hängen von der Person ab"
 category: psychology
 subcategory: subliminal
-impact_score: 6
+impact_score: 3
 impact_type:
   - psychological
   - cognitive
 source:
-  title: "Does subliminal advertisement affect consumer behavior? An exploratory comparative analysis between marketing and non-marketing professionals"
+  title: "Who does Red Bull give wings to? Sensation seeking moderates the effects of subliminal brand priming on choice"
   authors:
-    - "Multiple authors"
-  institution: "Munich Personal RePEc Archive (MPRA)"
-  year: 2019
-  url: "https://mpra.ub.uni-muenchen.de/92124/"
+    - "Bustin GM"
+    - "Jones DN"
+    - "Hansenne M"
+    - "Quoidbach J"
+  institution: "Frontiers in Psychology"
+  year: 2015
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4472981/"
   type: peer-reviewed
   open_access: true
   independent: true
 corroborating_sources:
-  - title: "Who does Red Bull give wings to? Sensation seeking moderates the effects of subliminal brand priming on choice"
-    institution: "PMC / PLOS ONE"
-    year: 2015
-    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4472981/"
-    type: peer-reviewed
+  - title: "Does subliminal advertisement affect consumer behavior? An exploratory comparative analysis between marketing and non-marketing professionals"
+    authors:
+      - "Soomro YA"
+    institution: "Munich Personal RePEc Archive (MPRA)"
+    year: 2018
+    url: "https://mpra.ub.uni-muenchen.de/92124/"
+    type: grey-literature
     open_access: true
     independent: true
   - title: "A meta-analysis of consumer choice and subliminal advertising"
@@ -44,12 +49,12 @@ languages:
 
 ## Zusammenfassung
 
-Empirische Studie, die den Einfluss subliminaler Werbung auf Kaufverhalten und Kaufabsichten untersucht. Die robuste Formulierung ist vorsichtiger als die frühere Claim-Fassung: Effekte sind möglich, aber klein, kontextabhängig und in der Literatur umstritten.
+Ein Arbeitspapier von 2018 und ein Online-Experiment von 2015 untersuchten unterschwellige Werbebotschaften. Zusammen ergeben sie keinen belastbaren Nachweis, dass solche Botschaften das Kaufverhalten allgemein steuern.
 
 ## Kernbefund
 
-Subliminale Werbung beeinflusst das Kaufverhalten messbar, besonders bei Personengruppen ohne Medienkompetenz-Training. Kinder und Jugendliche sowie Personen ohne Marketingkenntnisse sind am stärksten betroffen.
+Das Arbeitspapier befragte je 140 Personen mit und ohne Marketinghintergrund nach drei Werbespots. Bei Personen ohne Marketinghintergrund bestätigte sich keine der Hypothesen. Im Online-Experiment (140 Erwachsene) stieg nach dem unbewusst gezeigten Namen „Red Bull“ die Absicht, das Getränk zu trinken (3,41 gegenüber 2,57), aber nur bei Menschen mit starkem Reizhunger. Für Coca-Cola zeigte sich kein Effekt; die Autoren nennen ihre Ergebnisse vorläufig.
 
 ## Relevanz für Außenwerbung
 
-Außenwerbung im öffentlichen Raum richtet sich an die gesamte Bevölkerung — einschließlich der vulnerabelsten Gruppen (Kinder, Menschen ohne Medienkompetenz). Es gibt keinerlei Warnsysteme oder Schutzmechanismen.
+Außenwerbung ist sichtbar, nicht unterschwellig. Als Argument gegen Plakate oder Screens taugt dieser Befund kaum.

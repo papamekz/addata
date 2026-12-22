@@ -1,12 +1,13 @@
 {
   "version": "1.0",
-  "last_updated": "2026-05-02",
+  "last_updated": "2026-12-22",
   "purpose": "Manual verification overlay for claims that are legally, temporally, or source-quality sensitive. This file does not replace the source URLs in claim Markdown; it records audit decisions for agent ingestion.",
   "status_values": {
     "verified": "Primary source or high-quality independent source supports the claim as written.",
     "corrected": "Claim was revised during audit because the previous wording was too broad or inaccurate.",
     "needs_primary_source": "Claim is plausible but should be strengthened with a primary official source.",
-    "source_critique": "The cited source is not independent; the claim is retained only because it critiques or documents that source's own statement/allegation."
+    "source_critique": "The cited source is not independent; the claim is retained only because it critiques or documents that source's own statement/allegation.",
+    "duplicate": "Same source and finding as the record named in duplicate_of. Kept so existing IDs keep resolving; do not count it separately."
   },
   "claims": {
     "health-015": {
@@ -58,22 +59,23 @@
       "note": "Previous wording overstated the ruling as an OOH ban. ASA upheld a LinkedIn post; the bus-shelter poster was assessed but not upheld."
     },
     "reg-025": {
-      "status": "verified",
-      "checked": "2026-07-26",
-      "source_checked": "https://www.rijksoverheid.nl/documenten/kamerstukken/2026/02/10/kamervragen-over-het-besluit-de-gemeente-amsterdam-verbod-fossiele-reclame",
-      "note": "Strengthened with the official Amsterdam council document plus secondary corroboration; the claim is now phrased conservatively without the unsupported 'first capital city worldwide' superlative."
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
+      "note": "Duplicate record of reg-035; cite reg-035 instead. The published ordinance covers immovable property and structures on it. Trams, trains and buses, and a second phase in April 2028 against corporate image ads, do not appear in it. The 27:17 vote was not found in the opened pages. Fines start only in 2027. The council proposal cited in the file was not opened, so the 2028 phase may stem from there, but it is not in the published text. Duplicate of reg-016 and reg-035.",
+      "duplicate_of": "reg-035"
     },
     "reg-021": {
       "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand",
-      "note": "Source changed from secondary trade press to Rechtspraak summary. Wording tightened to APV-based local outdoor-ad ban effective 1 January 2025 and verified category scope."
+      "checked": "2026-12-22",
+      "source_checked": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame",
+      "note": "Source changed from secondary trade press to Rechtspraak summary. Wording tightened to APV-based local outdoor-ad ban effective 1 January 2025 and verified category scope. Status update: the coalition agreement of July 2026 plans to repeal the ban; it was still in force when reported on 23 July 2026 and no repeal decision was found by December 2026 (see pol-026)."
     },
     "reg-032": {
       "status": "corrected",
-      "checked": "2026-05-02",
-      "source_checked": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-den-haag/nieuws/verbod-op-het-maken-van-fossiele-reclame--in-den-haag-blijft-in-stand",
-      "note": "Previous wording overstated the April 2025 interim ruling as an EU-wide precedent. Revised to a preliminary Dutch court decision with persuasive value for municipal regulation."
+      "checked": "2026-12-22",
+      "source_checked": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/den-haag-wil-af-van-wereldprimeur-verbod-op-fossiele-reclame",
+      "note": "Previous wording overstated the April 2025 interim ruling as an EU-wide precedent. Revised to a preliminary Dutch court decision with persuasive value for municipal regulation. Status update: the coalition agreement of July 2026 plans to repeal the ban; it was still in force when reported on 23 July 2026 and no repeal decision was found by December 2026 (see pol-026)."
     },
     "reg-012": {
       "status": "corrected",
@@ -166,10 +168,11 @@
       "note": "Previous wording implied direct causal proof and fixed headline percentages. Revised to the US DOT repository abstract: digital billboard presence was correlated with increased crash rates in influence zones across 18 Alabama/Florida sites."
     },
     "reg-016": {
-      "status": "corrected",
-      "checked": "2026-05-03",
-      "source_checked": "https://nltimes.nl/2026/01/23/amsterdam-bans-fossil-fuel-meat-advertising-public-spaces",
-      "note": "Previous source/year mixed Haarlem 2022 and Amsterdam 2026. Revised to Amsterdam city council's 2026 decision with transition-period caveat; Haarlem retained as earlier pioneer."
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
+      "note": "Duplicate record of reg-035; cite reg-035 instead. The text says the start date is open. The ban has been in force since 1 May 2026, with fines from 2027. Duplicate of reg-025 and reg-035. The Haarlem statement was not checked.",
+      "duplicate_of": "reg-035"
     },
     "reg-019": {
       "status": "corrected",
@@ -217,6 +220,218 @@
       "status": "source_critique",
       "checked": "2026-05-02",
       "note": "Industry-funded report is the object of critique. Do not present as independent evidence for low OOH emissions."
+    },
+    "psych-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2792687/",
+      "note": "The page is a cautious review (Paediatr Child Health 2003;8(5):287-289). It says media may contribute, not that they cause eating disorders, and it does not focus on advertising. The English title and text still say 'causes' and 'causal link'; the German Kernbefund says 'primary trigger'. Metadata is also wrong: the page gives year 2003 and DOI 10.1093/pch/8.5.287, whereas the file has 2006, another DOI and authors Derenne/Beresin. The page summary did not name the authors, so they are left out and must be added by hand."
+    },
+    "psych-002": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11103119/",
+      "note": "The source is a narrative review (Cureus 2024) mainly about social media, not advertising. It reports associations and one possible causal pointer. The Center for Countering Digital Hate report and the 70% figure do not appear on the page."
+    },
+    "psych-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204644/",
+      "note": "Lab study with delays of 15-25 minutes and hit rates of about 53-54% against 50% chance. No advertising was tested. 'Long-term' and the text's claim that outdoor ads deliberately use subliminal messages have no support in the source. Year is 2016, not 2018."
+    },
+    "psych-005": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://mpra.ub.uni-muenchen.de/92124/",
+      "note": "The working paper surveyed 140 marketing and 140 non-marketing respondents about attitudes. For non-marketers no hypothesis was supported, the opposite of the text, which says people without marketing knowledge are most affected. Children are not mentioned. It is a working paper, not peer-reviewed. The English title still says 'demonstrably influences purchasing'."
+    },
+    "res-005": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": "https://pubmed.ncbi.nlm.nih.gov/39765168/ (empty page)",
+      "note": "The PubMed page returned no abstract, so nothing could be checked. Internal defects are visible without it: the English version still names Greenpeace as the source and headlines a 1,000-year decomposition time, the German names a 2025 review; the '4-week replacement' and 'vast majority of banners' statements carry no source."
+    },
+    "res-008": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://arxiv.org/html/2509.06453v2",
+      "note": "According to the page reading, the paper contains no 40% figure, no APA reference, nothing on multitasking and nothing on glucose. It proposes a tax on attention capture aimed mainly at digital platforms. It is a preprint, so 'peer-reviewed' is not supported."
+    },
+    "eco-007": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": "https://corporateeurope.org/en/economy-finance/2018/10/eu-obstacle-course-municipalism",
+      "note": "The linked article is about EU and national rules that hinder progressive city governments. It does not mention advertising, bus shelters, street furniture, 15-20 year contracts, compensation payments or PPPs. The stated source title does not match the page either."
+    },
+    "econ-008": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://ewastemonitor.info/gem-2020/",
+      "note": "The official page of the Global E-waste Monitor 2020 gives general e-waste figures. It says nothing on digital signage, billboards, planned obsolescence or municipal disposal costs. The full PDF was not read, so a passing mention there cannot be ruled out. The 'billions' in the title has no figure behind it anywhere in the claim."
+    },
+    "econ-002": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://ideas.repec.org/a/kap/qmktec/v3y2005i2p145-173.html",
+      "note": "The abstract covers inequality and consumer borrowing in the US. Advertising appears in neither the abstract, keywords nor reference list, yet title and text make it the driver. Full text not read."
+    },
+    "equity-004": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only an organisation's homepage; no document is identified, so the statement cannot be traced. The two listed supports are general e-waste reports; neither was opened. No evidence was seen for exports of used advertising panels."
+    },
+    "culture-001": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Only the title and a Crossref metadata link are available. Search found no readable abstract from the publisher. The text's focus on billboards and named brands could not be confirmed."
+    },
+    "culture-002": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.grin.com/document/75671",
+      "note": "The source is a 12-page essay by one author (University of Leicester, 2005) published on GRIN. The visible part asks whether culture is homogenising; it shows no data, does not cover outdoor advertising as such and does not mention beauty ideals. The remaining pages were not visible."
+    },
+    "pol-003": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only an organisation's homepage; no document is identified, so the statement cannot be traced. The named report could not be identified."
+    },
+    "pol-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.lobbyregister.bundestag.de/suche/R005503",
+      "note": "The federal lobby register entry shows interests, staff and spending. It mentions no NRW municipalities, no contracts and no monopoly. The Correctiv research cited in the text is not linked. The accusation of a monopoly gained through lobbying is therefore unsupported and is made against a named company. The entry dates from 2022, not 2021."
+    },
+    "pol-006": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.berlin.de/wahlen/pressemitteilungen/2026/pressemitteilung.1673504.php",
+      "note": "Updated to the final outcome: the petition did not reach its quorum."
+    },
+    "reg-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.hamburg.de/resource/blob/890736/1532bedd9b6b5874e5b78682dcc155cf/uebersicht-ueber-volksabstimmungen-in-hamburg-data.pdf",
+      "note": "Updated to the final outcome: the petition did not reach its quorum."
+    },
+    "reg-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.grenoble.fr/uploads/Presse/pse_fichier/41/6_746_DP_pub.pdf",
+      "note": "The city's press file does not describe a full ban or an ad-free district: advertising at tram and bus stops stayed under contract until 2019, and private-site advertising remained. The plan was about 50 young trees, not 326. The €600,000 was the old contract's income; the city put the real shortfall at about €450,000-500,000. '2,051 m²' and '300+ citizen boards' were not found."
+    },
+    "reg-010": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The link leads to a how-to guide for objections, not to the named report 'A Failure to Regulate'; it was not opened. The German text was softened earlier, but the English title and text still say 'systematically ignore', 'often accept fines' and 'simply ignored'. The German 'cannot be effectively controlled' is also unsupported."
+    },
+    "reg-014": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.scenic.org/take-action/resources/billboard-resources/model-legislation-for-banning-billboards/",
+      "note": "The page says the four states prohibit new billboard construction. Its model law covers off-premise signs, exempts official and directional signs, and lets existing signs be maintained. It is not a total ban on outdoor advertising. The page gives no economic data, so 'proven economic advantage' is unsupported."
+    },
+    "reg-035": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://zoek.officielebekendmakingen.nl/gmb-2026-107760.pdf",
+      "note": "The ordinance was published on 10 March 2026 and took effect on 1 May 2026, but fines start only in 2027. The claim speaks of a future start and omits both the enforcement delay and the point-of-sale exemption."
+    },
+    "reg-026": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://www.umweltbundesamt.de/themen/neue-regeln-schutz-vor-greenwashing",
+      "note": "The rules have applied since 27 September 2026 and Germany has transposed them, which the claim does not say. Product climate claims based on offsetting are banned outright, not only 'without evidence'; company-level claims are not covered by that rule. The statement that a Hamburg court confirmed co-liability of screen operators does not follow from the dataset's own reg-022, which concerns Shell as advertiser. Withdrawal of the Green Claims Directive was not confirmed, so it is left out."
+    },
+    "urban-007": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only an organisation's homepage; no document is identified, so the statement cannot be traced. The only other support is a report hosted by the US outdoor advertising trade body OAAA, marked independent: true, which conflicts with the project's source policy. It was not opened. The text also adds redlining, noise and light effects without a source."
+    },
+    "safety-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Not judged against the sources, which were not opened: the title contradicts the claim's own German text, which says there is no universal causal proof and describes a correlation. The English version is an older, stronger one ('dramatically increases'). The dataset's own note on safety-007 (US DOT abstract) also says 'correlated'."
+    },
+    "env-010": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Duplicate record of env-001; cite env-001 instead. DarkSky page not opened in this audit. Duplicate confirmed locally: env-001, env-010 and res-012 share the same URL and the same headline figure. The wording is hedged; res-012's title says 'are' instead of 'can be'.",
+      "duplicate_of": "env-001"
+    },
+    "res-012": {
+      "status": "duplicate",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Duplicate record of env-001; cite env-001 instead. Same source and same finding as env-001. Its text adds 'measurements show' and 'massively' beyond the hedged wording in env-001.",
+      "duplicate_of": "env-001"
+    },
+    "priv-003": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The EDPB guideline text could not be read. The title says no valid consent is possible and that DOOH structurally breaks the GDPR, while the claim's own German Kernbefund says this is a high legal risk and not proof of impossibility. Programmatic booking does not necessarily involve cameras. The English text is the older, stronger one."
+    },
+    "health-009": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1003915",
+      "note": "The linked PLOS Medicine study does not contain the 94,867 figure; that comes from a separate modelling paper (Thomas et al. 2022). The 6.7% is a difference from the expected trend: purchases of these products did not fall in absolute terms. Savings are modelled over a lifetime, with a wide interval (£49m-438m). 'Proof' is too strong."
+    },
+    "health-011": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Not opened. The wording is already hedged and says the source gives no direct proof about screens; nothing suspicious in the text itself."
+    },
+    "reg-015": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Not opened. The German title says the law 'strengthens local DOOH bans', while its own text says it is not a local DOOH ban; the English title is accurate to the text."
+    },
+    "urban-003": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Access to the source page was declined. By its title the study compares two ways of evaluating visual pollution; whether it measured stress or anxiety could not be checked. 'Causes' and 'demonstrably suffer' need direct proof. culture-007 cites the same paper for a different finding."
+    },
+    "urban-006": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only a homepage or section page; no document is identified. The homepage is also labelled 'peer-reviewed', and 'studies show' names no study."
+    },
+    "safety-002": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only a homepage or section page; no document is identified. The text calls a US government study 'industry-supported' without a reference."
+    },
+    "psych-007": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only a homepage or section page; no document is identified. 'Forces' and 'permanent stressor' are strong statements with no traceable study on outdoor screens."
+    },
+    "pol-002": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only a homepage or section page; no document is identified. The English text still has '10 to 15 years' and names JCDecaux and Ströer; the German no longer does."
+    },
+    "pol-005": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "The primary source is only a homepage or section page; no document is identified. The link is a section page. The number in the title ('hundreds a year') appears nowhere in the claim's own text."
     }
   }
 }

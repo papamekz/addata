@@ -1,9 +1,9 @@
 ---
 id: econ-008
-title: "Geplante Obsoleszenz von DOOH-Hardware erzeugt Milliarden-Entsorgungskosten die Städte tragen"
+title: "Global E-waste Monitor 2020: 53,6 Mio. Tonnen Elektroschrott, 17,4 % recycelt – Werbescreens nicht gesondert erfasst"
 category: economy
 subcategory: hardware-lifecycle
-impact_score: 8
+impact_score: 4
 impact_type:
   - economic
   - environmental
@@ -44,12 +44,12 @@ languages:
 
 ## Zusammenfassung
 
-DOOH-Hardware (LED-Screens, Steuereinheiten, Stromversorgung) hat eine reale Lebensdauer von 5–7 Jahren, nach der die Hardware ersetzt werden muss. Die Entsorgungskosten für Elektroschrott aus kommerzieller Signage werden bisher größtenteils externalisiert — auf Kommunen, Steuerzahler und Entwicklungsländer.
+Der Bericht beziffert den weltweiten Elektroschrott für 2019. Digitale Werbeanlagen weist die Berichtsseite nicht gesondert aus.
 
 ## Kernbefund
 
-Der UN E-Waste Monitor 2020 dokumentiert, dass kommerzieller elektronischer Signage-Abfall einer der am stärksten wachsenden E-Waste-Ströme ist. DOOH-Hardware enthält Schadstoffe (Blei, Quecksilber in älteren LEDs, Indium), für deren fachgerechte Entsorgung keine ausreichenden Rücknahmesysteme existieren. Städte und Kommunen tragen die Folgekosten entsorgter oder illegal im öffentlichen Raum zurückgelassener Werbeanlagen.
+2019 fielen weltweit 53,6 Millionen Tonnen an, 21 % mehr als fünf Jahre zuvor. Nur 17,4 % wurden nachweislich gesammelt und recycelt. Bis 2030 werden 74 Millionen Tonnen erwartet. Als Gründe gelten höherer Konsum, kurze Lebensdauer und wenige Reparaturmöglichkeiten.
 
 ## Relevanz für Außenwerbung
 
-Investoren in DOOH-Infrastruktur müssen die Entsorgungskosten am Ende des Hardwarelebenszyklus einkalkulieren. In Städten mit strikten Werbeverboten (São Paulo, Grenoble) entstanden erhebliche Demontage- und Entsorgungskosten. Das EU-Lieferkettensorgfaltspflichtengesetz (CSDDD) könnte zukünftig DOOH-Betreiber zur Verantwortung für die gesamte Hardware-Lebenszykluswirkung verpflichten.
+Werbescreens sind Elektrogeräte und werden am Ende selbst zu Elektroschrott. Wie groß ihr Anteil ist und wer die Entsorgung bezahlt, zeigt diese Quelle nicht.

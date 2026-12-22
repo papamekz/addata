@@ -31,7 +31,7 @@ tags:
   - schweden
   - eye-tracking
   - verkehrssicherheit
-  - 2013
+  - "2013"
   - peer-reviewed
 languages:
   - en

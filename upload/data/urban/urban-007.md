@@ -1,8 +1,8 @@
 ---
 id: urban-007
-title: "Werbetafeln in Wohngebieten senken signifikant die angrenzenden Immobilienwerte"
+title: "Werbetafeln und Immobilienwerte: Zusammenhang möglich, im Datensatz bisher nicht belegt"
 category: urban
-impact_score: 8
+impact_score: 3
 impact_type:
   - economic
   - social
@@ -18,10 +18,10 @@ corroborating_sources:
     institution: "Econsult Solutions / OAAA"
     year: 2011
     url: "https://oaaa.org/wp-content/uploads/2022/09/Philly-propvalue.pdf"
-    type: report
+    type: grey-literature
     open_access: true
     independent: true
-verified: true
+verified: false
 tags: [property-values, billboard-blight, real-estate, gentrification, visual-pollution]
 languages:
   - de

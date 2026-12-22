@@ -1,8 +1,8 @@
 ---
 id: urban-006
-title: "Freistehende, doppelseitige Werbeanlagen fungieren als visuelle und physische Barrieren"
+title: "Freistehende Werbeanlagen können Gehwege verengen – Studienbeleg fehlt"
 category: urban
-impact_score: 8
+impact_score: 4
 impact_type:
   - environmental
   - social
@@ -13,7 +13,7 @@ source:
   url: "https://www.publicspace.org"
   type: peer-reviewed
   independent: true
-verified: true
+verified: false
 tags: [city-light-boards, double-sided, obstruction, pedestrian-flow, public-space]
 languages:
   - de

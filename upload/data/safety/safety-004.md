@@ -25,14 +25,14 @@ corroborating_sources:
     institution: "Australasian Road Safety Research, Policing and Education Conference / TRID"
     year: 2008
     url: "https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf"
-    type: conference
+    type: grey-literature
     open_access: true
     independent: true
   - title: "Impact of roadside advertisements near traffic signs on driving safety"
     institution: "SCENIC"
     year: 2024
     url: "https://www.scenic.org/wp-content/uploads/2024/03/Impact-of-roadside-advertisements-near-traffic-signs-on-driving-safety-.pdf"
-    type: report
+    type: grey-literature
     open_access: true
     independent: true
 verified: true

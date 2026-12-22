@@ -1,9 +1,9 @@
 ---
 id: priv-003
-title: "Programmatisches DOOH-Targeting verstößt strukturell gegen DSGVO — keine wirksame Einwilligung möglich"
+title: "Kameragestützte Zielgruppenmessung an Werbescreens: erhebliches DSGVO-Risiko, aber kein pauschales Verbot"
 category: privacy
 subcategory: gdpr
-impact_score: 9
+impact_score: 6
 impact_type:
   - social
   - psychological
@@ -56,4 +56,4 @@ DOOH-Screens nutzen Kamerasysteme zur anonymisierten Zählung und Klassifikation
 
 ## Relevanz für Außenwerbung
 
-Programmatische DOOH-Buchungsplattformen (z.B. Broadsign, Vistar Media, The Trade Desk) verkaufen "Audience Targeting" für Außenwerbung. Dies setzt de facto voraus, dass Passanten auf ihre demografischen Merkmale hin analysiert werden. Unternehmen, die programmatisches DOOH buchen, exponieren sich gegenüber erheblichem DSGVO-Haftungsrisiko — insbesondere nach den jüngsten Millionenbußen der EU-Datenschutzbehörden.
+Das Risiko betrifft Screens, die Passanten mit Kameras auswerten. Programmatische Buchung allein bedeutet noch keine solche Auswertung. Maßgeblich ist, welche Daten ein System tatsächlich verarbeitet.

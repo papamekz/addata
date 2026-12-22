@@ -171,5 +171,33 @@ patch('AGENTS.md', [
   ],
 ]);
 
+// ── 3. Totals and per-category counts in all public docs and metadata ─────────
+const quoteCount = JSON.parse(fs.readFileSync(path.join(root, 'data/advertising-quotes.json'), 'utf8')).quotes.length;
+const singleSource = index.claims.filter(c =>
+  (fs.readFileSync(path.join(root, c.file), 'utf8').match(/^\s*(?:- )?url:\s*"/gm) || []).length < 2).length;
+
+const totalPatterns = [
+  [/\b\d+(?= (?:machine-readable|empirical)(?: research)? claims\b)/g, String(total)],
+  [/(\b[Aa]ll )\d+(?= claims\b)/g, `$1${total}`],
+  [/(\balle )\d+(?= Claims\b)/g, `$1${total}`],
+  [/("claim_count": )\d+/g, `$1${total}`],
+  [/(Empirical claims: )\d+/g, `$1${total}`],
+  [/(Retrieval chunks: )\d+/g, `$1${total + quoteCount}`],
+  [/\d+(?= claims still have only one source URL)/g, String(singleSource)],
+  [/(?<=documented |evidence\n\()\d+(?= claims in this dataset)/g, String(total)],
+];
+const categoryPatterns = Object.entries(catCounts).flatMap(([cat, n]) => [
+  [new RegExp(`(\\| \\[?\`${cat}\`[^|\\n]*\\| )\\d+(?= \\|)`, 'g'), `$1${n}`],
+  [new RegExp(`("${cat}": )\\d+`, 'g'), `$1${n}`],
+  [new RegExp(`("${cat}": \\{ "count": )\\d+`, 'g'), `$1${n}`],
+  [new RegExp(`("category"\\] == "${cat}"\\]\\s*# +)\\d+`, 'g'), `$1${n}`],
+]);
+
+for (const rel of [
+  'README.md', 'SKILL.md', 'AGENTS.md', 'CLAUDE.md', 'AGENT_BRIEF.md', 'AGENT_INDEX.md', 'AGENT_GUIDE.md',
+  'QUICKREF.md', 'DATA_CARD.md', 'DATA_QUALITY.md', 'CITATION.cff', '.zenodo.json', 'llms.txt',
+  'agent-manifest.json', 'datapackage.json', 'croissant.json', 'web/index.html', 'web/llms.txt',
+]) patch(rel, [...totalPatterns, ...categoryPatterns]);
+
 // ── Summary ───────────────────────────────────────────────────────────────────
 console.log(`sync-counts: ${total} claims, ${Object.keys(catCounts).length} categories`);

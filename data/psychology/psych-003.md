@@ -23,7 +23,7 @@ corroborating_sources:
     institution: "Semantic Scholar"
     year: 1995
     url: "https://www.semanticscholar.org/paper/When-Attention-Getting-Advertising-Tactics-Elicit-Campbell/2a7a8891577f9b8a6cbcdce60a4ed0ed75800c3e"
-    type: research-index
+    type: grey-literature
     open_access: false
     independent: true
 verified: true

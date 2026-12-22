@@ -18,6 +18,8 @@
  *   --min-impact <number>   Minimum impact_score (1–10)
  *   --keyword    <string>   Search in title + summary (case-insensitive)
  *   --id         <string>   Return single claim by ID
+ *   --country    <code>     Filter by ISO country code, EU or INT (only claims that declare it)
+ *   --direction  <string>   Filter by finding_direction: adverse|mixed|null|regulatory
  *   --top        <number>   Return top N results (default: all)
  *   --format     json|text  Output format (default: json)
  *   --help                  Show this help
@@ -47,6 +49,8 @@ const filterCategory   = getArg('--category');
 const filterTags       = getArg('--tags')?.split(',').map(t => t.trim().toLowerCase());
 const filterMinImpact  = getArg('--min-impact') ? parseInt(getArg('--min-impact')) : null;
 const filterKeyword    = getArg('--keyword')?.toLowerCase();
+const filterCountry    = getArg('--country')?.toUpperCase();
+const filterDirection  = getArg('--direction')?.toLowerCase();
 const filterId         = getArg('--id');
 const topN             = getArg('--top') ? parseInt(getArg('--top')) : null;
 const format           = getArg('--format') || 'json';
@@ -80,6 +84,14 @@ if (filterId) {
 // ── Filters ───────────────────────────────────────────────────────────────────
 if (filterCategory) {
   claims = claims.filter(c => c.category === filterCategory);
+}
+
+if (filterCountry) {
+  claims = claims.filter(c => c.country === filterCountry);
+}
+
+if (filterDirection) {
+  claims = claims.filter(c => c.finding_direction === filterDirection);
 }
 
 if (filterTags) {

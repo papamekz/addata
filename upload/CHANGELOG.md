@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.4.0 - 2026-12-22
+
+**90 new claims** (189 -> 279), researched for this release: 27 regulation, 7 politics,
+9 safety, 8 environment, 6 health, 6 equity, 5 privacy, 5 economy, 5 urban, 4 resources,
+4 alternatives, 3 psychology, 1 culture. They cover more than 25 countries and include
+mixed and null results, for example `health-023` (Bristol) and `safety-013` (Texas).
+
+**Corrected claims.** 37 older claims were re-checked against their sources.
+
+- Final outcomes: `reg-001` (Hamburg petition failed, 2025), `pol-006` (Berlin petition
+  failed, 2026), `reg-035` (Amsterdam ban in force, fines from 2027), `reg-026` (EU rules
+  apply since 27 September 2026).
+- Wording or source did not match: `pol-004`, `psych-001`, `psych-002`, `psych-004`,
+  `psych-005`, `res-008`, `econ-002`, `econ-008`, `culture-002`, `reg-004`, `reg-014`,
+  `safety-001`, `health-009`, `priv-003`.
+- 15 claims lack a traceable primary source and are now `verified: false` with status
+  `needs_primary_source`.
+- Duplicates marked, not deleted: `env-010`, `res-012` -> `env-001`; `reg-016`,
+  `reg-025` -> `reg-035`.
+
+**New optional fields**: `study_design`, `country`, `finding_direction`
+(adverse / mixed / null / regulatory), also in digest, RAG chunks and CSV.
+
+**Tooling**: `data/claims.csv` via `scripts/export-csv.js`; `query.js --country` and
+`--direction`; `sync-counts.js` now updates every hard-coded count. The website shows
+evidence type, country and audit notes in the detail view.
+
+**Agent texts**: `AGENT_BRIEF.md`, `SKILL.md` and `README.md` no longer state more than
+the claims support (for example on `psych-010`, `priv-003`, `reg-001`).
+
 ## 1.3.1 - 2026-10-06
 
 Source-verification and bilingual-completeness pass. No claim was added or removed;

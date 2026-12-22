@@ -1,19 +1,22 @@
 ---
 id: psych-004
-title: "Subliminale Botschaften beeinflussen langfristig Entscheidungen unterhalb der Bewusstseinsschwelle"
+title: "Laborstudie 2016: Unterschwellige Reize wirkten 15–25 Minuten nach – Effekt klein, Werbung nicht getestet"
 category: psychology
 subcategory: subliminal
-impact_score: 7
+impact_score: 3
 impact_type:
   - psychological
   - cognitive
 source:
   title: "Subliminal messages exert long-term effects on decision-making"
   authors:
-    - "Multiple authors"
-  institution: "PubMed Central / Neuroscience research"
-  year: 2018
+    - "Ruch S"
+    - "Züst MA"
+    - "Henke K"
+  institution: "Neuroscience of Consciousness"
+  year: 2016
   url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204644/"
+  doi: "10.1093/nc/niw013"
   type: peer-reviewed
   open_access: true
   independent: true
@@ -45,12 +48,12 @@ languages:
 
 ## Zusammenfassung
 
-Neurowissenschaftliche Forschung bestätigt, dass subliminale Botschaften unter bestimmten Bedingungen Entscheidungen beeinflussen können — insbesondere wenn sie mit bestehenden Bedürfnissen oder Wünschen übereinstimmen. Diese Effekte sind langfristig nachweisbar.
+Zwei Laborexperimente der Universität Bern prüften, ob unbewusst gezeigte Wort- und Bildpaare spätere Entscheidungen beeinflussen. Das gelang in kleinem Umfang.
 
 ## Kernbefund
 
-Subliminale Nachrichten können Entscheidungen in eine bestimmte Richtung lenken, ohne dass die betroffene Person dies bemerkt. Werbung nutzt diese Mechanismen gezielt: kurze Bildfolgen, unterschwellige Botschaften und emotionale Konditionierung in Außenwerbung beeinflussen das Verhalten unterhalb der bewussten Wahrnehmungsschwelle.
+Im ersten Versuch (46 Personen) lagen die Antworten nach 15 oder 25 Minuten zu 54 % richtig, im zweiten (34 Personen) nach 20 Minuten zu 52,7 %; Zufall wären 50 %. Im zweiten Versuch blieb offen, ob die Reize wirklich unbemerkt waren. Werbung wurde nicht getestet, sondern nur als denkbare Anwendung genannt.
 
 ## Relevanz für Außenwerbung
 
-Digitale Werbetafeln mit wechselnden Motiven, kurzen Animationen und emotionalen Bildsprachen nutzen dieselben Mechanismen. Im Gegensatz zu Online-Werbung können diese Einflüsse im öffentlichen Raum nicht blockiert oder vermieden werden.
+Plakate und Werbescreens sind sichtbar und nicht unterschwellig. Die Studie belegt daher keine Wirkung von Außenwerbung und auch nicht, dass die Branche solche Methoden einsetzt.

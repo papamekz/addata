@@ -123,6 +123,7 @@ const publicScripts = [
   'impact-calculator.js',
   'export-agent-context.js',
   'export-rag-jsonl.js',
+  'export-csv.js',
   'build-agent-artifacts.js',
   'generate-embeddings-openai.js',
   'scaffold-claim.js',

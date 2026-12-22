@@ -23,7 +23,7 @@ corroborating_sources:
     institution: "Tagesspiegel"
     year: 2024
     url: "https://www.tagesspiegel.de/gesellschaft/unwiderstehlicher-kaufdrang-influencer-verleiten-jugendliche-erfolgreich-zum-kauf-11101498.html"
-    type: journalism
+    type: investigative_journalism
     open_access: true
     independent: true
 verified: true

@@ -1,9 +1,9 @@
 ---
 id: culture-001
-title: "Globale Außenwerbung wirkt als Treiber kultureller Homogenisierung"
+title: "Aufsatz 2003: Werbung und kulturelle Angleichung in den ASEAN-Staaten"
 category: culture
 subcategory: homogenization
-impact_score: 7
+impact_score: 4
 impact_type:
   - cultural
   - social
@@ -18,7 +18,7 @@ source:
   type: peer-reviewed
   open_access: false
   independent: true
-verified: true
+verified: false
 tags:
   - cultural-homogenization
   - globalization

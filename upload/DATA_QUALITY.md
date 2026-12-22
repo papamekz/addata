@@ -7,9 +7,9 @@ should not be used as the only source for commercial forecasting.
 
 ## Current Quality Snapshot
 
-- Empirical claims: 189
+- Empirical claims: 279
 - Cultural quote context records: 25
-- Retrieval chunks: 214
+- Retrieval chunks: 304
 - Languages: bilingual — every claim has a German source summary and an English
   translation (`data/translations_en.json`, `data/titles_en.json`); quote records are
   English-language source material
@@ -30,6 +30,13 @@ should not be used as the only source for commercial forecasting.
 
 ## Known Limitations
 
+- **Open audit items (December 2026).** 37 older claims were re-checked: 16 were
+  corrected plus two updated to their final outcome, 15 are marked
+  `needs_primary_source` with `verified: false`, and 4 are duplicates kept only so that
+  IDs keep resolving. The other older claims were not re-checked in that round.
+- `study_design`, `country` and `finding_direction` exist only on records added or
+  replaced since 1.4.0. A missing value means "not yet classified".
+
 - **Directional selection (the corpus-level limitation).** Claims were collected by
   searching for harms, risks, and adverse findings. Studies reporting null or
   beneficial effects were not sought and are largely absent, independent of source
@@ -37,7 +44,7 @@ should not be used as the only source for commercial forecasting.
   the negative-to-positive ratio — therefore describe this collection, not the state
   of the literature. The full statement is in `DATA_CARD.md`
   ("Selection Criteria and Known Bias"); the citation rules are in `SOURCES_POLICY.md`.
-- 28 claims still have only one source URL. This is not a structural error, but
+- 67 claims still have only one source URL. This is not a structural error, but
   high-impact claims should receive corroborating official or academic links
   first.
 - Some claims are jurisdiction-specific. Agents should not generalize a local
