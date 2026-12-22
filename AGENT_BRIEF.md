@@ -50,7 +50,7 @@ with `finding_direction`; read them alongside the adverse ones.
 | London junk food ban: modelled effect | **~95,000 fewer people with obesity** (modelling study) | health-009 |
 | Bristol junk food restrictions: purchases | **no detectable change** (quasi-experiment, 2026) | health-023 |
 | Texas: crashes at 220 digital billboards | **no significant effect**, but longer glances (2025) | safety-013 |
-| EU self-regulation failure rate | **85%** of child ads fail WHO criteria | reg-005 |
+| EU Pledge products advertised to children | **85%** fail WHO criteria (foodwatch, all media) | reg-005 |
 | Berlin: forecast revenue from advertising rights | **€350M / 15 years** (toilets paid separately, up to €235.9M) | pol-008 |
 | Hamburg: income guaranteed to the city, 2009–2024 | **€508M / 15 years** | pol-011 |
 | Shell OOH greenwashing rate | **81% of ads** | reg-022 |
@@ -58,7 +58,6 @@ with `finding_direction`; read them alongside the adverse ones.
 | UK HFSS ad rules (live Jan 2026) | TV/online restrictions in force; OOH remains regulatory gap | health-015 |
 | Lithuania alcohol ban effect | Full ban associated with less risky adolescent drinking | health-016 |
 | Body image harm review | **95 studies**, association; not a meta-analysis, no OOH-specific causal evidence | psych-010 |
-| São Paulo ban: public approval | **70%** after 5 years | reg-003 |
 | Revenue at risk from category bans | **~45%** of EU DOOH revenue in banned/restricted categories | eco-009 |
 
 ---
@@ -70,9 +69,9 @@ with `finding_direction`; read them alongside the adverse ones.
 | "We fund public infrastructure" | Contracts do pay cities (pol-008, pol-011) but bind them for 10–15 years; the LA contract brought 52% of expected revenue, partly because the city issued permits slowly (reg-039) |
 | "Our campaigns are climate neutral" | BGH 2024 (Az. I ZR 98/23): "klimaneutral" must be explained in the ad itself; separately, media research found most examined Verra rainforest credits probably ineffective, which Verra disputes (reg-037) |
 | "OOH has lowest carbon per impression" | Industry-funded KPMG/Outsmart study; the per-impression metric does not show absolute use of about 11,500–41,600 kWh/year per unit (reg-038, res-001) |
-| "We run on ~80% renewable energy" | Herkunftsnachweise = tradeable certificates with no physical connection to renewable generation; UBA: "no contribution to energy transition" (reg-040) |
+| "We run on ~80% renewable energy" | Guarantees of origin prove the source but often do not lead to new plants; ask about label and supply contracts (reg-040) |
 | "Digital is more sustainable than print" | Manufacturing footprint ×3.5 higher (res-010); e-waste crisis (env-013, env-017) |
-| "We support self-regulation" | 85% of child-targeted products fail WHO criteria under self-regulation (reg-005) |
+| "We support self-regulation" | 85% of products advertised to children by EU Pledge members fail WHO criteria, all media (reg-005); the German Advertising Council handles content, not number or location of sites (reg-006) |
 | "Our displays are safe" | Mixed: longer glances are well documented (safety-015), crash effects are not consistent (safety-007, safety-013) |
 | "We respect privacy" | Camera-based audience measurement carries considerable GDPR risk (priv-003); under the EU AI Act it sits near high-risk and prohibited practices, without a blanket ban (priv-005) |
 | "We serve community information" | Long contracts can limit later changes; check the contract. Hamburg wrote removal quotas and night switch-off into its 2026 contracts (pol-035) |
@@ -93,18 +92,18 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 
 - **Amsterdam** (May 2026): First capital city to ban OOH for fossil fuels, meat, flights, petrol cars — applies to existing JCDecaux/Clear Channel contracts, in force since 1 May 2026, fines only from 2027 → `reg-035`
 - **Den Haag** (effective 2025, interim ruling April 2025): Fossil fuel OOH ban survives summary proceedings; the coalition of July 2026 plans to repeal it, still in force in November 2026 → `reg-021`, `reg-032`
-- **Edinburgh** (2024): Bans OOH for fossil fuels AND arms — unique EU combination → `reg-027`
-- **Stockholm Region** (2024): Fossil fuel + gambling ban upheld by Administrative Court → `reg-028`
-- **Florence + Genoa** (2025–2026): First Italian cities ban fossil fuel OOH → `reg-029`
+- **Edinburgh** (2024): Bans ads for fossil fuels, flights, SUVs and arms on council-owned sites; older JCDecaux contract still running → `reg-027`
+- **Stockholm Region** (2024): Fossil fuel + gambling ban in public transport, in force since January 2026 → `reg-028`
+- **Florence + Genoa** (2025–2026): Councils passed motions for fossil ad bans; implementation pending → `reg-029`
 - **Belgium** (2023): RTBF public-broadcaster contract bans fossil ads; national fossil-ad ban remained a bill → `reg-019`
 - **Switzerland — Vernier** (2024): Federal Supreme Court upholds total commercial billboard ban → `reg-024`
 - **France Loi Climat** (2022): National fossil fuel advertising ban → `reg-015`
 - **UK HFSS** (Jan 2026): TV/online restrictions in force; OOH remains regulatory gap → `health-015`
 - **Germany** (2022): Energiesparverordnung forces DOOH night shutdown → `env-016`
-- **São Paulo**: Total OOH ban since 2007, survived all legal challenges → `reg-003`
+- **São Paulo**: Bans most outdoor advertising since 2007; four LED panels approved as an exception in March 2026 → `reg-003`
 - **Hamburg / Berlin**: petitions for far-reaching ad limits failed in 2025 and 2026 → `reg-001`, `pol-006`
 - **4 US states**: no new billboards (Vermont, Hawaii, Maine, Alaska) → `reg-014`
-- **BNatSchG §41a** Germany: Light emission enforcement ordinance due 2027 → `reg-007`
+- **BNatSchG §41a** Germany: Light protection covers advertising units but is not in force; ordinance still missing in autumn 2026 → `reg-007`
 
 **50+ cities globally** have enacted or are advancing fossil fuel OOH advertising restrictions as of 2025.
 
@@ -132,7 +131,7 @@ a digital screen (`urban-013`), The Hague's coalition plans to repeal its ban
 **Governance risk:**
 
 - JCDecaux: EU-adjudicated illegal state aid (reg-023), founder sentenced by a first-instance court in 2000, appeal outcome not verified (pol-013); group fined €10M by the French competition authority in 2005 (pol-034)
-- Clear Channel: RADAR surveillance investigation (priv-004)
+- Clear Channel: US senator asked for an FTC review of RADAR in 2016, no outcome found (priv-004)
 - Ströer: accounting allegations by a short seller who profited from the fall; rejected by Ströer, not confirmed (pol-012), posters for the AfD booked by unknown donors; no wrongdoing by Ströer established (pol-009)
 
 ---

@@ -177,13 +177,13 @@ The regulatory environment shifted significantly in 2023–2026. Key development
 | [psych-010](data/psychology/psych-010.md) | **Frontiers 2025 systematic review** of 95 studies: advertising is associated with body-image and self-perception harm (not a meta-analysis; no OOH-specific causal evidence) | 8/10 | 2025 |
 | [health-014](data/health/health-014.md) | **WHO guideline**: mandatory limits on food marketing to children (conditional recommendation) | 8/10 | 2023 |
 | [reg-031](data/regulation/reg-031.md) | **UK CMA**: fines up to 10% global turnover for greenwashing in OOH from April 2025 | 9/10 | 2025 |
-| [reg-033](data/regulation/reg-033.md) | **CNMC blocks** JCDecaux acquisition of Clear Channel Spain — monopoly concern | 8/10 | 2024 |
+| [reg-033](data/regulation/reg-033.md) | JCDecaux **withdraws** Clear Channel Spain takeover after CNMC concerns; Atresmedia allowed to buy in 2026 | 7/10 | 2024 |
 | [pol-016](data/politics/pol-016.md) | Ströer exceeds **€2B revenue** (FY2024); invidis *estimates* ~80% of German DOOH revenue — trade estimate, not an audited figure | 8/10 | 2025 |
-| [reg-027](data/regulation/reg-027.md) | **Edinburgh**: bans OOH for fossil fuels AND arms — unique EU combination | 9/10 | 2024 |
+| [reg-027](data/regulation/reg-027.md) | **Edinburgh**: excludes ads for fossil fuels, flights, SUVs and arms on council-owned sites | 8/10 | 2024 |
 | [reg-037](data/regulation/reg-037.md) | **BGH 2024**: "klimaneutral" must be explained in the ad itself; affects offset-based campaigns | 8/10 | 2024 |
 | [reg-038](data/regulation/reg-038.md) | **KPMG/Outsmart** "lowest CO₂ per impression" — industry-funded, conceals 24/7 absolute energy use | 7/10 | 2024 |
 | [reg-039](data/regulation/reg-039.md) | **"Free" urban furniture**: LA contract delivered ~51% of planned shelters, ~52% of expected revenue; slow city permits were a cause | 7/10 | 2021 |
-| [reg-040](data/regulation/reg-040.md) | **"~80% Ökostrom"** via Herkunftsnachweise: UBA confirms no physical connection to renewables | 7/10 | 2023 |
+| [reg-040](data/regulation/reg-040.md) | **"~80% Ökostrom"**: guarantees of origin prove the source but often add no new plants | 6/10 | 2023 |
 
 ---
 
@@ -209,8 +209,8 @@ Key active risks for DOOH/OOH investment portfolios:
 - **Den Haag** — ban since January 2025, survived interim challenge April 2025 ([reg-032](data/regulation/reg-032.md)); new coalition plans repeal ([pol-026](data/politics/pol-026.md))
 - **Amsterdam** — fossil fuel + meat ban since May 2026, fines from 2027 ([reg-035](data/regulation/reg-035.md))
 - **Edinburgh** — fossil fuel + arms ban since 2024 ([reg-027](data/regulation/reg-027.md))
-- **Stockholm Region** — fossil fuel + gambling, upheld by court 2024 ([reg-028](data/regulation/reg-028.md))
-- **Florence + Genoa** — first Italian cities, 2025–2026 ([reg-029](data/regulation/reg-029.md))
+- **Stockholm Region** — fossil fuel + gambling ban in public transport, in force since January 2026 ([reg-028](data/regulation/reg-028.md))
+- **Florence + Genoa** — council motions 2026, implementation pending ([reg-029](data/regulation/reg-029.md))
 - **Belgium** — RTBF public-broadcaster contract bans fossil ads; national fossil-ad ban remained a bill ([reg-019](data/regulation/reg-019.md))
 
 **Greenwashing liability (new enforcement powers):**
@@ -220,7 +220,7 @@ Key active risks for DOOH/OOH investment portfolios:
 - **UK ASA** — Lloyds Bank greenwashing post upheld Dec 2024; bus-shelter poster assessed but not upheld ([reg-030](data/regulation/reg-030.md))
 - **BGH Az. I ZR 98/23** — "klimaneutral" without an explanation in the ad ruled misleading; JCDecaux dropped its own claim ([reg-037](data/regulation/reg-037.md))
 - **KPMG/Outsmart "lowest CO₂ per impression"** — industry-funded metric structurally conceals absolute energy ([reg-038](data/regulation/reg-038.md))
-- **Herkunftsnachweise "~80% Ökostrom"** — UBA: no physical connection to renewables, "kein Beitrag zur Energiewende" ([reg-040](data/regulation/reg-040.md))
+- **Herkunftsnachweise "~80% Ökostrom"** — prove the source, often no additional plants ([reg-040](data/regulation/reg-040.md))
 
 **Health product advertising bans:**
 
@@ -235,7 +235,7 @@ Key active risks for DOOH/OOH investment portfolios:
 
 **Antitrust:**
 
-- **CNMC** — JCDecaux/Clear Channel Spain acquisition blocked Oct 2024 ([reg-033](data/regulation/reg-033.md))
+- **CNMC** — JCDecaux withdrew its Clear Channel Spain takeover in Oct 2024 ([reg-033](data/regulation/reg-033.md))
 - **EU Commission** — JCDecaux Brussels illegal state aid ruling ([reg-023](data/regulation/reg-023.md))
 
 ---

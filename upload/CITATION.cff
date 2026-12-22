@@ -14,7 +14,7 @@ repository-code: "https://github.com/papamekz/addata"
 url: "https://papamekz.github.io/addata"
 license: CC-BY-4.0
 date-released: "2026-12-22"
-version: "1.4.2"
+version: "1.4.3"
 keywords:
   - DOOH
   - OOH

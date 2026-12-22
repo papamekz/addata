@@ -34,7 +34,7 @@ research literature.
 1. **Directional claim selection.** Records were collected by searching for
    documented harms, risks, regulatory actions, and adverse findings. Studies
    reporting null or beneficial effects of OOH/DOOH advertising were not sought
-   until version 1.4.2 and are therefore still largely absent. Since 1.4.2, null and
+   until version 1.4.3 and are therefore still largely absent. Since 1.4.3, null and
    mixed results found along the way are kept and marked with `finding_direction`. Their absence here is a property of the
    collection strategy — it is not evidence that such research does not exist.
 2. **Source-independence filter.** Advertising companies, industry associations,

@@ -245,9 +245,9 @@
     "relevanz": "OOH and DOOH gambling ads matter because exposure in public space is hard to avoid for children, adolescents, and people at risk of gambling harm. The supported conclusion is a precautionary public-health risk signal, not a standalone causal estimate for every billboard."
   },
   "pol-001": {
-    "zusammenfassung": "Global OOH revenue rankings show that the market is shaped by a small group of very large operators, including JCDecaux, Clear Channel, Outfront, Lamar, and Ströer.",
-    "kernbefund": "The evidence supports a market-concentration and procurement-risk claim rather than a blanket global monopoly claim. Large operators have scale advantages in municipal concessions, street furniture, and transport advertising, while competition conditions remain jurisdiction-specific.",
-    "relevanz": "For cities and investors, the risk is dependence on a small set of specialised operators in long-term public-space concessions. This can reduce bargaining power, complicate later regulation, and privilege national or global advertisers over local uses of public space."
+    "zusammenfassung": "From February 2011 the UK competition authority OFT investigated contracts between the two companies and councils for advertising on bus shelters and street furniture. In May 2012 it closed the case after voluntary assurances.",
+    "kernbefund": "The authority feared that long exclusive contracts keep new providers out. The companies agreed not to enforce automatic renewals and not to proactively seek extensions without a tender. The authority expressly made no finding of an infringement.",
+    "relevanz": "The OFT advised councils to weigh up the disadvantages of long terms and to tender street furniture separately from advertising rights. Both can also be examined in German cities."
   },
   "pol-002": {
     "zusammenfassung": "Cities increasingly no longer finance public infrastructure (such as bus shelters and public toilets) from tax revenues, but instead hand over their provision to advertising corporations in exchange for long-term advertising rights.",
@@ -275,9 +275,9 @@
     "relevanz": "The draft law will therefore not go to a vote for now. According to taz, the initiative saw the roughly seven-year gap between its first and second signature drives, partly caused by lengthy legal review, as the main problem. That is its own reading, not an independent causal analysis."
   },
   "pol-007": {
-    "zusammenfassung": "The aggressive expansion of commercial advertising space is depriving the local arts scene and civic movements of the physical space for non-commercial forms of expression.",
-    "kernbefund": "In many major cities, facades that were previously free or used for community murals (wall paintings) are being taken over by large-format advertising banners or digital screens. This process leads to a cultural homogenization: instead of locally rooted, political or aesthetic art, interchangeable global brand messages appear. Sociological studies show that this weakens residents' identification with their neighborhood, since public space is no longer perceived as a place for co-creation but as a pure consumption zone. The city's \"canvas\" is sold to the highest bidder instead of serving as a stage for local culture.",
-    "relevanz": "Outdoor advertising is an active displacement factor for non-commercial culture. It replaces diversity with monotony and civic participation with one-directional messaging."
+    "zusammenfassung": "The entry is based on a brochure by the organisation Culture Action Europe on cultural policy in cities.",
+    "kernbefund": "Earlier versions claimed that sociological studies showed murals being displaced by advertising. No such study is named, and the source given does not fit this statement. It was therefore removed.",
+    "relevanz": "The entry should not be used as evidence until a better source is found."
   },
   "pol-008": {
     "zusammenfassung": "Berlin re-tendered the advertising rights on public streets and separated them from running toilets and fountains. The Senate gave the budget committee a forecast of €350 million in revenue over 15 years.",
@@ -335,9 +335,9 @@
     "relevanz": "The risk concerns screens that analyse passers-by with cameras. Programmatic booking alone does not mean such analysis takes place. What matters is which data a system actually processes."
   },
   "priv-004": {
-    "zusammenfassung": "Clear Channel Outdoor Americas launched the program \"RADAR\" in 2016: anonymized location data from mobile phones (via partners such as AT&T, Placed, PlaceIQ) are linked with the reach of Clear Channel billboards in order to analyze the movement patterns of passers-by. US Senator Charles Schumer publicly described the system as \"spy billboards.\" Senator Al Franken formally requested written information on consent mechanisms, data sharing, and security measures. RADAR was subsequently also rolled out in Europe (UK, Spain, Sweden).",
-    "kernbefund": "RADAR uses mobile phone location data to create behavioral patterns and movement profiles of people in public space — without their knowledge and without direct consent. Privacy advocates criticized: the claim of \"anonymization\" is unverifiable. In Europe, RADAR was adapted for GDPR compliance; the fundamental problem — commercial surveillance of public spaces without active consent — remains structurally unchanged. DOOH displays effectively function as data points in a private surveillance network.",
-    "relevanz": "Clear Channel is one of the three largest OOH corporations worldwide with an extensive European presence. RADAR demonstrates: DOOH is not merely an advertising medium, but an instrument for mass surveillance of public space. Its use as surveillance infrastructure occurs without democratic decision-making — through long-term municipal exclusive contracts, this infrastructure is removed from democratic access."
+    "zusammenfassung": "Clear Channel Outdoor used phone location data with partners such as AT&T to measure who passes its billboards. In May 2016 Senator Chuck Schumer called on the regulator FTC to investigate.",
+    "kernbefund": "The company said it only uses aggregated and anonymous data from other providers and that individuals cannot be identified. Schumer criticised that most people do not know about it and demanded a way to opt out. The search did not find whether the FTC opened a case.",
+    "relevanz": "The case shows that the data can come from apps and mobile networks, not from the billboard itself. Cities should clarify by contract which data operators buy for measurement."
   },
   "psych-001": {
     "zusammenfassung": "The review summarises how media relate to body image, weight concerns and eating disorders in children and adolescents. Its wording is cautious: media may play a part. Advertising is not its focus.",
@@ -390,14 +390,14 @@
     "relevanz": "This is the final outcome of a well-known German initiative against outdoor advertising: it failed on the signature threshold, not on the law. It also documents the industry using digital billboards in the political dispute. No effect of that campaign on the outcome has been shown."
   },
   "reg-002": {
-    "zusammenfassung": "Germany was the last EU member state to ban outdoor tobacco advertising. The ban was introduced in stages: tobacco products from January 2022, heated tobacco products from January 2023, and e-cigarettes from January 2024.",
-    "kernbefund": "The tobacco industry spent approximately 100 million euros per year on street and cinema advertising in Germany. For decades Germany was a special case within the EU: while other member states had long since banned outdoor tobacco advertising, Germany's politically influential tobacco industry blocked the prohibition. The ban only came following significant public and EU pressure.",
-    "relevanz": "This example illustrates how the advertising industry can delay legislative safeguards for decades, even when the harm — tobacco advertising leading to youth smoking — has long been scientifically established. It sets a precedent for other harmful advertising in public spaces."
+    "zusammenfassung": "The Bundestag passed the ban on 3 July 2020. It has applied to cigarettes since 2022, to heated tobacco since 2023 and to e-cigarettes since 2024.",
+    "kernbefund": "An earlier draft from 2016 failed because the CDU/CSU group in the Bundestag opposed it. According to official data, the tobacco industry spent about €100 million a year on advertising in cinemas and on the streets. The transition periods were meant to give municipalities time to adjust to the loss of advertising income.",
+    "relevanz": "The example shows that bans on certain product groups on outdoor sites are possible in Germany. It also shows how long this can take."
   },
   "reg-003": {
     "zusammenfassung": "São Paulo introduced the \"Lei Cidade Limpa\" (Clean City Law) in 2007 — the most comprehensive outdoor advertising ban in the world. 15,000 billboards were removed, digital screens banned, advertising on buses prohibited, and 300,000 non-compliant business signs taken down.",
-    "kernbefund": "A survey in 2011 (4 years after the ban) showed that 70% of São Paulo's 11 million residents regarded the ban positively. Unexpected consequences: the ban revealed historic architecture that had previously been obscured by advertising, and it stimulated street art. Clear Channel challenged the law in court — and lost.",
-    "relevanz": "São Paulo is proof that life without outdoor advertising in public spaces is possible — and is welcomed by the majority of the population. It refutes the advertising industry's argument that outdoor advertising is an indispensable part of city life."
+    "kernbefund": "According to reports, about 15,000 billboards were removed. Advertising on street furniture such as bus shelters is possible with a permit. On 11 March 2026 the responsible commission allowed four LED panels with advertising at the corner of Ipiranga and São João. Supporters say the law remains untouched.",
+    "relevanz": "For almost 20 years São Paulo has shown that a city of millions can strongly restrict outdoor advertising. The exception of 2026 shows that such rules can be loosened later."
   },
   "reg-004": {
     "zusammenfassung": "Grenoble let its contract with JCDecaux expire at the end of 2014 and did not tender a new one. The city called this a European first for a large city. It was not a complete advertising ban.",
@@ -405,19 +405,19 @@
     "relevanz": "The case shows that a city can give up advertising income from its own sites when a contract ends. The figures come from the city itself."
   },
   "reg-005": {
-    "zusammenfassung": "Analysis by the European consumer organisation BEUC (Bureau Européen des Unions de Consommateurs) of the EU Pledge — the food industry's voluntary commitment not to advertise unhealthy products to children. Conclusion: total failure of self-regulation.",
-    "kernbefund": "21 companies responsible for over 80% of European food advertising expenditure have signed up to the EU Pledge. Nevertheless, 85% of the products these companies market to children would be prohibited from advertising under WHO nutritional criteria. Voluntary self-regulatory commitments are ineffective.",
-    "relevanz": "Outdoor advertising in Germany and the EU is also governed primarily by self-regulation (Deutscher Werberat — German Advertising Standards Council). This example demonstrates systemically that voluntary industry codes do not protect children. Statutory prohibitions are necessary."
+    "zusammenfassung": "Large food companies have voluntarily committed in the EU Pledge to limit their advertising to children. Consumer organisations consider the rules too weak.",
+    "kernbefund": "According to an analysis by foodwatch, 85 per cent of the products advertised to children by signatories failed the WHO criteria. The consumer organisation BEUC submitted 81 complaints to the EU Pledge in 2021, of which only 14 were successful. A study of 2,691 products shows the difference between the standards: under the EU Pledge 48 per cent would be unsuitable for marketing to children, under the WHO model 68 per cent.",
+    "relevanz": "The figures concern advertising in general, mainly media and the internet, not posters in particular. They suggest that cities should not rely on voluntary commitments alone."
   },
   "reg-006": {
-    "zusammenfassung": "Academic analysis of the structural weaknesses of German advertising self-regulation (Deutscher Werberat — German Advertising Standards Council). Documents structural deficiencies that prevent effective consumer protection.",
-    "kernbefund": "The Deutscher Werberat (German Advertising Standards Council) has no consumer representation on its board — only a liaison committee. It can demand voluntary compliance but has no binding enforcement powers. Advertising practices can continue unimpeded while proceedings are in progress. In 2023 the Council issued only 8 formal reprimands (Rügen) despite thousands of advertisements in circulation.",
-    "relevanz": "Outdoor advertising in Germany is in practice subject to no effective substantive regulation. The Werberat is the principal protective instrument — and it does not protect. This leaves harmful advertising in public spaces structurally unregulated."
+    "zusammenfassung": "The German Advertising Council is an institution of the advertising industry. It reviews complaints about content and can publicly reprimand companies but cannot impose penalties.",
+    "kernbefund": "In 2025, 451 advertisements fell within its remit, 28 per cent more than the year before. It raised no objection to 348. In 103 cases it contacted the companies, and 96 advertisements were then stopped or changed. The Council states an enforcement rate of 93 per cent. This figure is its own. A further 838 complaints were outside its remit.",
+    "relevanz": "The Council works on individual adverts, mostly after complaints. It does not decide on the number, location, light or electricity use of advertising installations. Cities need their own rules for that."
   },
   "reg-007": {
-    "zusammenfassung": "In 2021, §41a was inserted into the Bundesnaturschutzgesetz (BNatSchG — Federal Nature Conservation Act), providing for protection against light emissions. The provision is not yet in force — it requires an implementing ordinance (Durchführungsverordnung) announced for 2027 as part of the national biodiversity strategy.",
-    "kernbefund": "The German legislature has officially recognised light pollution as a nature conservation problem and incorporated it into the Federal Nature Conservation Act. Illuminated advertising panels and digital DOOH screens in Germany are in urban areas almost twice as numerous as street lamps, and contribute substantially to light pollution.",
-    "relevanz": "If §41a BNatSchG comes into force in 2027, it could for the first time provide a statutory basis for regulating advertising illumination as a source of light emissions. At present, specific statutory rules for outdoor advertising illumination in Germany are lacking."
+    "zusammenfassung": "In 2021 the Bundestag passed section 41a of the Federal Nature Conservation Act. New lighting and illuminated advertising should no longer harm animals and plants. The section only takes effect with a regulation.",
+    "kernbefund": "This regulation did not yet exist in autumn 2026. In June 2026 the Federal Agency for Nature Conservation published a study by the Leibniz institute IGB with expert proposals for it. The rules are to apply only to new and substantially changed installations. New illuminated advertising is already banned in nature reserves outside built-up areas (section 23(4)).",
+    "relevanz": "Until the regulation exists, state law, building law and contracts remain the main levers against bright advertising. Cities can already use the IGB proposals as a template."
   },
   "reg-008": {
     "zusammenfassung": "Cologne has used municipal advertising restrictions to protect sensitive urban spaces, including the cathedral and old-town context, from commercial advertising pressure.",
@@ -435,9 +435,9 @@
     "relevanz": "Clear conditions and authorities that check them matter. How often rules are broken remains open."
   },
   "reg-011": {
-    "zusammenfassung": "A growing number of municipal and regional governments are using their role as landowners to ban advertising for high-emission products on civic infrastructure.",
-    "kernbefund": "Cities including Edinburgh, Sheffield, Cambridgeshire, and Somerset have introduced legally binding clauses into their advertising policies. These prohibit advertising corporations (such as JCDecaux or Clear Channel) from displaying advertising for flights, fossil-fuel-powered SUVs, and fossil fuels on municipal land (e.g. bus shelters, council-owned hoardings). The municipalities argue that promoting these products is in direct contradiction to their urban climate protection targets (\"Net Zero\").",
-    "relevanz": "These policy frameworks prove that regulating the *content* of outdoor advertising at the local level is legally feasible and politically supported. They place \"high-carbon\" products on the same prohibited footing as tobacco or weapons advertising."
+    "zusammenfassung": "Cities such as Sheffield and Edinburgh no longer allow advertising for fossil energy, flights and combustion cars on their own advertising sites. More than a dozen UK councils have similar rules.",
+    "kernbefund": "These are council policies, not laws. In Sheffield the rule applies to billboards on council land only once existing contracts expire. Bus stops, phone boxes and private sites are not covered. In Somerset it concerns only roundabout signs. Sheffield expected a small loss of income of about £14,000 to £21,000.",
+    "relevanz": "Councils can control what is advertised on their own sites. How much changes on the street depends on existing contracts and the share of private sites."
   },
   "reg-012": {
     "zusammenfassung": "The legal assumption that a municipal complete ban on commercial poster advertising is automatically an impermissible interference with economic freedom was rejected by Switzerland's highest court in the Vernier case.",
@@ -472,7 +472,7 @@
   "reg-018": {
     "zusammenfassung": "Bristol campaign material and local-plan responses show how 'amenity' and 'public safety' planning concepts can be used to challenge new advertising screens and billboards.",
     "kernbefund": "The supported claim is procedural and planning-related: residents and campaigners can object to OOH/DOOH applications on visual amenity, light, road-safety, and local-policy grounds. Stronger claims about spatial equity require additional distributional data for specific neighbourhoods.",
-    "relevanz": "For agents, Bristol is a useful example of how planning language turns public-space advertising into a contestable local governance issue rather than a purely commercial media decision."
+    "relevanz": "UK planning law looks mainly at amenity and road safety. On 9 December 2026 the Planning Inspectorate dismissed an appeal on the Street Hub at Bond Street South because the screen could distract drivers. Each appeal is decided individually, so a refusal by the city is not always final."
   },
   "reg-019": {
     "zusammenfassung": "The previous claim was too broad: Belgium did not enact a complete national fossil-fuel advertising ban including OOH/DOOH in 2023. The supported narrower fact is that the 2023-2027 RTBF public-broadcaster agreement bans commercial communications for fossil fuels, while broader Belgian fossil-ad bans were legislative initiatives.",
@@ -661,17 +661,17 @@
   },
   "reg-027": {
     "zusammenfassung": "In May 2024, the City of Edinburgh Council resolved to no longer permit advertising for fossil fuels and arms products on all municipal advertising spaces. Edinburgh thereby became the first city to explicitly ban both categories simultaneously from public advertising space.",
-    "kernbefund": "The Edinburgh ban applies to all municipal advertising contracts and council-owned spaces. The city references its climate commitments and the Edinburgh Climate Pledge. The ban covers airlines, oil companies, and arms manufacturers, and affects contracts with JCDecaux and Clear Channel, which operate municipal advertising spaces in Edinburgh.",
+    "kernbefund": "The council passed the rule on 28 May 2024. It applies to council sites and sponsorship, not to private sites. Electric SUVs are covered too. Bus shelter advertising runs under an older contract with JCDecaux. According to an industry report, the city asked the company to apply the rule voluntarily. According to the local press, it was still open in October 2025 when it will fully take effect there. Industry associations criticised the ban.",
     "relevanz": "The combination of fossil fuel and military advertising bans sets a new European standard. Edinburgh demonstrates that municipalities can directly regulate the outdoor advertising industry through the contractual design of their own concessions — without having to wait for national legislation."
   },
   "reg-028": {
-    "zusammenfassung": "In 2023, the Stockholm Region resolved to no longer permit advertising for fossil products and gambling on all regional advertising spaces (metro, buses, government buildings). In 2024, the Swedish Administrative Court confirmed the legality of the ban following a lawsuit brought by the outdoor advertising industry.",
-    "kernbefund": "The Administrative Court ruled that public bodies have the right to define categories of advertising incompatible with their ethical and ecological commitments. The ruling creates precedent for Scandinavian municipalities. All advertising contracts of the Stockholm Region are affected.",
-    "relevanz": "The Stockholm ruling strengthens the right of municipal and regional authorities across Europe to ban advertising categories on their own spaces. Since public transport advertising is one of the most lucrative OOH segments, the ruling represents a direct economic threat to Clear Channel and JCDecaux, which hold Stockholm contracts."
+    "zusammenfassung": "The transport committee of the Stockholm Region passed the ban on 23 January 2024. It has applied in public transport (SL) with the new advertising contracts since 1 January 2026.",
+    "kernbefund": "The ban covers advertising for fossil fuels, fossil-powered products, slot machines, online gambling and casinos. The Moderate Party (Moderaterna) challenged the decision. The administrative court rejected the challenge in September 2024. The Västra Götaland region passed a similar ban for vehicles and 650 stops in early 2025.",
+    "relevanz": "The case shows a simple route: the region waited for the contracts to end and wrote the ban into the new ones. The ruling applies to Sweden, not to other countries."
   },
   "reg-029": {
     "zusammenfassung": "Florence passed a motion in February 2026 asking the administration to introduce restrictions or bans on advertising for fossil-based products and services. Genoa followed in April 2026 as the second Italian city with a motion targeting public and transport-linked advertising spaces.",
-    "kernbefund": "The Italian decisions follow the model of cities such as Amsterdam, The Hague, Edinburgh and Stockholm. They target advertising for fossil energy, internal-combustion vehicles, air travel, cruises and comparable high-emission services. Methodological caveat: these are municipal political decisions or implementation mandates; the exact legal architecture depends on subsequent administrative steps.",
+    "kernbefund": "Florence passed its motion on 4 February 2026, Genoa on 21 April 2026 by 23 votes to 14. In Genoa the city government is to examine restrictions or bans, mainly at stops. The advertising by-law would have to be changed for this. The search found no evidence that this has already happened in either city.",
     "relevanz": "The spread of fossil-fuel advertising restrictions to Italy shows that the model is no longer a Northern European niche. For OOH operators, it creates a new regulatory early-warning signal in tourist and culturally significant cities."
   },
   "reg-030": {
@@ -690,8 +690,8 @@
     "relevanz": "The ruling shows that a city can ban fossil outdoor advertising if it gives good climate and health reasons. It is a preliminary decision. Independently of this, the new city government wants to repeal the ban (see reg-021 and pol-026)."
   },
   "reg-033": {
-    "zusammenfassung": "Spain's competition authority CNMC opened an in-depth review of JCDecaux's planned acquisition of Clear Channel Spain in March 2024. JCDecaux abandoned the transaction in October 2024 after the remedies indicated by the authority called the deal's scope, timing, and economic attractiveness into question.",
-    "kernbefund": "CNMC identified competition risks in the outdoor advertising market, especially in street furniture advertising. The authority said the transaction would significantly reinforce JCDecaux's leading position and reduce competitors' ability to constrain the merged entity.",
+    "zusammenfassung": "The competition authority CNMC opened an in-depth review on 21 February 2024. JCDecaux withdrew the application in October 2024.",
+    "kernbefund": "The CNMC saw risks to competition. Clear Channel said JCDecaux gave up because of the commitments required. In 2026 the CNMC approved the sale of Clear Channel España to the media group Atresmedia. It must market outdoor advertising separately from television and radio for up to eight years. The authority describes the market for street furniture advertising as concentrated and hard to enter.",
     "relevanz": "The proceeding shows that OOH consolidation remains a material antitrust risk. Cities and municipalities awarding outdoor advertising concessions should account for high market concentration and possible dependence on a small number of operators as procurement and governance risks."
   },
   "reg-035": {
@@ -828,9 +828,9 @@
   },
   "reg-040": {
     "title_en": "'~80% Renewable Electricity' for DOOH Network: Germany's Federal Environment Agency States That Guarantees of Origin Do Not Guarantee Physical Connection to Renewable Generation and Make 'No Contribution to the Energy Transition'",
-    "zusammenfassung": "Ströer advertises the procurement of 'approximately 80% renewable electricity' for its outdoor advertising infrastructure in its sustainability report. Germany's Federal Environment Agency (Umweltbundesamt) states that renewable electricity labels based on Guarantees of Origin (Herkunftsnachweise) do not guarantee any physical connection to the renewable generation facility. These certificates are tradeable instruments; actual electricity supply continues to come from the general grid energy mix. The UBA: these certificates make 'no contribution to the energy transition' as they create no additional renewable generation.",
-    "kernbefund": "Ströer Sustainability Report 2023: 'approximately 80% renewable electricity to power public infrastructure.' Method: purchase of Guarantees of Origin (HKN). Umweltbundesamt (German Federal Environment Agency, 2023): HKN are predominantly imported hydropower certificates from Scandinavia; no physical connection guaranteed; actual grid supply unchanged; 'no contribution to the energy transition.' The certificate system allows any conventional electricity supplier to label delivered power as 'green' by purchasing separately traded certificates — without generating any additional renewable energy. UBA distinguishes between HKN-based 'green electricity' (no added climate value) and genuinely additional green electricity (direct supply from new installations, verified by labels such as OK Power or Grüner Strom Label). Ströer's certificates are not independently verified; specific origin, type, and country of certificates not disclosed in sustainability report.",
-    "relevanz": "Communicating '80% renewable electricity' without disclosing that this is based on tradeable certificates with no physical binding, under the BGH ruling of 27.06.2024 (Az. I ZR 98/23, reg-037), meets the conditions of potentially misleading environmental communication. For ESG investors: the Scope 2 reduction claimed through 'renewable electricity' procurement is methodologically dependent on certificate quality — with pure HKN under the market-based method rather than location-based consumption mix, the actual physical climate impact can be near zero."
+    "zusammenfassung": "Ströer states about 80 per cent green electricity for 2023. In Germany such figures are based on guarantees of origin, which the Federal Environment Agency administers.",
+    "kernbefund": "A guarantee of origin proves how and where renewable electricity was produced. According to an older analysis by the agency, over 90 per cent of the guarantees used in Germany came from hydropower and about half from Norway. Many of these plants would exist without the guarantee. But the agency sees a development: more guarantees come from wind, solar and Germany, and some green electricity labels promote expansion.",
+    "relevanz": "Anyone demanding green electricity for advertising units should ask about the label, the age of the plants and supply contracts. Green electricity does not reduce the consumption itself."
   },
   "culture-005": {
     "zusammenfassung": "The dissertation examines commercial signage in historic city centres and asks how advertising and signage controls influence the perception of environmental quality. The focus is not on general advertising effects, but on historic streetscapes as a cultural asset.",
@@ -900,7 +900,7 @@
   "pol-022": {
     "zusammenfassung": "In 2013 the U.S. Department of Justice reported the conviction of Todd Hansen, the former president of the U.S. division of an international outdoor advertising company. Spanish industry reporting identified the case as Posterscope USA, a specialist for outdoor advertising within the Aegis group.",
     "kernbefund": "According to the DOJ, Hansen participated in a five-year accounting fraud scheme that overstated net earnings by around 19.75 million USD. The aim was to create the impression that the company was meeting performance targets, thereby enabling higher salary increases and bonuses. Hansen pleaded guilty and was sentenced to four months in prison, probation, restitution and forfeiture.",
-    "relevanz": "The case shows that OOH not only has municipal procurement risks, but also corporate governance risks in the marketing and media agency chain. When reach, revenue and performance targets determine market value, false bookings and incentive manipulation become relevant audit risks for investors, cities and advertising clients."
+    "relevanz": "The case concerns a media agency for outdoor advertising and the conduct of two executives. The parent company Aegis said it had initiated the investigation itself. The case says nothing about advertising sites or other companies in the industry."
   },
   "pol-023": {
     "zusammenfassung": "In 2019 the U.S. Department of Justice announced that All Vision LLC, an administrator of billboard and outdoor advertising licenses, paid 2.85 million USD to settle fraud allegations against the U.S. Postal Service. In addition, the company had already repaid around 5.2 million USD in arrears.",
@@ -930,7 +930,7 @@
   "reg-042": {
     "zusammenfassung": "Spanish media reported in 2024, citing the Agencia Valenciana Antifraude (AVAF), that Orihuela was being investigated over the allegedly illegal installation of more than 50 advertising elements, including billboards and totems. The installations were concentrated in particular along the N-332 and adjacent roads.",
     "kernbefund": "According to the reports, the investigation found only three applications for a license or permit, although significantly more advertising installations were in fact present. The anti-fraud agency recommended the Ayuntamiento to initiate proceedings to restore urban planning legality and to prioritize the N-332 area because of its high density.",
-    "relevanz": "The case shows that illegal or unexplained OOH infrastructure is not merely an aesthetic problem, but an anti-fraud and enforcement issue. For municipal audits, the number, location, permit, operator, property and tax status of advertising installations should be systematically reconciled."
+    "relevanz": "In December 2024 the city announced that it would cover and remove unauthorised panels and report those responsible. Some stood on city land and came from an old concession. The case shows how important a complete register of all advertising installations is."
   },
   "reg-043": {
     "zusammenfassung": "In 2023, the British Advertising Standards Authority banned a Lufthansa poster with the claim \"Connecting the world. Protecting its future. #MakeChangeFly\". The ASA examined on its own initiative whether the poster created a misleading impression about the environmental impact of flying.",

@@ -1,7 +1,7 @@
 {
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "license": "CC-BY-4.0",
   "claim_count": 289,
   "languages": ["en", "de"],

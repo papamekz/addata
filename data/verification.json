@@ -654,6 +654,120 @@
       "checked": "2026-12-22",
       "source_checked": "Big Brother Watch, VICE (search text)",
       "note": "Kernbefund bestätigt; Aussage, Anonymität werde „systematisch abgeschafft“, gestrichen."
+    },
+    "reg-002": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Ärzteblatt, Ärzte Zeitung, AFP/Rappler (search text)",
+      "note": "Daten bestätigt. Ursache präzisiert: Die Presse nennt den Widerstand der Unionsfraktion."
+    },
+    "reg-003": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Terra, Wikipedia (search text)",
+      "note": "Lockerung vom März 2026 ergänzt; „ist der Beweis“ und „widerlegt“ gestrichen."
+    },
+    "reg-005": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "foodwatch, BEUC, PMC6808307 (search text)",
+      "note": "Die 85 % stammen von foodwatch, nicht von BEUC. BEUC-Zahlen (81 Beschwerden, 14 erfolgreich) ergänzt."
+    },
+    "reg-006": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Deutscher Werberat, iBusiness (search text)",
+      "note": "Aktuelle Zahlen ergänzt. „Schützt nicht“ und „de facto keine Regulierung“ waren nicht haltbar."
+    },
+    "reg-007": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "NWB, BfN, idw (search text)",
+      "note": "Stand 2026 ergänzt. Der Satz, Leuchtwerbung sei fast doppelt so häufig wie Straßenlaternen, war unbelegt und ist gestrichen."
+    },
+    "reg-011": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Badvertising, Yorkshire & Humber Climate Commission, University of Portsmouth (search text)",
+      "note": "„Juristisch bindend“ und „beweisen“ gestrichen; Geltungsbereich und Übergangsfristen ergänzt."
+    },
+    "reg-018": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Planning Geek, Planning Inspectorate (search text)",
+      "note": "Titel sprach von benachteiligten Vierteln, was die Quellen nicht belegen. Berufungsentscheidung von Dezember 2026 ergänzt. Die Zahl 24 von 25 stammt von der Kampagne."
+    },
+    "reg-027": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Washington Post, Edinburgh Inquirer, Badvertising (search text)",
+      "note": "Beschluss durch unabhängige Presse bestätigt; Einschränkung durch den laufenden JCDecaux-Vertrag ergänzt."
+    },
+    "reg-028": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Mitt i, budda.se, Syre (search text)",
+      "note": "Falscher Kläger berichtigt: Geklagt hatte die Partei Moderaterna, nicht die Werbebranche. Beginn 2026 ergänzt, Wirkung „in ganz Europa“ gestrichen."
+    },
+    "reg-029": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Valori, ANSA, Genova24, Comune di Genova (search text)",
+      "note": "Beschlüsse mit Datum und Stimmenzahl bestätigt; klargestellt, dass noch kein Verbot in Kraft ist."
+    },
+    "reg-033": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "CNMC, SEC (search text)",
+      "note": "Prüfung bestätigt, Datum (Februar statt März 2024) berichtigt, Ausgang 2026 ergänzt."
+    },
+    "reg-040": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Umweltbundesamt (search text)",
+      "note": "Die pauschale Aussage „kein Beitrag zur Energiewende“ gab die Haltung des Umweltbundesamts zu einseitig wieder."
+    },
+    "reg-042": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "Diario de la Vega, Ayuntamiento de Orihuela (search text)",
+      "note": "Untersuchung bestätigt, Reaktion der Stadt ergänzt. Endgültiges Ergebnis nicht gefunden."
+    },
+    "pol-001": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "gov.uk, Local Government Lawyer, Compass Lexecon (search text)",
+      "note": "Der Eintrag endete bei der Untersuchung von 2011. Ausgang 2012 ergänzt: Zusagen, kein festgestellter Verstoß."
+    },
+    "pol-007": {
+      "status": "needs_primary_source",
+      "checked": "2026-12-22",
+      "source_checked": null,
+      "note": "Behauptung ohne passende Quelle entfernt."
+    },
+    "pol-022": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "justice.gov, MediaPost (search text)",
+      "note": "Urteil durch Justizministerium und Fachpresse bestätigt. Hinweis ergänzt, dass Aegis die Ermittlungen anstieß."
+    },
+    "pol-023": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "justice.gov, Constantine Cannon (search text)",
+      "note": "Vergleich und Beträge durch Justizministerium und zweite Quelle bestätigt. Es bleibt ein Vergleich ohne Urteil."
+    },
+    "pol-025": {
+      "status": "verified",
+      "checked": "2026-12-22",
+      "source_checked": "PMC8412307, University of Bath (search text)",
+      "note": "Qualitative Fallstudie bestätigt. Kleinere Betriebe unterstützten die Regel überwiegend."
+    },
+    "priv-004": {
+      "status": "corrected",
+      "checked": "2026-12-22",
+      "source_checked": "Schumer, IAPP, AP (search text)",
+      "note": "„Massenüberwachung“ gestrichen, Gegenposition des Unternehmens ergänzt, Ausgang als offen gekennzeichnet."
     }
   }
 }

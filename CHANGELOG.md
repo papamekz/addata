@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.4.3 - 2026-12-22
+
+**19 older entries re-checked: bans, law, companies.**
+
+- `reg-028`: a political party sued over the Stockholm ban, not the ad industry; the ban
+  has been in force since January 2026.
+- `reg-029`: Florence and Genoa passed motions, no ban is in force yet.
+- `reg-003`: Sao Paulo approved four LED panels as an exception in March 2026. The
+  unsourced 70 per cent approval figure was removed from the summaries.
+- `reg-007`: the German light protection rule is still not in force.
+- `reg-005`: the 85 per cent figure is from foodwatch, not BEUC.
+- `reg-006`, `reg-040`: one-sided wording corrected, current figures added.
+- `pol-001`: the UK case ended in 2012 with assurances and no finding of infringement.
+- `reg-033`: outcome 2026 added. `priv-004`: company position added, outcome unknown.
+- `pol-007`: claim removed because the cited source does not support it.
+- Confirmed: `reg-002`, `reg-027`, `reg-042`, `pol-022`, `pol-023`, `pol-025`.
+
 ## 1.4.2 - 2026-12-22
 
 **11 more older entries re-checked: health, children, inequality, privacy.**

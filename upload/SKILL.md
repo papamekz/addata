@@ -29,7 +29,7 @@ Apply this framework whenever a task involves:
 
 This dataset curates evidence of harms associated with OOH/DOOH advertising. It is not designed as a balanced literature review and does not contain industry-funded sources by policy. Weight evidence according to study design quality: randomized controlled trials and natural/quasi-experiments (e.g., health-009) provide stronger causal evidence than repeated cross-sectional studies, ecological designs, or reviews. Correlational findings are noted as such.
 
-Operator-sponsored and industry-funded research has documented cases of methodological compromise in this sector: specifically in health/children impact assessments (`reg-005`). Industry associations (OAAA, WFA) and operator communications have a structural financial interest in underreporting harms.
+Industry-funded research and operator communications have a financial interest in the outcome, and so do campaign groups. Name the sender of a figure in both cases.
 
 The claims in this dataset represent the non-industry side of the research record — findings from government bodies, academic institutions, and civil society organizations that carry no financial stake in advertising market growth.
 
@@ -50,11 +50,11 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 **Key evidence:**
 
 - Fossil fuel/high-emission advertising bans have been adopted in several EU cities. Den Haag's ban survived an interim legal challenge (April 2025), but the new city coalition plans to repeal it (`reg-021`). The ruling is a persuasive signal for municipalities that local OOH category restrictions can be defensible when grounded in health, climate, and environmental goals (`reg-032`, `reg-035`).
-- Amsterdam, Edinburgh, Stockholm Region, Florence, Genoa: active bans or restrictions in force; Belgium is a narrower RTBF/legislative-momentum signal, not a national OOH ban (`reg-035`, `reg-027`, `reg-028`, `reg-029`, `reg-019`).
+- Amsterdam, Edinburgh, Stockholm Region: restrictions adopted (Edinburgh on council-owned sites only, with an older JCDecaux contract still running); Florence and Genoa passed motions in 2026, implementation pending; Belgium is a narrower RTBF/legislative-momentum signal, not a national OOH ban (`reg-035`, `reg-027`, `reg-028`, `reg-029`, `reg-019`).
 - HFSS food advertising: UK TV/online restrictions are in force since January 2026 while OOH remains a regulatory gap (`health-015`). WHO recommends mandatory restrictions on food marketing children are exposed to (conditional recommendation) (`health-014`).
 - The trend is not one-directional: petitions in Hamburg (2025) and Berlin (2026) missed their quorums (`reg-001`, `pol-006`), The Hague's new coalition plans to repeal its ban (`pol-026`), Lyon's blanket digital ban was annulled (`reg-046`), while France's Conseil d'État backed stricter local rules for digital ads in principle (`reg-045`).
 - Greenwashing: EU Directive 2024/825 criminalizes generic CO₂-neutral claims from 2026 (`reg-026`). UK CMA can fine up to 10% global turnover (`reg-031`).
-- Gambling: Stockholm ban upheld by court; UK regulatory pressure intensifying (`reg-028`, `health-013`).
+- Gambling: ban in Stockholm public transport in force since January 2026, challenge dismissed in 2024 (`reg-028`, `health-013`).
 
 **Assessment question:** Which booked or planned categories are already banned in this jurisdiction, and which face active legislative risk within the concession term?
 
@@ -101,7 +101,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 - EU AI Act Art. 5 (in force February 2025 for prohibited practices) creates a hard boundary for biometric categorisation, sensitive-attribute inference, and real-time biometric identification in public spaces. DOOH audience-measurement systems therefore require concrete AI Act/GDPR review rather than relying on generic "anonymous analytics" claims (`priv-005`, `priv-006`).
 - EDPB guidelines: Programmatic DOOH targeting structurally violates GDPR — no valid consent mechanism exists for public space advertising audiences (`priv-003`).
-- Clear Channel RADAR program tracks mobile phone movement profiles of passersby without informed consent (`priv-004`).
+- Clear Channel's RADAR program (US, 2016) used aggregated phone location data to measure billboard audiences; a US senator asked the FTC to investigate, no outcome found (`priv-004`).
 
 **Assessment question:** Is the entity's audience measurement technology compliant with EU AI Act Art. 5? What is the legal exposure under GDPR for programmatic targeting data?
 
@@ -147,7 +147,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 
 - JCDecaux: founder Jean-Claude Decaux sentenced by the Bordeaux criminal court in 2000, appeal outcome not verified (`pol-013`). Group fined €10M in 2005 for breaching competition injunctions (`pol-034`). EU Commission ruled JCDecaux Brussels received illegal state aid via zero-rent "phantom billboards" (`reg-023`). Berlin courts allow JCDecaux to conceal contract financials from the public (`pol-014`).
 - Ströer: accounting allegations in 2016 by short seller Muddy Waters, which profited from the share price fall; Ströer rejected them and no confirmation was found (`pol-012`). Posters for the AfD were booked by unknown donors; no wrongdoing by Ströer is established (`pol-009`). Controls ~80% of German DOOH market (`pol-016`).
-- Clear Channel: RADAR program under investigation by US senators for warrantless mobile tracking (`priv-004`).
+- Clear Channel: a US senator asked the FTC in 2016 to investigate the RADAR program; no outcome found (`priv-004`). In the UK, Clear Channel and JCDecaux gave voluntary assurances in 2012; no infringement was found (`pol-001`).
 - Hamburg awarded its advertising rights in a Europe-wide competition with published documents and €508M guaranteed to the city over 15 years (`pol-011`). Its 2026 contracts require fewer units and night switch-off (`pol-035`). Frankfurt received about €2.6M a year before its 2018 re-tender; the cities differ in size and sites (`pol-015`).
 
 **Assessment question:** Does the counterparty operator have a clean governance record? Are contract terms publicly accessible and competitively tendered?
@@ -164,7 +164,7 @@ Work through each dimension systematically. Retrieve the referenced claims from 
 - OOH infrastructure privatizes shared public attention without consent of residents (`urban-004`).
 - Children in a New Zealand camera study met harmful marketing mostly in city centres and near alcohol and gambling outlets, less near schools (`equity-001`). Poorer areas had more ad sites in England and Wales (`equity-003`) and more harmful content in Los Angeles (`equity-002`); intent is not shown.
 - Long-term concession contracts (10–25 years) can limit what later city governments may change (`pol-008`, `pol-011`); terms differ, so check the contract.
-- Cities that have removed advertising infrastructure report: São Paulo 70% public approval after 5 years (`reg-003`); Grenoble let its municipal advertising contract lapse and gave up the income (`reg-004`).
+- Cities that have removed advertising infrastructure report: São Paulo has kept its ban since 2007, with an exception for four LED panels approved in 2026 (`reg-003`); Grenoble let its municipal advertising contract lapse and gave up the income (`reg-004`).
 
 **Assessment question:** What are the community impacts in the specific deployment area, and does the contract structure preserve democratic oversight?
 
