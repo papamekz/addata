@@ -115,7 +115,6 @@ node scripts/audit-data.js
 | [`DATA_QUALITY.md`](DATA_QUALITY.md) | Quality snapshot, limitations, and recommended agent handling |
 | [`DATA_CARD.md`](DATA_CARD.md) | Dataset-card style documentation for responsible reuse |
 | [`ro-crate-metadata.json`](ro-crate-metadata.json) | RO-Crate linked-data metadata for research archives |
-| [`examples/agent-prompts.md`](examples/agent-prompts.md) | Ready-to-use prompts for agent workflows |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release and dataset-change notes |
 | [`schema/claim.schema.json`](schema/claim.schema.json) | JSON Schema for validation |
 | [`SOURCES_POLICY.md`](SOURCES_POLICY.md) | Source independence criteria |

@@ -12,6 +12,7 @@
 - `data/cities.json`: status corrected, e.g. for Hamburg, France, Florence, Genoa, Grenoble.
 - `CLAUDE.md` rewritten: the collection focuses on harms, says so openly and is not meant to
   steer readers or AI agents towards a verdict.
+- Internal work plans and prompt files removed from the repository.
 
 ## 1.5.2 - 2026-12-22
 

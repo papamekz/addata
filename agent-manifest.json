@@ -46,7 +46,6 @@
     "source_policy": "SOURCES_POLICY.md",
     "ro_crate_metadata": "ro-crate-metadata.json",
     "contribution_guide": "CONTRIBUTING.md",
-    "agent_prompt_examples": "examples/agent-prompts.md",
     "changelog": "CHANGELOG.md",
     "robots": "robots.txt",
     "sitemap": "sitemap.xml"
