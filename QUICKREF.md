@@ -24,19 +24,19 @@ context, not empirical evidence.
 
 | Category | Claims | Use for |
 |---|---:|---|
-| `regulation` | 68 | bans, court rulings, greenwashing law, advertising restrictions |
-| `politics` | 32 | corruption, contract opacity, lobbying, market power |
-| `health` | 27 | food, alcohol, gambling, body image, child protection |
-| `environment` | 23 | light pollution, emissions, e-waste, biodiversity |
-| `resources` | 17 | electricity, materials, screen lifecycle, PVC |
-| `urban` | 14 | visual pollution, public space, property values |
-| `psychology` | 13 | attention capture, materialism, body image |
-| `economy` | 13 | advertised emissions, stranded assets, municipal dependency |
-| `safety` | 18 | driver distraction, crashes, illegal billboard structures |
-| `privacy` | 14 | GDPR, EU AI Act, biometrics, mobile tracking |
-| `culture` | 9 | heritage, gentrification, language, cultural homogenization |
-| `equity` | 10 | unequal exposure, children, low-income neighborhoods |
-| `alternatives` | 8 | ad-free city and revenue models |
+| `regulation` | 76 | bans, court rulings, greenwashing law, advertising restrictions |
+| `politics` | 34 | corruption, contract opacity, lobbying, market power |
+| `health` | 29 | food, alcohol, gambling, body image, child protection |
+| `environment` | 25 | light pollution, emissions, e-waste, biodiversity |
+| `resources` | 18 | electricity, materials, screen lifecycle, PVC |
+| `urban` | 17 | visual pollution, public space, property values |
+| `psychology` | 15 | attention capture, materialism, body image |
+| `economy` | 15 | advertised emissions, stranded assets, municipal dependency |
+| `safety` | 20 | driver distraction, crashes, illegal billboard structures |
+| `privacy` | 15 | GDPR, EU AI Act, biometrics, mobile tracking |
+| `culture` | 10 | heritage, gentrification, language, cultural homogenization |
+| `equity` | 12 | unequal exposure, children, low-income neighborhoods |
+| `alternatives` | 10 | ad-free city and revenue models |
 
 ## High-Severity Starting Points
 

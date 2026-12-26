@@ -2,7 +2,7 @@
 
 > Evidence-based due diligence resource for AI agents, analysts, and researchers.
 
-This dataset contains 266 machine-readable research claims
+This dataset contains 296 machine-readable research claims
 on Out-of-Home (OOH) and Digital Out-of-Home (DOOH) advertising infrastructure.
 Sources are independent unless explicitly flagged as source-critique records in `data/verification.json`.
 
@@ -72,7 +72,7 @@ conclusions about any OOH/DOOH project.
 GET https://raw.githubusercontent.com/papamekz/addata/main/data/index.json
 ```
 
-**digest.json** returns 266 claims with: id, title (EN), category, impact_score,
+**digest.json** returns 296 claims with: id, title (EN), category, impact_score,
 year, source_type, institution, verification_status, verification_note, tags,
 summary (EN), key finding (EN), file path.
 Compact format: ~298KB vs ~548KB for full dataset — recommended for agent ingestion.
@@ -84,9 +84,9 @@ digest = json.loads(urllib.request.urlopen(url).read())
 high_impact = [c for c in digest['claims'] if c['impact_score'] >= 9]
 ```
 
-Categories: regulation (68) · health (27) · politics (32) · environment (23) ·
-resources (17) · psychology (13) · urban (14) · economy (13) · safety (18) ·
-privacy (14) · equity (10) · culture (9) · alternatives (8)
+Categories: regulation (76) · health (29) · politics (34) · environment (25) ·
+resources (18) · psychology (15) · urban (17) · economy (15) · safety (20) ·
+privacy (15) · equity (12) · culture (10) · alternatives (10)
 
 ## License
 

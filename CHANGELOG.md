@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.0 - 2026-12-25
+
+**All records re-checked against their sources; 30 new records (296 total).**
+
+- 266 records re-checked: about 90 corrected (numbers, dates, procedural status, source metadata).
+- 7 records could not be fully re-checked and are noted in `data/verification.json`: reg-034, reg-040, reg-068, pol-005, equity-012, psych-008, culture-001.
+- 30 new records, including mixed and null findings; English translations updated.
+
 ## 1.5.3 - 2026-12-22
 
 **Agent summaries corrected; project notes rewritten.**

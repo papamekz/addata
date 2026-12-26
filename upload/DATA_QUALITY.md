@@ -7,9 +7,9 @@ should not be used as the only source for commercial forecasting.
 
 ## Current Quality Snapshot
 
-- Empirical claims: 266
+- Empirical claims: 296
 - Cultural quote context records: 25
-- Retrieval chunks: 291
+- Retrieval chunks: 321
 - Languages: bilingual — every claim has a German source summary and an English
   translation (`data/translations_en.json`, `data/titles_en.json`); quote records are
   English-language source material

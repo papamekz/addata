@@ -11,7 +11,7 @@ source:
   title: "Dismantling the advertising city: Subvertising and the urban commons to come"
   authors:
     - "Dekeyser, Thomas"
-  institution: "Urban Studies Journal, SAGE Publications"
+  institution: "Environment and Planning D: Society and Space, SAGE Publications"
   year: 2021
   url: "https://pure.royalholloway.ac.uk/en/publications/dismantling-the-advertising-city-subvertising-and-the-urban-commo/"
   doi: "10.1177/0263775820946755"

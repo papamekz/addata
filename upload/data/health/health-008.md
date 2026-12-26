@@ -15,9 +15,9 @@ source:
   type: ngo
   independent: true
 corroborating_sources:
-  - title: "Implementing policies that restrict the use of outdoor spaces for advertising harmful commodities"
+  -     title: "Implementing policies that restrict the use of outdoor spaces for advertising harmful commodities"
     institution: "NIHR ARC Greater Manchester"
-    year: 2022
+    year: 2024
     url: "https://arc-gm.nihr.ac.uk/media/Resources/ARC/Evaluation/RES/Implementing%20policies%20that%20restrict%20the%20use%20of%20outdoor%20spaces%20for%20advertising%20harmful%20commodities/ARC-GM%20RES%20outdoor%20advertising%20harmful%20commodities%20revised.pdf"
     type: government
     open_access: true

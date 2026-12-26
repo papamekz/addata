@@ -54,4 +54,4 @@ Ein Team der American University of Beirut verglich statische, wechselnde und an
 
 ## Relevanz für Außenwerbung
 
-Das stützt Regeln gegen Animation und für lange Anzeigedauern an Straßen. Simulatorwerte lassen sich nicht direkt in Unfallzahlen umrechnen. Fußgänger reagieren anders: Studien beschreiben, dass viele Menschen öffentliche Bildschirme kaum beachten.
+Das stützt Regeln gegen Animation und für lange Anzeigedauern an Straßen. Simulatorwerte lassen sich nicht direkt in Unfallzahlen umrechnen. Für Fußgänger zeigt eine Eye-Tracking-Studie beim Einkaufen, dass Menschen öffentliche Bildschirme häufiger ansehen als Beobachtungen vermuten ließen, meist aber nur kurz und oft aus einiger Entfernung.

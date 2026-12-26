@@ -51,7 +51,7 @@ finding_direction: "regulatory"
 
 ## Zusammenfassung
 
-Eine Außenwerbefirma wollte nahe einem Autobahnkreuz bei Bayreuth einen 35 Meter hohen Werbeturm errichten. Zwei LED-Flächen mit je 180 m² sollten alle zehn Sekunden den Inhalt wechseln. Das Verwaltungsgericht Bayreuth wies die Klage auf eine Baugenehmigung am 29. Juni 2026 ab.
+Eine Außenwerbefirma wollte nahe einer Autobahnanschlussstelle bei Bayreuth einen 35 Meter hohen Werbeturm errichten. Zwei LED-Flächen mit je 180 m² sollten alle zehn Sekunden den Inhalt wechseln. Das Verwaltungsgericht Bayreuth wies die Klage auf eine Baugenehmigung am 29. Juni 2026 ab.
 
 ## Kernbefund
 

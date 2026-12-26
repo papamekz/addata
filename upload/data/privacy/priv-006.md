@@ -9,7 +9,7 @@ impact_type:
 source:
   title: "How Billboards are Spying on You"
   institution: "Big Brother Watch"
-  year: 2024
+  year: 2022
   url: "https://bigbrotherwatch.org.uk/press-coverage/how-billboards-are-spying-on-you/"
   type: ngo
   independent: true

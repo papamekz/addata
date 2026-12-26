@@ -38,7 +38,7 @@ corroborating_sources:
     type: peer-reviewed
     open_access: true
     independent: true
-verified: false
+verified: true
 tags: [health, blue-light, melatonin, sleep, circadian-rhythm, led]
 languages:
   - de

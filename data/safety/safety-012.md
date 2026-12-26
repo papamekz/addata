@@ -24,9 +24,9 @@ corroborating_sources:
     type: court_ruling
     open_access: true
     independent: true
-  - title: "Zur bauordnungsrechtlichen Zulässigkeit von beleuchteten Werbetafeln"
+  - title: "Werberecht: Zur bauordnungsrechtlichen Zulässigkeit von Werbeanlagen in Form von beleuchteten Werbeplakat-Tafeln"
     institution: "Anwaltskanzlei Ferner"
-    year: 2022
+    year: 2014
     url: "https://www.ferner-alsdorf.de/werberecht-zur-bauordnungsrechtlichen-zulaessigkeit-von-werbeanlagen-in-form-von-beleuchteten-werbeplakat-tafeln/"
     type: grey-literature
     open_access: true

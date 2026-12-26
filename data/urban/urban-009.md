@@ -30,7 +30,7 @@ corroborating_sources:
     independent: true
   - title: "Light Pollution in London"
     institution: "Greater London Authority"
-    year: 2022
+    year: 2023
     url: "https://www.london.gov.uk/sites/default/files/2023-05/Environment%20Committee%20-%20Light%20Pollution%20Report.pdf"
     type: government
     open_access: true

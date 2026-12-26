@@ -6,9 +6,9 @@ impact_score: 8
 impact_type:
   - social
 source:
-  title: "Unavoidable Impact: How outdoor advertising disproportionately affects the poorest and most vulnerable"
+  title: "Unavoidable Impact: How outdoor advertising placement relates to health and wealth inequalities"
   institution: "Adfree Cities"
-  year: 2022
+  year: 2024
   url: "https://adfreecities.org.uk/unavoidable-impact/"
   type: ngo
   independent: true

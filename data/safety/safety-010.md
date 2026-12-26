@@ -25,10 +25,10 @@ corroborating_sources:
     type: investigative_journalism
     open_access: true
     independent: true
-  - title: "Ghatkopar hoarding collapse: How GRP, BMC helped put up illegal billboard"
+  - title: "Ghatkopar billboard was installed on weak foundation, reveals VJTI report"
     authors:
-      - "Khan, Faizan"
-    institution: "mid-day"
+      - "Pathak, Manish K."
+    institution: "Hindustan Times"
     year: 2024
     url: "https://www.hindustantimes.com/cities/mumbai-news/vjti-report-ghatkopar-billboard-was-installed-on-weak-foundation-101717614448557.html"
     type: investigative_journalism

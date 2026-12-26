@@ -48,7 +48,7 @@ languages:
 
 ## Zusammenfassung
 
-DFG-gefördertes FAIR-Projekt (Fraunhofer ISI, Hochschule Darmstadt, Universität Mannheim) untersucht die Wirkung von Influencer-Marketing auf Jugendliche in Deutschland. Befragung von über 1.000 Jugendlichen.
+Vom Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz (BMUV) gefördertes FAIR-Projekt (Fraunhofer ISI, Hochschule Darmstadt, Universität Mannheim) untersucht die Wirkung von Influencer-Marketing auf Jugendliche in Deutschland. Befragung von über 1.000 Jugendlichen.
 
 ## Kernbefund
 

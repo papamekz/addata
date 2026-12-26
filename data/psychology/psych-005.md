@@ -8,7 +8,7 @@ impact_type:
   - psychological
   - cognitive
 source:
-  title: "Who does Red Bull give wings to? Sensation seeking moderates the effects of subliminal brand priming on choice"
+  title: "Who does Red Bull give wings to? Sensation seeking moderates sensitivity to subliminal advertisement"
   authors:
     - "Bustin GM"
     - "Jones DN"
@@ -53,7 +53,7 @@ Ein Arbeitspapier von 2018 und ein Online-Experiment von 2015 untersuchten unter
 
 ## Kernbefund
 
-Das Arbeitspapier befragte je 140 Personen mit und ohne Marketinghintergrund nach drei Werbespots. Bei Personen ohne Marketinghintergrund bestätigte sich keine der Hypothesen. Im Online-Experiment (140 Erwachsene) stieg nach dem unbewusst gezeigten Namen „Red Bull“ die Absicht, das Getränk zu trinken (3,41 gegenüber 2,57), aber nur bei Menschen mit starkem Reizhunger. Für Coca-Cola zeigte sich kein Effekt; die Autoren nennen ihre Ergebnisse vorläufig.
+Das Arbeitspapier befragte je 140 Personen mit und ohne Marketinghintergrund nach drei Werbespots. Bei Personen ohne Marketinghintergrund bestätigte sich keine der Hypothesen. Im Online-Experiment (140 Erwachsene) stieg nach dem unbewusst gezeigten Namen „Red Bull“ die Absicht, das Getränk zu trinken im Schnitt leicht (3,41 gegenüber 2,57); bei Menschen mit starkem Reizhunger war der Effekt doppelt so stark, bei geringem Reizhunger trat er nicht auf. Für Coca-Cola zeigte sich kein Effekt; die Autoren nennen ihre Ergebnisse vorläufig.
 
 ## Relevanz für Außenwerbung
 

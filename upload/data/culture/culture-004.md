@@ -58,7 +58,7 @@ Die Altstadt von Jaipur (Indien) ist seit 2019 Welterbe. Die UNESCO hat Sorgen u
 
 ## Kernbefund
 
-Der wichtigste Grund sind Abrisse, illegale Bauten und Besetzung von Flächen. Bis Dezember 2026 sollte die Stadt berichten. Auch ein Gericht befasst sich mit dem Fall. Medien zeigen zusätzlich Mauern und Schilder voller Plakate. Dass Werbung der Hauptgrund für die Gefährdung ist, trifft nicht zu.
+Der wichtigste Grund sind Abrisse, illegale Bauten und Besetzung von Flächen. Bis zum 1. Dezember 2026 sollte der Staat einen aktualisierten Bericht an die UNESCO vorlegen. Im Oktober 2026 hat das Rajasthan High Court von Amts wegen ein Verfahren zum Schutz des Welterbestatus eingeleitet. Medien zeigen zusätzlich Mauern und Schilder voller Plakate. Dass Werbung der Hauptgrund für die Gefährdung ist, trifft nicht zu.
 
 ## Relevanz für Außenwerbung
 

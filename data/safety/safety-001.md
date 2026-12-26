@@ -7,11 +7,11 @@ impact_type:
   - physical
   - social
 source:
-  title: "Compendium of Recent Research on Digital Billboard Safety"
-  institution: "Scenic America"
-  year: 2022
+  title: "Compendium of a Decade's Worth of Research Studies on Distraction from Digital Billboards (Commercial Electronic Variable Message Signs [CEVMS]): Summary and Critique"
+  institution: "Jerry Wachtel / The Veridian Group (for Caltrans Legal Division)"
+  year: 2020
   url: "https://www.scenic.org/wp-content/uploads/2021/10/Billboard-Safety-Study-Compendium-10-16-2020.pdf"
-  type: ngo
+  type: grey-literature
   independent: true
 corroborating_sources:
   - title: "Digital Advertising Billboards and Driver Distraction"
@@ -42,7 +42,7 @@ languages:
 
 ## Zusammenfassung
 
-Eine Studiensammlung von Scenic America behandelt die Ablenkung durch digitale Werbetafeln. Einzelne US-Daten zeigen dort mehr Unfälle, wo solche Tafeln stehen.
+Eine auf der Website von Scenic America veröffentlichte Studiensammlung (erstellt von Jerry Wachtel für die Rechtsabteilung des California Department of Transportation, 2020) behandelt die Ablenkung durch digitale Werbetafeln. Einzelne US-Daten zeigen dort mehr Unfälle, wo solche Tafeln stehen.
 
 ## Kernbefund
 

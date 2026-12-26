@@ -1,6 +1,6 @@
 ---
 id: priv-009
-title: "Cadillac Fairview: 'Anonymous Video Analytics' in digitalen Kiosken sammelte laut Datenschutzbehörden 5 Mio. Gesichtsbilder ohne gültige Einwilligung"
+title: "Cadillac Fairview: 'Anonymous Video Analytics' in digitalen Kiosken speicherte laut Datenschutzbehörden 5 Mio. numerische Gesichtsrepräsentationen ohne gültige Einwilligung"
 category: privacy
 subcategory: anonymous-video-analytics
 impact_score: 10
@@ -48,7 +48,7 @@ languages:
 
 ## Zusammenfassung
 
-Kanadische Datenschutzbehörden stellten 2020 fest, dass Cadillac Fairview in digitalen Informationskiosken von zwölf Einkaufszentren Kameras nutzte und dadurch rund 5 Mio. Bilder von Shoppern ohne gültige Einwilligung erfasste. Das Unternehmen bezeichnete die Technik als "Anonymous Video Analytics" und gab an, nur Alter und Geschlecht analysieren zu wollen.
+Kanadische Datenschutzbehörden stellten 2020 fest, dass Cadillac Fairview in digitalen Informationskiosken von zwölf Einkaufszentren Kameras nutzte und dadurch ohne gültige Einwilligung rund 5 Mio. numerische Gesichtsrepräsentationen von Shoppern erfassen und speichern ließ. Das Unternehmen bezeichnete die Technik als "Anonymous Video Analytics" und gab an, nur Alter und Geschlecht analysieren zu wollen.
 
 ## Kernbefund
 

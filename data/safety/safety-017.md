@@ -53,7 +53,7 @@ Eine Feldstudie der Universität Bologna untersuchte, welche Werbeschilder an ei
 
 ## Kernbefund
 
-15 Personen fuhren eine 30 Kilometer lange Hin- und Rückstrecke mit 154 Schildern. Etwa 24 % der Schilder wurden fixiert, Billboards mit 31 % am häufigsten. Die mittlere Fixationsdauer lag im Median bei 297 Millisekunden, außerorts bei 363 und innerorts bei 264. Rund 10 % der Schilder lagen im Mittel über einer Sekunde und etwa 1 % über zwei Sekunden.
+15 Personen fuhren eine 30 Kilometer lange Hin- und Rückstrecke mit 154 Schildern. Etwa 24 % der Schilder wurden fixiert, Billboards mit 31 % am häufigsten. Die mittlere Fixationsdauer lag im Median bei 297 Millisekunden, außerorts bei 363 und innerorts bei 264. Rund 10 % der Schilder erhielten einen Blick von mehr als einer Sekunde und etwa 1 % eine mittlere Fixationsdauer von über zwei Sekunden.
 
 ## Relevanz für Außenwerbung
 

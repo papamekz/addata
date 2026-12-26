@@ -57,7 +57,7 @@ Die BMC-Public-Health-Studie fotografierte stationäre Street-Level-Werbung für
 
 ## Kernbefund
 
-Die Forscher zählten 16.305 Anzeigen mit 50.673 Produktbildern. Insgesamt war die Dichte in armen Gegenden nicht nachweisbar höher als in wohlhabenden. Bei Tabak und E-Zigaretten war sie nach Berechnung mit weiteren Merkmalen etwa doppelt so hoch, bei Alkohol rund anderthalbmal. Etwas mehr Werbung gab es auch dort, wo weniger Erwachsene einen Schulabschluss haben.
+Die Forscher zählten 16.305 Anzeigen mit 50.673 Produktbildern. Insgesamt war die Dichte in armen Gegenden nicht nachweisbar höher als in wohlhabenden. Bei Tabak und E-Zigaretten war sie nach Berechnung mit weiteren Merkmalen etwa doppelt so hoch, bei Alkohol rund anderthalbmal. Etwas mehr Werbung für zuckerhaltige Getränke gab es auch dort, wo weniger Erwachsene einen Schulabschluss haben.
 
 ## Relevanz für Außenwerbung
 

@@ -9,21 +9,26 @@ impact_type:
   - social
   - psychological
 source:
-  title: "Effects of Inequality on Conspicuous and Inconspicuous Consumption"
+  title: "Getting Ahead of the Joneses: When Equality Increases Conspicuous Consumption among Bottom-Tier Consumers"
   authors:
-    - "Multiple authors"
-  institution: "Wharton School of Business, University of Pennsylvania"
-  year: 2020
-  url: "https://marketing.wharton.upenn.edu/wp-content/uploads/2020/07/Leapfrogging-over-the-Joneses-Effects-of-Inequality-on-Conspicuous-and-Inconspicuous-Consumption.pdf"
+    - "Ordabayeva N."
+    - "Chandon P."
+  institution: "Journal of Consumer Research"
+  year: 2011
+  url: "https://repub.eur.nl/pub/22483"
+  doi: "10.1086/658165"
   type: peer-reviewed
   open_access: true
   independent: true
 corroborating_sources:
-  - title: "Getting Ahead of the Joneses: When Equality Increases Conspicuous Consumption among Bottom-Tier Consumers"
-    institution: "Journal of Consumer Research"
-    year: 2011
-    url: "https://repub.eur.nl/pub/22483"
-    type: peer-reviewed
+  - title: "Leapfrogging over the Joneses: Effects of Inequality on Conspicuous and Inconspicuous Consumption"
+    authors:
+      - "Ordabayeva N."
+      - "Chandon P."
+    institution: "INSEAD (working paper)"
+    year: 2009
+    url: "https://marketing.wharton.upenn.edu/wp-content/uploads/2020/07/Leapfrogging-over-the-Joneses-Effects-of-Inequality-on-Conspicuous-and-Inconspicuous-Consumption.pdf"
+    type: grey-literature
     open_access: true
     independent: true
   - title: "Income inequality, status consumption and status anxiety: An exploratory review"

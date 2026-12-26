@@ -45,11 +45,11 @@ languages:
 
 ## Zusammenfassung
 
-Der Stadtplaner Jonathan Snyder verglich 2011 Hausverkäufe in Philadelphia. Veröffentlicht und verbreitet wurde die Arbeit von werbekritischen Verbänden.
+Der Stadtplaner Jonathan Snyder wertete 2011 Hausverkäufe in Philadelphia aus (Daten von 2010). Veröffentlicht und verbreitet wurde die Arbeit von werbekritischen Verbänden.
 
 ## Kernbefund
 
-Häuser im Umkreis von 500 Fuß (rund 150 Meter) um eine Tafel kosteten 30.826 Dollar weniger. Berücksichtigt wurden nur wenige andere Merkmale. Ein Gutachten der Firma Econsult, das der Werbeverband OAAA veröffentlicht, greift die Methode an. Ob die Tafeln der Grund sind oder in ohnehin günstigeren Lagen stehen, bleibt offen.
+Häuser im Umkreis von 500 Fuß (rund 150 Meter) um eine Tafel kosteten 30.826 Dollar weniger. Berücksichtigt wurden nur wenige andere Merkmale. Ein Gutachten der Firma Econsult, das der Werbeverband OAAA veröffentlicht, greift die Methode an und kommt mit mehr Kontrollvariablen zum Ergebnis, dass kein Effekt nachweisbar ist. Ob die Tafeln der Grund sind oder in ohnehin günstigeren Lagen stehen, bleibt offen.
 
 ## Relevanz für Außenwerbung
 

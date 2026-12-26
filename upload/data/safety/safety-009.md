@@ -67,7 +67,7 @@ Tschechien verbietet seit 2017 Werbetafeln in Schutzbereichen von Autobahnen und
 
 ## Kernbefund
 
-Laut Radio Prague wurden seit Inkrafttreten der Regelung fast 5.000 illegale Billboards entfernt, während neue Anlagen oder verschobene Anlagen weiter Probleme verursachten. 2025 berichteten tschechische Medien zusätzlich von einem Fall am Prager Ring, bei dem ein illegaler Billboard-Abbau unter Polizeiaufsicht erfolgte und eine mutmaßlich illegale Stromversorgung entdeckt wurde.
+Laut Radio Prague wurden seit Inkrafttreten der Regelung fast 5.000 illegale Billboards entfernt, während neue Anlagen oder verschobene Anlagen weiter Probleme verursachten. 2025 berichteten tschechische Medien zusätzlich von einem Fall am Prager Ring, bei dem die Polizei den Zugang zu einem illegalen Billboard absicherte und wegen des Verdachts ermittelte, die Tafel sei mit gestohlenem Strom betrieben und vermutlich illegal an die öffentliche Beleuchtung des Prager Rings angeschlossen worden.
 
 ## Relevanz für Außenwerbung
 

@@ -18,7 +18,7 @@ source:
   url: "https://api.crossref.org/works/10.1080/02650487.2014.996117"
   doi: "10.1080/02650487.2014.996117"
   type: peer-reviewed
-  open_access: true
+  open_access: false
   independent: true
 corroborating_sources:
   - title: "Creativity, attention and the memory for brands (abstract)"
@@ -54,7 +54,7 @@ languages:
 
 ## Zusammenfassung
 
-Eine Feldstudie zu Billboards entlang einer urbanen Schnellstraße zeigt: Kreativität allein erhöht die Markenerinnerung nicht zuverlässig. Erst wenn eine Anzeige durch Größe, visuelle Salienz oder Markenbekanntheit eine Aufmerksamkeitsschwelle überschreitet, kann Kreativität die Wiedererkennung verbessern.
+Eine Feldstudie zu Billboards entlang einer urbanen Schnellstraße zeigt: Kreativität allein erhöht die Markenerinnerung nicht zuverlässig. Erst wenn eine Anzeige im Sichtfeld ausreichend auffällig ist (eine Aufmerksamkeitsschwelle überschreitet), kann Kreativität die Wiedererkennung verbessern; auch Größe, visuelle Salienz und Markenbekanntheit erhöhen die Wiedererkennungsraten.
 
 ## Kernbefund
 
@@ -62,4 +62,4 @@ Die Studie findet Hinweise auf eine "attention capture threshold": Kreative Gest
 
 ## Relevanz für Außenwerbung
 
-Für OOH/DOOH-Bewertungen ist der belegte Punkt nicht eine harte Aussage über "unbewusste Manipulation", sondern ein belastbarer Wirkmechanismus: Auffälligkeit im öffentlichen Sichtfeld ist Voraussetzung für weitere Werbeverarbeitung und Markenerinnerung. Das macht Platzierung, Größe, Helligkeit und Bewegung zu relevanten Risikofaktoren für Aufmerksamkeitsbelastung.
+Für OOH/DOOH-Bewertungen ist der belegte Punkt nicht eine harte Aussage über "unbewusste Manipulation", sondern ein belastbarer Wirkmechanismus: Auffälligkeit im öffentlichen Sichtfeld ist Voraussetzung für weitere Werbeverarbeitung und Markenerinnerung. Das macht Platzierung, Größe und visuelle Auffälligkeit zu relevanten Faktoren für Aufmerksamkeitsbelastung.

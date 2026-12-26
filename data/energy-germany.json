@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-25",
   "description": "Electricity use of advertising installations in Germany. Each row states who gives the figure and what kind of figure it is. No row is an independent meter reading.",
   "value_types": {
     "official-statement": "City or authority states the figure itself",
@@ -314,10 +314,10 @@
       "what": "Average one-person household electricity use",
       "value": 1900,
       "unit": "kWh/year",
-      "year": null,
+      "year": 2021,
       "institution": "BDEW",
       "source_url": "https://www.bdew.de/presse/presseinformationen/zahl-der-woche-1900-kilowattstunden-strom/",
-      "note": "Year of the press item not visible in the text read. Other sources use 1,300 to 1,500 kWh; state the reference value in any comparison."
+      "note": "BDEW press item dated 20 August 2021. Other sources use 1,300 to 1,500 kWh; state the reference value in any comparison."
     }
   ]
 }

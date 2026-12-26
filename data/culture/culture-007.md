@@ -52,4 +52,4 @@ Am stärksten zählte der Zustand der Häuser. Bilder mit und ohne Werbung wurde
 
 ## Relevanz für Außenwerbung
 
-Regeln für Werbung lohnen sich vor allem an gut erhaltenen Fassaden. Eine Umfrage kann dafür eine teure Begehung ersetzen.
+Regeln für Werbung lohnen sich vor allem an gut erhaltenen Fassaden. Die Autoren halten Begehung und Umfrage für weitgehend austauschbar; sie schlagen vor, die zeitaufwendige Umfrage durch die Begehung zu ersetzen.

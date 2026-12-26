@@ -7,9 +7,9 @@ impact_score: 8
 impact_type:
   - safety
 source:
-  title: "Effects of electronic billboards on driver gaze behaviour in a real-world motorway driving study"
+  title: "Effects of electronic billboards on driver distraction"
   authors: []
-  institution: "Schwedische Transportverwaltung (Trafikverket) / Accident Analysis & Prevention"
+  institution: "Schwedische Transportverwaltung (Trafikverket) / Traffic Injury Prevention"
   year: 2013
   url: "https://pubmed.ncbi.nlm.nih.gov/23682577/"
   type: peer-reviewed
@@ -40,7 +40,7 @@ languages:
 
 ## Zusammenfassung
 
-Die schwedische Transportverwaltung (Trafikverket) ließ zwölf digitale Werbetafeln testweise auf einem dreispurigen Stadtautobahnabschnitt in Stockholm installieren. Eine instrumentierte Fahrzeugstudie mit 41 Fahrerinnen und Fahrern per Eye-Tracking dokumentierte: Digitale Werbetafeln wurden länger und häufiger fixiert als andere Straßenschilder auf demselben Abschnitt. Die Studie wurde in Traffic Injury Prevention veröffentlicht.
+Die schwedische Transportverwaltung (Trafikverket) genehmigte testweise die Installation von zwölf digitalen Werbetafeln auf einem dreispurigen Stadtautobahnabschnitt in Stockholm. Eine instrumentierte Fahrzeugstudie mit 41 Fahrerinnen und Fahrern per Eye-Tracking dokumentierte: Digitale Werbetafeln wurden länger und häufiger fixiert als andere Straßenschilder auf demselben Abschnitt. Die Studie wurde in Traffic Injury Prevention veröffentlicht.
 
 ## Kernbefund
 

@@ -7,11 +7,11 @@ impact_type:
   - physical
   - social
 source:
-  title: "A Critical Review of the FHWA Study on Commercial Electronic Variable Message Signs"
-  institution: "Jerry Wachtel / Scenic America"
-  year: 2014
-  url: "https://www.scenic.org"
-  type: ngo
+  title: "A Peer-Reviewed Critique of the Federal Highway Administration (FHWA) Report Titled: 'Driver Visual Behavior in the Presence of Commercial Electronic Variable Message Signs (CEVMS)'"
+  institution: "Jerry Wachtel / The Veridian Group"
+  year: 2015
+  url: "https://www.lrl.mn.gov/archive/minutes/senate/2025/fintrans/20250212/fintrans_20250212_SF0485-Driver-Visual-Behavior.pdf"
+  type: grey-literature
   independent: true
 corroborating_sources:
   - title: "A Peer-Reviewed Critique of the FHWA Report"

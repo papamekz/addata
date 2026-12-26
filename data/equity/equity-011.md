@@ -53,7 +53,7 @@ Kinder in der Region Wellington trugen vier Tage lang eine Kamera, die alle paar
 
 ## Kernbefund
 
-Beobachtungsstudie mit 168 Kindern von 11 bis 13 Jahren aus 16 Schulen, Juni bis Juli 2015. Im Mittel gab es 4,5 Kontakte pro Tag. Laut Universität Otago war die Rate bei Māori-Kindern fünfmal und bei Pasifika-Kindern dreimal so hoch wie bei neuseeländisch-europäischen. Bildschirme und Produktverpackungen sind nicht enthalten.
+Beobachtungsstudie mit 168 Kindern von 11 bis 13 Jahren aus 16 Schulen (167 ausgewertet), 2014/15. Im Mittel gab es 4,5 Kontakte pro Tag. Laut Universität Otago war die Rate bei Māori-Kindern fünfmal und bei Pasifika-Kindern dreimal so hoch wie bei neuseeländisch-europäischen. Das Innere von Alkoholläden, Bildschirme und Produktverpackungen sind nicht enthalten.
 
 ## Relevanz für Außenwerbung
 

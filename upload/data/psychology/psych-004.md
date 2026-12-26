@@ -28,7 +28,7 @@ corroborating_sources:
     type: peer-reviewed
     open_access: true
     independent: true
-  - title: "Who does Red Bull give wings to? Sensation seeking moderates the effects of subliminal brand priming on choice"
+  - title: "Who does Red Bull give wings to? Sensation seeking moderates sensitivity to subliminal advertisement"
     institution: "PMC / PLOS ONE"
     year: 2015
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4472981/"

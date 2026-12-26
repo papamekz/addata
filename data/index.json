@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "last_updated": "2026-12-22",
+  "version": "1.6.0",
+  "last_updated": "2026-12-25",
   "description": "Structured dataset documenting evidence-based harms of outdoor advertising. All sources are independent academic, governmental, or NGO — no advertising industry sources.",
   "license": "CC-BY-4.0",
   "repository": "https://github.com/papamekz/addata",
   "schema": "schema/claim.schema.json",
   "sources_policy": "SOURCES_POLICY.md",
-  "total_claims": 266,
+  "total_claims": 296,
   "references": {
     "organizations": "data/references/organizations.md"
   },
@@ -14,79 +14,79 @@
     "psychology": {
       "label": "Psychology & Cognitive Impact",
       "description": "Audience attention metrics, cognitive load, behavioral influence, and orienting response data.",
-      "count": 13,
+      "count": 15,
       "path": "data/psychology/"
     },
     "environment": {
       "label": "Environmental Impact & Emissions",
       "description": "Energy consumption, CO2 emissions, light pollution (skyglow), and ecological disruption.",
-      "count": 23,
+      "count": 25,
       "path": "data/environment/"
     },
     "urban": {
       "label": "Urban Infrastructure & Spatial Analysis",
       "description": "Visual pollution, public space privatization, physical obstruction, and pedestrian flow.",
-      "count": 14,
+      "count": 17,
       "path": "data/urban/"
     },
     "economy": {
       "label": "Economy & Advertised Emissions",
       "description": "Overconsumption, Scope 3 emissions, status anxiety, and socioeconomic inequality.",
-      "count": 13,
+      "count": 15,
       "path": "data/economy/"
     },
     "health": {
       "label": "Public Health",
       "description": "Harmful product promotion (junk food, gambling), obesity rates, and societal health externalities.",
-      "count": 27,
+      "count": 29,
       "path": "data/health/"
     },
     "culture": {
       "label": "Culture & Heritage",
       "description": "Cultural homogenization, commercialization of historical heritage, and loss of local identity.",
-      "count": 9,
+      "count": 10,
       "path": "data/culture/"
     },
     "equity": {
       "label": "Spatial Equity & Demographics",
       "description": "Disproportionate exposure of vulnerable communities and environmental justice.",
-      "count": 10,
+      "count": 12,
       "path": "data/equity/"
     },
     "regulation": {
       "label": "Regulatory Frameworks",
       "description": "Smart city planning laws, zoning bans, digital upgrade loopholes, and self-regulation failures.",
-      "count": 68,
+      "count": 76,
       "path": "data/regulation/"
     },
     "resources": {
       "label": "Resource Consumption",
       "description": "Grid impact, kW/h measurement, hardware lifecycle, and externalities of DOOH operation.",
-      "count": 17,
+      "count": 18,
       "path": "data/resources/"
     },
     "politics": {
       "label": "Politics & Public-Private Partnerships",
       "description": "Lobbying influence, infrastructure financing, and privatization of municipal assets.",
-      "count": 32,
+      "count": 34,
       "path": "data/politics/"
     },
     "safety": {
       "label": "Traffic Safety",
       "description": "Driver distraction studies, accident risks due to DOOH, and lighting glare hazards.",
-      "count": 18,
+      "count": 20,
       "path": "data/safety/"
     },
     "privacy": {
       "label": "Privacy & Data Surveillance",
       "description": "Programmatic audience tracking, facial detection, and Wi-Fi sniffing in public spaces.",
-      "count": 14,
+      "count": 15,
       "path": "data/privacy/"
     },
     "alternatives": {
       "label": "Civic Alternatives & Solutions",
       "description": "Arts funding, civic space utilization, and ad-free municipal revenue models.",
-      "count": 8,
+      "count": 10,
       "path": "data/alternatives/"
     }
   },
@@ -153,7 +153,7 @@
       "impact_score": 6,
       "year": 2015,
       "source_type": "peer-reviewed",
-      "institution": "International Journal of Advertising / Taylor & Francis",
+      "institution": "Crossref / International Journal of Advertising",
       "open_access": false,
       "file": "data/psychology/psych-006.md"
     },
@@ -164,7 +164,7 @@
       "impact_score": 8,
       "year": 2023,
       "source_type": "ngo",
-      "institution": "DarkSky International",
+      "institution": "DarkSky International (International Dark-Sky Association)",
       "open_access": true,
       "file": "data/environment/env-001.md"
     },
@@ -208,7 +208,7 @@
       "impact_score": 7,
       "year": 2016,
       "source_type": "peer-reviewed",
-      "institution": "IJGIS, Taylor & Francis",
+      "institution": "International Journal of Geographical Information Science, Taylor & Francis",
       "open_access": false,
       "file": "data/urban/urban-002.md"
     },
@@ -219,7 +219,7 @@
       "impact_score": 6,
       "year": 2021,
       "source_type": "peer-reviewed",
-      "institution": "Urban Studies Journal, SAGE Publications",
+      "institution": "Environment and Planning D: Society and Space, SAGE Publications",
       "open_access": true,
       "file": "data/urban/urban-004.md"
     },
@@ -230,7 +230,7 @@
       "impact_score": 5,
       "year": 2024,
       "source_type": "peer-reviewed",
-      "institution": "Land, MDPI",
+      "institution": "IDEAS/RePEc",
       "open_access": true,
       "file": "data/urban/urban-005.md"
     },
@@ -261,9 +261,9 @@
       "title": "Experimente: Mehr Gleichheit senkt Neid, kann aber sichtbaren Statuskonsum bei Ärmeren sogar erhöhen",
       "category": "economy",
       "impact_score": 3,
-      "year": 2020,
+      "year": 2011,
       "source_type": "peer-reviewed",
-      "institution": "Wharton School, University of Pennsylvania",
+      "institution": "Journal of Consumer Research",
       "open_access": true,
       "file": "data/economy/econ-004.md"
     },
@@ -340,7 +340,7 @@
       "impact_score": 8,
       "year": 2022,
       "source_type": "peer-reviewed",
-      "institution": "Health & Place",
+      "institution": "Otago University Research Archive / Health & Place",
       "open_access": false,
       "file": "data/equity/equity-001.md"
     },
@@ -362,7 +362,7 @@
       "impact_score": 6,
       "year": 2021,
       "source_type": "government",
-      "institution": "Universität Hamburg / AOK / DANK",
+      "institution": "Universität Hamburg, Fachbereich BWL, im Auftrag von DANK und AOK-Bundesverband",
       "open_access": true,
       "file": "data/health/health-006.md"
     },
@@ -371,9 +371,9 @@
       "title": "Deutschland 2023: Etwa die Hälfte der befragten Jugendlichen kaufte schon Produkte, für die Influencer warben",
       "category": "health",
       "impact_score": 3,
-      "year": 2025,
+      "year": 2024,
       "source_type": "government",
-      "institution": "Fraunhofer ISI",
+      "institution": "Fraunhofer-Institut für System- und Innovationsforschung (ISI), Karlsruhe",
       "open_access": true,
       "file": "data/health/health-007.md"
     },
@@ -384,7 +384,7 @@
       "impact_score": 9,
       "year": 2018,
       "source_type": "peer-reviewed",
-      "institution": "Leibniz IGB Berlin",
+      "institution": "Leibniz-Institut für Gewässerökologie und Binnenfischerei (IGB), Berlin",
       "open_access": true,
       "file": "data/environment/env-005.md"
     },
@@ -395,7 +395,7 @@
       "impact_score": 9,
       "year": 2025,
       "source_type": "peer-reviewed",
-      "institution": "Senckenberg Gesellschaft für Naturforschung",
+      "institution": "Senckenberg Gesellschaft für Naturforschung, Frankfurt",
       "open_access": true,
       "file": "data/environment/env-006.md"
     },
@@ -406,7 +406,7 @@
       "impact_score": 6,
       "year": 2019,
       "source_type": "government",
-      "institution": "ANL Bayern",
+      "institution": "Bayerische Akademie für Naturschutz und Landschaftspflege (ANL Bayern)",
       "open_access": true,
       "file": "data/environment/env-007.md"
     },
@@ -428,13 +428,13 @@
       "impact_score": 8,
       "year": 2020,
       "source_type": "government",
-      "institution": "The Local / Tobacco Control Laws",
+      "institution": "Deutscher Bundestag",
       "open_access": true,
       "file": "data/regulation/reg-002.md"
     },
     {
       "id": "reg-003",
-      "title": "São Paulo: Das Gesetz Cidade Limpa verbietet seit 2007 die meiste Außenwerbung; 2026 genehmigte die Stadt erstmals große LED-Tafeln als Ausnahme",
+      "title": "São Paulo: Lei Cidade Limpa entfernte 2007 den Großteil der Außenwerbung; 2026 genehmigte LED-Tafeln sind gerichtlich gestoppt",
       "category": "regulation",
       "impact_score": 9,
       "year": 2012,
@@ -450,7 +450,7 @@
       "impact_score": 7,
       "year": 2015,
       "source_type": "government",
-      "institution": "World Without Fossil Ads / Euronews",
+      "institution": "Ville de Grenoble",
       "open_access": true,
       "file": "data/regulation/reg-004.md"
     },
@@ -472,7 +472,7 @@
       "impact_score": 6,
       "year": 2000,
       "source_type": "peer-reviewed",
-      "institution": "SpringerLink",
+      "institution": "SpringerLink / Peer-reviewed",
       "open_access": false,
       "file": "data/regulation/reg-006.md"
     },
@@ -483,7 +483,7 @@
       "impact_score": 8,
       "year": 2021,
       "source_type": "government",
-      "institution": "Bundesumweltministerium",
+      "institution": "Bundesumweltministerium / Geography Realm",
       "open_access": true,
       "file": "data/regulation/reg-007.md"
     },
@@ -525,7 +525,7 @@
       "title": "Australien: Rund 1,2 Mio. m² PVC-Werbeplanen landen jedes Jahr auf Deponien, Recycling ist schwierig",
       "category": "resources",
       "impact_score": 6,
-      "year": 2009,
+      "year": 2025,
       "source_type": "peer-reviewed",
       "institution": "PubMed",
       "open_access": true,
@@ -566,13 +566,13 @@
     },
     {
       "id": "pol-001",
-      "title": "Großbritannien 2012: Clear Channel und JCDecaux sagten zu, Exklusiv- und Verlängerungsklauseln in Städteverträgen nicht mehr durchzusetzen",
+      "title": "Großbritannien 2012: Clear Channel und JCDecaux sagten zu, bestimmte Exklusiv- und Verlängerungsklauseln in Städteverträgen nicht mehr durchzusetzen",
       "category": "politics",
       "impact_score": 7,
-      "year": 2025,
-      "source_type": "commercial-research",
-      "institution": "Statista",
-      "open_access": false,
+      "year": 2012,
+      "source_type": "government",
+      "institution": "OFT / CMA",
+      "open_access": true,
       "file": "data/politics/pol-001.md"
     },
     {
@@ -580,9 +580,9 @@
       "title": "Digitale Werbetafeln: US-Studie findet höhere Unfallraten im Umfeld, aber keinen Kausalnachweis",
       "category": "safety",
       "impact_score": 7,
-      "year": 2022,
-      "source_type": "ngo",
-      "institution": "Scenic America",
+      "year": 2020,
+      "source_type": "grey-literature",
+      "institution": "Jerry Wachtel / The Veridian Group (for Caltrans Legal Division)",
       "open_access": true,
       "file": "data/safety/safety-001.md"
     },
@@ -591,9 +591,9 @@
       "title": "US-Studie zu digitalen Werbetafeln: Fachgutachten kritisiert Methode, Ergebnis umstritten",
       "category": "safety",
       "impact_score": 6,
-      "year": 2014,
-      "source_type": "ngo",
-      "institution": "Jerry Wachtel / Scenic America",
+      "year": 2015,
+      "source_type": "grey-literature",
+      "institution": "Jerry Wachtel / The Veridian Group",
       "open_access": true,
       "file": "data/safety/safety-002.md"
     },
@@ -613,7 +613,7 @@
       "title": "England und Wales: 82 % der erfassten Werbestandorte an Straßen liegen in der ärmeren Hälfte des Landes",
       "category": "equity",
       "impact_score": 8,
-      "year": 2022,
+      "year": 2024,
       "source_type": "ngo",
       "institution": "Adfree Cities",
       "open_access": true,
@@ -701,9 +701,9 @@
       "title": "Grenoble: 326 Werbetafeln abgebaut, an Haltestellen gibt es weiterhin Werbung",
       "category": "alternatives",
       "impact_score": 7,
-      "year": 2014,
-      "source_type": "government",
-      "institution": "The Guardian / City of Grenoble",
+      "year": 2015,
+      "source_type": "investigative_journalism",
+      "institution": "The Guardian",
       "open_access": true,
       "file": "data/alternatives/alt-001.md"
     },
@@ -735,7 +735,7 @@
       "category": "regulation",
       "impact_score": 7,
       "year": 2023,
-      "source_type": "government",
+      "source_type": "ngo",
       "institution": "Badvertising UK / City Councils",
       "open_access": true,
       "file": "data/regulation/reg-011.md"
@@ -779,7 +779,7 @@
       "category": "alternatives",
       "impact_score": 4,
       "year": 2015,
-      "source_type": "government",
+      "source_type": "investigative_journalism",
       "institution": "The Guardian",
       "open_access": true,
       "file": "data/alternatives/alt-003.md"
@@ -822,7 +822,7 @@
       "title": "Licht von Werbebildschirmen: Bund und Länder haben Richtwerte, aber kein eigenes Bundesgesetz mit festen Grenzwerten",
       "category": "environment",
       "impact_score": 8,
-      "year": 2021,
+      "year": 2012,
       "source_type": "government",
       "institution": "Bund/Länder-Arbeitsgemeinschaft für Immissionsschutz (LAI)",
       "open_access": true,
@@ -857,7 +857,7 @@
       "impact_score": 6,
       "year": 2015,
       "source_type": "peer-reviewed",
-      "institution": "Procedia CIRP / Crossref",
+      "institution": "Semantic Scholar / Procedia CIRP",
       "open_access": true,
       "file": "data/environment/env-013.md"
     },
@@ -866,7 +866,7 @@
       "title": "Licht digitaler Werbetafeln kann in Wohnungen fallen; richtig eingestellt können sie auch weniger Streulicht erzeugen als alte Strahler",
       "category": "urban",
       "impact_score": 7,
-      "year": 2022,
+      "year": 2019,
       "source_type": "ngo",
       "institution": "International Dark-Sky Association (IDA)",
       "open_access": true,
@@ -888,7 +888,7 @@
       "title": "Studien: Werbetafeln können Fahrer ablenken und von Verkehrszeichen abhalten",
       "category": "safety",
       "impact_score": 7,
-      "year": 2021,
+      "year": 2015,
       "source_type": "government",
       "institution": "National Center for Transportation Systems Productivity and Management / USDOT",
       "open_access": true,
@@ -921,9 +921,9 @@
       "title": "Frankreich begrenzt Außenwerbung in kleinen Gemeinden und außerhalb von Agglomerationen streng",
       "category": "regulation",
       "impact_score": 8,
-      "year": 2016,
+      "year": 2025,
       "source_type": "government",
-      "institution": "Pappers Justice",
+      "institution": "Service-Public.fr / Direction de l'information légale et administrative",
       "open_access": true,
       "file": "data/regulation/reg-017.md"
     },
@@ -940,12 +940,12 @@
     },
     {
       "id": "eco-006",
-      "title": "„Advertised Emissions“: Kampagne rechnet britischer Werbung 32 % des CO₂-Fußabdrucks zu, die Methode ist umstritten",
+      "title": "„Advertised Emissions“: Kampagne rechnet britischer Werbung einen Zusatz von 32 % zum jährlichen CO₂-Fußabdruck jeder Person in Großbritannien zu, die Methode ist umstritten",
       "category": "economy",
       "impact_score": 6,
       "year": 2022,
       "source_type": "ngo",
-      "institution": "Purpose Disruptors / Badvertising",
+      "institution": "Purpose Disruptors",
       "open_access": true,
       "file": "data/economy/eco-006.md"
     },
@@ -1031,9 +1031,9 @@
       "title": "Jaipur: UNESCO sorgt sich um das Welterbe, vor allem wegen Abrissen und illegaler Bauten; Plakate kommen hinzu",
       "category": "culture",
       "impact_score": 5,
-      "year": 2019,
+      "year": 2025,
       "source_type": "grey-literature",
-      "institution": "UNESCO World Heritage Centre",
+      "institution": "The Times of India",
       "open_access": true,
       "file": "data/culture/culture-004.md"
     },
@@ -1054,7 +1054,7 @@
       "category": "politics",
       "impact_score": 6,
       "year": 2018,
-      "source_type": "government",
+      "source_type": "investigative_journalism",
       "institution": "Der Tagesspiegel",
       "open_access": true,
       "file": "data/politics/pol-008.md"
@@ -1077,7 +1077,7 @@
       "impact_score": 4,
       "year": 2021,
       "source_type": "ngo",
-      "institution": "freiheitsfoo.de",
+      "institution": "freiheitsfoo.de (Bürgerrechtsblog)",
       "open_access": true,
       "file": "data/politics/pol-010.md"
     },
@@ -1086,8 +1086,8 @@
       "title": "Deutsche Städte vergeben Werberechte oft für 15 Jahre: Berlin bis 2035, Hamburg 2026 erneut",
       "category": "regulation",
       "impact_score": 7,
-      "year": 2012,
-      "source_type": "ngo",
+      "year": 2016,
+      "source_type": "investigative_journalism",
       "institution": "Der Tagesspiegel",
       "open_access": true,
       "file": "data/regulation/reg-020.md"
@@ -1097,7 +1097,7 @@
       "title": "Hamburg vergab seine Werberechte 2007 nach europaweitem Wettbewerb für 15 Jahre an JCDecaux und Ströer und erhielt dafür 508 Mio. Euro zugesichert",
       "category": "politics",
       "impact_score": 6,
-      "year": 2023,
+      "year": 2009,
       "source_type": "government",
       "file": "data/politics/pol-011.md"
     },
@@ -1177,7 +1177,7 @@
     },
     {
       "id": "env-016",
-      "title": "Deutschland führte 2022 eine befristete Abschaltpflicht für beleuchtete Außenwerbung ein; die Branche verweist auf hohen DOOH-Stromverbrauch",
+      "title": "Deutschland führte 2022 eine befristete Abschaltpflicht für beleuchtete Außenwerbung ein; die Branche kritisierte sie und verwies auf die Effizienz von DOOH",
       "category": "environment",
       "impact_score": 9,
       "year": 2022,
@@ -1214,11 +1214,11 @@
     },
     {
       "id": "pol-015",
-      "title": "Frankfurt erhielt laut W&V vor der Neuvergabe rund 2,6 Mio. Euro im Jahr aus Außenwerbung, Hamburg rund 34 Mio. Euro",
+      "title": "Frankfurt erhielt laut Frankfurter Rundschau vor der Neuvergabe rund 2,6 Mio. Euro im Jahr aus Außenwerbung, Hamburg rund 34 Mio. Euro",
       "category": "politics",
       "impact_score": 5,
-      "year": 2017,
-      "source_type": "ngo",
+      "year": 2019,
+      "source_type": "investigative_journalism",
       "file": "data/politics/pol-015.md"
     },
     {
@@ -1255,7 +1255,7 @@
       "title": "Großbritannien: HFSS-Werberegeln seit Januar 2026 gelten für TV und Online — OOH bleibt regulatorische Lücke",
       "category": "health",
       "impact_score": 8,
-      "year": 2026,
+      "year": 2025,
       "source_type": "government",
       "institution": "UK Government / Ofcom",
       "open_access": true,
@@ -1285,7 +1285,7 @@
     },
     {
       "id": "reg-029",
-      "title": "Florenz und Genua 2026: Stadträte fordern Verbote fossiler Werbung, die Umsetzung steht noch aus",
+      "title": "Florenz und Genua 2026: Stadträte fordern Beschränkungen oder Verbote fossiler Werbung, die Umsetzung steht noch aus",
       "category": "regulation",
       "impact_score": 7,
       "year": 2026,
@@ -1345,7 +1345,7 @@
       "impact_score": 10,
       "year": 2026,
       "source_type": "peer-reviewed",
-      "institution": "BMJ Public Health / Crossref",
+      "institution": "BMJ Public Health / PubMed Central",
       "open_access": true,
       "file": "data/health/health-016.md"
     },
@@ -1420,7 +1420,7 @@
       "title": "Big Brother Watch 2022: Britische Werbetafeln nutzen Handydaten und teils Gesichtserkennung ohne Identifizierung, um Zielgruppen zu messen",
       "category": "privacy",
       "impact_score": 7,
-      "year": 2024,
+      "year": 2022,
       "source_type": "ngo",
       "institution": "Big Brother Watch",
       "open_access": true,
@@ -1453,9 +1453,9 @@
       "title": "Studie mit 27 Ländern Europas: Steigen die Werbeausgaben, sinkt einige Jahre später die Lebenszufriedenheit",
       "category": "psychology",
       "impact_score": 7,
-      "year": 2022,
-      "source_type": "peer-reviewed",
-      "institution": "University of Warwick",
+      "year": 2019,
+      "source_type": "book",
+      "institution": "The Economics of Happiness (Springer)",
       "open_access": true,
       "file": "data/psychology/psych-011.md"
     },
@@ -1576,7 +1576,7 @@
       "impact_score": 6,
       "year": 2024,
       "source_type": "un_report",
-      "institution": "UNITAR / WHO",
+      "institution": "UNITAR / United Nations Institute for Training and Research",
       "open_access": true,
       "file": "data/environment/env-017.md"
     },
@@ -1609,7 +1609,7 @@
       "impact_score": 7,
       "year": 2024,
       "source_type": "industry_report",
-      "institution": "KPMG / Outsmart (UK OOH Trade Body)",
+      "institution": "KPMG / Outsmart (UK Out-of-Home Trade Body)",
       "open_access": true,
       "file": "data/regulation/reg-038.md"
     },
@@ -1618,9 +1618,9 @@
       "title": "Los Angeles: In 20 Jahren entstanden rund 660 von bis zu 1.285 geplanten Wartehäuschen; laut Prüfbericht lag das auch an langsamen Genehmigungen der Stadt",
       "category": "regulation",
       "impact_score": 7,
-      "year": 2021,
+      "year": 2022,
       "source_type": "investigative_journalism",
-      "institution": "PBS SoCal / LAist",
+      "institution": "PBS SoCal",
       "open_access": true,
       "file": "data/regulation/reg-039.md"
     },
@@ -1631,7 +1631,7 @@
       "impact_score": 6,
       "year": 2023,
       "source_type": "government",
-      "institution": "Umweltbundesamt",
+      "institution": "Umweltbundesamt (Federal Environment Agency Germany)",
       "open_access": true,
       "file": "data/regulation/reg-040.md"
     },
@@ -1851,7 +1851,7 @@
       "impact_score": 10,
       "year": 2023,
       "source_type": "government",
-      "institution": "Corruption, Crime & Compliance / Volkov Law",
+      "institution": "Stanford FCPA Clearinghouse",
       "open_access": true,
       "file": "data/politics/pol-024.md"
     },
@@ -1868,7 +1868,7 @@
     },
     {
       "id": "priv-009",
-      "title": "Cadillac Fairview: 'Anonymous Video Analytics' in digitalen Kiosken sammelte laut Datenschutzbehörden 5 Mio. Gesichtsbilder ohne gültige Einwilligung",
+      "title": "Cadillac Fairview: 'Anonymous Video Analytics' in digitalen Kiosken speicherte laut Datenschutzbehörden 5 Mio. numerische Gesichtsrepräsentationen ohne gültige Einwilligung",
       "category": "privacy",
       "impact_score": 10,
       "year": 2020,
@@ -2352,7 +2352,7 @@
     },
     {
       "id": "env-018",
-      "title": "Nachtlichter-Zählung (2021): In deutschen Stadtgebieten fast doppelt so viele Werbeschilder und Schaufenster wie Straßenlampen",
+      "title": "Nachtlichter-Zählung (2021): In Stadtgebieten fast doppelt so viele Werbeschilder und Schaufenster wie Straßenlampen",
       "category": "environment",
       "impact_score": 7,
       "year": 2025,
@@ -2461,6 +2461,28 @@
       "file": "data/health/health-028.md"
     },
     {
+      "id": "health-029",
+      "title": "Westaustralien 2026: Modellrechnung sieht Verbot ungesunder Lebensmittelwerbung an Staatsflächen als sehr kosteneffektiv",
+      "category": "health",
+      "impact_score": 7,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Deakin University / Cancer Council Western Australia / Public Health Nutrition",
+      "open_access": true,
+      "file": "data/health/health-029.md"
+    },
+    {
+      "id": "health-030",
+      "title": "Melbourne 2026: 23,5 % der Werbung an Southern Cross Station gilt Alkohol, 24,8 % Lebensmitteln oder Getränken",
+      "category": "health",
+      "impact_score": 6,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Public Health Research & Practice / Cancer Council Victoria",
+      "open_access": true,
+      "file": "data/health/health-030.md"
+    },
+    {
       "id": "res-014",
       "title": "ADEME (2020): Ein digitaler 2-m²-Werbeschirm braucht 2.049 kWh Strom und verursacht 245 kg CO₂e pro Jahr",
       "category": "resources",
@@ -2514,6 +2536,28 @@
       "institution": "WFAE",
       "open_access": true,
       "file": "data/environment/env-025.md"
+    },
+    {
+      "id": "env-026",
+      "title": "Mumbai 2026: 24 Werbetafeln an zwei Pendlerstraßen messen 6 bis 250 Lux; Fahrer berichten über Blendung",
+      "category": "environment",
+      "impact_score": 6,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "International Journal of Research Studies on Environment, Earth, and Allied Sciences",
+      "open_access": true,
+      "file": "data/environment/env-026.md"
+    },
+    {
+      "id": "env-027",
+      "title": "Ho-Chi-Minh-Stadt 2024: Rund um die Bui-Vien-Partymeile ist die Lichtbelastung bei Geschäftshaushalten höher",
+      "category": "environment",
+      "impact_score": 4,
+      "year": 2024,
+      "source_type": "peer-reviewed",
+      "institution": "IOP Conference Series: Earth and Environmental Science",
+      "open_access": true,
+      "file": "data/environment/env-027.md"
     },
     {
       "id": "res-016",
@@ -2626,6 +2670,28 @@
       "file": "data/safety/safety-019.md"
     },
     {
+      "id": "safety-020",
+      "title": "2024: Übersicht findet keine Studien zu Straßenwerbung außer Billboards; anhaltende Zuwendung erhöht Unfallrisiko",
+      "category": "safety",
+      "impact_score": 5,
+      "year": 2024,
+      "source_type": "peer-reviewed",
+      "institution": "Queensland University of Technology / Delft University of Technology / Accident Analysis & Prevention",
+      "open_access": false,
+      "file": "data/safety/safety-020.md"
+    },
+    {
+      "id": "safety-021",
+      "title": "Indien 2025: Blick auf Billboards an Fußgängerüberwegen ähnelt Ablenkung durch Telefonieren",
+      "category": "safety",
+      "impact_score": 6,
+      "year": 2025,
+      "source_type": "peer-reviewed",
+      "institution": "Indian Institute of Technology Roorkee / Accident Analysis & Prevention",
+      "open_access": false,
+      "file": "data/safety/safety-021.md"
+    },
+    {
       "id": "priv-010",
       "title": "Frankreich 2017: Conseil d'État bestätigt Ablehnung der WLAN-Passantenzählung von JCDecaux in La Défense",
       "category": "privacy",
@@ -2714,6 +2780,28 @@
       "file": "data/psychology/psych-014.md"
     },
     {
+      "id": "psych-015",
+      "title": "Paris-Nanterre 2024: Tabak-Präventionsplakate in virtueller Realität änderten Einstellungen und Verlangen nicht",
+      "category": "psychology",
+      "impact_score": 4,
+      "year": 2024,
+      "source_type": "peer-reviewed",
+      "institution": "Journal of Medical Internet Research / Université Paris Nanterre",
+      "open_access": true,
+      "file": "data/psychology/psych-015.md"
+    },
+    {
+      "id": "psych-016",
+      "title": "Kuwait 2026: Dichte Straßenwerbung erhöht im Fahrsimulator die kognitive Belastung – Blinkunterdrückung nur räumlich nachweisbar",
+      "category": "psychology",
+      "impact_score": 5,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Traffic Injury Prevention / Australian University Kuwait / UPC-BarcelonaTech",
+      "open_access": false,
+      "file": "data/psychology/psych-016.md"
+    },
+    {
       "id": "urban-017",
       "title": "Addis Abeba 2025: 82 % der 400 Befragten sagen, Außenwerbung schade dem Stadtbild",
       "category": "urban",
@@ -2725,6 +2813,39 @@
       "file": "data/urban/urban-017.md"
     },
     {
+      "id": "urban-018",
+      "title": "Bangladesch 2026: Rechtsanalyse sieht kein ganzjähriges System zur Steuerung kumulativer Werbewirkung",
+      "category": "urban",
+      "impact_score": 5,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Bangladesh Law Digest",
+      "open_access": true,
+      "file": "data/urban/urban-018.md"
+    },
+    {
+      "id": "urban-019",
+      "title": "Osijek 2026: Feldaufnahme von 113 Werbeanlagen zeigt räumliche Konflikte entlang von Straßen",
+      "category": "urban",
+      "impact_score": 5,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Spatium / Josip Juraj Strossmayer University of Osijek",
+      "open_access": true,
+      "file": "data/urban/urban-019.md"
+    },
+    {
+      "id": "urban-020",
+      "title": "Kielce 2026: Landschaftsbeschluss von 2022 senkte Werbedichte und verbesserte Sichtbarkeit der Fassaden",
+      "category": "urban",
+      "impact_score": 5,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Structure and Environment / Kielce University of Technology",
+      "open_access": true,
+      "file": "data/urban/urban-020.md"
+    },
+    {
       "id": "culture-010",
       "title": "Altstadt Riga: 79 % der 135 Befragten sehen das historische Stadtbild durch Schilder und Werbung beeinträchtigt",
       "category": "culture",
@@ -2734,6 +2855,17 @@
       "institution": "University of Latvia / Folia Geographica",
       "open_access": true,
       "file": "data/culture/culture-010.md"
+    },
+    {
+      "id": "culture-011",
+      "title": "Denpasar 2026: Studie sieht Außenwerbung als Gefahr für das kulturelle Stadtbild und die lokale Identität Balis",
+      "category": "culture",
+      "impact_score": 5,
+      "year": 2026,
+      "source_type": "grey-literature",
+      "institution": "Institut Seni Indonesia Bali / Bali-Bhuwana Waskita Conference",
+      "open_access": true,
+      "file": "data/culture/culture-011.md"
     },
     {
       "id": "eco-011",
@@ -2813,6 +2945,28 @@
       "file": "data/equity/equity-012.md"
     },
     {
+      "id": "equity-013",
+      "title": "Kapstadt 2024: Rund 70 % der Außenwerbung um Schulen in armen Townships gilt ungesunden Lebensmitteln oder Getränken",
+      "category": "equity",
+      "impact_score": 6,
+      "year": 2024,
+      "source_type": "peer-reviewed",
+      "institution": "Health & Place / South African Medical Research Council",
+      "open_access": true,
+      "file": "data/equity/equity-013.md"
+    },
+    {
+      "id": "equity-014",
+      "title": "Stockholm 2026: 59 % der Außenwerbung gilt ungesunden Lebensmitteln oder Zuckergetränken – kein statistisch klarer Unterschied nach Sozialstatus",
+      "category": "equity",
+      "impact_score": 4,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Scandinavian Journal of Public Health / Uppsala University",
+      "open_access": true,
+      "file": "data/equity/equity-014.md"
+    },
+    {
       "id": "reg-070",
       "title": "Australien 2020/2021: Telstra-Telefonzellen mit 75-Zoll-Bildschirm brauchen eine kommunale Genehmigung",
       "category": "regulation",
@@ -2857,6 +3011,28 @@
       "file": "data/economy/eco-015.md"
     },
     {
+      "id": "eco-016",
+      "title": "Glasgow 2026: Werbekonzessionen an Bushaltestellen machen Stadtmöbel zum Vermögensvehikel und verlagern Pflegekosten",
+      "category": "economy",
+      "impact_score": 7,
+      "year": 2026,
+      "source_type": "peer-reviewed",
+      "institution": "Antipode (Wiley) / Glasgow School of Art",
+      "open_access": true,
+      "file": "data/economy/eco-016.md"
+    },
+    {
+      "id": "eco-017",
+      "title": "Paris 2024–2025: 4,48 Mio. Euro Bußgelder gegen illegales Plakatieren – 122 Werbetreibende verwarnt",
+      "category": "economy",
+      "impact_score": 6,
+      "year": 2025,
+      "source_type": "investigative_journalism",
+      "institution": "Capital.fr",
+      "open_access": true,
+      "file": "data/economy/eco-017.md"
+    },
+    {
       "id": "alt-007",
       "title": "Bern 2024–2026: Parlament rückt vom Werbeverbot wieder ab, Volksinitiative mit laut Initianten 6.300 Unterschriften eingereicht",
       "category": "alternatives",
@@ -2877,6 +3053,28 @@
       "institution": "VIENNA.at",
       "open_access": true,
       "file": "data/alternatives/alt-008.md"
+    },
+    {
+      "id": "alt-009",
+      "title": "Niederlande 2024/2025: 13 Kommunen prüften Werbebeschränkungen – politischer Wille, Einnahmeverluste und Ausschreibungen als Barrieren",
+      "category": "alternatives",
+      "impact_score": 6,
+      "year": 2025,
+      "source_type": "peer-reviewed",
+      "institution": "Food Policy (Elsevier) / Amsterdam UMC, Wageningen University & Research, Erasmus MC, University of Oxford",
+      "open_access": true,
+      "file": "data/alternatives/alt-009.md"
+    },
+    {
+      "id": "alt-010",
+      "title": "São Paulo 2025: Dissertation sieht Lei Cidade Limpa durch Verwaltungsänderungen, Flexibilisierungen und Kontrolllücken geschwächt",
+      "category": "alternatives",
+      "impact_score": 6,
+      "year": 2025,
+      "source_type": "grey-literature",
+      "institution": "Universidade de São Paulo (Escola de Comunicações e Artes)",
+      "open_access": true,
+      "file": "data/alternatives/alt-010.md"
     },
     {
       "id": "res-018",
@@ -2924,7 +3122,7 @@
     },
     {
       "id": "res-022",
-      "title": "Deutschland 2022: Schätzungen zum Strom für digitale Außenwerbung reichen von unter 60 bis 113 Mio. kWh – eine amtliche Zahl fehlt",
+      "title": "Deutschland 2022: Schätzungen zum Strom für Außenwerbung reichen von rund 60 Mio. kWh (alle Außenwerbeträger) bis 113 Mio. kWh (digitale Werbedisplays) – eine amtliche Zahl fehlt",
       "category": "resources",
       "impact_score": 6,
       "year": 2022,
@@ -2932,6 +3130,17 @@
       "institution": "Weser-Kurier",
       "open_access": true,
       "file": "data/resources/res-022.md"
+    },
+    {
+      "id": "res-023",
+      "title": "Lima 2025: 11 beleuchtete Werbetafeln an einer Hauptstraße verbrauchen laut Studie je 8,62 bis 72,23 kWh",
+      "category": "resources",
+      "impact_score": 5,
+      "year": 2025,
+      "source_type": "peer-reviewed",
+      "institution": "Chemical Engineering Transactions (AIDIC)",
+      "open_access": true,
+      "file": "data/resources/res-023.md"
     },
     {
       "id": "pol-033",
@@ -2956,6 +3165,94 @@
       "file": "data/regulation/reg-071.md"
     },
     {
+      "id": "reg-072",
+      "title": "Großbritannien 2026: Neues Tabak- und Vape-Gesetz verbietet Werbung für Vapes, Nikotin- und Tabakprodukte – Inkrafttreten steht noch aus",
+      "category": "regulation",
+      "impact_score": 8,
+      "year": 2026,
+      "source_type": "government",
+      "institution": "UK Parliament / legislation.gov.uk",
+      "open_access": true,
+      "file": "data/regulation/reg-072.md"
+    },
+    {
+      "id": "reg-073",
+      "title": "Helsinki 2026: Stadtrat beschließt Verbot fossiler Außenwerbung, Umsetzung aber erst zur nächsten Vertragsphase 2035",
+      "category": "regulation",
+      "impact_score": 6,
+      "year": 2026,
+      "source_type": "government",
+      "institution": "Helsingin kaupunki / Kaupunginvaltuusto",
+      "open_access": true,
+      "file": "data/regulation/reg-073.md"
+    },
+    {
+      "id": "reg-074",
+      "title": "Kopenhagen 2026: Stadtparlament verbietet fossile Werbung auf kommunalen Flächen, Bushaltestellen und in der Metro",
+      "category": "regulation",
+      "impact_score": 7,
+      "year": 2026,
+      "source_type": "investigative_journalism",
+      "institution": "DR (Danmarks Radio)",
+      "open_access": true,
+      "file": "data/regulation/reg-074.md"
+    },
+    {
+      "id": "reg-075",
+      "title": "Valdagno 2026: Erste italienische Gemeinde setzt fossilen Werbebann im kommunalen Werbeplan in Kraft",
+      "category": "regulation",
+      "impact_score": 7,
+      "year": 2026,
+      "source_type": "investigative_journalism",
+      "institution": "Il Salvagente",
+      "open_access": true,
+      "file": "data/regulation/reg-075.md"
+    },
+    {
+      "id": "reg-076",
+      "title": "Montreal 2024: Verkehrsbetrieb STM schränkt Öl- und Greenwashing-Werbung in Metro und Bussen ein",
+      "category": "regulation",
+      "impact_score": 5,
+      "year": 2024,
+      "source_type": "investigative_journalism",
+      "institution": "La Presse",
+      "open_access": true,
+      "file": "data/regulation/reg-076.md"
+    },
+    {
+      "id": "reg-077",
+      "title": "Saint-Gilles 2025: Erste belgische Gemeinde fordert regionales Verbot fossiler Werbung – lokale Kompetenz fehlt",
+      "category": "regulation",
+      "impact_score": 4,
+      "year": 2025,
+      "source_type": "investigative_journalism",
+      "institution": "VRT NWS",
+      "open_access": true,
+      "file": "data/regulation/reg-077.md"
+    },
+    {
+      "id": "reg-078",
+      "title": "Valdagno 2026: Erste italienische Gemeinde mit operativem Verbot fossiler Werbung im Umkreis von 150 Metern",
+      "category": "regulation",
+      "impact_score": 6,
+      "year": 2026,
+      "source_type": "investigative_journalism",
+      "institution": "greenMe",
+      "open_access": true,
+      "file": "data/regulation/reg-078.md"
+    },
+    {
+      "id": "reg-079",
+      "title": "Noord-Holland 2025: Provinzratsmehrheit lehnt Verbot von Fleisch-, Auto- und Flugwerbung an über 170 Bushaltestellen ab",
+      "category": "regulation",
+      "impact_score": 5,
+      "year": 2025,
+      "source_type": "investigative_journalism",
+      "institution": "NL Times / ANP",
+      "open_access": true,
+      "file": "data/regulation/reg-079.md"
+    },
+    {
       "id": "pol-034",
       "title": "Frankreich 2005: Wettbewerbsbehörde verhängt 10 Mio. Euro gegen Decaux-Gruppe wegen Missachtung früherer Auflagen",
       "category": "politics",
@@ -2978,6 +3275,28 @@
       "file": "data/politics/pol-035.md"
     },
     {
+      "id": "pol-036",
+      "title": "Berlin 2025: Verfassungsgerichtshof kippt Kostenschätzung zu „Berlin Werbefrei“ von bis zu 325 Mio. auf rund 48 Mio. Euro",
+      "category": "politics",
+      "impact_score": 7,
+      "year": 2025,
+      "source_type": "investigative_journalism",
+      "institution": "rbb24",
+      "open_access": true,
+      "file": "data/politics/pol-036.md"
+    },
+    {
+      "id": "pol-037",
+      "title": "Inglewood 2026: Zwei von Konzernen finanzierte Volksabstimmungen zu Werbetafeln und Stadionsteuer – über 3,4 Mio. Dollar Wahlkampfausgaben",
+      "category": "politics",
+      "impact_score": 7,
+      "year": 2026,
+      "source_type": "investigative_journalism",
+      "institution": "Daily Breeze",
+      "open_access": true,
+      "file": "data/politics/pol-037.md"
+    },
+    {
       "id": "priv-015",
       "title": "Real und Deutsche Post testeten 2016/17 Werbebildschirme, die Alter, Geschlecht und Blickdauer der Kunden erfassten",
       "category": "privacy",
@@ -2987,6 +3306,17 @@
       "institution": "netzpolitik.org",
       "open_access": true,
       "file": "data/privacy/priv-015.md"
+    },
+    {
+      "id": "priv-016",
+      "title": "2024: Rechtsanalyse prüft DSGVO-Grundlagen für Gesichtserkennung bei gezielter DOOH-Werbung",
+      "category": "privacy",
+      "impact_score": 6,
+      "year": 2024,
+      "source_type": "grey-literature",
+      "institution": "SSRN (preprint)",
+      "open_access": true,
+      "file": "data/privacy/priv-016.md"
     }
   ]
 }

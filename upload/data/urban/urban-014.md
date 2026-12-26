@@ -48,8 +48,8 @@ Der Highland Council hatte im September 2025 eine digitale Werbewand an der Long
 
 ## Kernbefund
 
-Geplant war eine einseitige Bildschirmwand von 6 mal 3 Metern, insgesamt 4,5 Meter hoch, in einem Gewerbe- und Industriegebiet. Eine Gefahr für die Verkehrssicherheit sah die Entscheidung nicht, sofern Auflagen gegen Ablenkung und Blendung gelten. Abgelehnt wurde wegen erheblicher Beeinträchtigung der Umgebung, unter anderem durch die Nähe zum Wintergarten eines Restaurants. Auflagen zu Helligkeit oder Schaltzeiten hätten das nicht gelöst.
+Geplant war eine einseitige Bildschirmwand von 6 mal 3 Metern, insgesamt 4,5 Meter hoch, in einem Gewerbe- und Industriegebiet. Eine Gefahr für die Verkehrssicherheit sah die Entscheidung nicht, sofern Auflagen gegen Ablenkung und Blendung gelten. Abgelehnt wurde wegen erheblicher Beeinträchtigung der Umgebung. Die Entscheidung stellte auf Größe, Höhe und Nähe der Struktur ab, außerdem auf die Verschattung eines Teils des Wintergartens eines Restaurants und die Beeinträchtigung eines Baumes.
 
 ## Relevanz für Außenwerbung
 
-Auch in Gewerbegebieten kann eine digitale Werbewand demnach zu dominant sein. Der Fall trennt zwischen Sicherheit und Stadtbild: Helligkeitsgrenzen beheben nicht die Wirkung von Größe und Standort. Es ist eine Einzelfallentscheidung.
+Auch in Gewerbegebieten kann eine digitale Werbewand demnach zu dominant sein. Der Fall trennt zwischen Sicherheit und Stadtbild: Die Verkehrssicherheit ließ sich mit Auflagen gegen Ablenkung und Blendung adressieren, die erhebliche Beeinträchtigung der Umgebung nicht. Es ist eine Einzelfallentscheidung.

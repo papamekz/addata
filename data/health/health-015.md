@@ -12,7 +12,7 @@ source:
   authors:
     - "UK Department of Health & Social Care"
   institution: "UK Government / Ofcom"
-  year: 2026
+  year: 2025
   url: "https://www.gov.uk/government/publications/restricting-advertising-of-less-healthy-food-or-drink-on-tv-and-online-products-in-scope/restricting-advertising-of-less-healthy-food-or-drink-on-tv-and-online-products-in-scope"
   type: government
   open_access: true

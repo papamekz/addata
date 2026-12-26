@@ -7,11 +7,17 @@ impact_type:
   - psychological
   - social
 source:
-  title: "Advertising and the Mental Health of Nations"
-  institution: "University of Warwick"
-  year: 2022
-  url: "https://adfreecities.org.uk/what-we-do/advertising-mental-health/"
-  type: peer-reviewed
+  title: "Advertising as a Major Source of Human Dissatisfaction: Cross-National Evidence on One Million Europeans"
+  authors:
+    - "Chloé Michel"
+    - "Michelle Sovinsky"
+    - "Eugenio Proto"
+    - "Andrew J. Oswald"
+  institution: "The Economics of Happiness (Springer)"
+  year: 2019
+  url: "https://doi.org/10.1007/978-3-030-15835-4_10"
+  doi: "10.1007/978-3-030-15835-4_10"
+  type: book
   independent: true
 corroborating_sources:
   - title: "Advertising as a major source of human dissatisfaction: Cross-national evidence on one million Europeans"

@@ -12,7 +12,7 @@ source:
   authors:
     - "Yao Dai"
     - "Zhixuan Zhu"
-    - "Yuan Guo"
+    - "Wu Yuan Guo"
   institution: "Frontiers in Psychology"
   year: 2025
   url: "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1430079/full"

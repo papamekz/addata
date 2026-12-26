@@ -48,7 +48,7 @@ languages:
 
 ## Zusammenfassung
 
-Der Europäische Datenschutzausschuss (EDPB) hat klargestellt, dass das Erfassen von Personenmerkmalen (Alter, Geschlecht, Emotionen) durch Kamerasysteme in öffentlichen Werbeanlagen ohne wirksame Einwilligung rechtswidrig ist. Das programmatische DOOH-Geschäftsmodell, das auf Audience-Measurement basiert, ist damit strukturell mit der DSGVO unvereinbar.
+Der Europäische Datenschutzausschuss (EDPB) stellt in seinen Leitlinien zu Videoüberwachungsanlagen klar, dass das Erfassen von Bildern und daraus abgeleiteten Personenmerkmalen (etwa Alter oder Geschlecht) personenbezogene Daten verarbeitet. In öffentlichen Räumen ist eine wirksame, informierte Einwilligung aller vorbeikommenden Personen praktisch schwer zu erhalten. Kamerabasiertes Audience-Measurement birgt daher ein erhebliches DSGVO-Risiko, ist aber nicht pauschal mit der DSGVO unvereinbar.
 
 ## Kernbefund
 

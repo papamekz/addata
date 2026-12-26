@@ -58,4 +58,4 @@ An der Straßenbefragung 2018–2019 nahmen 135 Personen teil, 20 % davon aus de
 
 ## Relevanz für Außenwerbung
 
-Die Befragten lehnen Werbung nicht grundsätzlich ab, wünschen aber fast einhellig Regeln. Das stützt Gestaltungssatzungen für historische Zentren. Untersucht wurden vor allem Ladenschilder und Schaufensterwerbung, nicht Großflächen oder digitale Säulen; die Übertragung auf Außenwerbung Dritter ist daher begrenzt. Riga hat seine Regeln verschärft: In der Altstadt sind laut einem Bericht digitale Bildschirme und Werbung auf Hintergrundtafeln an Fassaden verboten.
+Die Befragten lehnen Werbung nicht grundsätzlich ab, wünschen aber fast einhellig Regeln. Das stützt Gestaltungssatzungen für historische Zentren. Untersucht wurden vor allem Ladenschilder und Schaufensterwerbung, nicht Großflächen oder digitale Säulen; die Übertragung auf Außenwerbung Dritter ist daher begrenzt. Riga hat seine Regeln 2023 verschärft; die Übergangsfrist läuft bis 1. Januar 2028. Laut einem Bericht sind in der Altstadt danach digitale Bildschirme und Werbung auf Hintergrundtafeln an Fassaden verboten.

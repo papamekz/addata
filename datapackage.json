@@ -1,8 +1,8 @@
 {
   "name": "dooh-ooh-advertising-research",
   "title": "DOOH & OOH Advertising Research Dataset",
-  "description": "266 machine-readable claims documenting evidence-based risks of Out-of-Home and Digital Out-of-Home advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, governance, culture, and equity. Bilingual DE/EN. Sources are independent unless explicitly flagged as source-critique records.",
-  "version": "1.5.3",
+  "description": "296 machine-readable claims documenting evidence-based risks of Out-of-Home and Digital Out-of-Home advertising infrastructure. Covers regulatory bans, public health harm, environmental impact, privacy law (EU AI Act, GDPR), traffic safety, market concentration, governance, culture, and equity. Bilingual DE/EN. Sources are independent unless explicitly flagged as source-critique records.",
+  "version": "1.6.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -32,7 +32,7 @@
     {
       "name": "claims-index",
       "title": "All Claims — Master Index",
-      "description": "Machine-readable index of all 266 claims with metadata (id, title, category, impact_score, year, source_type, file path).",
+      "description": "Machine-readable index of all 296 claims with metadata (id, title, category, impact_score, year, source_type, file path).",
       "path": "data/index.json",
       "mediatype": "application/json",
       "schema": {
@@ -51,7 +51,7 @@
     {
       "name": "bilingual-embedded-dataset",
       "title": "Embedded Bilingual Dataset (DE+EN)",
-      "description": "Full dataset with German and English content for all 266 claims, embedded as JavaScript constant for direct browser use.",
+      "description": "Full dataset with German and English content for all 296 claims, embedded as JavaScript constant for direct browser use.",
       "path": "web/data.js",
       "mediatype": "application/javascript"
     },
@@ -77,18 +77,18 @@
     }
   ],
   "categories": {
-    "regulation": { "count": 68, "description": "Bans, court rulings, EU directives, greenwashing law" },
-    "health": { "count": 27, "description": "Food marketing, gambling, alcohol, HFSS bans" },
-    "politics": { "count": 32, "description": "Lobbying, market concentration, PPP contracts" },
-    "environment": { "count": 23, "description": "CO2, light pollution, biodiversity, e-waste" },
-    "resources": { "count": 17, "description": "Energy consumption, materials, hardware lifecycle" },
-    "psychology": { "count": 13, "description": "Cognitive impact, body image, behavioral influence" },
-    "urban": { "count": 14, "description": "Visual pollution, public space, property values" },
-    "economy": { "count": 13, "description": "Scope 3 emissions, status anxiety, inequality" },
-    "safety": { "count": 18, "description": "Driver distraction, accident rates, glare" },
-    "privacy": { "count": 14, "description": "GDPR, EU AI Act, biometric surveillance" },
-    "equity": { "count": 10, "description": "Demographic exposure, environmental justice" },
-    "culture": { "count": 9, "description": "Heritage sites, cultural homogenization" },
-    "alternatives": { "count": 8, "description": "Ad-free city models, civic space funding" }
+    "regulation": { "count": 76, "description": "Bans, court rulings, EU directives, greenwashing law" },
+    "health": { "count": 29, "description": "Food marketing, gambling, alcohol, HFSS bans" },
+    "politics": { "count": 34, "description": "Lobbying, market concentration, PPP contracts" },
+    "environment": { "count": 25, "description": "CO2, light pollution, biodiversity, e-waste" },
+    "resources": { "count": 18, "description": "Energy consumption, materials, hardware lifecycle" },
+    "psychology": { "count": 15, "description": "Cognitive impact, body image, behavioral influence" },
+    "urban": { "count": 17, "description": "Visual pollution, public space, property values" },
+    "economy": { "count": 15, "description": "Scope 3 emissions, status anxiety, inequality" },
+    "safety": { "count": 20, "description": "Driver distraction, accident rates, glare" },
+    "privacy": { "count": 15, "description": "GDPR, EU AI Act, biometric surveillance" },
+    "equity": { "count": 12, "description": "Demographic exposure, environmental justice" },
+    "culture": { "count": 10, "description": "Heritage sites, cultural homogenization" },
+    "alternatives": { "count": 10, "description": "Ad-free city models, civic space funding" }
   }
 }

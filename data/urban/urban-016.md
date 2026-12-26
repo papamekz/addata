@@ -9,7 +9,7 @@ impact_type:
   - regulation
   - political
 source:
-  title: "City Hall sweeps out 275 illegal billboards in expansive crackdown"
+  title: "City Hall sweeps out 275 illegal billboards in expansive citywide crackdown"
   authors:
     - "Tabnacha Odeny"
   institution: "The Star, Kenya"
